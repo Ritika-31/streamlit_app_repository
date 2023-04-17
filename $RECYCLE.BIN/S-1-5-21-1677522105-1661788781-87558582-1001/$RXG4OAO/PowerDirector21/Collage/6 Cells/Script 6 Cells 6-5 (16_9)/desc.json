@@ -1,0 +1,93 @@
+{
+    "Category": "6 Cells",
+    "DurationInMs": 5000,
+    "FriendlyName": " Script 6 Cells 6-5 (16_9)",
+    "Guid": "6B4DB592-709A-466A-8A8B-86790E0F5A87",
+    "MajorVersion": 1,
+    "MinorVersion": 0,
+    "RatioX": 16,
+    "RatioY": 9,
+    "ShapeFilePath": "6-5.aep_Dump.xml",
+    "ThumbnailFilePath": "6-5.png",
+    "TrackList": [
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v01.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 0,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v02.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 1,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v03.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 2,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v04.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 3,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v05.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 4,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v06.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 5,
+                    "TLUType": "Shape"
+                }
+            ]
+        }
+    ],
+    "Type": "Video Collage"
+}

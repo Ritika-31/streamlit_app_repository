@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <CATEGORY>
+    <L from="TV" to="テレビ ドラマ"/>
+    <L from="Movies" to="映画"/>
+    <L from="Variety" to="バラエティー"/>
+    <L from="Anime" to="アニメ"/>
+    <L from="Music" to="音楽"/>
+    <L from="Education" to="教育"/>
+    <L from="Documentary" to="ドキュメンタリー"/>
+    <L from="News" to="ニュース"/>
+    <L from="Entertainment" to="エンターテイメント"/>
+    <L from="Original" to="オリジナル"/>
+    <L from="Sports" to="スポーツ"/>
+    <L from="Autos" to="自動車"/>
+    <L from="Tech" to="技術"/>
+    <L from="Games" to="ゲーム"/>
+    <L from="LifeStyle" to="生活"/>
+    <L from="Fashion" to="ファッション"/>
+    <L from="Travel" to="旅行"/>
+    <L from="Parenting" to="親子"/>
+    <L from="Humor" to="ユーモア"/>
+    <L from="Wdyg" to="短編映画"/>
+    <L from="Wgju" to="Web ドラマ"/>
+    <L from="Zzhi" to="カスタム カテゴリー"/>
+    <L from="Pker" to="ビデオ ブログ"/>
+    <L from="Chyi" to="アイデア"/>
+    <L from="Zpai" to="自撮り"/>
+    <L from="Ads" to="広告"/>
+    <L from="Others" to="その他"/>
+  </CATEGORY>
+</Language>

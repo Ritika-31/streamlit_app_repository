@@ -1,0 +1,9784 @@
+<?xml version="1.0" encoding="big5"?>
+<root lang="Cht">
+<!-- HwCtrlMgr -->
+	<eE0FD0001>
+		<name>HCM_E_OPEN_FILE</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法開啟現有的檔案或建立檔案。
+(2) 無法建立光碟處理常式。
+(3) 無法使用 "mciSendCommand()" 開啟裝置 ID。</description>
+	</eE0FD0001>
+	<eE0FD0002>
+		<name>HCM_E_GET_FILE_SIZE</name>
+		<title></title><reference></reference><description>取得檔案的大小時發生錯誤。</description>
+	</eE0FD0002>
+	<eE0FD0003>
+		<name>HCM_E_FUNC_CALL</name>
+		<title></title><reference></reference><description>某些特定函數呼叫不正確或執行失敗。</description>
+	</eE0FD0003>
+	<eE0FD0004>
+		<name>HCM_E_OUT_OF_MEMORY</name>
+		<title></title><reference></reference><description>系統記憶體不足。</description>
+	</eE0FD0004>
+	<eE0FD0005>
+		<name>HCM_E_READ</name>
+		<title></title><reference></reference><description>從檔案、系統通道 (System Pipe) 或光碟讀取資料時發生問題。</description>
+	</eE0FD0005>
+	<eE0FD0006>
+		<name>HCM_E_WRITE</name>
+		<title></title><reference></reference><description>正在寫入資料到檔案或系統通道 (System Pipe)。</description>
+	</eE0FD0006>
+	<eE0FD0007>
+		<name>HCM_E_SYSTEM_VER</name>
+		<title></title><reference></reference><description>無法取得 Windows 的版本。</description>
+	</eE0FD0007>
+	<eE0FD0008>
+		<name>HCM_E_SYS_REGISTRY</name>
+		<title></title><reference></reference><description>開啟、建立或查詢登錄鍵值時發生錯誤。</description>
+	</eE0FD0008>
+	<eE0FD0009>
+		<name>HCM_E_NULL_STR</name>
+		<title></title><reference></reference><description>所用的字串為空字串。</description>
+	</eE0FD0009>
+	<eE0FD000A>
+		<name>HCM_E_HANDLE</name>
+		<title></title><reference></reference><description>說明：
+(1) 寫入處理程序不正確。
+(2) 無法取得模組處理程序。
+(3) 無法結束處理程序。</description>
+	</eE0FD000A>
+	<eE0FD000B>
+		<name>HCM_E_OVER_SIZE</name>
+		<title></title><reference></reference><description>說明：
+(1) 來源資料的總容量比光碟或硬碟的可用空間還大。
+(2) 建立 VCD 或 SVCD 時，Segment Play Item Area 中的檔案大小總計超過 297000 的區段上限。
+(3) 輸入緩衝區太小，無法暫存所擷取的資料以供輸出。</description>
+	</eE0FD000B>
+	<eE0FD000C>
+		<name>HCM_E_FIND</name>
+		<title></title><reference></reference><description>說明：
+(1) 在目前搜尋的目錄中找不到這個檔案。
+(2) 找不到所要的登錄鍵。</description>
+	</eE0FD000C>
+	<eE0FD000D>
+		<name>HCM_E_DIR</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法取得或設定目前的目錄。
+(2) 無法取得 Windows 安裝目錄。
+(3) 無法建立目錄。</description>
+	</eE0FD000D>
+	<eE0FD000E>
+		<name>HCM_E_COPY</name>
+		<title></title><reference></reference><description>複製字串、檔案或資料夾時發生錯誤。</description>
+	</eE0FD000E>
+	<eE0FD000F>
+		<name>HCM_E_ATTRIB</name>
+		<title></title><reference></reference><description>無法修改檔案屬性。</description>
+	</eE0FD000F>
+	<eE0FD0010>
+		<name>HCM_E_DEL</name>
+		<title></title><reference></reference><description>刪除字串、檔案或資料夾時發生錯誤。</description>
+	</eE0FD0010>
+	<eE0FD0011>
+		<name>HCM_E_LOAD_DLL</name>
+		<title></title><reference></reference><description>無法載入 DLL 檔案。</description>
+	</eE0FD0011>
+	<eE0FD0012>
+		<name>HCM_E_FREE_DLL</name>
+		<title></title><reference></reference><description>釋放載入的 DLL 檔失敗。</description>
+	</eE0FD0012>
+	<eE0FD0013>
+		<name>HCM_E_REBOOT</name>
+		<title></title><reference></reference><description>"UpperFilters" 登錄鍵值中找不到 "asapi"。燒錄引擎已正確地加入這筆資料。</description>
+	</eE0FD0013>
+	<eE0FD0014>
+		<name>HCM_E_GET_PROC_ADDR</name>
+		<title></title><reference></reference><description>無法取得這個程序的位址。</description>
+	</eE0FD0014>
+	<eE0FD0015>
+		<name>HCM_E_KERNEL_OBJ</name>
+		<title></title><reference></reference><description>無法建立或釋放 Windows 核心物件 (例如 Event、Thread、Mutex 以及 Semaphore 等)。</description>
+	</eE0FD0015>
+	<eE0FD0016>
+		<name>HCM_E_WAIT_FUNC</name>
+		<title></title><reference></reference><description>等候 Windows SDK 函數失敗。</description>
+	</eE0FD0016>
+	<eE0FD0017>
+		<name>HCM_E_ASPI_MGR</name>
+		<title></title><reference></reference><description>在執行指令時，ASPI 管理員傳回錯誤。</description>
+	</eE0FD0017>
+	<eE0FD0018>
+		<name>HCM_E_NOT_READY</name>
+		<title></title><reference></reference><description>說明：
+(1) 所選擇的光碟機未就緒。
+(2) 所選擇的光碟機中沒有光碟片。</description>
+	</eE0FD0018>
+	<eE0FD0019>
+		<name>HCM_E_COPY_PROTECT</name>
+		<title></title><reference></reference><description>說明：
+(1) 這片光碟具有版權保護。
+(2) 驗證錯誤。
+(3) 沒有提供驗證鍵。
+(4) 沒有建立驗證鍵。</description>
+	</eE0FD0019>
+	<eE0FD001A>
+		<name>HCM_E_REGION_CODE</name>
+		<title></title><reference></reference><description>說明：
+(1) 媒體區碼不符。
+(2) 重設區碼發生錯誤。</description>
+	</eE0FD001A>
+	<eE0FD001B>
+		<name>HCM_E_TIMEOUT</name>
+		<title></title><reference></reference><description>指令已經逾時。</description>
+	</eE0FD001B>
+	<eE0FD001C>
+		<name>HCM_E_NOT_INIT</name>
+		<title></title><reference></reference><description>說明：
+(1) 裝置的輸入與輸出控制層尚未被初始化。
+(2) 光碟指令層尚未被初始化。</description>
+	</eE0FD001C>
+	<eE0FD001D>
+		<name>HCM_E_NTDIO</name>
+		<title></title><reference></reference><description>在嘗試多次後 DeviceIOControl() 函數失敗。</description>
+	</eE0FD001D>
+	<eE0FD001E>
+		<name>HCM_E_FUNC_PARA</name>
+		<title></title><reference></reference><description>說明：
+(1) 用來呼叫函數或選取選項的參數不正確。
+(2) 用來存取陣列或選取光碟機的索引值已超過範圍。</description>
+	</eE0FD001E>
+	<eE0FD001F>
+		<name>HCM_E_MEMORY</name>
+		<title></title><reference></reference><description>記憶體無法讀取或寫入。</description>
+	</eE0FD001F>
+	<eE0FD0020>
+		<name>HCM_E_NOT_IMPL</name>
+		<title></title><reference></reference><description>說明：
+(1) 尚未實作這個函數。
+(2) 目前的 Windows 版本不支援這個功能。</description>
+	</eE0FD0020>
+	<eE0FD0021>
+		<name>HCM_E_MEDIA_NOT_PRESENT</name>
+		<title></title><reference></reference><description>所選擇的光碟機中沒有儲存媒體。</description>
+	</eE0FD0021>
+	<eE0FD0022>
+		<name>HCM_E_BAD_MEDIA</name>
+		<title></title><reference></reference><description>說明：
+(1) 放入的儲存媒體有誤：可能是放入了不相容的媒體、格式未知或不相容，或者是放入媒體時上下顛倒。
+(2) 放入的光碟不是可抹除光碟。</description>
+	</eE0FD0022>
+	<eE0FD0023>
+		<name>HCM_E_IN_PROGRESS</name>
+		<title></title><reference></reference><description>部分作業仍在進行中。</description>
+	</eE0FD0023>
+	<eE0FD0024>
+		<name>HCM_E_CAST</name>
+		<title></title><reference></reference><description>像是 "dynamic_cast" 或 "static_cast" 的作業失敗。</description>
+	</eE0FD0024>
+	<eE0FD0025>
+		<name>HCM_E_EOF</name>
+		<title></title><reference></reference><description>檔案結尾。</description>
+	</eE0FD0025>
+	<eE0FD0026>
+		<name>HCM_E_SEEK</name>
+		<title></title><reference></reference><description>無法移動檔案的指標。</description>
+	</eE0FD0026>
+	<eE0FD0027>
+		<name>HCM_E_IMAGE</name>
+		<title></title><reference></reference><description>說明：
+(1) 映像檔的格式 (*.RIF) 不符。
+(2) 無法找到對應的映像檔清單。</description>
+	</eE0FD0027>
+	<eE0FD0028>
+		<name>HCM_E_WRITE_PROTECTED</name>
+		<title></title><reference></reference><description>這片光碟有防寫保護。</description>
+	</eE0FD0028>
+	<eE0FD0030>
+		<name>HCM_E_DRV_MALFUNC</name>
+		<title></title><reference></reference><description>說明：
+(1) 磁碟機發生不明錯誤。 也就是磁碟機故障。
+(2) 執行中的磁碟機目前無法使用。</description>
+	</eE0FD0030>
+
+<!-- CBS -->
+	
+	<eEB000002>
+		<name>E_OUTOFMEMORY_0000</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB000002>
+	<eEB000208>
+		<name>E_NOTFOUND_0002</name>
+		<title></title><reference></reference><description>說明：
+(1) 找不到選取的燒錄機。</description>
+	</eEB000208>
+	<eEB000305>
+		<name>E_NOINTERFACE_0003</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法取得選取的燒錄機介面。 .</description>
+	</eEB000305>
+	<eEB000302>
+		<name>E_OUTOFMEMORY_0003</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB000302>
+	<eEB000402>
+		<name>E_OUTOFMEMORY_0004</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB000402>
+	<eEB010581>
+		<name>E_HCM_TESTUNITREADY_0105</name>
+		<title></title><reference></reference><description>說明：
+(1) TEST UNIT READY 指令失敗。燒錄機內部發生錯誤。</description>
+	</eEB010581>
+	<eEB010682>
+		<name>E_HCM_DISCTYPE_0106</name>
+		<title></title><reference></reference><description>說明：
+(1) 此燒錄機無法回報目前插入的光碟類型。</description>
+	</eEB010682>
+	<eEB010981>
+		<name>E_HCM_LOCKTRAY_0109</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法鎖定此燒錄機的托盤。</description>
+	</eEB010981>
+	<eEB010982>
+		<name>E_HCM_UNLOCKTRAY_0109</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法解除鎖定此燒錄機的托盤。</description>
+	</eEB010982>
+	<eEB010A81>
+		<name>E_HCM_OPENTRAY_010A</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法開啟此燒錄機的托盤。</description>
+	</eEB010A81>
+	<eEB010A82>
+		<name>E_HCM_CLOSETRAY_010A</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法關閉此燒錄機的托盤。</description>
+	</eEB010A82>
+	<eEB010B81>
+		<name>E_LOCK_BY_OTHERSV_010B</name>
+		<title></title><reference></reference><description>說明：
+(1) 此燒錄器目前正由其他燒錄服務使用中。</description>
+	</eEB010B81>
+	<eEB010B82>
+		<name>E_LOCK_BY_OTHERAP_010B</name>
+		<title></title><reference></reference><description>說明：
+(1) 此燒錄器目前正由其他應用程式使用中。</description>
+	</eEB010B82>
+	<eEB010E81>
+		<name>E_HCM_GET_DRV_INFO_010E</name>
+		<title></title><reference></reference><description>說明：
+(1) 查詢此燒錄機的狀態失敗。</description>
+	</eEB010E81>
+	<eEB020083>
+		<name>E_DRV_SUPPORT_0200</name>
+		<title></title><reference></reference><description>說明：
+(1) 此燒錄機不支援執行的操作。</description>
+	</eEB020083>
+	<eEB020281>
+		<name>E_DRV_NOTREADY_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 燒錄機尚未就緒。</description>
+	</eEB020281>
+	<eEB020282>
+		<name>E_INVALID_DISC_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 插入的光碟不適用於執行的操作。</description>
+	</eEB020282>
+	<eEB020283>
+		<name>E_DISC_NOTBLANK_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 插入的光碟不是空白光碟。</description>
+	</eEB020283>
+	<eEB020202>
+		<name>E_OUTOFMEMORY_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB020202>
+	<eEB020285>
+		<name>E_DISC_NOTAPPENDABLE_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟無法加入資料。</description>
+	</eEB020285>
+	<eEB020286>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟映像檔名不正確。</description>
+	</eEB020286>
+	<eEB020287>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 取得光碟映像檔的說明資料時發生失敗。</description>
+	</eEB020287>
+	<eEB020288>
+		<name>E_GETFSIZE_IMAGE_SDK_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 不支援的光碟映像檔格式。</description>
+	</eEB020288>
+	<eEB020289>
+		<name>E_GETFSIZE_IMAGE_NOTEXIST_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟映像檔不存在。</description>
+	</eEB020289>
+	<eEB02028C>
+		<name>E_INVALID_IMAGE_0202</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟映像檔不正確。</description>
+	</eEB02028C>
+	<eEB02028E>
+		<name>E_DRV_SUPPORT_0202</name>
+		<title></title><reference></reference><description>Description:
+(1) This drive doesn't support the desired operation.</description>
+	</eEB02028E>
+	<eEB020881>
+		<name>E_INVALID_DISC_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 插入的光碟不適用於執行的操作。</description>
+	</eEB020881>
+	<eEB020882>
+		<name>E_DRV_SUPPORT_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 此燒錄機不支援執行的操作。</description>
+	</eEB020882>
+	<eEB020883>
+		<name>E_DISC_NOTBLANK_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 插入的光碟不是空白光碟。</description>
+	</eEB020883>
+	<eEB020885>
+		<name>E_CONFORMITY_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) DVD-Video 資料夾不符合 DVD-Video 標準。</description>
+	</eEB020885>
+	<eEB020887>
+		<name>E_HCM_TRACK_INFO_0208</name>
+		<title></title><reference></reference><description>Description:
+(1) It failed to get track information of disc.</description>
+	</eEB020887>
+	<eEB020889>
+		<name>E_DISC_BLANK_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟內容空白。</description>
+	</eEB020889>
+	<eEB02088B>
+		<name>E_DVD_PROTECTED_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 來源光碟含防寫保護。</description>
+	</eEB02088B>
+	<eEB02088C>
+		<name>E_OVER_SIZE_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 目標光碟的可用空間不足。</description>
+	</eEB02088C>
+	<eEB02088E>
+		<name>E_RAM_PROTECTED_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 目標光碟有防寫保護。</description>
+	</eEB02088E>
+	<eEB02088F>
+		<name>E_OUTOFMEMORY_0208</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB02088F>
+	<eEB020892>
+		<name>E_HCM_GET_HDD_FSPACE_0208</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to query target free space.</description>
+	</eEB020892>
+	<eEB020A06>
+		<name>E_TIMEOUT_020A</name>
+		<title></title><reference></reference><description>說明：
+(1) 等待功能已逾時。</description>
+	</eEB020A06>
+	<eEB020B02>
+		<name>E_OUTOFMEMORY_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB020B02>
+	<eEB020B84>
+		<name>E_HCM_QERASE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 抹除光碟時發生失敗。</description>
+	</eEB020B84>
+	<eEB020B85>
+		<name>E_HCM_FERASE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 抹除光碟時發生失敗。</description>
+	</eEB020B85>
+	<eEB020B86>
+		<name>E_HCM_QFORMAT_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 格式化光碟時發生失敗。</description>
+	</eEB020B86>
+	<eEB020B87>
+		<name>E_HCM_FFORMAT_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 格式化光碟時發生失敗。</description>
+	</eEB020B87>
+	<eEB020B88>
+		<name>E_BURN_FAIL_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 燒錄失敗。</description>
+	</eEB020B88>
+	<eEB020B8A>
+		<name>E_HCM_CLOSE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 關閉光碟時發生失敗。</description>
+	</eEB020B8A>
+	<eEB020B8C>
+		<name>E_HCM_SETDL_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 設定 DVD+R DL 光碟的 Layer Jump Address 時發生失敗。</description>
+	</eEB020B8C>
+	<eEB020B8D>
+		<name>E_HCM_RSVTRK_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 曲目反轉時發生失敗。</description>
+	</eEB020B8D>
+	<eEB020B8E>
+		<name>E_USER_ABORT_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 使用者取消目前的操作。</description>
+	</eEB020B8E>
+	<eEB020B99>
+		<name>E_EMPTY_DISC_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 載入的光碟需為空白光碟。</description>
+	</eEB020B99>
+	<eEB020B9A>
+		<name>E_NOT_EDITABLE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法編輯光碟。</description>
+	</eEB020B9A>
+	<eEB020B9B>
+		<name>E_LOAD_DISC_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 載入光碟時發生失敗。</description>
+	</eEB020B9B>
+	<eEB020B9C>
+		<name>E_HCM_WRITE_020B</name>
+	<title></title><reference></reference><description>訊連科技威力導演無法燒錄光碟。此光碟已損壞或燒錄機不支援此光碟。請插入不同的光碟，然後再試一次。</description>
+	</eEB020B9C>
+	<eEB020B9D>
+		<name>E_HCM_FLUSHCACHE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 使燒錄機的快取同步時發生失敗。</description>
+	</eEB020B9D>
+	<eEB020BA0>
+		<name>E_HCM_READ_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 讀取光碟時發生失敗。</description>
+	</eEB020BA0>
+	<eEB020BAD>
+		<name>E_HW_BAD_MEDIA_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟已毀損或不適用於目前的操作。</description>
+	</eEB020BAD>
+	<eEB020BAE>
+		<name>E_COPY_LOAD_CD_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 載入光碟時發生失敗。</description>
+	</eEB020BAE>
+	<eEB020BB3>
+		<name>E_HCM_DRV_NOTREADY_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 燒錄機尚未就緒。</description>
+	</eEB020BB3>
+	<eEB020BB6>
+		<name>E_ABORT_PROCESS_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 使用者取消目前的操作。</description>
+	</eEB020BB6>
+	<eEB020BB8>
+		<name>E_LOAD_ISOTRK_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 載入光碟時發生失敗。</description>
+	</eEB020BB8>
+	<eEB020BB9>
+		<name>E_LOAD_SESSION_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 載入光碟時發生失敗。</description>
+	</eEB020BB9>
+	<eEB020BBA>
+		<name>E_LOAD_DISC_CONTNTS_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 載入光碟時發生失敗。</description>
+	</eEB020BBA>
+	<eEB020BC5>
+		<name>E_WRT_VERIFY_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 資料確認失敗。
+(2) 光碟可能已經損壞。</description>
+	</eEB020BC5>	
+	<eEB020BC6>
+		<name>E_WRT_IMG_020B</name>
+		<title></title><reference></reference><description>Description:
+(1) Writing image to HDD failed.</description>
+	</eEB020BC6>	
+	<eEB030D02>
+		<name>E_OUTOFMEMORY_030D</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB030D02>
+	<eEB030E81>
+		<name>E_LOAD_CDTEXT_030E</name>
+		<title></title><reference></reference><description>說明：
+(1) 取得 CD-TEXT 資料時發生失敗。</description>
+	</eEB030E81>
+	<eEB030E82>
+		<name>E_GET_CDTEXT_FIRST_TRK_030E</name>
+		<title></title><reference></reference><description>說明：
+(1) 取得 CD-TEXT 資料時發生失敗。</description>
+	</eEB030E82>
+	<eEB030E83>
+		<name>E_GET_ALBUM_TITLE_030E</name>
+		<title></title><reference></reference><description>說明：
+(1) 取得 CD-TEXT 資料時發生失敗。</description>
+	</eEB030E83>
+	<eEB030E84>
+		<name>E_GET_ALBUM_ARTIST_030E</name>
+		<title></title><reference></reference><description>說明：
+(1) 取得 CD-TEXT 資料時發生失敗。</description>
+	</eEB030E84>
+	<eEB030E85>
+		<name>E_BLANK_DISC_030E</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟內容空白。</description>
+	</eEB030E85>
+	<eEB031081>
+		<name>E_HW_INVALID_DISC_0310</name>
+		<title></title><reference></reference><description>說明：
+(1) 此光碟沒有任何版權資訊。</description>
+	</eEB031081>
+	<eEB0E0081>
+		<name>E_LOCKDRV_0E00</name>
+		<title></title><reference></reference><description>說明：
+(1) 此燒錄器可能由其他燒錄服務或應用程式使用中。</description>
+	</eEB0E0081>
+	<eEB0E028B>
+		<name>E_INVALID_IMAGE_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟映像檔不正確。</description>
+	</eEB0E028B>
+	<eEB040081>
+		<name>E_LOCKDRV_0400</name>
+		<title></title><reference></reference><description>說明：
+(1) 此燒錄器可能由其他燒錄服務或應用程式使用中。</description>
+	</eEB040081>
+	<eEB0E0281>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟映像檔名不正確。</description>
+	</eEB0E0281>
+	<eEB0E0284>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 取得光碟映像檔的說明資料時發生失敗。</description>
+	</eEB0E0284>
+	<eEB0E0285>
+		<name>E_GETFSIZE_IMAGE_SDK_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 不支援的光碟映像檔格式。</description>
+	</eEB0E0285>
+	<eEB0E0287>
+		<name>E_GETFSIZE_DRV_NOTREADY_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 燒錄機尚未就緒。</description>
+	</eEB0E0287>
+	<eEB0E0288>
+		<name>E_DISC_BLANK_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟內容空白。</description>
+	</eEB0E0288>
+	<eEB0E0289>
+		<name>E_INVALID_DISC_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 插入的光碟不適用於執行的操作。</description>
+	</eEB0E0289>
+	<eEB0E0289>
+		<name>E_INVALID_DISC_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 插入的光碟不適用於執行的操作。</description>
+	</eEB0E0289>
+	<eEB0E028A>
+		<name>E_GETFSIZE_IMAGE_NOTEXIST_0E02</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟映像檔不存在。</description>
+	</eEB0E028A>
+	<eEB040202>
+		<name>E_GETFSIZE_DISC_OUTOFMEMORY_0402</name>
+		<title></title><reference></reference><description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB040202>
+	<eEB040281>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0402</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟映像檔名不正確。</description>
+	</eEB040281>
+	<eEB040284>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0402</name>
+		<title></title><reference></reference><description>說明：
+(1) 取得光碟映像檔的說明資料時發生失敗。</description>
+	</eEB040284>
+	<eEB04028B>
+		<name>E_DISC_BLANK_0402</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟內容空白。</description>
+	</eEB04028B>
+	<eEB04028C>
+		<name>E_INVALID_DISC_0402</name>
+		<title></title><reference></reference><description>說明：
+(1) 插入的光碟不適用於執行的操作。</description>
+	</eEB04028C>
+        <eEB130783>
+                <name>E_WRITE_FILE_1307</name>
+                <title></title><reference></reference><description>訊連科技威力導演無法燒錄 DVD 影片光碟。不是 DVD 光碟已損壞，就是燒錄機不支援這張光碟。請插入另一張 DVD 光碟，然後再試一次。</description>
+        </eEB130783>
+			
+	<!-- IDataBurning -->
+	<eEB0B0A82>
+		<name>E_INVALID_FILENAME_LEN_0B0A</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 無效的檔名長度。</description>
+	</eEB0B0A82>
+	<e0xEB0B0586>
+		<name>E_BOOT_IMAGE_EXIST_0B05</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 所新增檔案的檔名和可開機映像相同。</description>
+	</e0xEB0B0586>
+	<eEB100981>
+		<name>E_INVALID_FILENAME_LEN_1009</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 無效的檔名長度。</description>
+	</eEB100981>
+	<eEB100407>
+		<name>E_NOTFOUND_1004</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 加入的檔案不存在。</description>
+	</eEB100407>
+	<eEB100485>
+		<name>E_BOOT_IMAGE_EXIST_1004</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 所新增檔案的檔名和可開機映像相同。</description>
+	</eEB100485>
+	<eEB100A07>
+		<name>E_NOTFOUND_100A</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 可開機映像檔不存在。</description>
+	</eEB100A07>
+	<eEB100A83>
+		<name>E_IMAGE_ALREADY_EXIST_100A</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 部分新增檔案的名稱與可開機映像檔名衝突。</description>
+	</eEB100A83>
+	<eEB020BD4>
+		<name>E_BOOT_IMAGE_EXIST_020B</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 部分新增檔案的名稱與可開機映像檔名衝突。</description>
+	</eEB020BD4>
+	<eEB0B0585>
+		<name>E_FILE_NOTEXIST_0B05</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 加入的檔案不存在。</description>
+	</eEB0B0585>
+	<eEB100483>
+		<name>E_OVER_SIZE_1004</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) The total added file size is out of range.</description>
+	</eEB100483>	
+	<eEB020BAC>
+		<name>E_UPDATE_FS_020B</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to update file system information of the disc.</description>
+	</eEB020BAC>		
+	<eEB020BCB>
+		<name>E_UPDATE_FILE_ADDR_020B</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to update file address on the disc.</description>
+	</eEB020BCB>	
+	<eEB100582>
+		<name>E_CREATE_FILE_1005</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to create file on the disc.</description>
+	</eEB100582>	
+	<eEB0B0C85>
+		<name>E_HCM_DISC_STATUS_0B0C</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to get disc information.</description>
+	</eEB0B0C85>
+	<eEB021684>
+		<name>E_READ_DISC_0216</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) An error occurred in reading disc.</description>
+	</eEB021684>		
+
+	<!-- IDataStreaming -->
+	<eEB0C0182>
+		<name>E_HCM_DRV_NOTREADY_0C01</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 燒錄機尚未就緒。</description>
+	</eEB0C0182>
+	<eEB0C0483>
+		<name>E_WRITE_FILE_0C04</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 寫入過程中發生錯誤。</description>
+	</eEB0C0483>
+	<eEB0C0584>
+		<name>E_WRITE_FILE_0C05</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 寫入過程中發生錯誤。</description>
+	</eEB0C0584>
+	<eEB0C0684>
+		<name>E_WRITE_FILE_0C06</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 寫入過程中發生錯誤。</description>
+	</eEB0C0684>
+
+	<!-- IDVDPVR -->
+	<eEB0D0183>
+		<name>E_HCM_WRITE_0D01</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 寫入光碟時發生錯誤。</description>
+	</eEB0D0183>
+	<eEB0D0284>
+		<name>E_HCM_READ_0D02</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 讀取光碟時發生錯誤。</description>
+	</eEB0D0284>
+	<eEB0D0582>
+		<name>E_OVER_SIZE_0D05</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 總資料量超過光碟容量。</description>
+	</eEB0D0582>
+	<eEB0D0D02>
+		<name>E_OUTOFMEMORY_0D0D</name>
+		<title></title><reference></reference>
+		<description>說明：
+(1) 系統記憶體不足。</description>
+	</eEB0D0D02>
+		
+	<!-- ICDDABurning -->
+	<eEB080181>
+		<name>E_TOTAL_TRK_0801</name>
+		<title></title><reference></reference><description>說明：
+(1) 音樂曲目總數不能超過 99。</description>
+	</eEB080181>
+	<eEB090081>
+		<name>E_DRV_NOT_SUPPORT_0900</name>
+		<title></title><reference></reference><description>Description:
+(1) This drive does not support CD-Text for Mixed Mode CD burning.</description>
+	</eEB090081>
+	
+	<!-- IMixCDBurning -->	
+	<eEB090382>
+		<name>E_TOTAL_TRK_0903</name>
+		<title></title><reference></reference><description>說明：
+(1) 音樂曲目總數不能超過 99。</description>
+	</eEB090382>
+	<eEB090185>
+		<name>E_FILE_NOTEXIST_0901</name>
+		<title></title><reference></reference><description>說明：
+(1) 來源檔案不存在。</description>
+	</eEB090185>
+		
+	<!-- ICDExtraBurning -->	
+	<eEB0A0382>
+		<name>E_TOTAL_TRK_0A03</name>
+		<title></title><reference></reference><description>說明：
+(1) 音樂曲目總數不能超過 99。</description>
+	</eEB0A0382>	
+	<eEB0A0185>
+		<name>E_FILE_NOTEXIST_0A01</name>
+		<title></title><reference></reference><description>說明：
+(1) 來源檔案不存在。</description>
+	</eEB0A0185>	
+
+	<!-- IVCDBurning -->	
+	<eEB060681>
+		<name>E_FILE_NOTEXIST_0606</name>
+		<title></title><reference></reference><description>說明：
+(1) 來源檔案不存在。</description>
+	</eEB060681>
+	<eEB060683>
+		<name>E_PARENT_PATH_NOTEXIST_0606</name>
+		<title></title><reference></reference><description>說明：
+(1) 使用者資料夾不存在。</description>
+	</eEB060683>
+	<eEB060684>
+		<name>E_USER_FILE_NAME_NOT_ACCEPT_0606</name>
+		<title></title><reference></reference><description>Description:
+(1) User backup file name has unicode characters.</description>
+	</eEB060684>
+
+	<!-- ISVCDBurning -->	
+	<eEB070681>
+		<name>E_FILE_NOTEXIST_0706</name>
+		<title></title><reference></reference><description>說明：
+(1) 來源檔案不存在。</description>
+	</eEB070681>
+	<eEB070683>
+		<name>E_PARENT_PATH_NOTEXIST_0706</name>
+		<title></title><reference></reference><description>說明：
+(1) 使用者資料夾不存在。</description>
+	</eEB070683>
+	<eEB070684>
+		<name>E_USER_FILE_NAME_NOT_ACCEPT_0706</name>
+		<title></title><reference></reference><description>Description:
+(1) User backup file name has unicode characters.</description>
+	</eEB070684>
+
+	<!-- IDataReading -->	
+	<eEB110584>
+		<name>E_HCM_READ_1105</name>
+		<title></title><reference></reference><description>說明：
+(1) 讀取光碟時發生失敗。</description>
+	</eEB110584>
+
+		
+	<!-- IDVDFolderBurning -->
+	<eEB050181>
+		<name>E_WRONG_PATH_0501</name>
+		<title></title><reference></reference><description>說明：
+(1) 無效的目標資料夾。</description>
+	</eEB050181>		
+	<eEB050281>
+		<name>E_WRONG_PATH_0502</name>
+		<title></title><reference></reference><description>說明：
+(1) 無效的目標資料夾。</description>
+	</eEB050281>
+	<eEB050382>
+		<name>E_CONFORMITY_0503</name>
+		<title></title><reference></reference><description>說明：
+(1) DVD-Video 資料夾不符合 DVD-Video 標準。</description>
+	</eEB050382>
+	<eEB050383>
+		<name>E_CONFORMITY_FILE_OVERLAP_0503</name>
+		<title></title><reference></reference><description>Description:
+(1) The DVD-Video folder doesn't conform to DVD-Video Spec's requirement.</description>
+	</eEB050383>
+	<eEB050581>
+		<name>E_WRONG_PATH_0505</name>
+		<title></title><reference></reference><description>說明：
+(1) 無效的目標資料夾。</description>
+	</eEB050581>
+	<eEB050681>
+		<name>E_FILE_NOTEXIST_0506</name>
+		<title></title><reference></reference><description>說明：
+(1) 要加入的檔案不存在。</description>
+	</eEB050681>
+	<eEB050682>
+		<name>E_DUPLICATED_FILENAME_0506</name>
+		<title></title><reference></reference><description>說明：
+(1) 檔案名稱與先前加入的檔案重複。</description>
+	</eEB050682>
+
+
+	<!-- IDVDMVR -->
+	<eEB020B8F>
+		<name>E_HCM_GETDISCINFO_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法取得光碟資訊。</description>
+	</eEB020B8F>
+	<eEB020B83>
+		<name>E_GET_HWCTRL_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法取得HCM 模組。</description>
+	</eEB020B83>		
+	<eEB020BC8>
+		<name>E_FS_VERIFY_DISC_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法檢查檔案系統資訊。</description>
+	</eEB020BC8>				
+	<eEB020BC9>
+		<name>E_DAMAGED_DISC_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟可能已經損壞。</description>
+	</eEB020BC9>	
+	<eEB121A81>
+		<name>E_FS_SET_INFO_121A</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法設定光碟的磁碟區標籤。</description>
+	</eEB121A81>							
+	<eEB120181>
+		<name>E_CREATE_FILE_1201</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法建立檔案。</description>
+	</eEB120181>								
+	<eEB120281>
+		<name>E_OPEN_FILE_1202</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法開啟檔案。</description>
+	</eEB120281>									
+	<eEB120381>
+		<name>E_CREATE_DIR_1203</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法建立目錄。</description>
+	</eEB120381>										
+	<eEB120581>
+		<name>E_DEL_FILE_1205</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法刪除檔案。</description>
+	</eEB120581>
+	<eEB120B81>
+		<name>E_INVALID_FILENAME_120B</name>
+		<title></title><reference></reference><description>說明：
+(1) 檔案路徑名稱無效。</description>
+	</eEB120B81>
+	<eEB020BD6>
+		<name>E_GET_DIR_SIZE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法取得目錄大小。</description>
+	</eEB020BD6>	
+	<eEB020BD7>
+		<name>E_WRITE_DIR_FROM_HDD_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法將目錄從硬碟寫入光碟中。</description>
+	</eEB020BD7>	
+	<eEB020BD8>
+		<name>E_INIT_DISC_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法初始化光碟。</description>
+	</eEB020BD8>	
+	<eEB020BD9>
+		<name>E_FS_RESET_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法重設光碟的檔案系統資訊。</description>
+	</eEB020BD9>	
+	<eEB020BDA>
+		<name>E_DEFECT_MAGNT_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法執行缺陷管理程序。</description>
+	</eEB020BDA>					
+			
+
+	<!-- IDVDPVR -->
+	<eEB020B01>
+		<name>E_NOTIMPL_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 不支援指定的功能。</description>
+	</eEB020B01>	
+	<eEB020B94>
+		<name>E_FS_SET_INFO_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法設定光碟的檔案系統資訊。</description>
+	</eEB020B94>		
+	<eEB020B91>
+		<name>E_CREATE_FILE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法建立暫存檔系統檔案。</description>
+	</eEB020B91>		
+	<eEB020B9A>
+		<name>E_NOT_EDITABLE_020B</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法編輯光碟。</description>
+	</eEB020B9A>			
+	<eEB0D0D82>
+		<name>E_CREATE_DIR_0D0D</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法建立目錄。</description>
+	</eEB0D0D82>
+	<eEB0D1182>
+		<name>E_FILE_NOTEXIST_0D11</name>
+		<title></title><reference></reference><description>說明：
+(1) 檔案不存在。</description>
+	</eEB0D1182>
+	<eEB0D1704>
+		<name>E_INVALIDARG_0D17</name>
+		<title></title><reference></reference><description>說明：
+(1) 磁碟區標籤參數無效。</description>
+	</eEB0D1704>
+					
+	
+	<!-- IBDVR -->
+	<eEB151A81>
+		<name>E_FS_SET_INFO_151A</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法設定光碟的磁碟區標籤。</description>
+	</eEB151A81>
+	<eEB150181>
+		<name>E_CREATE_FILE_1501</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法建立檔案。</description>
+	</eEB150181>	
+	<eEB150281>
+		<name>E_OPEN_FILE_1502</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法開啟檔案。</description>
+	</eEB150281>		
+	<eEB150381>
+		<name>E_CREATE_DIR_1503</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法建立目錄。</description>
+	</eEB150381>			
+	<eEB150581>
+		<name>E_DEL_FILE_1505</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法刪除檔案。</description>
+	</eEB150581>			
+	<eEB151087>
+		<name>E_HCM_WRITE_1510</name>
+		<title></title><reference></reference><description>Description:
+(1) Burning failed.</description>
+	</eEB151087>
+	<eEB151089>
+		<name>E_HCM_DRIVE_UNIT_1510</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB151089>			
+	<eEB151782>
+		<name>E_HCM_GET_DISCINFO_1517</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法取得光碟資訊。</description>
+	</eEB151782>			
+	<eEB151784>
+		<name>E_HCM_FORMAT_DISC_1517</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法格式化光碟。</description>
+	</eEB151784>				
+	<eEB151789>
+		<name>E_HCM_WRITE_1517</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法將資料寫入光碟。</description>
+	</eEB151789>				
+	<eEB15178A>
+		<name>E_HCM_READ_1517</name>
+		<title></title><reference></reference><description>說明：
+(1) 無法從光碟讀取資料。</description>
+	</eEB15178A>				
+	<eEB15178C>
+		<name>E_DAMAGED_DISC_1517</name>
+		<title></title><reference></reference><description>說明：
+(1) 光碟可能已經損壞。</description>
+	</eEB15178C>	
+	<eEB151085>
+		<name>E_NO_ENOUGH_SPACE_1510</name>
+		<title></title><reference></reference><description>Description:
+(1) Disc has no available space for write.</description>
+	</eEB151085>
+	<eEB151183>
+		<name>E_HCM_READ_1511</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to read disc sector.</description>
+	</eEB151183>
+	<eEB151E82>
+		<name>E_END_WRITE_151E</name>
+		<title></title><reference></reference><description>Description:
+(1) Burning failed.</description>
+	</eEB151E82>
+	<eEB151E86>
+		<name>E_HCM_DRIVE_UNIT_151E</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB151E86>
+
+	<!-- IHDDVDFolderBurning -->
+	<eEB170181>
+		<name>E_WRONG_PATH_1701</name>
+		<title></title><reference></reference><description>Description:
+(1) Invalid target folder.</description>
+	</eEB170181>		
+	<eEB170382>
+		<name>E_CONFORMITY_1703</name>
+		<title></title><reference></reference><description>Description:
+(1) The HD DVD-Video folder doesn't conform to HD DVD-Video Spec's requirement.</description>
+	</eEB170382>
+	<eEB170383>
+		<name>E_CONFORMITY_FILE_OVERLAP_1703</name>
+		<title></title><reference></reference><description>Description:
+(1) The HD DVD-Video folder doesn't conform to HD DVD-Video Spec's requirement.</description>
+	</eEB170383>
+	<eEB170581>
+		<name>E_WRONG_PATH_1705</name>
+		<title></title><reference></reference><description>Description:
+(1) Invalid target folder.</description>
+	</eEB170581>
+	<eEB170681>
+		<name>E_FILE_NOTEXIST_1706</name>
+		<title></title><reference></reference><description>Description:
+(1) File to add does not exist.</description>
+	</eEB170681>
+	<eEB170682>
+		<name>E_DUPLICATED_FILENAME_1706</name>
+		<title></title><reference></reference><description>Description:
+(1) File name is duplicated with pre-added files.</description>
+	</eEB170682>
+
+	<!-- IBDMV -->
+	<eEB191A81>
+		<name>E_FS_SET_INFO_191A</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to set volume label of disc.</description>
+	</eEB191A81>
+	<eEB190181>
+		<name>E_CREATE_FILE_1901</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create file.</description>
+	</eEB190181>	
+	<eEB190281>
+		<name>E_OPEN_FILE_1902</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to open file.</description>
+	</eEB190281>		
+	<eEB190381>
+		<name>E_CREATE_DIR_1903</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create directory.</description>
+	</eEB190381>			
+	<eEB190581>
+		<name>E_DEL_FILE_1905</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to delete file.</description>
+	</eEB190581>
+	<eEB191087>
+		<name>E_HCM_WRITE_1910</name>
+		<title></title><reference></reference><description>訊連科技威力導演無法燒錄此 BD 光碟。此光碟已損壞或燒錄機不支援此光碟。請插入不同的光碟，然後再試一次。</description>
+	</eEB191087>
+	<eEB191089>
+		<name>E_HCM_DRIVE_UNIT_1910</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB191089>			
+	<eEB191782>
+		<name>E_HCM_GET_DISCINFO_1917</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to get disc information.</description>
+	</eEB191782>			
+	<eEB191784>
+		<name>E_HCM_FORMAT_DISC_1917</name>
+	<title></title><reference></reference><description>訊連科技威力導演無法將此 BD 光碟格式化。燒錄機不支援此光碟。</description>
+	</eEB191784>				
+	<eEB191789>
+		<name>E_HCM_WRITE_1917</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to write data to disc.</description>
+	</eEB191789>					
+	<eEB191085>
+		<name>E_NO_ENOUGH_SPACE_1910</name>
+		<title></title><reference></reference><description>Description:
+(1) Disc has no available space for write.</description>
+	</eEB191085>
+	<eEB191183>
+		<name>E_HCM_READ_1911</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to read disc sector.</description>
+	</eEB191183>
+	<eEB191E86>
+		<name>E_HCM_DRIVE_UNIT_191E</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB191E86>
+
+	<!-- IHDVR -->
+	<eEB1A1A81>
+		<name>E_FS_SET_INFO_1A1A</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to set volume label of disc.</description>
+	</eEB1A1A81>
+	<eEB1A0181>
+		<name>E_CREATE_FILE_1A01</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create file.</description>
+	</eEB1A0181>	
+	<eEB1A0281>
+		<name>E_OPEN_FILE_1A02</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to open file.</description>
+	</eEB1A0281>		
+	<eEB1A0381>
+		<name>E_CREATE_DIR_1A03</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create directory.</description>
+	</eEB1A0381>			
+	<eEB1A0581>
+		<name>E_DEL_FILE_1A05</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to delete file.</description>
+	</eEB1A0581>			
+	<eEB1A0B81>
+		<name>E_INVALID_FILENAME_1A0B</name>
+		<title></title><reference></reference><description>Description:
+(1) Invalid file path name.</description>
+	</eEB1A0B81>			
+
+	<!-- IDiscCopy -->
+	<eEB020BAF>
+		<name>E_COPY_ONTHEFLY_020B</name>
+		<title></title><reference></reference>
+		<description>Description:\r\n
+(1) Fail to do the On-The-Fly disc copy process.\r\n</description>
+	</eEB020BAF>
+	<eEB020BE2>
+		<name>E_WRT_MEDIUM_ERR_020B</name>
+		<title></title><reference></reference>
+		<description>訊連科技威力導演無法燒錄光碟。此光碟已損壞或燒錄機不支援此光碟。請插入不同的光碟，然後再試一次。\r\n</description>
+	</eEB020BE2>	
+	<eEB020BE3>
+		<name>E_WRT_HARDWARE_ERR_020B</name>
+		<title></title><reference></reference>
+		<description>訊連科技威力導演無法燒錄光碟。您的燒錄機回報已發生機器錯誤。
+如果此錯誤持續發生，對於以後的燒錄工作，請考慮使用不同的燒錄機。\r\n</description>
+	</eEB020BE3>				
+	<eEB130581>
+		<name>E_WRITE_FILE_1305</name>
+		<title></title><reference></reference>
+		<description>訊連科技威力導演無法在您電腦的硬碟機建立暫存影片檔。請確定燒錄暫存資料夾所在的磁碟機有足夠的可用空間，而且您擁有資料夾的寫入權限。\r\n</description>
+	</eEB130581>
+
+<!-- Authoring Engine -->
+<eA0000000>
+<name>
+MUX_E_NOT_INITIALIZED</name>
+<title>
+多工器無法順利初始化。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+多工器無法順利初始化。
+可能是因為系統資源不足的緣故。
+</description>
+</eA0000000>
+<eA0000001>
+<name>
+MUX_E_WRITE_TARGET_MEDIUM</name>
+<title>
+	寫入資料到目的光碟或檔案失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	寫入資料到目的光碟或檔案失敗。
+	這可能是因為以下的原因：
+	1. 目標光碟或檔案損壞。
+	2. 燒錄引擎發生錯誤。
+</description>
+</eA0000001>
+<eA0000002>
+<name>
+MUX_E_START_UP_WRITER</name>
+<title>
+	燒錄器無法順利啟動。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	燒錄器無法順利啟動。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA0000002>
+<eA0000003>
+<name>
+MUX_E_FORK_BURN_THREAD</name>
+<title>
+燒錄執行緒無法順利分支。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+燒錄執行緒無法順利分支。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA0000003>
+<eA0000004>
+<name>
+MUX_E_GET_MUXINFO</name>
+<title>
+  多路傳輸器取得不正確的 MuxWrapInfo。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  多路傳輸器取得不正確的 MuxWrapInfo。
+</description>
+</eA0000004>
+<eA0000005>
+<name>
+MUX_E_PACKQUEUE_EMPTY</name>
+<title>
+  封包佇列空白。造成多路傳輸器無法繼續多路傳輸。</title>
+<reference>
+</reference>
+<description>
+訊連科技威力導演無法製作燒錄所需的檔案。
+建議：
+ 1. 使用其他來源檔案，因為原始檔案可能含有錯誤。
+ 2. 確定您電腦的驅動程式為最新版本。
+ 3. 將作業系統更新至最新版本。
+ 4. 不要使用硬體加速編碼。
+</description>
+</eA0000005>
+<eA0000006>
+<name>
+MUX_E_GET_BITRATE</name>
+<title>
+  多路傳輸器取得不正確的位元率。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  多路傳輸器取得不正確的位元率。
+</description>
+</eA0000006>
+<eA0000007>
+<name>
+MUX_E_SET_SRCREADER</name>
+<title>
+  多路傳輸器無法將來源讀取器設為製片。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  多路傳輸器無法將來源讀取器設為製片。
+</description>
+</eA0000007>
+<eA0000008>
+<name>
+MUX_E_CP_MODE</name>
+<title>
+  內容保護模式錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  內容保護模式錯誤。
+	可能是設定 CP_DISABLE 但呼叫保護相對 API 所造成的。
+</description>
+</eA0000008>
+<eA0000009>
+<name>
+MUX_E_CP_NOT_SUPPORT</name>
+<title>
+  1. 磁碟機或光碟不支援內容保護。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  1. 磁碟機或光碟不支援內容保護。
+	2. AuthoringMgr 不支援內容保護。
+</description>
+</eA0000009>
+<eA000000A>
+<name>
+MUX_E_ACCESS_TMPFILE</name>
+<title>
+  AuthoringMgr 無法存取暫存檔案。</title>
+<reference>
+</reference>
+<description>
+可能的原因：
+  AuthoringMgr 無法存取暫存檔案。
+</description>
+</eA000000A>
+<e20000000>
+<name>
+MUX_S_VOBU_COMPLETE</name>
+<title>
+成功產生 VOBU。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+成功產生 VOBU。
+	這是內部狀態。
+</description>
+</e20000000>
+<e20000001>
+<name>
+MUX_S_END_OF_STREAM</name>
+<title>
+目的串流已耗盡。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+目的串流已耗盡。
+	這是內部狀態。
+</description>
+</e20000001>
+<e20000002>
+<name>
+MUX_S_REACH_END_ADDRESS</name>
+<title>
+多工器已達指定的結束區段。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+多工器已達指定的結束區段。
+	這是內部狀態。
+</description>
+</e20000002>
+<e20000003>
+<name>
+MUX_S_SUSPENDED</name>
+<title>
+多工器已因上層決定而暫停。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+多工器已因上層決定而暫停。
+	這是內部狀態。
+</description>
+</e20000003>
+<eA0010000>
+<name>
+ARCHON_E_GEN_DUMP_FILE</name>
+<title>
+無法產生 Archon 的除錯訊息檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法產生 Archon 的除錯訊息檔。
+  僅供內部使用。
+</description>
+</eA0010000>
+<eA0010001>
+<name>
+ARCHON_E_GEN_VIDEO_FILE</name>
+<title>
+產生影片的 vob 檔失敗 ("VTS_01_1.VOB")。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+產生影片的 vob 檔失敗 ("VTS_01_1.VOB")。
+	這可能是因為以下的原因：
+	1. 目標檔案損壞。
+2. 目標硬碟的路徑錯誤。
+</description>
+</eA0010001>
+<eA0010002>
+<name>
+ARCHON_E_GEN_MENU_FILE</name>
+<title>
+	產生選單的 vob 檔失敗 ("VTS_01_0.VOB")。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	產生選單的 vob 檔失敗 ("VTS_01_0.VOB")。
+	這可能是因為以下的原因：
+	1. 目標檔案損壞。
+2. 目標硬碟的路徑錯誤。
+</description>
+</eA0010002>
+<eA0010003>
+<name>
+ARCHON_E_TE_ABORT</name>
+<title>
+  編製程序已由使用者中止。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  編製程序已由使用者中止。
+	由於使用者按下「中止」按鈕。
+</description>
+</eA0010003>
+<eA0010004>
+<name>
+ARCHON_E_NO_WRITER</name>
+<title>
+未建立燒錄器例項。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未建立燒錄器例項。
+	可能是因為用戶端未將 BurningMgr 介面 (DiscWriter) 設定到引擎。
+</description>
+</eA0010004>
+<eA0010005>
+<name>
+ARCHON_E_NO_DIRECTORY</name>
+<title>
+未設定產生 DVD-Video 的目的目錄。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未設定產生 DVD-Video 的目的目錄。
+	可能是因為用戶端未設定燒錄的路徑。
+</description>
+</eA0010005>
+<eA0010006>
+<name>
+ARCHON_E_GET_MUXINFO</name>
+<title>
+  多路傳輸器取得超出範圍的錯誤影片單位索引。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  多路傳輸器取得超出範圍的錯誤影片單位索引。
+</description>
+</eA0010006>
+<eA0010007>
+<name>
+ARCHON_E_GET_CHAPTER_MARK</name>
+<title>
+  根據錯誤索引取得的 muxinfo。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  根據錯誤索引取得的 muxinfo。
+</description>
+</eA0010007>
+<eA0010008>
+<name>
+ARCHON_E_VTSN_RESTRICTION</name>
+<title>
+  VTS 數量大於 99。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  VTS 數量大於 99。
+	(這項限制是來自 DVD-Video 規格 1.0)
+</description>
+</eA0010008>
+<eA0010009>
+<name>
+ARCHON_E_NO_TRANSCODER</name>
+<title>
+  未設定轉碼器</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  未設定轉碼器
+</description>
+</eA0010009>
+<eA001000D>
+<name>
+ARCHON_E_PATCH_IFO</name>
+<title>
+  DVD 表格檔案不存在</title>
+<reference>
+</reference>
+<description>
+建議：請先輸出為光碟資料夾，然後使用其他燒錄軟體 (如威力酷燒) 將該資料夾燒錄成光碟。
+</description>
+</eA001000D>
+<eA0020000>
+<name>
+GUARDIAN_E_NO_VIDEO_DEFINED</name>
+<title>
+VCD 編製資料未包含任何的影片內容。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+VCD 編製資料未包含任何的影片內容。
+	這可能是因為製程未包含有效的影片/幻燈影片/串流節點。
+</description>
+</eA0020000>
+<eA0020001>
+<name>
+GUARDIAN_E_NO_BUTTON_DEFINED</name>
+<title>
+VCD 編製資料包含選單，但卻沒有定義按鈕。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+VCD 編製資料包含選單，但卻沒有定義按鈕。
+</description>
+</eA0020001>
+<eA0020002>
+<name>
+GUARDIAN_E_NO_CHAPTER_DEFINED</name>
+<title>
+VCD 編製資料包含影片，但卻沒有定義章節點。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+VCD 編製資料包含影片，但卻沒有定義章節點。
+</description>
+</eA0020002>
+<eA0020003>
+<name>
+GUARDIAN_E_INFO_INITIALIZED</name>
+<title>
+info.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+info.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA0020003>
+<eA0020004>
+<name>
+GUARDIAN_E_INFO_GENERATED</name>
+<title>
+info.vcd 產生失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+info.vcd 產生失敗。
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eA0020004>
+<eA0020005>
+<name>
+GUARDIAN_E_ENTRIES_INITIALIZED</name>
+<title>
+entries.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+entries.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA0020005>
+<eA0020006>
+<name>
+GUARDIAN_E_ENTRIES_GENERATED</name>
+<title>
+entries.vcd 產生失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+entries.vcd 產生失敗。
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eA0020006>
+<eA0020007>
+<name>
+GUARDIAN_E_LOT_INITIALIZED</name>
+<title>
+lot.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+lot.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA0020007>
+<eA0020008>
+<name>
+GUARDIAN_E_LOT_GENERATED</name>
+<title>
+lot.vcd 產生失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+lot.vcd 產生失敗。
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eA0020008>
+<eA0020009>
+<name>
+GUARDIAN_E_PSD_INITIALIZED</name>
+<title>
+psd.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+psd.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA0020009>
+<eA002000A>
+<name>
+GUARDIAN_E_PSD_GENERATED</name>
+<title>
+psd.vcd 產生失敗。.</title>
+<reference>
+</reference>
+<description>
+可能原因:
+psd.vcd 產生失敗。.
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eA002000A>
+<eA002000B>
+<name>
+GUARDIAN_E_TRACKS_INITIALIZED</name>
+<title>
+tracks.svd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+tracks.svd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA002000B>
+<eA002000C>
+<name>
+GUARDIAN_E_TRACKS_GENERATED</name>
+<title>
+psd.vcd 產生失敗。.</title>
+<reference>
+</reference>
+<description>
+可能原因:
+psd.vcd 產生失敗。.
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eA002000C>
+<eA002000D>
+<name>
+GUARDIAN_E_SEARCH_INITIALIZED</name>
+<title>
+search.dat 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+search.dat 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eA002000D>
+<eA002000E>
+<name>
+GUARDIAN_E_SEARCH_GENERATED</name>
+<title>
+search.dat 產生失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+search.dat 產生失敗。
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eA002000E>
+<eA002000F>
+<name>
+GUARDIAN_E_TE_NO_STREAM</name>
+<title>
+轉碼引擎未包含任何視訊或音訊串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+轉碼引擎未包含任何視訊或音訊串流。
+	這可能是因為以下的原因：
+1. 輸入視訊和音訊的檔案來源損壞。
+2. 輸入視訊和音訊的檔案來源有誤。
+</description>
+</eA002000F>
+<eA0020010>
+<name>
+GUARDIAN_E_TE_ABORT</name>
+<title>
+中止影片或選單檔案轉碼。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+中止影片或選單檔案轉碼。
+	可能由於使用者按下「中止」按鈕。
+</description>
+</eA0020010>
+<eA0020011>
+<name>
+GUARDIAN_E_NO_WRITER</name>
+<title>
+未建立燒錄器例項。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未建立燒錄器例項。
+	可能是因為用戶端未將 BurningMgr 介面 (DiscWriter) 設定到引擎。
+</description>
+</eA0020011>
+<eA0020012>
+<name>
+GUARDIAN_E_NO_DIRECTORY</name>
+<title>
+沒有指定要燒錄的目錄。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+沒有指定要燒錄的目錄。
+	這可能是因為用戶端未設定來源的 VCD / SVCD 中介資料夾。
+</description>
+</eA0020012>
+<eA0020013>
+<name>
+GUARDIAN_E_DIFFERENT_VCDDIR</name>
+<title>
+  引擎的輸出資料夾不是燒錄引擎的輸入資料夾。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  引擎的輸出資料夾不是燒錄引擎的輸入資料夾。
+	這是內部設定錯誤。
+</description>
+</eA0020013>
+<eA0020014>
+<name>
+GUARDIAN_E_COPY_SRC_SLIDE</name>
+<title>
+複製來源幻燈影片到目標資料夾時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+複製來源幻燈影片到目標資料夾時發生錯誤。
+	可能是目標幻燈影片檔案已損壞且無法被建立或覆寫。
+</description>
+</eA0020014>
+<eA0020015>
+<name>
+GUARDIAN_E_NO_TRANSCODER</name>
+<title>
+  未設定轉碼器。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  未設定轉碼器。
+</description>
+</eA0020015>
+<eA0030000>
+<name>
+GATE_E_VIDEO_STREAM</name>
+<title>
+未正確設定視訊串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未正確設定視訊串流。
+這可能是因為用戶端未正確設定視訊串流檔名。
+</description>
+</eA0030000>
+<eA0030001>
+<name>
+GATE_E_AUDIO_STREAM</name>
+<title>
+未正確設定音訊串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未正確設定音訊串流。
+這可能是因為用戶端未正確設定音訊串流檔名。
+</description>
+</eA0030001>
+<eA0030002>
+<name>
+GATE_E_SP_STREAM</name>
+<title>
+未正確設定子圖片串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未正確設定子圖片串流。
+這可能是因為用戶端未正確設定子圖片串流檔名。
+</description>
+</eA0030002>
+<eA0030003>
+<name>
+GATE_E_INVALID_CHAPTER</name>
+<title>
+此章節的處理程式有誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此章節的處理程式有誤。
+這可能是因為用戶端取得或設定的章節處理程式大於總章節數。
+</description>
+</eA0030003>
+<eA0030004>
+<name>
+GATE_E_INVALID_PAGE</name>
+<title>
+頁數不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+頁數不正確。
+這可能是因為用戶端取得的頁數處理程式大於總頁數。
+</description>
+</eA0030004>
+<eA0030005>
+<name>
+GATE_E_INVALID_BUTTON</name>
+<title>
+按鈕的處理程式有誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+按鈕的處理程式有誤。
+這可能是因為用戶端取得或設定的按鈕處理程式大於總按鈕數。
+</description>
+</eA0030005>
+<eA0030006>
+<name>
+GATE_E_BUTTON_GROUP_NOT_CREATED</name>
+<title>
+未建立按鈕群組。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未建立按鈕群組。
+這可能是因為用戶端未建立按鈕群組就直接新增按鈕。
+</description>
+</eA0030006>
+<eA0030007>
+<name>
+GATE_E_BUTTON_TABLE_FULL</name>
+<title>
+按鈕表已經裝滿按鈕。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+按鈕表已經裝滿按鈕。
+當按鈕群組存在時，總按鈕數應少於 36 個項目，有兩個按鈕群組時，
+則應該低於 18 個，若有三個按鈕群組則應低於 12 個。
+</description>
+</eA0030007>
+<eA0030008>
+<name>
+GATE_E_INCORRECT_VIDEO_MODE</name>
+<title>
+此作業在此種視訊模式下無法完成。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此作業在此種視訊模式下無法完成。
+</description>
+</eA0030008>
+<eA0030009>
+<name>
+GATE_E_INCORRECT_PROJECT_TYPE</name>
+<title>
+此作業在此種專案類型下無法完成。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此作業在此種專案類型下無法完成。
+</description>
+</eA0030009>
+<eA003000A>
+<name>
+GATE_E_IMAGE_FILE_NAME</name>
+<title>
+未指定或找到「錄製圖片檔」/「圖片說明檔」名稱。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未指定或找到「錄製圖片檔」/「圖片說明檔」名稱。
+</description>
+</eA003000A>
+<eA003000B>
+<name>
+GATE_E_OPEN_FILE</name>
+<title>
+無法開啟指定的檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法開啟指定的檔案。
+  從未使用此錯誤代碼。 將此錯誤代碼視為內部錯誤。
+</description>
+</eA003000B>
+<eA003000C>
+<name>
+GATE_E_IMAGE_TYPE</name>
+<title>
+此版本不支援「錄製圖片檔」類型。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此版本不支援「錄製圖片檔」類型。
+</description>
+</eA003000C>
+<eA003000D>
+<name>
+GATE_E_BASE_DIR_PATH</name>
+<title>
+ProducerWizard 應用程式的基礎路徑不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ProducerWizard 應用程式的基礎路徑不正確。
+</description>
+</eA003000D>
+<eA003000E>
+<name>
+GATE_E_INVALID_CHAPTER_MARK</name>
+<title>
+此章節標記的處理程式有誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此章節標記的處理程式有誤。
+這可能是因為用戶端取得的章節標記處理程式大於總章節標記數。
+</description>
+</eA003000E>
+<eA003000F>
+<name>
+GATE_E_INVALID_PARTOFTITLE</name>
+<title>
+此影片片段的處理程式有誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此影片片段的處理程式有誤。
+這可能是因為用戶端取得的影片片段處理程式大於總影片片斷數。
+</description>
+</eA003000F>
+<eA0030010>
+<name>
+GATE_E_TITLE_NAME</name>
+<title>
+未正確設定影片名稱。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未正確設定影片名稱。
+這可能是因為用戶端未正確設定影片名稱。
+</description>
+</eA0030010>
+<eA0030011>
+<name>
+GATE_E_INVALID_ERASE_PTT</name>
+<title>
+此抹除影片片段的處理程式有誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此抹除影片片段的處理程式有誤。
+這可能是因為用戶端取得的抹除影片片段處理程式大於總抹除影片片段數。
+</description>
+</eA0030011>
+<e20030000>
+<name>
+GATE_S_DEFAULT_ATTRIBUTE</name>
+<title>
+  建議使用預設屬性。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  建議使用預設屬性。
+</description>
+</e20030000>
+<eA0040001>
+<name>
+TRANSCODE_E_SET_INVALIDPARAM</name>
+<title>
+  用戶端傳送錯誤參數到轉碼器引擎。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  用戶端傳送錯誤參數到轉碼器引擎。
+	這是內部設定錯誤。
+</description>
+</eA0040001>
+<eA0040002>
+<name>
+TRANSCODE_E_NOINTERFACE</name>
+<title>
+介面無法順利查詢。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+介面無法順利查詢。
+	這可能是因為以下的原因：
+	1. 對 COM 物件不適當的查詢。
+	2. COM 程式庫未初始化。
+	3. COM 元件未註冊成功。
+</description>
+</eA0040002>
+<eA0040003>
+<name>
+TRANSCODE_E_NOMEDIATYPE</name>
+<title>
+媒體串流的格式有誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+媒體串流的格式有誤。
+	這可能是因為以下的原因：
+	1. 未支援該媒體檔案的格式。
+	2. 找不到檔案。
+	3. 應用到此函數的參數或設定不正確。 
+	4. DirectShow 篩選器未註冊成功。
+</description>
+</eA0040003>
+<eA0040004>
+<name>
+TRANSCODE_E_NOTMATCHMEDIATYPE</name>
+<title>
+	媒體檔案不包含目標媒體串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	媒體檔案不包含目標媒體串流。
+	這可能是因為以下的原因：
+	1. 未支援該媒體檔案的格式。
+	2. 找不到檔案。
+	3. 應用到此函數的參數或設定不正確。
+	4. DirectShow 篩選器未註冊成功。 
+</description>
+</eA0040004>
+<eA0040005>
+<name>
+TRANSCODE_E_DISKFULL</name>
+<title>
+磁碟已滿。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+磁碟已滿。
+</description>
+</eA0040005>
+<eA0040006>
+<name>
+TRANSCODE_E_OPENFILEFAIL</name>
+<title>
+建立或開啟檔案失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+建立或開啟檔案失敗。
+	這可能是因為以下的原因：
+	1. 檔名或檔案模式不正確。
+	2. 嘗試在唯讀的媒體上建立檔案。
+	3. 系統資源不足。
+</description>
+</eA0040006>
+<eA0040007>
+<name>
+TRANSCODE_E_ADDVCDSDFAIL</name>
+<title>
+  無法將圖片插入製作 VCD幻燈片。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法將圖片插入製作 VCD幻燈片。
+	這是內部邏輯錯誤。
+</description>
+</eA0040007>
+<eA0040008>
+<name>
+TRANSCODE_E_CLOSEFILEFAIL</name>
+<title>
+  無法關閉檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法關閉檔案。
+	這是內部邏輯錯誤。
+</description>
+</eA0040008>
+<eA0040009>
+<name>
+TRANSCODE_E_ADDSVCDSDFAIL</name>
+<title>
+  無法將圖片插入製作 SVCD 幻燈片。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法將圖片插入製作 SVCD 幻燈片。
+	這是內部邏輯錯誤。
+</description>
+</eA0040009>
+<eA004000A>
+<name>
+TRANSCODE_E_SET_DV_RESOLUTION</name>
+<title>
+無法設定 DV 解碼器的解析度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法設定 DV 解碼器的解析度。
+	這是因為無法寫入與 DV 解碼器設定關聯的註冊機碼。
+</description>
+</eA004000A>
+<eA004000B>
+<name>
+TRANSCODE_E_STREAMING_CONNECT</name>
+<title>
+無法順利連接串流圖形。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法順利連接串流圖形。
+	這通常是因為由上游傳遞的資料不足所造成的
+	不足以讓轉碼引擎建立串流圖形。
+</description>
+</eA004000B>
+<eA004000C>
+<name>
+TRANSCODE_E_GET_PROFILE</name>
+<title>
+根據設定擷取設定檔失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+根據設定擷取設定檔失敗。
+	這是因為設定或參數錯誤造成的。
+</description>
+</eA004000C>
+<eA004000D>
+<name>
+TRANSCODE_E_LOAD_PROFILE</name>
+<title>
+  無法從 *.prx 檔案載入範本設定。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法從 *.prx 檔案載入範本設定。
+	*.prx 檔案可能不正確。
+</description>
+</eA004000D>
+<eE0050001>
+<name>
+BUFMGR_E_OUTOFMEMORY</name>
+<title>
+系統記憶體已耗盡。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+系統記憶體已耗盡。
+	這是因為系統資源不足的緣故。
+</description>
+</eE0050001>
+<eE0050002>
+<name>
+BUFMGR_E_CREATE_MUTEX</name>
+<title>
+無法建立系統 mutex。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法建立系統 mutex。
+	這是因為系統資源不足的緣故。
+</description>
+</eE0050002>
+<eE0050003>
+<name>
+BUFMGR_E_CREATE_EVENT</name>
+<title>
+無法建立系統事件。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法建立系統事件。
+	這是因為系統資源不足的緣故。
+</description>
+</eE0050003>
+<eE0060001>
+<name>
+IFO_E_OPEN_FILE</name>
+<title>
+無法開啟 IFO 檔以建立 DVD 資料夾。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法開啟 IFO 檔以建立 DVD 資料夾。
+  這可能是因為以下的原因：
+1. 系統資源不足。
+2. 檔案存在但其屬性為唯讀。
+</description>
+</eE0060001>
+<eE0060002>
+<name>
+IFO_E_WRITE_FILE</name>
+<title>
+建立 DVD 資料夾時，無法寫入資料到 IFO 檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+建立 DVD 資料夾時，無法寫入資料到 IFO 檔。
+  可能是硬碟容量不足所造成的。
+</description>
+</eE0060002>
+<eE0060003>
+<name>
+IFO_E_MOVE_FILE_POINTER</name>
+<title>
+  無法在 IFO 檔中移動檔案指標位置。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法在 IFO 檔中移動檔案指標位置。
+  這是內部邏輯錯誤。
+</description>
+</eE0060003>
+<eE0060004>
+<name>
+IFO_E_OUTOFMEMORY</name>
+<title>
+系統記憶體已耗盡。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+系統記憶體已耗盡。
+這是因為系統資源不足的緣故。
+</description>
+</eE0060004>
+<eE0060005>
+<name>
+IFO_E_DIM_SIZE</name>
+<title>
+  陣列維數不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  陣列維數不正確。
+  這是內部邏輯錯誤。
+</description>
+</eE0060005>
+<eE0060006>
+<name>
+IFO_E_INDEX_OUT_OF_RANGE</name>
+<title>
+  陣列索引值超出 SP 調色盤範圍。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  陣列索引值超出 SP 調色盤範圍。
+  這是內部邏輯錯誤。
+</description>
+</eE0060006>
+<eE0060007>
+<name>
+IFO_E_GET_FILE_POS</name>
+<title>
+  無法取得檔案指標的目前位置。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法取得檔案指標的目前位置。
+  這是內部邏輯錯誤。
+</description>
+</eE0060007>
+<eE0060008>
+<name>
+IFO_E_INVALID_PARA</name>
+<title>
+  函數參數不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  函數參數不正確。
+  這是內部邏輯錯誤。
+</description>
+</eE0060008>
+<eE0060009>
+<name>
+IFO_E_COPY_FILE</name>
+<title>
+建立 DVD 資料夾時，無法複製 IFO 檔到 BUP 檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+建立 DVD 資料夾時，無法複製 IFO 檔到 BUP 檔。
+  這可能是因為以下的原因：
+1. IFO 檔案不存在。
+2. BUP 檔案存在但其屬性為唯讀。
+  3. 硬碟容量不足。
+</description>
+</eE0060009>
+<e60060000> 
+<name>
+IFO_S_NONEEDED_INITIAL_DISC</name>
+<title>
+  InitDisc 函式已經初始化光碟，但是並未錄製。</title>
+<reference>
+</reference>
+<description>
+可能的原因：
+ 當 InitDisc 函式已經初始化光碟，但是並未錄製時，就會發生這種情況。
+ 可能是由下列原因造成：
+ 1. IFO 檔案不存在。
+ 2. 光碟已經由初始光碟函式 MVRDisc::InitDisc() 加以初始化。
+</description>
+</e60060000>
+<eE0070001>
+<name>
+ARBITER_E_DEL_EMPTY_REC</name>
+<title>
+  無法刪除空白的錄製內容。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法刪除空白的錄製內容。
+  這是內部邏輯錯誤。
+</description>
+</eE0070001>
+<eE0070002>
+<name>
+ARBITER_E_RECOVER_NONEMPTY_REC</name>
+<title>
+  無法復原空白的錄製內容。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法復原空白的錄製內容。
+  這是內部邏輯錯誤。
+</description>
+</eE0070002>
+<eE0070003>
+<name>
+ARBITER_E_NO_TITLE_THUMBNAIL</name>
+<title>
+  無法取得影片段縮圖。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法取得影片段縮圖。
+  這是內部邏輯錯誤。
+</description>
+</eE0070003>
+<eE0070004>
+<name>
+ARBITER_E_SEEK_OUT_OF_REC</name>
+<title>
+  搜尋錄製偏移 LBN 已超出錄製大小。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  搜尋錄製偏移 LBN 已超出錄製大小。
+  這是內部邏輯錯誤。
+</description>
+</eE0070004>
+<eE0070005>
+<name>
+ARBITER_E_MERGE_BOUNDARY</name>
+<title>
+條件式錄製作業合併錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+條件式錄製作業合併錯誤。
+	這可能是因為以下的原因：
+	1. 只有一個錄製作業。
+	2. 第一個錄製作業將與前一個錄製作業合併。
+	3. 最後一個錄製作業將與下一個錄製作業合併。
+</description>
+</eE0070005>
+<eE0070006>
+<name>
+ARBITER_E_MERGE_EMPTY_REC</name>
+<title>
+  無法合併空白的錄製內容。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法合併空白的錄製內容。
+  這是內部邏輯錯誤。
+</description>
+</eE0070006>
+<eE0070007>
+<name>
+ARBITER_E_VRCHP_EXIST</name>
+<title>
+  插入的 VR 章節已經存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  插入的 VR 章節已存在，或插入的 VR 章節點太接近現有的章節點。
+</description>
+</eE0070007>
+<eE0070008>
+<name>
+ARBITER_E_REMOVE_FIRST_VRCHP</name>
+<title>
+  無法移除每個錄製的第一個 VR 章節。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法移除每個錄製的第一個 VR 章節。
+  這是內部邏輯錯誤。
+</description>
+</eE0070008>
+<eE0070009>
+<name>
+ARBITER_E_VRCHP_SHOW</name>
+<title>
+  您要顯示的 VR 章節已經顯示。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  您要顯示的 VR 章節已經顯示。
+  這是內部邏輯錯誤。
+</description>
+</eE0070009>
+<eE007000A>
+<name>
+ARBITER_E_VRCHP_HIDE</name>
+<title>
+  您要隱藏的 VR 章節已經隱藏。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  您要隱藏的 VR 章節已經隱藏。
+  這是內部邏輯錯誤。
+</description>
+</eE007000A>
+<eE007000B>
+<name>
+ARBITER_E_WRITE_PROTECT_REC</name>
+<title>
+  可能是因為使用者在受保護的錄製作業區上嘗試寫入一個錄製作業。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  可能是因為使用者在受保護的錄製作業區上嘗試寫入一個錄製作業。
+</description>
+</eE007000B>
+<eE007000C>
+<name>
+ARBITER_E_LOAD_HDD</name>
+<title>
+從硬碟載入 DVD 資料失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+從硬碟載入 DVD 資料失敗。
+可能是因為硬碟中的 DVD 資料夾不完整。
+</description>
+</eE007000C>
+<eE007000D>
+<name>
+ARBITER_E_BURN_HDD</name>
+<title>
+  無法在硬碟上建立 DVD 資料夾。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法在硬碟上建立 DVD 資料夾。
+  這可能是因為以下的原因：
+  1. 硬碟容量不足。
+2. DVD 資料夾中的檔案存在但其屬性為唯讀。
+</description>
+</eE007000D>
+<eE007000E>
+<name>
+ARBITER_E_WRITE_SCRATCH</name>
+<title>
+無法寫入草稿檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法寫入草稿檔案。
+  可能是硬碟容量不足所造成的。
+</description>
+</eE007000E>
+<eE007000F>
+<name>
+ARBITER_E_LOAD_VIDEO_FILE</name>
+<title>
+  無法從光碟複製檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法從光碟複製檔案。
+  這可能是因為以下的原因：
+1. 光碟中沒有原始檔案。
+2. 原始檔案的大小為 0。
+3. 系統資源不足。
+  4. 硬碟容量不足。
+</description>
+</eE007000F>
+<eE0070010>
+<name>
+ARBITER_E_BURN_VIDEO_FILE</name>
+<title>
+  無法將檔案燒錄至光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法將檔案燒錄至光碟。
+  這可能是因為以下的原因：
+1. 硬碟中沒有原始檔案。
+2. 原始檔案可能已損壞。
+</description>
+</eE0070010>
+<eE0070011>
+<name>
+ARBITER_E_GET_DVD_CHP</name>
+<title>
+  無法取得資料中心中的 DVD 章節，章節 ID 可能已到達最大數量。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法取得資料中心中的 DVD 章節，章節 ID 可能已到達最大數量。
+  這是內部邏輯錯誤。
+</description>
+</eE0070011>
+<eE0070012>
+<name>
+ARBITER_E_GET_VR_CHP</name>
+<title>
+  無法取得資料中心中的 VR 章節，章節 ID 可能已到達最大數量。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法取得資料中心中的 VR 章節，章節 ID 可能已到達最大數量。
+  這是內部邏輯錯誤。
+</description>
+</eE0070012>
+<eE0070013>
+<name>
+ARBITER_E_ACTION_ON_EMPTY_REC</name>
+<title>
+  這項作業無法在空白錄製上進行。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業無法在空白錄製上進行。
+  這是內部邏輯錯誤。
+</description>
+</eE0070013>
+<eE0070014>
+<name>
+ARBITER_E_PROHIBIT_ON_EMPTY_DISC</name>
+<title>
+  這項作業無法在新光碟上進行。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業無法在新光碟上進行。
+  可能因為載入了新光碟。
+</description>
+</eE0070014>
+<eE0070015>
+<name>
+ARBITER_E_PROHIBIT_ON_EMPTY_CONTENT_DISC</name>
+<title>
+  這項作業無法在空白錄製上進行。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業無法在空白錄製上進行。
+  可能因為載入了空白光碟。
+</description>
+</eE0070015>
+<eE0070016>
+<name>
+ARBITER_E_PROHIBIT_ON_PLUSR_DISC</name>
+<title>
+  這項作業無法在 -R/+R 光碟上進行。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業無法在 -R/+R 光碟上進行。
+</description>
+</eE0070016>
+<eE0070017>
+<name>
+ARBITER_E_PROHIBIT_ON_PLUSR_CLOSED_DISC</name>
+<title>
+  這項作業無法在已終結的 -R/+R 光碟上進行。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業無法在已終結的 -R/+R 光碟上進行。
+</description>
+</eE0070017>
+<eE0070018>
+<name>
+ARBITER_E_MUST_ON_PLUSR_LAST_EMPTY_REC</name>
+<title>
+  這項作業必須在 -R/+R 光碟上的上一個空白錄製點上進行。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業必須在 -R/+R 光碟上的上一個空白錄製點上進行。這是內部錯誤。
+</description>
+</eE0070018>
+<eE0070019>
+<name>
+ARBITER_E_ADAPT_ON_CLOSED_PLUSR_DISC</name>
+<title>
+  這項作業無法在已終結的 -R/+R 光碟上進行。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業無法在已終結的 -R/+R 光碟上進行。
+</description>
+</eE0070019>
+<eE007001A>
+<name>
+ARBITER_E_PROHIBIT_DEFRAGMENT</name>
+<title>
+  這項作業僅限在 +RW 或 -RW 光碟 (有限制覆寫模式) 上進行 。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  這項作業僅限在 +RW 或 -RW 光碟 (有限制覆寫模式) 上進行 。
+</description>
+</eE007001A>
+<eE007001B>
+<name>
+ARBITER_E_CREATE_THREAD</name>
+<title>
+  編製執行緒無法順利建立。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  編製執行緒無法順利建立。
+  可能是因為系統資源不足的緣故。
+</description>
+</eE007001B>
+<eE007001C>
+<name>
+ARBITER_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。
+  這是因為已過逾時時間間隔，而執行緒狀態未發出通知。
+</description>
+</eE007001C>
+<eE007001D>
+<name>
+ARBITER_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  不明動作的查詢時間或 LBN 進度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不明動作的查詢時間或 LBN 進度。
+  這是內部邏輯錯誤。
+</description>
+</eE007001D>
+<eE007001E>
+<name>
+ARBITER_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  不支援動作的查詢時間或 LBN 進度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不支援動作的查詢時間或 LBN 進度。
+  這是內部邏輯錯誤。
+</description>
+</eE007001E>
+<eE007001F>
+<name>
+ARBITER_E_INCORRECT_VIDEO_MODE</name>
+<title>
+此作業在此種視訊模式下無法完成。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+此作業在此種視訊模式下無法完成。
+  這是內部邏輯錯誤。
+</description>
+</eE007001F>
+<eE0070020>
+<name>
+ARBITER_E_NO_VRCHP_THUMBNAIL</name>
+<title>
+  無法取得 VR 章節縮圖。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法取得 VR 章節縮圖。
+  這是內部邏輯錯誤。
+</description>
+</eE0070020>
+<eE0070021>
+<name>
+ARBITER_E_RUNTIME_PALYER</name>
+<title>
+  找不到執行時期播放程式的資料夾，或是資料夾不完整。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  找不到執行時期播放程式的資料夾，或是資料夾不完整。
+</description>
+</eE0070021>
+<eE0070022>
+<name>
+ARBITER_E_NO_ENOUGH_SPACE</name>
+<title>
+空間不足，無法進行錄製。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+空間不足，無法進行錄製。
+  光碟可能空間不足。
+</description>
+</eE0070022>
+<eE0070023>
+<name>
+ARBITER_E_NO_FRESH_THUMBNAIL</name>
+<title>
+  縮圖不是新版。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  縮圖不是新版。
+  這是內部邏輯錯誤。
+</description>
+</eE0070023>
+<eE0070024>
+<name>
+ARBITER_E_NOT_VR_FORMAT</name>
+<title>
+光碟影片格式不是 +RWVR 格式。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+光碟影片格式不是 +RWVR 格式。
+</description>
+</eE0070024>
+<e60070001>
+<name>
+ARBITER_I_NEED_ADAPTED</name>
+<title>
+  光碟必須進行調整。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  光碟必須進行調整。
+  這是內部邏輯資訊。
+</description>
+</e60070001>
+<eE0080001>
+<name>
+FORGEWRAP_E_INIT_MUXER</name>
+<title>
+  無法初始化多工器。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法初始化多工器。
+  從未使用此錯誤代碼。 將此錯誤代碼視為內部錯誤。
+</description>
+</eE0080001>
+<eE0080002>
+<name>
+FORGEWRAP_E_SEEK_MUXER</name>
+<title>
+找不到指定的光碟位址。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+找不到指定的光碟位址。
+  通常是因為光碟缺陷或磁碟機存取錯誤。
+</description>
+</eE0080002>
+<eE0080003>
+<name>
+FORGEWRAP_E_RUN_MUXER</name>
+<title>
+無法啟始多工執行緒。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法啟始多工執行緒。
+這是因為系統資源不足的緣故。
+</description>
+</eE0080003>
+<eE0080004>
+<name>
+FORGEWRAP_E_COMPLETE_MUXER</name>
+<title>
+  無法等候多工執行緒完成。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法等候多工執行緒完成。
+  這是內部錯誤。
+</description>
+</eE0080004>
+<eE0080005>
+<name>
+FORGEWRAP_E_ABORT_MUXER</name>
+<title>
+  無法中止多工執行緒。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法中止多工執行緒。
+  可能是因為多工執行緒正在忙碌中。 請將其視為內部錯誤。
+</description>
+</eE0080005>
+<eE0080006>
+<name>
+FORGEWRAP_E_POSTPROCESS_MUXER</name>
+<title>
+無法將導覽資料插入至 VOB 檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法將導覽資料插入至 VOB 檔。
+  可能是因為系統檔案 I/O 錯誤。
+</description>
+</eE0080006>
+<eE0080007>
+<name>
+FORGEWRAP_E_GETVOBUCOUNT_MUXER</name>
+<title>
+	無法查詢來自多工器的 VOB 數量</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	無法查詢來自多工器的 VOB 數量
+  這是內部邏輯錯誤。
+</description>
+</eE0080007>
+<eE0080008>
+<name>
+FORGEWRAP_E_GETVOBULBN_MUXER</name>
+<title>
+	無法查詢來自多工器的 VOB 位址</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	無法查詢來自多工器的 VOB 位址
+  這是內部邏輯錯誤。
+</description>
+</eE0080008>
+<eE0080009>
+<name>
+FORGEWRAP_E_GETTMUCOUNT_MUXER</name>
+<title>
+	無法查詢來自多工器的 TMU 數量</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	無法查詢來自多工器的 TMU 數量
+  這是內部邏輯錯誤。
+</description>
+</eE0080009>
+<eE008000A>
+<name>
+FORGEWRAP_E_GETTMULBN_MUXER</name>
+<title>
+	無法查詢來自多工器的 TMU 位址</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	無法查詢來自多工器的 TMU 位址
+  這是內部邏輯錯誤。
+</description>
+</eE008000A>
+<eE008000B>
+<name>
+FORGEWRAP_E_INIT_SPENC</name>
+<title>
+  無法初始化子畫面資料的緩衝區。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法初始化子畫面資料的緩衝區。
+  從未使用過。 請將其視為內部錯誤。
+</description>
+</eE008000B>
+<eE008000C>
+<name>
+FORGEWRAP_E_GEN_SPBUF</name>
+<title>
+無法在緩衝區中產生子畫面資料。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法在緩衝區中產生子畫面資料。
+	可能是因為系統資源不足的緣故。
+</description>
+</eE008000C>
+<eE008000D>
+<name>
+FORGEWRAP_E_ABORT_BUFMGR</name>
+<title>
+  無法中止緩衝區管理員。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法中止緩衝區管理員。
+  這是內部錯誤。
+</description>
+</eE008000D>
+<eE008000E>
+<name>
+FORGEWRAP_E_SET_DISCFILEIO</name>
+<title>
+  無法設定光碟燒錄器。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法設定光碟燒錄器。
+  這是內部錯誤。
+</description>
+</eE008000E>
+<eE008000F>
+<name>
+FORGEWRAP_E_WRITER_LOAD</name>
+<title>
+  光碟燒錄器載入光碟或資料夾失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  光碟燒錄器載入光碟或資料夾失敗。
+  可能因為插入損壞或系統無法辨識的光碟。
+</description>
+</eE008000F>
+<eE0080010>
+<name>
+FORGEWRAP_E_WRITER_OPEN</name>
+<title>
+光碟寫入器無法開啟光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+光碟寫入器無法開啟光碟。
+  可能因為插入損壞或非 +VR 格式的光碟。
+</description>
+</eE0080010>
+<eE0080011>
+<name>
+FORGEWRAP_E_WRITER_SEEK</name>
+<title>
+找不到指定的光碟位址。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+找不到指定的光碟位址。
+  通常是因為光碟缺陷或磁碟機存取錯誤。
+</description>
+</eE0080011>
+<eE0080012>
+<name>
+FORGEWRAP_E_WRITER_FIND_TAIL</name>
+<title>
+  光碟燒錄器找不到 VOBU 的尾端區塊。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  光碟燒錄器找不到 VOBU 的尾端區塊。
+  這個錯誤代碼未在目前專案中使用。 請將其視為內部錯誤。
+</description>
+</eE0080012>
+<eE0080013>
+<name>
+FORGEWRAP_E_WRITER_READ_DATA</name>
+<title>
+無法讀出光碟上的資料。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法讀出光碟上的資料。
+  通常是因為光碟缺陷或磁碟機存取錯誤。
+</description>
+</eE0080013>
+<eE0080014>
+<name>
+FORGEWRAP_E_WRITE_PAD</name>
+<title>
+無法將填補資料寫入至光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法將填補資料寫入至光碟。
+  通常是因為光碟缺陷或磁碟機存取錯誤。
+</description>
+</eE0080014>
+<eE0080015>
+<name>
+FORGEWRAP_E_DETACH_CELL</name>
+<title>
+無法分割光碟上的影片單位。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法分割光碟上的影片單位。
+  通常是因為光碟缺陷或磁碟機存取錯誤。
+</description>
+</eE0080015>
+<eE0080016>
+<name>
+FORGEWRAP_E_ATTACH_CELL</name>
+<title>
+無法合併光碟上的 2 個影片單位。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法合併光碟上的 2 個影片單位。
+  通常是因為光碟缺陷或磁碟機存取錯誤。
+</description>
+</eE0080016>
+<eE0080017>
+<name>
+FORGEWRAP_E_GET_TEMPFILE</name>
+<title>
+  無法從 OS 取得暫存檔名。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法從 OS 取得暫存檔名。
+  這是內部錯誤。
+</description>
+</eE0080017>
+<eE0080018>
+<name>
+FORGEWRAP_E_OPEN_TEMPFILE</name>
+<title>
+無法開啟暫存檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法開啟暫存檔案。
+	這可能是因為以下的原因：
+	1. 目標檔案損壞。
+2. 目標硬碟的路徑錯誤。
+</description>
+</eE0080018>
+<eE0080019>
+<name>
+FORGEWRAP_E_NO_AUDIO_STREAM</name>
+<title>
+  找不到特定檔案中的任何音訊串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  找不到特定檔案中的任何音訊串流。
+  可能因為媒體檔案不含任何音訊資料。
+</description>
+</eE0080019>
+<eE008001A>
+<name>
+FORGEWRAP_E_GET_AUDIO_DURATION</name>
+<title>
+目前媒體檔案音訊時間長度為零。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+目前媒體檔案音訊時間長度為零。
+</description>
+</eE008001A>
+<eE008001B>
+<name>
+FORGEWRAP_E_TRUNCATE_VOB</name>
+<title>
+  截斷 VTSTT_VOBS 時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  截斷 VTSTT_VOBS 時發生錯誤。
+</description>
+</eE008001B>
+<eE008001C>
+<name>
+FORGEWRAP_E_DEFRAGMENT</name>
+<title>
+無法移動 +VR 光碟上的資料。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法移動 +VR 光碟上的資料。
+  通常是因為光碟缺陷或磁碟機存取錯誤。
+</description>
+</eE008001C>
+<eE008001D>
+<name>
+FORGEWRAP_E_CONNECT_READER</name>
+<title>
+無法連接串流來源讀取器。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法連接串流來源讀取器。
+  可能因為音訊或視訊串流已經連接。
+</description>
+</eE008001D>
+<eE008001E>
+<name>
+FORGEWRAPR_E_QRY_PTS_NONE_SUPPORT_SRC_TYPE</name>
+<title>
+  無法查詢目前來源的總時間。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法查詢目前來源的總時間。
+  因為目前來源類型不支援時間查詢。
+  請將其視為內部錯誤。
+</description>
+</eE008001E>
+<eE008001F>
+<name>
+FORGEWRAP_E_OUT_OF_DISC_SPACE</name>
+<title>
+  錄製超出磁碟空間。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  錄製超出磁碟空間。
+</description>
+</eE008001F>
+<eE0080020>
+<name>
+FORGEWRAP_E_FIND_VOBU_END_ADDRESS</name>
+<title>
+  尋找 VOBU 位址超出範圍或失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  尋找 VOBU 位址超出範圍或失敗。
+  請將其視為內部錯誤。
+</description>
+</eE0080020>
+<eE0080021>
+<name>
+FORGEWRAP_E_GET_KEY_FRAME_NUMBER</name>
+<title>
+  多路傳輸器取得主要畫面編號時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  多路傳輸器取得主要畫面編號時發生錯誤。
+  請將其視為內部錯誤。
+</description>
+</eE0080021>
+<eE0080022>
+<name>
+FORGEWRAP_E_OUT_OF_CIDN</name>
+<title>
+  C_IDN 已用盡</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  C_IDN 已用盡
+  請將其視為內部錯誤。
+</description>
+</eE0080022>
+<eE0080023>
+<name>
+FORGEWRAP_E_OUT_OF_VOBIDN</name>
+<title>
+  VOB_IDN 已用盡</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  VOB_IDN 已用盡
+  請將其視為內部錯誤。
+</description>
+</eE0080023>
+<eE0080024>
+<name>
+FORGEWRAP_E_OUT_OF_CELL_IN_PGC</name>
+<title>
+	1 個 PGC 中的影片單位數量大於 255。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	1 個 PGC 中的影片單位數量大於 255。
+	這是內部邏輯錯誤。
+</description>
+</eE0080024>
+<eE0080025>
+<name>
+FORGEWRAP_E_GET_CHAPTER_MARK</name>
+<title>
+  多路傳輸器根據錯誤索引取得 muxinfo。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  多路傳輸器根據錯誤索引取得 muxinfo。
+</description>
+</eE0080025>
+<eE0080026>
+<name>
+FORGEWRAP_E_MENU_TRANSCODER</name>
+<title>
+  在 MuxerGenMenu 前未設定選單轉碼器。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  在 MuxerGenMenu 前未設定選單轉碼器。
+</description>
+</eE0080026>
+<eE0090001>
+<name>
+MENUWRAP_E_OPEN_FILE</name>
+<title>
+無法開啟特定資源檔案以建立選單。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法開啟特定資源檔案以建立選單。
+	可能因為檔名或檔案模式不正確。
+</description>
+</eE0090001>
+<eE0090002>
+<name>
+MENUWRAP_E_CREATE_TEMP_FILE</name>
+<title>
+無法建立暫存檔案以建立選單。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法建立暫存檔案以建立選單。
+	這可能是因為以下的原因：
+	1. 檔名或檔案模式不正確。
+	2. 嘗試在唯讀的媒體上建立檔案。
+	3. 系統資源不足。
+</description>
+</eE0090002>
+<eE0090003>
+<name>
+MENUWRAP_E_LOAD_MENU_LAYOUT</name>
+<title>
+無法從光碟載入選單配置檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法從光碟載入選單配置檔。
+  因為選單配置檔損壞或檔案可能從光碟遺失。
+</description>
+</eE0090003>
+<eE0090004>
+<name>
+MENUWRAP_E_MATERIAL_LOSS</name>
+<title>
+  選單配置檔內不包含所有必要的資料。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  選單配置檔內不包含所有必要的資料。
+  因為選單配置檔不正確或損壞。
+</description>
+</eE0090004>
+<eE0090005>
+<name>
+MENUWRAP_E_READ_FILE</name>
+<title>
+無法讀取選單配置檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法讀取選單配置檔。
+  因為選單配置檔不正確或損壞。
+</description>
+</eE0090005>
+<eE0090006>
+<name>
+MENUWRAP_E_WRITE_FILE</name>
+<title>
+無法寫入選單配置檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法寫入選單配置檔。
+	這可能是因為以下的原因：
+	1. 檔名或檔案模式不正確。
+	2. 嘗試在唯讀的媒體上建立檔案。
+	3. 系統資源不足。
+</description>
+</eE0090006>
+<eE0090007>
+<name>
+MENUWRAP_E_WRONG_DESCRIPTION_FILE</name>
+<title>
+  選單配置描述檔已損壞。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  選單配置描述檔已損壞。
+</description>
+</eE0090007>
+<eE0090008>
+<name>
+MENUWRAP_E_DESCRIPTION_FILE_NOT_EXIST</name>
+<title>
+  選單配置描述檔不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  選單配置描述檔不存在。
+</description>
+</eE0090008>
+<eE00A0001>
+<name>
+VRMIWRAP_E_OPEN_FILE</name>
+<title>
+  無法開啟檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法開啟檔案。
+  這是內部邏輯錯誤。
+</description>
+</eE00A0001>
+<eE00A0002>
+<name>
+VRMIWRAP_E_READ_TABLE</name>
+<title>
+  無法讀取 VRMI 表。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法讀取 VRMI 表。
+  這是內部邏輯錯誤。
+</description>
+</eE00A0002>
+<eE00A0003>
+<name>
+VRMIWRAP_E_CHAR_SET</name>
+<title>
+無法產生 VRMI 表。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法產生 VRMI 表。
+  可能因為字集錯誤。
+</description>
+</eE00A0003>
+<eE00B0001>
+<name>
+BURN_E_UNKNOWN_DISC</name>
+<title>
+未知的光碟類型。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+未知的光碟類型。
+  可能因為載入了不適用或損壞的光碟。
+</description>
+</eE00B0001>
+<eE00B0002>
+<name>
+BURN_E_CREATE_DIR</name>
+<title>
+  無法建立目錄。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法建立目錄。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0002>
+<eE00B0003>
+<name>
+BURN_E_CREATE_FILE</name>
+<title>
+  無法建立檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法建立檔案。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0003>
+<eE00B0004>
+<name>
+BURN_E_OPEN_FILE</name>
+<title>
+  無法開啟檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法開啟檔案。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0004>
+<eE00B0005>
+<name>
+BURN_E_READ_FILE</name>
+<title>
+  無法讀取檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法讀取檔案。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0005>
+<eE00B0006>
+<name>
+BURN_E_WRITE_FILE</name>
+<title>
+無法寫入檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法寫入檔案。
+  這可能是因為以下的原因：
+  1. 光碟已損壞。
+2. 光碟容量已滿。
+</description>
+</eE00B0006>
+<eE00B0007>
+<name>
+BURN_E_FILE_NOT_EXIST</name>
+<title>
+  檔案不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  檔案不存在。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0007>
+<eE00B0008>
+<name>
+BURN_E_DRIVE_NUM</name>
+<title>
+  磁碟機編號大於 26。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  磁碟機編號大於 26。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0008>
+<eE00B0009>
+<name>
+BURN_E_DRIVE_NOT_FOUND</name>
+<title>
+  找不到選取的燒錄機。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  找不到選取的燒錄機。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0009>
+<eE00B000A>
+<name>
+BURN_E_PROHIBIT_FORMAT_DISC</name>
+<title>
+  無法格式化光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法格式化光碟。
+  這是內部邏輯錯誤。
+</description>
+</eE00B000A>
+<eE00B000B>
+<name>
+BURN_E_PROHIBIT_ERASE_DISC</name>
+<title>
+  無法抹除光碟內容。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法抹除光碟內容。
+  這是內部邏輯錯誤。
+</description>
+</eE00B000B>
+<eE00B000C>
+<name>
+BURN_E_PROHIBIT_QUERY_PROGRESS</name>
+<title>
+  光碟上沒有格式化或抹除進度資訊。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  光碟上沒有格式化或抹除進度資訊。
+  這是內部邏輯錯誤。
+</description>
+</eE00B000C>
+<eE00B000D>
+<name>
+BURN_E_PROHIBIT_WRITE_TEMP_LEADOUT</name>
+<title>
+  無法在光碟上寫入導出。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法在光碟上寫入導出。
+  這是內部邏輯錯誤。
+</description>
+</eE00B000D>
+<eE00B000E>
+<name>
+BURN_E_PROHIBIT_FINALIZE_DISC</name>
+<title>
+  無法終結光碟內容。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法終結光碟內容。
+  這是內部邏輯錯誤。
+</description>
+</eE00B000E>
+<eE00B000F>
+<name>
+BURN_E_PROHIBIT_RESERVE_TRACK</name>
+<title>
+  無法保留光碟上的曲目。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法保留光碟上的曲目。
+  這是內部邏輯錯誤。
+</description>
+</eE00B000F>
+<eE00B0010>
+<name>
+BURN_E_PROHIBIT_RESERVE_BUFFER</name>
+<title>
+  無法保留光碟上的緩衝區。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法保留光碟上的緩衝區。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0010>
+<eE00B0011>
+<name>
+BURN_E_PROHIBIT_QUICK_FORMAT</name>
+<title>
+  無法快速格式化光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法快速格式化光碟。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0011>
+<eE00B0012>
+<name>
+BURN_E_NO_FILES_TO_GEN_DISC_ID</name>
+<title>
+  沒有可產生光碟 ID的檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  沒有可產生光碟 ID的檔案。
+  可能因為沒有可產生光碟 ID 的來源檔案。
+</description>
+</eE00B0012>
+<eE00B0013>
+<name>
+BURN_E_DISC_ID_NOT_MATCH</name>
+<title>
+  光碟 ID 不符。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  光碟 ID 不符。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0013>
+<eE00B0014>
+<name>
+BURN_E_DRIVE_SPEED_NUM</name>
+<title>
+  選擇超出範圍的速度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  選擇超出範圍的速度。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0014>
+<eE00B0015>
+<name>
+BURN_E_DELETE_FILE</name>
+<title>
+  無法刪除檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法刪除檔案。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0015>
+<eE00B0016>
+<name>
+BURN_E_OPEN_HDD_FILE</name>
+<title>
+  無法開啟硬碟上的檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法開啟硬碟上的檔案。
+  這可能是因為以下的原因：
+1. 系統資源不足。
+2. 檔案存在但其屬性為唯讀。
+</description>
+</eE00B0016>
+<eE00B0017>
+<name>
+BURN_E_IFO_BASE_ADDRESS</name>
+<title>
+  (FS + ifo 資料) > 32M。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  (FS + ifo 資料) > 32M。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0017>
+<eE00B0018>
+<name>
+BURN_E_READ_HDD_FILE</name>
+<title>
+  無法從硬碟讀取檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法從硬碟讀取檔案。
+  這是內部邏輯錯誤。
+</description>
+</eE00B0018>
+<eE00B0019>
+<name>
+BURN_E_WRITE_HDD_FILE</name>
+<title>
+  無法將檔案寫入至硬碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法將檔案寫入至硬碟。
+  可能因為硬碟容量已滿。
+</description>
+</eE00B0019>
+<eE00B001A>
+<name>
+BURN_E_HDD_FULL</name>
+<title>
+  硬碟容量已滿。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  硬碟容量已滿。
+</description>
+</eE00B001A>
+<eE00B001B>
+<name>
+BURN_E_CLOSE_HDD_FILE</name>
+<title>
+  無法關閉硬碟上的檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法關閉硬碟上的檔案。
+  這是內部邏輯錯誤。
+</description>
+</eE00B001B>
+<eE00B001C>
+<name>
+BURN_E_DISC_FINALIZED</name>
+<title>
+  此光碟已經終結。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  此光碟已經終結。
+  可能因為要初始化已終結的 +R/-R 光碟。
+</description>
+</eE00B001C>
+<eE00B001D>
+<name>
+BURN_E_NOT_SUPPORT_DISC_TYPE</name>
+<title>
+不支援使用 SR 模式的 -RW 光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+不支援使用 SR 模式的 -RW 光碟。
+</description>
+</eE00B001D>
+<eE00B001E>
+<name>
+BURN_E_DELETE_DIR</name>
+<title>
+  無法刪除目錄。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法刪除目錄。
+  這是內部邏輯錯誤。
+</description>
+</eE00B001E>
+<eE00B001F>
+<name>
+BURN_E_PROHIBIT_SEND_OPC_INFO</name>
+<title>
+  無法傳送光碟上的 OPC 資訊。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法傳送光碟上的 OPC 資訊。
+  這是內部邏輯錯誤。
+</description>
+</eE00B001F>
+<eE00C0001>
+<name>
+UTILITY_E_PHOTOCOLLECTOR_VIDEO_STREAM</name>
+<title>
+  沒有視訊串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  沒有視訊串流。
+  這是內部邏輯錯誤。
+</description>
+</eE00C0001>
+<eE00C0002>
+<name>
+UTILITY_E_PHOTOCOLLECTOR_AUDIO_STREAM</name>
+<title>
+  沒有音訊串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  沒有音訊串流。
+  這是內部邏輯錯誤。
+</description>
+</eE00C0002>
+<eE00D0001>
+<name>
+STARGATE_E_NO_CONNECT_ARBITER</name>
+<title>
+  無法連接 Arbiter 引擎。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法連接 Arbiter 引擎。
+  可能因為用戶端未呼叫 InitAuthorPVR() 以初始化引擎。
+</description>
+</eE00D0001>
+<eE00D0002>
+<name>
+STARGATE_E_ABORT_BATCH_MODE</name>
+<title>
+  編製程序已由使用者中止。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  編製程序已由使用者中止。
+	因為使用者初始化中止動作。
+</description>
+</eE00D0002>
+<eE00D0003>
+<name>
+STARGATE_E_RUN_BATCH_ON_FINALIZE_PLUSR</name>
+<title>
+  在已終結 + R 光碟上執行批次模式。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  在已終結 + R 光碟上執行批次模式。
+  已終結的光碟無法執行編輯。
+</description>
+</eE00D0003>
+<eE00D0004>
+<name>
+STARGATE_E_NO_EMPTY_SPACE</name>
+<title>
+  沒有可供錄製的剩餘空間。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  沒有可供錄製的剩餘空間。
+  目前專案中未使用，因為批次模式永遠不會顯示空白影片段。
+  請將其視為內部錯誤。
+</description>
+</eE00D0004>
+<eE00D0005>
+<name>
+STARGATE_E_PLUSR_RECORD_ON_DELETED_REC</name>
+<title>
+  已刪除錄製上的 + R 記錄。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  已刪除錄製上的 + R 記錄。
+  無法覆寫 + R 光碟上的已刪除錄製影片段。 將此錯誤代碼視為內部錯誤。
+</description>
+</eE00D0005>
+<eE00D0006>
+<name>
+STARGATE_E_NO_CREATE_ARBITER</name>
+<title>
+  無法建立 Arbiter 引擎。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法建立 Arbiter 引擎。
+  可能因為用戶端未呼叫 InitAuthorPVR() 以初始化引擎。
+</description>
+</eE00D0006>
+<eE00D0007>
+<name>
+STARGATE_E_NOT_SUPPORT_DISC_TYPE</name>
+<title>
+  此光碟類型不支援批次模式。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  此光碟類型不支援批次模式。
+  -R / +R 對於 -VR 無效。 RAM 對於 +VR 無效。
+</description>
+</eE00D0007>
+<eE00D0008>
+<name>
+STARGATE_E_NOT_IMPLEMENT</name>
+<title>
+  介面不支援此 API。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  介面不支援此 API。
+用呼端不應呼叫此 API。
+</description>
+</eE00D0008>
+<eE00D0009>
+<name>
+STARGATE_E_NOT_MATCH_TITLE</name>
+<title>
+  BATTitle 數量和光碟影片段數量不符。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BATTitle 數量和光碟影片段數量不符。
+  用戶端建構的 BATTitle 連結清單數量應等於或小於光碟影片段數量。
+</description>
+</eE00D0009>
+<eE00D000A>
+<name>
+STARGATE_E_NOT_SUPPORT_ADAPT_TYPE</name>
+<title>
+  查詢模式不支援此介面卡類型。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  查詢模式不支援此介面卡類型。
+  可能因為使用者在 +R / -R 光碟上執行磁碟重組的動作。
+</description>
+</eE00D000A>
+<eE00D000B>
+<name>
+STARGATE_E_NOT_PLAY_LIST_TITLE</name>
+<title>
+  在播放清單影片段鍵結上有非播放清單影片段時間軸存在， </title>
+<reference>
+</reference>
+<description>
+可能原因:
+  在播放清單影片段鍵結上有非播放清單影片段時間軸存在，
+  可能因為用戶端設定播放清單至引擎，但其類型不是 BAT_TL_PLAYLIST。
+  請將其視為內部錯誤。
+  
+</description>
+</eE00D000B>
+<eE00D000C>
+<name>
+STARGATE_E_NO_CREATE_AUTEUR</name>
+<title>
+  無法建立編製引擎。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法建立編製引擎。
+  可能因為用戶端未呼叫 InitAuthorMVR() 以初始化引擎。
+</description>
+</eE00D000C>
+<eE00D000D>
+<name>
+STARGATE_E_NOT_SUPPORT_CHP_REORDER</name>
+<title>
+  不支援在編製時錄製原始程式章節。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不支援在編製時錄製原始程式章節。
+  目前引擎不支援 -VR 這項功能。
+</description>
+</eE00D000D>
+<eE00D000E>
+<name>
+STARGATE_E_DISC_EMPTY</name>
+<title>
+  光碟內容空白，無法載入導覽結構。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  光碟內容空白，無法載入導覽結構。
+  可能因為用戶端嘗試載入空白光碟以進行進一步編輯。
+</description>
+</eE00D000E>
+<eE00D000F>
+<name>
+STARGATE_E_OUT_OF_FREE_SPACE</name>
+<title>
+	光碟空間已用盡。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	光碟空間已用盡。
+</description>
+</eE00D000F>
+<eE00D0010>
+<name>
+STARGATE_E_NO_TRANSCODER</name>
+<title>
+	未設定轉碼器。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	未設定轉碼器。
+</description>
+</eE00D0010>
+<eE00D0011>
+<name>
+STARGATE_E_NOT_EDITABLE</name>
+<title>
+	插入的光碟內容無法編輯。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	插入的光碟內容無法編輯。
+</description>
+</eE00D0011>
+<eE00D0012>
+<name>
+STARGATE_E_NO_CREATE_AVATAR</name>
+<title>
+  無法建立 Avatar 引擎。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法建立 Avatar 引擎。
+  可能因為用戶端未呼叫 InitAuthorBRE() 以初始化引擎。
+</description>
+</eE00D0012>
+<eE00D0013>
+<name>
+STARGATE_E_NOT_BRE_PLAY_LIST</name>
+<title>
+  在 BRE 播放清單鍵結上有非 BRE 播放清單時間軸， </title>
+<reference>
+</reference>
+<description>
+可能原因:
+  在 BRE 播放清單鍵結上有非 BRE 播放清單時間軸，
+  可能因為用戶端設定播放清單至引擎，但其類型不是 BAT_TL_ORIREALPLAYLIST、BAT_TL_DISCREALPLAYLIST、BAT_TL_ORIVIRTUALPLAYLIST 或 BAT_TL_DISCVIRTUALPLAYLIST。
+  請將其視為內部錯誤。
+  
+</description>
+</eE00D0013>
+<eA00E0000>
+<name>
+AUTEUR_E_INVALID_FORMAT</name>
+<title>
+無效的 IFO 格式。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無效的 IFO 格式。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 被修改。
+	2. VR_MANGR.IFO 中的部分欄位不正確。
+</description>
+</eA00E0000>
+<eA00E0001>
+<name>
+AUTEUR_E_BAD_NAV_DATA</name>
+<title>
+  錯誤的導覽資料。請確認 IFO 檔是否存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  錯誤的導覽資料。請確認 IFO 檔是否存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中的部分導覽欄位 (資訊) 不正確。
+</description>
+</eA00E0001>
+<eA00E0002>
+<name>
+AUTEUR_E_DATA_NOT_EXIST</name>
+<title>
+  IFO 資料不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  IFO 資料不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中有部分欄位略過或空白。
+</description>
+</eA00E0002>
+<eA00E0003>
+<name>
+AUTEUR_E_DATA_OUT_OF_RANGE</name>
+<title>
+IFO 資料超出範圍。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+IFO 資料超出範圍。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 中的查詢資料超出範圍。
+</description>
+</eA00E0003>
+<eA00E0004>
+<name>
+AUTEUR_E_PGCI_NOT_EXIST</name>
+<title>
+  PGCI (程式鍵結資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  PGCI (程式鍵結資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 PGCI (程式鍵結資訊) 表。
+</description>
+</eA00E0004>
+<eA00E0005>
+<name>
+AUTEUR_E_PGI_NOT_EXIST</name>
+<title>
+  PGI (程式資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  PGI (程式資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 PGI (程式資訊) 表。
+</description>
+</eA00E0005>
+<eA00E0006>
+<name>
+AUTEUR_E_CI_NOT_EXIST</name>
+<title>
+  CI (影片單位資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  CI (影片單位資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 CI (影片單位資訊) 表。
+</description>
+</eA00E0006>
+<eA00E0007>
+<name>
+AUTEUR_E_EP_NOT_EXIST</name>
+<title>
+  EP(進入點)不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  EP(進入點)不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 EP (進入點) 表。
+</description>
+</eA00E0007>
+<eA00E0008>
+<name>
+AUTEUR_E_PL_SRP_NOT_EXIST</name>
+<title>
+  PL_SRP(播放清單搜尋點) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  PL_SRP(播放清單搜尋點) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 PL_SRP (播放清單搜尋點) 表。
+</description>
+</eA00E0008>
+<eA00E0009>
+<name>
+AUTEUR_E_M_VOBI_NOT_EXIST</name>
+<title>
+  M_VOBI (影片 VOB 資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  M_VOBI (影片 VOB 資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 M_VOBI(影片 VOB 資訊) 表。
+</description>
+</eA00E0009>
+<eA00E000A>
+<name>
+AUTEUR_E_M_VOB_STI_NOT_EXIST</name>
+<title>
+	這可能是因為以下的原因：</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 M_VOBI(影片 VOB 資訊) 表。
+</description>
+</eA00E000A>
+<eA00E000B>
+<name>
+AUTEUR_E_TMAP_GI_NOT_EXIST</name>
+<title>
+  TMAP_GI (時間地圖一般資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  TMAP_GI (時間地圖一般資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 TMAP_GI (時間地圖一般資訊) 表。
+</description>
+</eA00E000B>
+<eA00E000C>
+<name>
+AUTEUR_E_TM_ENT_NOT_EXIST</name>
+<title>
+  TM_ENT (時間項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  TM_ENT (時間項目) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 TM_ENT (時間項目) 表。
+</description>
+</eA00E000C>
+<eA00E000D>
+<name>
+AUTEUR_E_VOBU_ENT_NOT_EXIST</name>
+<title>
+  VOBU_ENT (VOBU 項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  VOBU_ENT (VOBU 項目) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 VOBU_ENT (VOBU 項目) 表。
+</description>
+</eA00E000D>
+<eA00E000E>
+<name>
+AUTEUR_E_C_EPI_NOT_EXIST</name>
+<title>
+  C_EPI (影片單位進入點資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  C_EPI (影片單位進入點資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 C_EPI (影片單位進入點資訊) 表。
+</description>
+</eA00E000E>
+<eA00E000F>
+<name>
+AUTEUR_E_S_VOGI_NOT_EXIST</name>
+<title>
+  S_VOGI (靜態圖片 VOB 群組資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  S_VOGI (靜態圖片 VOB 群組資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 S_VOGI (靜態圖片 VOB 群組資訊) 表。
+</description>
+</eA00E000F>
+<eA00E0010>
+<name>
+AUTEUR_E_S_VOB_STI_NOT_EXIST</name>
+<title>
+  S_VOB_STI (靜態圖片 VOB 群組串流資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  S_VOB_STI (靜態圖片 VOB 群組串流資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 S_VOB_STI (靜態圖片 VOB 群組串流資訊) 表。
+</description>
+</eA00E0010>
+<eA00E0011>
+<name>
+AUTEUR_E_S_VOB_ENT_NOT_EXIST</name>
+<title>
+  S_VOB_ENT (靜止圖片 VOB 項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  S_VOB_ENT (靜止圖片 VOB 項目) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 S_VOB_ENT (靜止圖片 VOB 項目) 表。
+</description>
+</eA00E0011>
+<eA00E0012>
+<name>
+AUTEUR_E_S_AAGI_NOT_EXIST</name>
+<title>
+  S_AAGI (靜態圖片外加音效一般資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  S_AAGI (靜態圖片外加音效一般資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 S_AAGI (靜態圖片外加音效一般資訊) 表。
+</description>
+</eA00E0012>
+<eA00E0013>
+<name>
+AUTEUR_E_S_AA_STI_NOT_EXIST</name>
+<title>
+  S_AA_STI (靜態圖片外加音效串流資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  S_AA_STI (靜態圖片外加音效串流資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 S_AA_STI (靜態圖片外加音效串流資訊) 表。
+</description>
+</eA00E0013>
+<eA00E0014>
+<name>
+AUTEUR_E_AAENT_NOT_EXIST</name>
+<title>
+  AAENT (靜態圖片外加音效項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  AAENT (靜態圖片外加音效項目) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 AAENT (靜態圖片外加音效項目) 表。
+</description>
+</eA00E0014>
+<eA00E0015>
+<name>
+AUTEUR_E_TXTDTI_NOT_EXIST</name>
+<title>
+  TXTDTI (文字資料資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  TXTDTI (文字資料資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 TXTDTI (文字資料資訊) 表。
+</description>
+</eA00E0015>
+<eA00E0016>
+<name>
+AUTEUR_E_MNFITI_NOT_EXIST</name>
+<title>
+  MNFITI (製造商資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  MNFITI (製造商資訊) 不存在。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 中沒有 MNFITI (製造商資訊) 表。
+</description>
+</eA00E0016>
+<eA00E0017>
+<name>
+AUTEUR_E_OUT_OF_MEMORY</name>
+<title>
+系統記憶體不足。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+系統記憶體不足。
+</description>
+</eA00E0017>
+<eA00E0018>
+<name>
+AUTEUR_E_WRITESIZE_NOT_BUFFERSIZE</name>
+<title>
+  寫入大小不等於緩衝區大小。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  寫入大小不等於緩衝區大小。
+	這可能是因為以下的原因：
+	1. 寫入 VR_MANGR.IFO 時，寫入大小不等於緩衝區大小。
+</description>
+</eA00E0018>
+<eA00E0019>
+<name>
+AUTEUR_E_FILE_SIZE_ZERO</name>
+<title>
+檔案大小為零。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+檔案大小為零。
+</description>
+</eA00E0019>
+<eA00E001A>
+<name>
+AUTEUR_E_READ_FILE_FAIL</name>
+<title>
+無法讀取檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法讀取檔案。
+</description>
+</eA00E001A>
+<eA00E001B>
+<name>
+AUTEUR_E_WRITE_FILE_FAIL</name>
+<title>
+無法寫入檔案。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法寫入檔案。
+</description>
+</eA00E001B>
+<eA00E001C>
+<name>
+AUTEUR_E_DELETE_PLAYLIST</name>
+<title>
+無法刪除播放清單。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法刪除播放清單。
+	這可能是因為以下的原因：
+	1. 選取錯誤的播放清單編號進行刪除。
+</description>
+</eA00E001C>
+<eA00E001D>
+<name>
+AUTEUR_E_DELETE_PLAYLIST_CHAPTER</name>
+<title>
+  無法刪除播放清單章節。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法刪除播放清單章節。
+	這可能是因為以下的原因：
+	1. 選取錯誤的播放清單編號進行刪除。
+	2. 章節不存在。
+</description>
+</eA00E001D>
+<eA00E001E>
+<name>
+AUTEUR_E_PLAYLIST_NOT_EXIST</name>
+<title>
+播放清單不存在。 </title>
+<reference>
+</reference>
+<description>
+可能原因:
+播放清單不存在。 
+</description>
+</eA00E001E>
+<eA00E001F>
+<name>
+AUTEUR_E_LOAD_DISC</name>
+<title>
+無法載入光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法載入光碟。
+	這可能是因為以下的原因：
+	1. 光碟已毀損。
+	2. 載入幻燈片來源失敗。
+</description>
+</eA00E001F>
+<eA00E0020>
+<name>
+AUTEUR_E_LOAD_IFO_FILE</name>
+<title>
+無法從光碟載入 IFO 檔。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法從光碟載入 IFO 檔。
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 不存在。
+	2. VR_MANGR.IFO 已損壞。
+</description>
+</eA00E0020>
+<eA00E0021>
+<name>
+AUTEUR_E_BURN_IFO_FILE</name>
+<title>
+無法產生 IFO 檔至光碟。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法產生 IFO 檔至光碟。
+	這可能是因為以下的原因：
+	1. 光碟已毀損。
+	2. VR_MANGR.IFO 不存在。
+</description>
+</eA00E0021>
+<eA00E0022>
+<name>
+AUTEUR_E_RUNTIME_PLAYER_PATH</name>
+<title>
+DVD 執行時期路徑不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+DVD 執行時期路徑不正確。
+	這可能是因為以下的原因：
+	1. 路徑不存在。
+	2. 路徑中沒有 DVD 執行時期。
+</description>
+</eA00E0022>
+<eA00E0023>
+<name>
+AUTEUR_E_DELETE_ORGPG_CHAPTER</name>
+<title>
+  無法刪除原始程式的章節。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法刪除原始程式的章節。
+	這可能是因為以下的原因：
+	1. 選取錯誤的原始程式章節編號進行刪除。
+	2. 章節不存在。
+</description>
+</eA00E0023>
+<eA00E0024>
+<name>
+AUTEUR_E_TMAP_SEARCH_FAIL</name>
+<title>
+  在時間地圖中找不到。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  在時間地圖中找不到。
+	這可能是因為以下的原因：
+	1. TMU 不等於 600(NTSC) 或 500(PAL)。
+	2. 時間項目不存在。
+	3. VOBU 項目不存在。
+</description>
+</eA00E0024>
+<eA00E0025>
+<name>
+AUTEUR_E_RECORD_CLIP</name>
+<title>
+無法錄製片段。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法錄製片段。
+	這可能是因為以下的原因：
+	1. 無法將資料還原至 DataCenter。
+</description>
+</eA00E0025>
+<eA00E0026>
+<name>
+AUTEUR_E_WRONG_SOURCE</name>
+<title>
+  錄製來源類型錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  錄製來源類型錯誤。
+	僅允許 3 種類型:
+	1. 檔案。
+	2. 幻燈片。
+	3. 串流。
+</description>
+</eA00E0026>
+<eA00E0027>
+<name>
+AUTEUR_E_WRONG_ORG_TITLECOUNT</name>
+<title>
+原始的影片段數量不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+原始的影片段數量不正確。
+	這可能是因為以下的原因：
+	1. 影片段數量超出 IFO 表的範圍。
+</description>
+</eA00E0027>
+<eA00E0028>
+<name>
+AUTEUR_E_WRONG_DISC_REP_PICTI_CN</name>
+<title>
+  光碟表示圖片影片單位編號錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  光碟表示圖片影片單位編號錯誤。
+	這可能是因為以下的原因：
+	1. 數量超出 IFO 表的範圍。
+</description>
+</eA00E0028>
+<eA00E0029>
+<name>
+AUTEUR_E_WRONG_ORG_TITLEID</name>
+<title>
+  原始的影片段 ID 不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  原始的影片段 ID 不正確。
+	這可能是因為以下的原因：
+	1. 影片段 ID 超出 IFO 表的範圍。
+</description>
+</eA00E0029>
+<eA00E002A>
+<name>
+AUTEUR_E_CREATE_THREAD</name>
+<title>
+無法建立執行緒。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法建立執行緒。
+	這可能是因為以下的原因：
+	1. 缺乏系統資源。
+	2. 執行緒指標為空。
+</description>
+</eA00E002A>
+<eA00E002B>
+<name>
+AUTEUR_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。
+</description>
+</eA00E002B>
+<eA00E002C>
+<name>
+AUTEUR_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  不明動作的查詢時間或 LBN 進度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不明動作的查詢時間或 LBN 進度。
+	這可能是因為以下的原因：
+	1. 設定錯誤的動作參數 (應使用 MA_RECORD)。
+  請將其視為內部錯誤。
+</description>
+</eA00E002C>
+<eA00E002D>
+<name>
+AUTEUR_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  不支援動作的查詢時間或 LBN 進度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不支援動作的查詢時間或 LBN 進度。
+	這可能是因為以下的原因：
+	1. 設定不支援的動作參數。
+  請將其視為內部錯誤。
+</description>
+</eA00E002D>
+<eA00E002E>
+<name>
+AUTEUR_E_DRIVE_NOT_READY</name>
+<title>
+磁碟機尚未就緒。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+磁碟機尚未就緒。
+	這可能是因為以下的原因：
+	1. 磁碟機中沒有光碟。
+	2. 由於硬體問題，磁碟機尚未就緒，
+</description>
+</eA00E002E>
+<eA00E002F>
+<name>
+AUTEUR_E_SET_TITLEPROTECT</name>
+<title>
+設定影片段保護時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+設定影片段保護時發生錯誤。
+	這可能是因為以下的原因：
+	1. 影片段不存在。
+	2. 影片段為暫時抹除狀態。
+</description>
+</eA00E002F>
+<eA00E0030>
+<name>
+AUTEUR_E_SET_DISCPROTECT</name>
+<title>
+設定光碟保護時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+設定光碟保護時發生錯誤。
+	這可能是因為以下的原因：
+	1. 光碟中一或多個影片段為暫時抹除狀態，光碟將
+	   無法設定光碟保護。
+</description>
+</eA00E0030>
+<eA00E0031>
+<name>
+AUTEUR_E_WRONG_PL_TITLECOUNT</name>
+<title>
+播放清單影片段 ID 不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+播放清單影片段 ID 不正確。
+	這可能是因為以下的原因：
+	1. 影片段 ID 可能超出 IFO 範圍。
+</description>
+</eA00E0031>
+<eA00E0032>
+<name>
+AUTEUR_E_WRONG_PL_CHPCOUNT</name>
+<title>
+  播放清單的章節數量錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  播放清單的章節數量錯誤。
+	這可能是因為以下的原因：
+	1. 播放清單的章節數量可能超出 IFO中的範圍。
+</description>
+</eA00E0032>
+<eA00E0033>
+<name>
+AUTEUR_E_SET_TITLENAME</name>
+<title>
+設定影片段名稱時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+設定影片段名稱時發生錯誤。
+	這可能是因為以下的原因：
+	1. 字串緩衝區指標為空。
+</description>
+</eA00E0033>
+<eA00E0034>
+<name>
+AUTEUR_E_BEGIN_RECORD_TITLE</name>
+<title>
+  無法開始錄製影片段。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法開始錄製影片段。
+	這可能是因為以下的原因：
+	1. PrgSign 的指標為空。
+  請將其視為內部錯誤。
+</description>
+</eA00E0034>
+<eA00E0035>
+<name>
+AUTEUR_E_END_RECORD_TITLE</name>
+<title>
+  無法結束錄製影片段。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法結束錄製影片段。
+	這可能是因為以下的原因：
+	1. PrgSign 的指標為空。
+</description>
+</eA00E0035>
+<eA00E0036>
+<name>
+AUTEUR_E_ERASE_CHAPTER</name>
+<title>
+抹除章節時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+抹除章節時發生錯誤。
+	這可能是因為以下的原因：
+	1. 章節不存在。
+</description>
+</eA00E0036>
+<eA00E0037>
+<name>
+AUTEUR_E_MOVE_CHAPTER</name>
+<title>
+移動章節時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+移動章節時發生錯誤。
+	這可能是因為以下的原因：
+	1. 章節不存在。
+</description>
+</eA00E0037>
+<eA00E0038>
+<name>
+AUTEUR_E_SET_DISC_NAME</name>
+<title>
+設定光碟名稱時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+設定光碟名稱時發生錯誤。
+	這可能是因為以下的原因：
+	1. 字串緩衝區指標為空。
+</description>
+</eA00E0038>
+<eA00E0039>
+<name>
+AUTEUR_E_CREATE_PARTIAL_CELL</name>
+<title>
+建立部分影片單位時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+建立部分影片單位時發生錯誤。
+	這可能是因為以下的原因：
+	1. 影片單位不存在。
+</description>
+</eA00E0039>
+<eA00E003A>
+<name>
+AUTEUR_E_SET_ORG_TITLE_REPPICTURE</name>
+<title>
+在原始影片段設定表示圖片時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+在原始影片段設定表示圖片時發生錯誤。
+	這可能是因為以下的原因：
+	1. 表示圖片點超出原始影片段的範圍。
+</description>
+</eA00E003A>
+<eA00E003B>
+<name>
+AUTEUR_E_SET_PL_TITLE_REPPICTURE</name>
+<title>
+在播放清單影片段設定表示圖片時發生錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+在播放清單影片段設定表示圖片時發生錯誤。
+	這可能是因為以下的原因：
+	1. 表示圖片點超出播放清單影片段的範圍。
+</description>
+</eA00E003B>
+<eA00E003C>
+<name>
+AUTEUR_E_NULL_UNEXPECTED</name>
+<title>
+  指標可能為空或是錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  指標可能為空或是錯誤。
+</description>
+</eA00E003C>
+<eA00E003D>
+<name>
+AUTEUR_E_PG_RESTRICTION</name>
+<title>
+  程式數量大於 99。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  程式數量大於 99。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E003D>
+<eA00E003E>
+<name>
+AUTEUR_E_PL_RESTRICTION</name>
+<title>
+播放清單數量大於 99。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+播放清單數量大於 99。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E003E>
+<eA00E003F>
+<name>
+AUTEUR_E_ORGMC_RESTRICTION</name>
+<title>
+  原始影片單位的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  原始影片單位的數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E003F>
+<eA00E0040>
+<name>
+AUTEUR_E_ORGSC_RESTRICTION</name>
+<title>
+  原始靜態圖片的影片單位數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  原始靜態圖片的影片單位數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0040>
+<eA00E0041>
+<name>
+AUTEUR_E_ORGEPI_RESTRICTION</name>
+<title>
+  原始進入點的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  原始進入點的數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0041>
+<eA00E0042>
+<name>
+AUTEUR_E_UDMC_RESTRICTION</name>
+<title>
+  使用者定義的影片單位的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  使用者定義的影片單位的數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0042>
+<eA00E0043>
+<name>
+AUTEUR_E_UDSC_RESTRICTION</name>
+<title>
+  使用者定義的靜態影片單位的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  使用者定義的靜態影片單位的數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0043>
+<eA00E0044>
+<name>
+AUTEUR_E_UDEPI_RESTRICTION</name>
+<title>
+  使用者定義的進入點數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  使用者定義的進入點數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0044>
+<eA00E0045>
+<name>
+AUTEUR_E_MVOB_RESTRICTION</name>
+<title>
+  影片 VOB 的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片 VOB 的數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0045>
+<eA00E0046>
+<name>
+AUTEUR_E_SVOG_RESTRICTION</name>
+<title>
+  靜態圖片 VOG 的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  靜態圖片 VOG 的數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0046>
+<eA00E0047>
+<name>
+AUTEUR_E_SVOB_RESTRICTION</name>
+<title>
+  靜態圖片 VOB 的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  靜態圖片 VOB 的數量大於 64。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0047>
+<eA00E0048>
+<name>
+AUTEUR_E_SAAG_RESTRICTION</name>
+<title>
+  靜態圖片外加音效群組的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  靜態圖片外加音效群組的數量大於 999。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0048>
+<eA00E0049>
+<name>
+AUTEUR_E_SAA_RESTRICTION</name>
+<title>
+  靜態圖片外加音效的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  靜態圖片外加音效的數量大於 64。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E0049>
+<eA00E004A>
+<name>
+AUTEUR_E_MVOBSTI_RESTRICTION</name>
+<title>
+  影片 VOB 串流資訊的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片 VOB 串流資訊的數量大於 64。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E004A>
+<eA00E004B>
+<name>
+AUTEUR_E_SAASTI_RESTRICTION</name>
+<title>
+  靜態圖片 VOB 串流資訊的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  靜態圖片 VOB 串流資訊的數量大於 64。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E004B>
+<eA00E004C>
+<name>
+AUTEUR_E_SAASTI_RESTRICTION</name>
+<title>
+  靜態圖片外加音效串流資訊的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  靜態圖片外加音效串流資訊的數量大於 64。
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eA00E004C>
+<eA00E004D>
+<name>
+AUTEUR_E_NO_ENOUGH_SPACE</name>
+<title>
+空間不足，無法進行錄製。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+空間不足，無法進行錄製。
+  磁碟可能空間已用盡。
+</description>
+</eA00E004D>
+<eA00E004E>
+<name>
+AUTEUR_E_CHAR_SET</name>
+<title>
+字集設定錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+字集設定錯誤。
+</description>
+</eA00E004E>
+<eE00F0001>
+<name>
+ARMORY_E_OUT_OF_TITLE</name>
+<title>
+  影片段超出範圍</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片段超出範圍
+	這是內部錯誤。
+</description>
+</eE00F0001>
+<eE00F0002>
+<name>
+ARMORY_E_CREATE_THREAD</name>
+<title>
+  編製執行緒無法順利建立。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  編製執行緒無法順利建立。
+  可能是因為系統資源不足的緣故。
+</description>
+</eE00F0002>
+<eE00F0003>
+<name>
+ARMORY_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。
+  這是因為已過逾時時間間隔，而執行緒狀態未發出通知。 這是內部錯誤。
+</description>
+</eE00F0003>
+<eE00F0004>
+<name>
+ARMORY_E_RUNTIME_PALYER</name>
+<title>
+  找不到執行時期播放程式的資料夾，或是資料夾不完整。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  找不到執行時期播放程式的資料夾，或是資料夾不完整。
+</description>
+</eE00F0004>
+<eE00F0005>
+<name>
+ARMORY_E_OUT_OF_AUDIO_STREAM</name>
+<title>
+  音效串流數量已用盡 (大於 8)。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  音效串流數量已用盡 (大於 8)。
+	這是內部邏輯錯誤。
+</description>
+</eE00F0005>
+<eE00F0006>
+<name>
+ARMORY_E_UNKNOWN_AUDIO_TYPE</name>
+<title>
+  無法辨識音效類型。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法辨識音效類型。
+	這是內部邏輯錯誤。
+</description>
+</eE00F0006>
+<eE00F0007>
+<name>
+ARMORY_E_NO_ENOUGH_SPACE</name>
+<title>
+空間不足，無法進行錄製。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+空間不足，無法進行錄製。
+  可能是光碟容量不足所造成的。
+</description>
+</eE00F0007>
+<eE0100001>
+<name>
+KUBRICK_E_OUTOFRANGE</name>
+<title>
+  嘗試存取容器的不合法位置</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  嘗試存取容器的不合法位置
+</description>
+</eE0100001>
+<eE0100002>
+<name>
+KUBRICK_E_INVALID_SUMMARYTYPE</name>
+<title>
+  為播放清單或選單指定了無效的 HighMAT 摘要類型</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  為播放清單或選單指定了無效的 HighMAT 摘要類型
+</description>
+</eE0100002>
+<eE0100003>
+<name>
+KUBRICK_E_NULL_ROOT</name>
+<title>
+  UI 未設定 RootMenu 或 RootMenu 為空</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  UI 未設定 RootMenu 或 RootMenu 為空
+</description>
+</eE0100003>
+<eE0100004>
+<name>
+KUBRICK_E_CREATE_DIR</name>
+<title>
+  在硬碟建立目錄失敗</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  在硬碟建立目錄失敗
+</description>
+</eE0100004>
+<eE0100005>
+<name>
+KUBRICK_E_ACCESS_FILEROOT</name>
+<title>
+  存取 FileTree 的根目錄失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  存取 FileTree 的根目錄失敗。
+</description>
+</eE0100005>
+<eE0100006>
+<name>
+KUBRICK_E_SEARCH_FILEMENU</name>
+<title>
+  按目錄編號搜尋 FileTree 中的選單失敗</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  按目錄編號搜尋 FileTree 中的選單失敗
+</description>
+</eE0100006>
+<eE0100007>
+<name>
+KUBRICK_E_OPEN_HDD_FILE</name>
+<title>
+  開啟硬碟檔案失敗</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  開啟硬碟檔案失敗
+</description>
+</eE0100007>
+<eE0100008>
+<name>
+KUBRICK_E_READ_HDD_FILE</name>
+<title>
+  讀取硬碟檔案失敗</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  讀取硬碟檔案失敗
+</description>
+</eE0100008>
+<eE0100009>
+<name>
+KUBRICK_E_STRLENGTH_OVERFLOW</name>
+<title>
+  字串長度超出最大長度限制</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  字串長度超出最大長度限制
+</description>
+</eE0100009>
+<eE010000A>
+<name>
+KUBRICK_E_WRITE_HDD_FILE</name>
+<title>
+  寫入硬碟檔案失敗</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  寫入硬碟檔案失敗
+</description>
+</eE010000A>
+<eE010000B>
+<name>
+KUBRICK_E_SEEK_HDD_FILE</name>
+<title>
+  尋找硬碟檔案失敗</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  尋找硬碟檔案失敗
+</description>
+</eE010000B>
+<eE010000C>
+<name>
+KUBRICK_E_MENU_GOTOROOT</name>
+<title>
+  無法將選單表頭設為主選單表頭</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法將選單表頭設為主選單表頭
+</description>
+</eE010000C>
+<eE010000D>
+<name>
+KUBRICK_E_ILLEGALARG</name>
+<title>
+  不合法引數</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不合法引數
+</description>
+</eE010000D>
+<eE010000E>
+<name>
+KUBRICK_E_FILE_NOT_EXIST</name>
+<title>
+	指定的檔案不存在。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	指定的檔案不存在。
+</description>
+</eE010000E>
+<eE010000F>
+<name>
+KUBRIKC_E_HMT_LIMIT</name>
+<title>
+	到達 HighMAT 光碟內容限制</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	到達 HighMAT 光碟內容限制
+</description>
+</eE010000F>
+<eE0100010>
+<name>
+KUBRICK_E_MENU_NOITEM</name>
+<title>
+	選單不含選單或播放清單</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	選單不含選單或播放清單
+</description>
+</eE0100010>
+<eE0100011>
+<name>
+KUBRICK_E_PLAYLIST_NOGROUP</name>
+<title>
+	播放清單不含群組</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	播放清單不含群組
+</description>
+</eE0100011>
+<eE0100012>
+<name>
+KUBRICK_E_GROUP_NOFILE</name>
+<title>
+	群組不含檔案</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	群組不含檔案
+</description>
+</eE0100012>
+<eE0100013>
+<name>
+KUBRICK_E_NO_PGRCALLBACK</name>
+<title>
+	未設定進度回呼</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	未設定進度回呼
+</description>
+</eE0100013>
+<eE0100014>
+<name>
+KUBRICK_E_VOLFOLDER_NOT_EMPTY</name>
+<title>
+	磁碟區資料夾不為空白，當 BuildVolume()</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	磁碟區資料夾不為空白，當 BuildVolume()
+</description>
+</eE0100014>
+<eE0100015>
+<name>
+KUBRICK_E_ABORT_BUILDVOLUME</name>
+<title>
+	中止至 BuildVolume</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	中止至 BuildVolume
+</description>
+</eE0100015>
+<eE0100016>
+<name>
+KUBRICK_E_INVALID_FILETYPE</name>
+<title>
+	檔案的轉碼作業失敗，因轉碼器不支援此檔案類型。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	檔案的轉碼作業失敗，因轉碼器不支援此檔案類型。 這是內部錯誤。
+</description>
+</eE0100016>
+<eE0100017>
+<name>
+KUBRICK_E_SET_PROFILE</name>
+<title>
+	設定範本時發生不明錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	設定範本時發生不明錯誤。
+	可能原因為:
+	a. *.prx 檔不存在。
+	b. 檔案路徑超出 _MAX_PATH。
+</description>
+</eE0100017>
+<eE0100018>
+<name>
+KUBRICK_E_PROCESS_IMAGE</name>
+<title>
+	處理映像檔時發生不明錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+	處理映像檔時發生不明錯誤。
+	可能原因為:
+	a. 由 LeadTool 載入映像檔失敗。
+	b. 由 LeadTool 轉碼映像檔失敗。
+	c. 複製映像檔失敗 (例如光碟已滿)。
+</description>
+</eE0100018>
+<eE0110001>
+<name>
+EMULSION_E_NO_RESOURCE</name>
+<title>
+  未設定資源。  當存取 DataCenter、MenuCenter 和 ForgeWrap 時造成錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  未設定資源。  當存取 DataCenter、MenuCenter 和 ForgeWrap 時造成錯誤。
+	這是內部錯誤。
+</description>
+</eE0110001>
+<eE0110002>
+<name>
+EMULSION_E_NO_VOLUMEFOLDER</name>
+<title>
+  未設定磁碟區資料夾。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  未設定磁碟區資料夾。
+	這是內部錯誤。
+</description>
+</eE0110002>
+<eE0110003>
+<name>
+EMULSION_E_NO_BURNINGMGR</name>
+<title>
+  未設定 BurningMgr。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  未設定 BurningMgr。
+	這是內部錯誤。
+</description>
+</eE0110003>
+<eE0110004>
+<name>
+EMULSION_E_CREATE_THREAD</name>
+<title>
+  編製執行緒無法順利建立。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  編製執行緒無法順利建立。
+  可能是因為系統資源不足的緣故。
+</description>
+</eE0110004>
+<eE0110005>
+<name>
+EMULSION_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。
+  這是因為已過逾時時間間隔，而執行緒狀態未發出通知。
+</description>
+</eE0110005>
+<eE0110006>
+<name>
+EMULSION_E_INVALID_MENUPAGE</name>
+<title>
+  為無效頁面設定選單樣式。  目前，AuthorDVS 僅支援一個頁面。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  為無效頁面設定選單樣式。  目前，AuthorDVS 僅支援一個頁面。
+</description>
+</eE0110006>
+<eE0110007>
+<name>
+EMULSION_E_VCD_STRUCTURE</name>
+<title>
+  VCD 結構是空的。  DataCenter 中發生不明錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  VCD 結構是空的。  DataCenter 中發生不明錯誤。
+	這是內部錯誤。
+</description>
+</eE0110007>
+<eE0110008>
+<name>
+EMULSION_E_INFO_INITIALIZED</name>
+<title>
+info.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+info.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eE0110008>
+<eE0110009>
+<name>
+EMULSION_E_INFO_GENERATED</name>
+<title>
+info.vcd 產生失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+info.vcd 產生失敗。
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eE0110009>
+<eE011000A>
+<name>
+EMULSION_E_ENTRIES_INITIALIZED</name>
+<title>
+entries.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+entries.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eE011000A>
+<eE011000B>
+<name>
+EMULSION_E_ENTRIES_GENERATED</name>
+<title>
+entries.vcd 產生失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+entries.vcd 產生失敗。
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eE011000B>
+<eE011000C>
+<name>
+EMULSION_E_LOT_INITIALIZED</name>
+<title>
+lot.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+lot.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eE011000C>
+<eE011000D>
+<name>
+EMULSION_E_LOT_GENERATED</name>
+<title>
+lot.vcd 產生失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+lot.vcd 產生失敗。
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eE011000D>
+<eE011000E>
+<name>
+EMULSION_E_PSD_INITIALIZED</name>
+<title>
+psd.vcd 初始化失敗。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+psd.vcd 初始化失敗。
+	可能是因為系統資源不足的緣故。
+</description>
+</eE011000E>
+<eE011000F>
+<name>
+EMULSION_E_PSD_GENERATED</name>
+<title>
+psd.vcd 產生失敗。.</title>
+<reference>
+</reference>
+<description>
+可能原因:
+psd.vcd 產生失敗。.
+	可能是目標檔案已損壞且無法被建立或覆寫。
+</description>
+</eE011000F>
+<eE0110010>
+<name>
+EMULSION_E_TE_NO_STREAM</name>
+<title>
+轉碼引擎未包含任何視訊或音訊串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+轉碼引擎未包含任何視訊或音訊串流。
+	這可能是因為以下的原因：
+1. 輸入視訊和音訊的檔案來源損壞。
+2. 輸入視訊和音訊的檔案來源有誤。
+</description>
+</eE0110010>
+<eE0120001>
+<name>
+AVATAR_E_BURN_IFO_FILE</name>
+<title>
+  嘗試將資訊檔燒錄到光碟時，資料檔遺失。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  嘗試將資訊檔燒錄到光碟時，資料檔遺失。這些資訊檔包括
+  bdav.info、xxxxx.rpls、yyyyy.vpls 和 zzzzz.clpi 等。
+  這是內部錯誤。
+</description>
+</eE0120001>
+<eE0120002>
+<name>
+AVATAR_E_CREATE_FACTORY</name>
+<title>
+  無法順利建立介面卡類別工廠。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法順利建立介面卡類別工廠。 這項錯誤是由於在建立類別工廠前，
+  未適當設定 FrontController 或 FrontStream 所致。
+  這是內部錯誤。
+</description>
+</eE0120002>
+<eE0120003>
+<name>
+AVATAR_E_DISC_NOT_EDITABLE</name>
+<title>
+  目標光碟無法編輯</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  目標光碟無法編輯
+</description>
+</eE0120003>
+<eE012002A>
+<name>
+AVATAR_E_CREATE_THREAD</name>
+<title>
+無法建立執行緒。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+無法建立執行緒。
+	這可能是因為以下的原因：
+	1. 缺乏系統資源。
+	2. 執行緒指標為空。
+</description>
+</eE012002A>
+<eE012002B>
+<name>
+AVATAR_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  等候執行緒完成發生錯誤 (WaitForSingleObject)。
+</description>
+</eE012002B>
+<eE012002C>
+<name>
+AVATAR_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  不明動作的查詢時間或 LBN 進度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不明動作的查詢時間或 LBN 進度。
+	這可能是因為以下的原因：
+	1. 設定錯誤的動作參數 (例如，應使用 BA_RECORD)。
+  _這是內部錯誤。
+</description>
+</eE012002C>
+<eE012002D>
+<name>
+AVATAR_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  不支援動作的查詢時間或 LBN 進度。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  不支援動作的查詢時間或 LBN 進度。
+	這可能是因為以下的原因：
+	1. 設定不支援的動作參數。
+  這是內部錯誤。
+</description>
+</eE012002D>
+<eE012002E>
+<name>
+AVATAR_E_NO_ENOUGH_SPACE</name>
+<title>
+空間不足，無法進行錄製。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+空間不足，無法進行錄製。
+  光碟空間可能不足。
+</description>
+</eE012002E>
+<eE007002F>
+<name>
+AVATAR_E_SAVE_HBITMAP_FAIL</name>
+<title>
+  將映像檔儲存為 Menu.tdt1/Menu.tdt2/Mark.tdt1/Mark.tdt2 失敗</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  將映像檔儲存為 Menu.tdt1/Menu.tdt2/Mark.tdt1/Mark.tdt2 失敗
+  1. 超出 TN_Block 的空間
+  2. 外觀比和圖片的寬/高不符
+  3. 超出 Menu.tdt1/Menu.tdt2 或 Mark.tdt1/Mark.tdt2 可儲存的最大區塊數量
+</description>
+</eE007002F>
+<eE0070030>
+<name>
+AVATAR_E_WRONG_ORG_PLCOUNT</name>
+<title>
+  原始的播放清單數量不正確。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  原始的播放清單數量不正確。
+	這可能是因為以下的原因：
+	1. 播放清單數量超出 IFO 表的範圍。
+</description>
+</eE0070030>
+<eE0070031>
+<name>
+AVATAR_E_PL_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總播放清單數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總播放清單數量到達最大限制。
+	無法在 BDAV 中建立其他播放清單。
+</description>
+</eE0070031>
+<eE0070032>
+<name>
+AVATAR_E_CLIP_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總影片段資訊檔數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總影片段資訊檔數量到達最大限制。
+	無法在 BDAV 中建立其他影片段資訊檔。
+</description>
+</eE0070032>
+<eE0070033>
+<name>
+AVATAR_E_PLAYITEM_IN_PL_EXCEED</name>
+<title>
+  BDAV 中的總 PlayItem 數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總 PlayItem 數量到達最大限制。
+	無法在 BDAV 中建立其他 PlayItem。
+</description>
+</eE0070033>
+<eE0070034>
+<name>
+AVATAR_E_SUBPLAYITEM_IN_PL_EXCEED</name>
+<title>
+  播放清單中的總 SubPlayItem 數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  播放清單中的總 SubPlayItem 數量到達最大限制。
+	無法在播放清單中建立其他 SubPlayItem。
+</description>
+</eE0070034>
+<eE0070035>
+<name>
+AVATAR_E_PLAYLIST_MARK_IN_PL_EXCEED</name>
+<title>
+  播放清單中的總播放清單標記數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  播放清單中的總播放清單標記數量到達最大限制。
+	無法在播放清單中建立其他播放清單標記。
+</description>
+</eE0070035>
+<eE0070036>
+<name>
+AVATAR_E_PLAYITEM_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總 PlayItem 數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總 PlayItem 數量到達最大限制。
+	無法在 BDAV 中建立其他 PlayItem。
+</description>
+</eE0070036>
+<eE0070037>
+<name>
+AVATAR_E_PLAYLIST_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總播放清單標記數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總播放清單標記數量到達最大限制。
+	無法在 BDAV 中建立其他播放清單標記。
+</description>
+</eE0070037>
+<eE0070038>
+<name>
+AVATAR_E_REPRESENTATIVE_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總表示標記數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總表示標記數量到達最大限制。
+	無法在 BDAV 中建立其他表示標記。
+</description>
+</eE0070038>
+<eE0070039>
+<name>
+AVATAR_E_RESUME_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總繼續標記數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總繼續標記數量到達最大限制。
+	無法在 BDAV 中建立其他繼續標記。
+</description>
+</eE0070039>
+<eE007003A>
+<name>
+AVATAR_E_EXCEPT_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 總除外標記 (MarkType 不是 0x01、0x02、0x03)數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 總除外標記 (MarkType 不是 0x01、0x02、0x03)數量到達最大限制。
+	無法在 BDAV 中建立其他除外標記。
+</description>
+</eE007003A>
+<eE007003B>
+<name>
+AVATAR_E_ATC_IN_CLIP_EXCEED</name>
+<title>
+  影片段資訊檔中的總 ATC 序列數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片段資訊檔中的總 ATC 序列數量到達最大限制。
+	影片段資訊檔中無法建立其他 ATC 序列
+</description>
+</eE007003B>
+<eE007003C>
+<name>
+AVATAR_E_STC_IN_CLIP_EXCEED</name>
+<title>
+  影片段資訊檔中的總 STC 序列數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片段資訊檔中的總 STC 序列數量到達最大限制。
+	影片段資訊檔中無法建立其他 STC 序列
+</description>
+</eE007003C>
+<eE007003D>
+<name>
+AVATAR_E_PROGRAM_SEQUENCE_IN_CLIP_EXCEED</name>
+<title>
+  影片段資訊檔中的總程式序列數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片段資訊檔中的總程式序列數量到達最大限制。
+	影片段資訊檔中無法建立其他程式序列
+</description>
+</eE007003D>
+<eE007003E>
+<name>
+AVATAR_E_STREAM_OF_PS_IN_CLIP_EXCEED</name>
+<title>
+  影片段資訊檔中的總程式序列串流數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片段資訊檔中的總程式序列串流數量到達最大限制。
+	影片段資訊檔中無法建立其他程式序列串流
+</description>
+</eE007003E>
+<eE007003F>
+<name>
+AVATAR_E_GROUP_IN_CLIP_EXCEED</name>
+<title>
+  影片段資訊檔中的總程式序列群組數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  影片段資訊檔中的總程式序列群組數量到達最大限制。
+	影片段資訊檔中無法建立其他程式序列群組
+</description>
+</eE007003F>
+<eE0070040>
+<name>
+AVATAR_E_PROGRAM_SEQUENCE_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總程式序列數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總程式序列數量到達最大限制。
+	無法在 BDAV 中建立其他程式序列
+</description>
+</eE0070040>
+<eE0070041>
+<name>
+AVATAR_E_STREAM_PID_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總串流 PID 數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總串流 PID 數量到達最大限制。
+	無法在 BDAV 中建立其他串流 PID
+</description>
+</eE0070041>
+<eE0070042>
+<name>
+AVATAR_E_CLIP_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 中的總影片段標記數量到達最大限制。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  BDAV 中的總影片段標記數量到達最大限制。
+	無法在 BDAV 中建立其他影片段標記
+</description>
+</eE0070042>
+<eE0070043>
+<name>
+AVATAR_E_BD_SYSTEM_USE</name>
+<title>
+  UI 要使用內容保護</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  UI 要使用內容保護
+	1. AM 不支援內容保護
+	2. 原始內容不含內容保護資訊
+</description>
+</eE0070043>
+<eE0070044>
+<name>
+AVATAR_E_GET_PICTURE_FAIL</name>
+<title>
+  UI 無法取得縮圖圖片資料或圖片大小</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  UI 無法取得縮圖圖片資料或圖片大小
+	1. 圖片不存在
+	2. 參數不正確
+  3. 圖片標記無效
+</description>
+</eE0070044>
+<eE0070045>
+<name>
+AVATAR_E_WRONG_PLAYLIST_ID</name>
+<title>
+ 播放清單 ID 的參數錯誤</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 播放清單 ID 的參數錯誤
+</description>
+</eE0070045>
+<eE0070046>
+<name>
+AVATAR_E_WRONG_PLAYITEM_ID</name>
+<title>
+ PlayItem ID 的參數錯誤</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ PlayItem ID 的參數錯誤
+</description>
+</eE0070046>
+<eE0070047>
+<name>
+AVATAR_E_WRONG_MARK_ID</name>
+<title>
+ 標記 ID 的參數錯誤</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 標記 ID 的參數錯誤
+</description>
+</eE0070047>
+<eE0070048>
+<name>
+AVATAR_E_FILE_NOT_EXIST</name>
+<title>
+ 檔案不存在</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 檔案不存在
+</description>
+</eE0070048>
+<eE00E0049>
+<name>
+AVATAR_E_CHAR_SET</name>
+<title>
+字集設定錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+字集設定錯誤。
+</description>
+</eE00E0049>
+<eE00E004A>
+<name>
+AVATAR_E_PL_WRITE_PROTECT</name>
+<title>
+  您選取的播放清單有防寫保護</title>
+<reference>
+</reference>
+<description>
+可能的原因：
+  您選取的播放清單有防寫保護。
+</description>
+</eE00E004A>
+<eE00E004B>
+<name>
+AVATAR_E_LOAD_PICTURE_FAIL</name>
+<title>
+  從 ImageUtility 載入圖片失敗</title>
+<reference>
+</reference>
+<description>
+可能的原因：
+  從 ImageUtility 載入圖片已經失敗。
+</description>
+</eE00E004B>
+<eE0130000>
+<name>
+SINKER_E_INVALID_STATE</name>
+<title>
+  DVSD Sinker 處於無效狀態，</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  DVSD Sinker 處於無效狀態，
+  未適當設定讀取器 (用來讀取串流)、寫入器 (用來寫入串流) 
+  或 DV 類型
+</description>
+</eE0130000>
+<eE0130001>
+<name>
+SINKER_E_STREAM_ERROR</name>
+<title>
+  當存取串流時發生不明錯誤</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  當存取串流時發生不明錯誤
+</description>
+</eE0130001>
+<eE0130002>
+<name>
+SINKER_E_STREAM_NOTSUPP</name>
+<title>
+  Sinker 不支援輸入 M2TS 串流。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  Sinker 不支援輸入 M2TS 串流。
+</description>
+</eE0130002>
+<eE0130003>
+<name>
+SINKER_E_PARSE_RESULT</name>
+<title>
+  擷取 Sinker 的已剖析資訊發生不明錯誤。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  擷取 Sinker 的已剖析資訊發生不明錯誤。
+</description>
+</eE0130003>
+<eE0130004>
+<name>
+SINKER_E_NO_STC_DET</name>
+<title>
+ 在錄製後偵測不到 STC 序列，可能由於無效的串流所致</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在錄製後偵測不到 STC 序列，可能由於無效的串流所致
+</description>
+</eE0130004>
+<eE0130005>
+<name>
+SINKER_E_NO_PROG_DET</name>
+<title>
+ 在錄製後偵測不到有效的程式序列，可能由於無效的串流所致</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在錄製後偵測不到有效的程式序列，可能由於無效的串流所致
+</description>
+</eE0130005>
+<eE0130006>
+<name>
+SINKER_E_MEMBER_NOTEXIST</name>
+<title>
+ 部分成員不存在，可能記憶體不足所致</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 部分成員不存在，可能記憶體不足所致
+</description>
+</eE0130006>
+<eE0130007>
+<name>
+SINKER_E_CANT_DET_PACKET_SIZE</name>
+<title>
+ 偵測不出前串流封包大小，可能為無效的 TS 串流</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 偵測不出前串流封包大小，可能為無效的 TS 串流
+</description>
+</eE0130007>
+<eE0130008>
+<name>
+SINKER_E_MAX_STCSEQ_OVERFLOW</name>
+<title>
+ 錄製影片段可能會造成 STC 序列數量溢位。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 錄製影片段可能會造成 STC 序列數量溢位。
+ 例如，影片段中 STC 序列的數量大於 255 或造成光碟中的 playitem 大於 2000
+ 請參閱 BDRE 附錄 E.4.2 和 E.5.1
+</description>
+</eE0130008>
+<eE0130009>
+<name>
+SINKER_E_MAX_STCSEQ_OVERFLOW</name>
+<title>
+ 錄製影片段可能會造成程式序列數量溢位。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+ 錄製影片段可能會造成程式序列數量溢位。
+ 例如，影片段中程式序列的數量大於 255 或造成光碟中的程式序列數量大於 1000
+ 請參閱 BDRE 附錄 E.4.2 和 E.5.1
+</description>
+</eE0130009>
+<eE013000A>
+<name>
+SINKER_E_FRONT_STREAM_ERROR</name>
+<title>
+ 前端傳送的資料串流格式不正確。
+</title>
+<reference>
+</reference>
+<description>
+可能的原因：
+ 前端傳送的資料串流格式不正確。
+</description>
+</eE013000A>
+<eE014000A>
+<name>
+ANAY_E_NO_ENOUGH_SPACE</name>
+<title>
+ 錄製內容的光碟空間不足。
+</title>
+<reference>
+</reference>
+<description>
+建議：請不要使用硬體加速編碼。
+</description>
+</eE014000A>
+<e20130000>
+<name>
+SINKER_S_END_OF_STREAM</name>
+<title>
+  來源串流已耗盡。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  來源串流已耗盡。
+	這是內部狀態。
+</description>
+</e20130000>
+<e20130001>
+<name>
+SINKER_S_REACH_END_ADDRESS</name>
+<title>
+  Sinker 已達指定的結束區段。</title>
+<reference>
+</reference>
+<description>
+可能原因:
+  Sinker 已達指定的結束區段。
+	這是內部狀態。
+</description>
+</e20130001>
+
+<!-- System Layer: Aurora -->
+<eC0000000>
+<name>
+ARA_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  TemplateMgr 無法順利初始化。
+  請檢查範本 XML 是否有錯誤。
+</description>
+</eC0000000>
+
+<eC0000001>
+<name>
+ARA_E_DUP_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  Aurora 重複初始化。
+  請先將 Aurora 還原初始化。
+</description>
+</eC0000001>
+
+<eC0000002>
+<name>
+ARA_E_NOT_IMPLEMENT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  尚未實作這個 Aurora API。
+</description>
+</eC0000002>
+
+<eC0000003>
+<name>
+ARA_E_BASIC_CLASS</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  建立基本 Aurora 類別失敗。
+</description>
+</eC0000003>
+
+<eC0000004>
+<name>
+ARA_E_ADVANCE_CLASS</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  建立進階 Aurora 類別失敗。
+</description>
+</eC0000004>
+
+<eC0000005>
+<name>
+ARA_E_TITLE_IS_LOAD</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  預覽狀態為 LOADED，必須先卸載影片，然後執行下列步驟。
+</description>
+</eC0000005>
+
+<eC0000006>
+<name>
+ARA_E_TITLE_NOT_LOAD</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  預覽狀態為 NOT_LOADED，必須先載入影片，然後執行下列步驟。
+</description>
+</eC0000006>
+
+<eC0000007>
+<name>
+ARA_E_NOT_MEDIAPLAYER_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  Virtual Media Player 未初始化。
+</description>
+</eC0000007>
+
+<eC0000008>
+<name>
+ARA_E_EXCEED_CHAPTER_POINT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 章節已超過限制。
+</description>
+</eC0000008>
+
+<eC0000009>
+<name>
+ARA_E_CHAPTER_TIME</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 章節間隔必須大於 2 秒。
+</description>
+</eC0000009>
+
+<eC000000A>
+<name>
+ARA_E_DELETE_CHAPTER_ZERO</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 第一個章節點 (章節原點) 不可以刪除。
+</description>
+</eC000000A>
+
+<eC000000B>
+<name>
+ARA_E_NOT_DATABURNINGMGR_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ DataBurningMgr (用於燒錄 DivX 光碟) 未初始化。
+</description>
+</eC000000B>
+
+<eC000000C>
+<name>
+ARA_E_NOT_DEFRAGMENT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 「重組光碟」元件未初始化。
+</description>
+</eC000000C>
+
+<eC000000D>
+<name>
+ARA_E_NOT_DEFRAGMENT_UNINITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 「重組光碟」元件無法還原初始化。
+</description>
+</eC000000D>
+
+<eC000000E>
+<name>
+ARA_E_DEFRAGMENT_BEGING</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法開始重組光碟。
+</description>
+</eC000000E>
+
+<eC000000F>
+<name>
+ARA_E_DEFRAGMENT_END</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法結束重組光碟。
+</description>
+</eC000000F>
+
+<eC0000010>
+<name>
+ARA_E_DEFRAGMENT_IS_DONE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法查詢是否已完成重組光碟。
+</description>
+</eC0000010>
+
+<eC0000011>
+<name>
+ARA_E_DEFRAGMENT_ABORT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+  無法中止重組光碟。
+</description>
+</eC0000011>
+
+<eC0000012>
+<name>
+ARA_E_DEFRAGMENT_QUERYINFO</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法查詢重組光碟資訊。
+</description>
+</eC0000012>
+
+<eC0000013>
+<name>
+ARA_E_SET_TL_CHAPTER_PL_INFO</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法設定指向 PDR 專案的章節/播放清單資訊。
+</description>
+</eC0000013>
+
+<eC0000014>
+<name>
+ARA_E_ADD_LOGOSLIDE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ BigBang) 無法新增標誌幻燈片。
+</description>
+</eC0000014>
+
+<eC0000015>
+<name>
+ARA_E_NOT_DATA_BURNING_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法初始化 DataBurningMgr。
+</description>
+</eC0000015>
+
+<eC0000016>
+<name>
+ARA_E_DATA_BURNING_GEN_DATATREE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法產生 DataBurningMgr 的 DataTree。
+</description>
+</eC0000016>
+
+<eC0000017>
+<name>
+ARA_E_INVALID_BURNER_INDEX</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 選取的燒錄機的光碟機索引無效。
+</description>
+</eC0000017>
+
+<eC0000018>
+<name>
+ARA_E_SELECT_BURNER</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法選取燒錄機光碟機。
+</description>
+</eC0000018>
+
+<eC0000019>
+<name>
+ARA_E_MENU_MODE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 未選取 MenuModeAuthor 或 MenuModePreview。
+</description>
+</eC0000019>
+
+<eC000001A>
+<name>
+ARA_E_PREPROCESSING</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MakeProduction 失敗之前預先處理 Aurora。
+</description>
+</eC000001A>
+
+<eC000001B>
+<name>
+ARA_E_ADJUST_SVRT_PROFILE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法在 MakeProduction 之前，根據新的 SVRT 規則調整目標設定檔。
+</description>
+</eC000001B>
+
+<eC000001C>
+<name>
+ARA_INF_NONEED_DEFRAG</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 不需要執行重組光碟。
+</description>
+</eC000001C>
+
+<eC000001D>
+<name>
+ARA_E_DRM_FILE_ADD</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法新增這個 DRM 檔案!
+ 先前可能已經新增這個 DRM 檔案。
+</description>
+</eC000001D>
+
+<eC000002F>
+<name>
+ARA_E_PATH_NOT_EXIST</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 時間軸中的檔案不存在。
+</description>
+</eC000002F>
+
+<eC0010000>
+<name>
+ARA_E_NOT_TEMPLATE_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ TemplateMgr 無法順利初始化。
+ 請檢查範本 XML 是否有錯誤。
+</description>
+</eC0010000>
+
+<eC0010001>
+<name>
+ARA_E_NOT_VALID_TEMPLATE_PATH</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ TemplateMgr 的範本路徑無效。
+</description>
+</eC0010001>
+
+<eC0010002>
+<name>
+ARA_E_FAVORITE_TYPE_UNKNOW</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 我的最愛的類型未知。
+</description>
+</eC0010002>
+
+<eC0010003>
+<name>
+ARA_E_FAVORITE_LOAD</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法載入我的最愛。
+</description>
+</eC0010003>
+
+<eC0020000>
+<name>
+ARA_DATAMGR_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ DataMgr 無法順利初始化。
+</description>
+</eC0020000>
+
+<eC0030000>
+<name>
+ARA_MENUEDITOR_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ MenuEditor 無法順利初始化。
+</description>
+</eC0030000>
+
+<eC0030001>
+<name>
+ARA_DISCLOADER_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ DiscLoader 無法順利初始化。
+</description>
+</eC0030001>
+
+<eC0030002>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_TITLE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MenuEditor 的 DiscProducer 中進行內容檢查失敗。
+  可能是由下列情況造成。
+  1. 影片數量超過最大值。
+  2. 影片
+</description>
+</eC0030002>
+
+<eC0030003>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_CHAPTER</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MenuEditor 的 DiscProducer 中進行內容檢查失敗。
+  可能是由下列情況造成。
+  1. 章節數量超過最大值。
+</description>
+</eC0030003>
+
+<eC0030004>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_MENU</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MenuEditor 的 DiscProducer 中進行內容檢查失敗。
+  可能是由下列情況造成。
+  1. MenuSize 超過最大值 (1G)。
+  2. 選單數量超過最大值。
+  3. MVR 的頁數超過最大值。
+</description>
+</eC0030004>
+
+<eC0030005>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PLAYLIST</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MenuEditor 的 DiscProducer 中進行內容檢查失敗。
+  可能是由下列情況造成。
+  1. 播放清單數量超過最大值。
+</description>
+</eC0030005>
+
+<eC0030006>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PL_CHAPTER</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MenuEditor 的 DiscProducer 中進行內容檢查失敗。
+  可能是由下列情況造成。
+  1. 播放清單數量超過最大值。
+</description>
+</eC0030006>
+
+<eC0030007>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PL_CELLL</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MenuEditor 的 DiscProducer 中進行內容檢查失敗。
+  可能是由下列情況造成。
+  1. 播放清單影片/靜態圖片的影片單位數量超過最大值。
+</description>
+</eC0030007>
+
+<eC0030008>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_SLIDESHOW</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 在 MenuEditor 的 DiscProducer 中進行內容檢查失敗。
+  可能是由下列情況造成。
+  1. SlideShow 大小超過最大值。
+</description>
+</eC0030008>
+
+<eC0030009>
+<name>
+ARA_MENU_E_NOT_SUPPORTMOTION</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 不支援動畫選單。
+	可能原因如下：
+	1. DiscFormat 不是 DVD/VCD/SVCD
+	2. 不支援 PP 的版本
+</description>
+</eC0030009>
+
+<eC0030010>
+<name>
+ARA_MENU_E_VIDEO_FILE_NOT_EXIST</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 影片列上的影片檔案不存在。
+	可能原因：
+	1. 圖層範本中的錯誤定義
+	2. 遺失檔案
+</description>
+</eC0030010>
+
+<eC0030011>
+<name>
+ARA_MENU_E_FRONT_END_ERROR</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎的前端串流錯誤
+	可能原因：
+	1. 來源檔案損毀或遺失。
+	2. 系統記憶體不足。
+</description>
+</eC0030011>
+
+<eC0030012>
+<name>
+ARA_DISCPRODUCER_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+光碟製作者未正確初始化
+</description>
+</eC0030012>
+
+<eC0030013>
+<name>
+ARA_DISCLOADER_E_UNKNOW_TITLE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 找不到光碟上的標題
+</description>
+</eC0030013>
+
+<eC0040000>
+<name>
+ARA_EMW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ MenuEditor 無法順利初始化。
+</description>
+</eC0040000>
+
+<eC0040001>
+<name>
+ARA_EMW_E_INVALID_CESPATH</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 未設定 CES PlugInHost 的路徑，或該路徑無效。
+</description>
+</eC0040001>
+
+<eC0040002>
+<name>
+ARA_EMW_E_QUERY_TLEDITOR</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 無法查詢 TLEditor (時間軸編輯器)。
+</description>
+</eC0040002>
+
+<eC0040003>
+<name>
+ARA_EMW_E_INVALID_TIMELINE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ Diego 的時間軸無效。
+</description>
+</eC0040003>
+
+<eC0040004>
+<name>
+ARA_EMW_E_CLIP_NOTSEEKABLE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ Diego 偵測到無法搜尋已加入的影片段。
+</description>
+</eC0040004>
+  <eC0040007>
+    <name>
+      ARA_EMW_E_SNAPSHOT_FAIL
+    </name>
+    <title>
+系統記憶體不足。
+    </title>
+    <reference>
+    </reference>
+    <description>
+系統記憶體不足。
+
+原因是缺乏系統資源。
+    </description>
+  </eC0040007>
+  <eC0040008>
+    <name>
+      ARA_EMW_E_CACHE_DISK_FULL
+    </name>
+    <title>
+光碟空間不足。
+    </title>
+    <reference>
+    </reference>
+    <description>
+光碟空間不足。
+
+原因是用於建立快取檔案，而導致光碟空間不足。
+    </description>
+  </eC0040008>
+
+<eC00C0000>
+<name>
+ARA_SIMBA_E_EXCEEDFILELIMIT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0000>
+
+<eC00C0001>
+<name>
+ARA_SIMBA_E_WRITE_DISK_FULL</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0001>
+
+<eC00C0002>
+<name>
+ARA_SIMBA_E_FILE_OPEN_FAIL</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0002>
+
+<eC00C0003>
+<name>
+ARA_SIMBA_E_FRONTEND_ERROR</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0003>
+
+<eC00C0004>
+<name>
+ARA_SIMBA_E_PREPARE_ERROR</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0004>
+
+<eC00C0005>
+<name>
+ARA_SIMBA_E_MAKEMOVIE_ERROR</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0005>
+
+<eC00C0006>
+<name>
+ARA_SIMBA_E_FRONTEND_BUILD_FAIL</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0006>
+
+<eC00C0007>
+<name>
+ARA_SIMBA_E_FRONTEND_CONFIG_FAIL</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0007>
+
+<eC00C0008>
+<name>
+ARA_SIMBA_E_FRONTEND_STREAMING_FAIL</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0008>
+
+<eC00C0009>
+<name>
+ARA_SIMBA_E_OUT_OF_MEMORY</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 轉錄引擎前端串流錯誤
+	可能原因：
+	1. 檔案損毀
+	2. 檔案遺失
+	3. 記憶體不足
+</description>
+</eC00C0009>
+
+<eC0050000>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ PVRWrapper 無法順利初始化。
+</description>
+</eC0050000>
+
+<eC0050001>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ MVRWrapper 無法順利初始化。
+</description>
+</eC0050001>
+
+<eC0050002>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ ARAPreview 無法查詢/啟用 PVR/MVRWrapper。
+</description>
+</eC0050002>
+
+<eC0050003>
+<name>
+ARA_BREW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ BREWrapper 無法順利初始化。
+</description>
+</eC0050003>
+
+<eC0060000>
+<name>
+ARA_MEDIAOBJ_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ MediaObj 無法順利初始化。
+</description>
+</eC0060000>
+
+<eC0070000>
+<name>
+ARA_XCODE_E_ABORT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ 從 XCODE 中止時發生錯誤。
+</description>
+</eC0070000>
+
+<eC0080000>
+<name>
+ARA_AURTHORUTI_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ AuthorUtility 未初始化。
+</description>
+</eC0080000>
+
+<eC0030018>
+<name>
+ARA_DISCPRODUCER_E_DISKFULL</name>
+<reference>
+</reference>
+<description>
+可能原因：
+工作資料夾的磁碟空間已滿
+
+</description>
+</eC0030018>
+
+<eC00B0001>
+  <name>
+    ARA_AED_E_WMVCODE_NOT_FOUND
+  </name>
+  <reference>
+  </reference>
+  <description>
+    可能原因：
+    Failed to load wmvcore.dll from system. Please go to Windows Update to update Mediap Player.
+  </description>
+</eC00B0001>
+
+<!-- System Layer: SysRipper -->
+<eE0EE0001>
+<name>
+SYSRIPPER_E_DISCUNLOADED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 光碟未載入。
+
+建議您:
+
+ (1) 載入光碟。
+</description>
+</eE0EE0001>
+
+<eE0EE0002>
+<name>
+SYSRIPPER_E_NOINTERFACE</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 在 SysRipper 中有一或多個介面無效。
+</description>
+</eE0EE0002>
+
+<eE0EE0003>
+<name>
+SYSRIPPER_E_INVALIDARG</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 有一或多個引數無效。
+ (2) 有一或多個引數為 NULL。
+</description>
+</eE0EE0003>
+
+<eE0EE0004>
+<name>
+SYSRIPPER_E_NULLARG</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 有一或多個引數為 NULL。
+</description>
+</eE0EE0004>
+
+<eE0EE0005>
+<name>
+SYSRIPPER_E_TITLENUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 引數中的影片號碼超出範圍。
+</description>
+</eE0EE0005>
+
+<eE0EE0006>
+<name>
+SYSRIPPER_E_CHAPTERNUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 引數中的章節號碼超出範圍。
+</description>
+</eE0EE0006>
+
+<eE0EE0007>
+<name>
+SYSRIPPER_E_STILLNUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 引數中的靜態圖片號碼超出範圍。
+</description>
+</eE0EE0007>
+
+<eE0EE0008>
+<name>
+SYSRIPPER_E_COPYDATA</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 因使用者想要取得資料，而導致複製資料失敗。
+</description>
+</eE0EE0008>
+					
+<eE0EE0009>
+<name>
+SYSRIPPER_E_UNKNOWN</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 原因未知。
+ (2) 發生意外的錯誤。
+</description>
+</eE0EE0009>		
+
+<eE0EE000A>
+<name>
+SYSRIPPER_E_UNKNOWNCONTENTFORMAT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 無法辨識內容格式。
+ (2) 不支援內容格式。 (並非 DVD-Video、PVR 或 MVR)
+</description>
+</eE0EE000A>	
+
+<eE0EE000B>
+<name>
+SYSRIPPER_E_NOSRCDIRSETTING</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 未設定來源目錄。
+</description>
+</eE0EE000B>	
+
+<eE0EE000C>
+<name>
+SYSRIPPER_E_NODSTDIRSETTING</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 未設定目標目錄。
+</description>
+</eE0EE000C>			
+
+<eE0EE000D>
+<name>
+SYSRIPPER_E_NOWORKDIRSETTING</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 未設定工作目錄。
+</description>
+</eE0EE000D>	
+
+<eE0EE000E>
+<name>
+SYSRIPPER_E_UNSUPPORTEDCONTENTFORMAT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 這個內容格式是不受支援的 DVD-Video、PVR 或 MVR。
+</description>
+</eE0EE000E>	
+
+<eE0EE000F>
+<name>
+SYSRIPPER_E_ABORT</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 這項工作已經成功而要中止。
+</description>
+</eE0EE000F>	
+
+<eE0EE0010>
+<name>
+SYSRIPPER_E_DISCFULL</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 光碟空間已滿。
+</description>
+</eE0EE0010>		
+
+<eE0EE0011>
+<name>
+SYSRIPPER_E_CPRM_PROTECTED</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 光碟上的影片內容受 CPRM 保護。
+</description>
+</eE0EE0011>
+
+<eE0EE0012>
+<name>
+SYSRIPPER_E_PACKERROR</name>
+<reference>
+</reference>
+<description>
+可能原因:
+ (1) 讀取到太多錯誤封包，光碟可能已損壞。
+</description>
+</eE0EE0012>
+
+<e8000FFFF>
+<name>
+E_UNEXPECTED</name>
+<reference>
+</reference>
+<description>
+(8000FFFF)
+</description>
+</e8000FFFF>
+
+<!--Ripping -->
+<eE0200001>
+<name>
+IFO_DVDPVR_E_OPEN_FILE</name>
+<title>
+無法在建立的 DVD 資料夾中開啟 IFO 檔案。</title>
+<reference>
+</reference>
+<description>
+無法在建立的 DVD 資料夾中開啟 IFO 檔案。
+
+可能是由下列原因造成：
+1. 系統資源不足。
+2. 檔案存在但其屬性為唯讀。
+</description>
+</eE0200001>
+<eE0200002>
+<name>
+IFO_DVDPVR_E_WRITE_FILE</name>
+<title>
+建立 DVD 資料夾時，無法把資料寫入 IFO 檔案。</title>
+<reference>
+</reference>
+<description>
+建立 DVD 資料夾時，無法把資料寫入 IFO 檔案。
+
+可能是因為硬碟的空間不足。
+</description>
+</eE0200002>
+<eE0200003>
+<name>
+IFO_DVDPVR_E_MOVE_FILE_POINTER</name>
+<title>
+無法在 IFO 檔中移動檔案指標位置。</title>
+<reference>
+</reference>
+<description>
+無法在 IFO 檔中移動檔案指標位置。
+
+這是內部邏輯錯誤。
+</description>
+</eE0200003>
+<eE0200004>
+<name>
+IFO_DVDPVR_E_OUTOFMEMORY</name>
+<title>
+系統記憶體已耗盡。</title>
+<reference>
+</reference>
+<description>
+系統記憶體已耗盡。
+
+這是因為系統資源不足的緣故。
+</description>
+</eE0200004>
+<eE0200005>
+<name>
+IFO_DVDPVR_E_DIM_SIZE</name>
+<title>
+陣列維數不正確。</title>
+<reference>
+</reference>
+<description>
+陣列維數不正確。
+
+這是內部邏輯錯誤。
+</description>
+</eE0200005>
+<eE0200006>
+<name>
+IFO_DVDPVR_E_INDEX_OUT_OF_RANGE</name>
+<title>
+陣列索引值超出 SP 調色盤範圍。</title>
+<reference>
+</reference>
+<description>
+陣列索引值超出 SP 調色盤範圍。
+
+這是內部邏輯錯誤。
+</description>
+</eE0200006>
+<eE0200007>
+<name>
+IFO_DVDPVR_E_GET_FILE_POS</name>
+<title>
+無法取得檔案指標的目前位置。</title>
+<reference>
+</reference>
+<description>
+無法取得檔案指標的目前位置。
+
+這是內部邏輯錯誤。
+</description>
+</eE0200007>
+<eE0200008>
+<name>
+IFO_DVDPVR_E_INVALID_PARA</name>
+<title>
+函數參數不正確。</title>
+<reference>
+</reference>
+<description>
+函數參數不正確。
+
+這是內部邏輯錯誤。
+</description>
+</eE0200008>
+<eE0200009>
+<name>
+IFO_DVDPVR_E_COPY_FILE</name>
+<title>
+建立 DVD 資料夾時，無法複製 IFO 檔案到 BUP 檔案。</title>
+<reference>
+</reference>
+<description>
+建立 DVD 資料夾時，無法複製 IFO 檔案到 BUP 檔案。
+
+可能是由下列原因造成：
+1. IFO 檔案不存在。
+2. BUP 檔案存在但其屬性為唯讀。
+3. 硬碟容量不足。
+</description>
+</eE0200009>
+<eE020000A>
+<name>
+IFO_DVDPVR_E_READ_FILE</name>
+<title>
+無法從 IFO 檔案讀取資料。</title>
+<reference>
+</reference>
+<description>
+無法從 IFO 檔案讀取資料。
+
+可能是因為檔案不正確的緣故。
+</description>
+</eE020000A>
+<eE020000B>
+<name>
+IFO_DVDPVR_E_CLOSE_FILE</name>
+<title>
+無法關閉 IFO 檔案。</title>
+<reference>
+</reference>
+<description>
+無法關閉 IFO 檔案。
+
+這是內部邏輯錯誤。
+</description>
+</eE020000B>
+<eE0200101>
+<name>
+IFO_MVR_E_DATA_NOT_EXIST</name>
+<title>
+IFO 資料不存在。</title>
+<reference>
+</reference>
+<description>
+IFO 資料不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中有部分欄位被忽略或者空白。
+</description>
+</eE0200101>
+<eE0200102>
+<name>
+IFO_MVR_E_DATA_OUT_OF_RANGE</name>
+<title>
+IFO 資料超出範圍。</title>
+<reference>
+</reference>
+<description>
+IFO 資料超出範圍。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 中的查詢資料超出範圍。
+</description>
+</eE0200102>
+<eE0200103>
+<name>
+IFO_MVR_E_PGCI_NOT_EXIST</name>
+<title>
+PGCI (程式鍵結資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+PGCI (程式鍵結資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 PGCI (程式鍵結資訊) 表。
+</description>
+</eE0200103>
+<eE0200104>
+<name>
+IFO_MVR_E_PGI_NOT_EXIST</name>
+<title>
+	這可能是因為以下的原因：</title>
+<reference>
+</reference>
+<description>
+	這可能是因為以下的原因：
+
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 PGI (程式資訊) 表。
+</description>
+</eE0200104>
+<eE0200105>
+<name>
+IFO_MVR_E_CI_NOT_EXIST</name>
+<title>
+CI (影片單位資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+CI (影片單位資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 CI (影片單位資訊) 表。
+</description>
+</eE0200105>
+<eE0200106>
+<name>
+IFO_MVR_E_EP_NOT_EXIST</name>
+<title>
+EP(進入點)不存在。</title>
+<reference>
+</reference>
+<description>
+EP(進入點)不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 EP (進入點) 表。
+</description>
+</eE0200106>
+<eE0200107>
+<name>
+IFO_MVR_E_PL_SRP_NOT_EXIST</name>
+<title>
+PL_SRP(播放清單搜尋點) 不存在。</title>
+<reference>
+</reference>
+<description>
+PL_SRP(播放清單搜尋點) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 PL_SRP (播放清單搜尋點) 表。
+</description>
+</eE0200107>
+<eE0200108>
+<name>
+IFO_MVR_E_M_VOBI_NOT_EXIST</name>
+<title>
+M_VOBI (影片 VOB 資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+M_VOBI (影片 VOB 資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 M_VOBI(影片 VOB 資訊) 表。
+</description>
+</eE0200108>
+<eE0200109>
+<name>
+IFO_MVR_E_M_VOB_STI_NOT_EXIST</name>
+<title>
+	這可能是因為以下的原因：</title>
+<reference>
+</reference>
+<description>
+	這可能是因為以下的原因：
+
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 M_VOBI(影片 VOB 資訊) 表。
+</description>
+</eE0200109>
+<eE020010A>
+<name>
+IFO_MVR_E_TMAP_GI_NOT_EXIST</name>
+<title>
+TMAP_GI (時間地圖一般資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+TMAP_GI (時間地圖一般資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 TMAP_GI (時間地圖一般資訊) 表。
+</description>
+</eE020010A>
+<eE020010B>
+<name>
+IFO_MVR_E_TM_ENT_NOT_EXIST</name>
+<title>
+TM_ENT (時間項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+TM_ENT (時間項目) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 TM_ENT (時間項目) 表。
+</description>
+</eE020010B>
+<eE020010C>
+<name>
+IFO_MVR_E_VOBU_ENT_NOT_EXIST</name>
+<title>
+VOBU_ENT (VOBU 項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+VOBU_ENT (VOBU 項目) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 VOBU_ENT (VOBU 項目) 表。
+</description>
+</eE020010C>
+<eE020010D>
+<name>
+IFO_MVR_E_C_EPI_NOT_EXIST</name>
+<title>
+C_EPI (影片單位進入點資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+C_EPI (影片單位進入點資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 C_EPI (影片單位進入點資訊) 表。
+</description>
+</eE020010D>
+<eE020010E>
+<name>
+IFO_MVR_E_S_VOGI_NOT_EXIST</name>
+<title>
+S_VOGI (靜態圖片 VOB 群組資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+S_VOGI (靜態圖片 VOB 群組資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 S_VOGI (靜態圖片 VOB 群組資訊) 表。
+</description>
+</eE020010E>
+<eE020010F>
+<name>
+IFO_MVR_E_S_VOB_STI_NOT_EXIST</name>
+<title>
+S_VOB_STI (靜態圖片 VOB 群組串流資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+S_VOB_STI (靜態圖片 VOB 群組串流資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 S_VOB_STI (靜態圖片 VOB 群組串流資訊) 表。
+</description>
+</eE020010F>
+<eE0200110>
+<name>
+IFO_MVR_E_S_VOB_ENT_NOT_EXIST</name>
+<title>
+S_VOB_ENT (靜止圖片 VOB 項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+S_VOB_ENT (靜止圖片 VOB 項目) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 S_VOB_ENT (靜止圖片 VOB 項目) 表。
+</description>
+</eE0200110>
+<eE0200111>
+<name>
+IFO_MVR_E_S_AAGI_NOT_EXIST</name>
+<title>
+S_AAGI (靜態圖片外加音效一般資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+S_AAGI (靜態圖片外加音效一般資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 S_AAGI (靜態圖片外加音效一般資訊) 表。
+</description>
+</eE0200111>
+<eE0200112>
+<name>
+IFO_MVR_E_S_AA_STI_NOT_EXIST</name>
+<title>
+S_AA_STI (靜態圖片外加音效串流資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+S_AA_STI (靜態圖片外加音效串流資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 S_AA_STI (靜態圖片外加音效串流資訊) 表。
+</description>
+</eE0200112>
+<eE0200113>
+<name>
+IFO_MVR_E_AAENT_NOT_EXIST</name>
+<title>
+AAENT (靜態圖片外加音效項目) 不存在。</title>
+<reference>
+</reference>
+<description>
+AAENT (靜態圖片外加音效項目) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 AAENT (靜態圖片外加音效項目) 表。
+</description>
+</eE0200113>
+<eE0200114>
+<name>
+IFO_MVR_E_TXTDTI_NOT_EXIST</name>
+<title>
+TXTDTI (文字資料資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+TXTDTI (文字資料資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 TXTDTI (文字資料資訊) 表。
+</description>
+</eE0200114>
+<eE0200115>
+<name>
+IFO_MVR_E_MNFITI_NOT_EXIST</name>
+<title>
+MNFITI (製造商資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+MNFITI (製造商資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 MNFITI (製造商資訊) 表。
+</description>
+</eE0200115>
+<eE0200116>
+<name>
+IFO_MVR_E_OUT_OF_MEMORY</name>
+<title>
+系統記憶體不足。</title>
+<reference>
+</reference>
+<description>
+系統記憶體不足。
+
+</description>
+</eE0200116>
+<eE0200117>
+<name>
+IFO_MVR_E_WRITESIZE_NOT_BUFFERSIZE</name>
+<title>
+寫入大小不等於緩衝區大小。</title>
+<reference>
+</reference>
+<description>
+寫入大小不等於緩衝區大小。
+
+	這可能是因為以下的原因：
+	1. 寫入 VR_MANGR.IFO 時，寫入大小不等於緩衝區大小。
+</description>
+</eE0200117>
+<eE0200118>
+<name>
+IFO_MVR_E_FILE_SIZE_ZERO</name>
+<title>
+檔案大小為零。</title>
+<reference>
+</reference>
+<description>
+檔案大小為零。
+
+</description>
+</eE0200118>
+<eE0200119>
+<name>
+IFO_MVR_E_READ_FILE_FAIL</name>
+<title>
+無法讀取檔案。</title>
+<reference>
+</reference>
+<description>
+無法讀取檔案。
+
+</description>
+</eE0200119>
+<eE020011A>
+<name>
+IFO_MVR_E_WRITE_FILE_FAIL</name>
+<title>
+無法寫入檔案。</title>
+<reference>
+</reference>
+<description>
+無法寫入檔案。
+
+</description>
+</eE020011A>
+<eE020011B>
+<name>
+IFO_MVR_E_DELETE_PLAYLIST</name>
+<title>
+無法刪除播放清單。</title>
+<reference>
+</reference>
+<description>
+無法刪除播放清單。
+
+	這可能是因為以下的原因：
+	1. 選取錯誤的播放清單編號進行刪除。
+</description>
+</eE020011B>
+<eE020011C>
+<name>
+IFO_MVR_E_DELETE_PLAYLIST_CHAPTER</name>
+<title>
+無法刪除播放清單章節。</title>
+<reference>
+</reference>
+<description>
+無法刪除播放清單章節。
+
+	這可能是因為以下的原因：
+	1. 選取錯誤的播放清單章節編號進行刪除。
+	2. 章節不存在。
+</description>
+</eE020011C>
+<eE020011D>
+<name>
+IFO_MVR_E_PLAYLIST_NOT_EXIST</name>
+<title>
+播放清單不存在。 </title>
+<reference>
+</reference>
+<description>
+播放清單不存在。 
+
+</description>
+</eE020011D>
+<eE020011E>
+<name>
+IFO_MVR_E_NULL_UNEXPECTED</name>
+<title>
+指標可能為空或是錯誤。</title>
+<reference>
+</reference>
+<description>
+指標可能為空或是錯誤。
+
+</description>
+</eE020011E>
+<eE020011F>
+<name>
+IFO_MVR_E_PG_RESTRICTION</name>
+<title>
+程式數量大於 99。</title>
+<reference>
+</reference>
+<description>
+程式數量大於 99。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE020011F>
+<eE0200120>
+<name>
+IFO_MVR_E_PL_RESTRICTION</name>
+<title>
+播放清單數量大於 99。</title>
+<reference>
+</reference>
+<description>
+播放清單數量大於 99。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200120>
+<eE0200121>
+<name>
+IFO_MVR_E_ORGMC_RESTRICTION</name>
+<title>
+原始影片單位的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+原始影片單位的數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200121>
+<eE0200122>
+<name>
+IFO_MVR_E_ORGSC_RESTRICTION</name>
+<title>
+原始靜態圖片的影片單位數量大於 999。</title>
+<reference>
+</reference>
+<description>
+原始靜態圖片的影片單位數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200122>
+<eE0200123>
+<name>
+IFO_MVR_E_ORGEPI_RESTRICTION</name>
+<title>
+原始進入點的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+原始進入點的數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200123>
+<eE0200124>
+<name>
+IFO_MVR_E_UDMC_RESTRICTION</name>
+<title>
+使用者定義的影片單位數量大於 999。</title>
+<reference>
+</reference>
+<description>
+使用者定義的影片單位數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200124>
+<eE0200125>
+<name>
+IFO_MVR_E_UDSC_RESTRICTION</name>
+<title>
+使用者定義的靜態影片單位的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+使用者定義的靜態影片單位的數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200125>
+<eE0200126>
+<name>
+IFO_MVR_E_UDEPI_RESTRICTION</name>
+<title>
+使用者定義的進入點數量大於 999。</title>
+<reference>
+</reference>
+<description>
+使用者定義的進入點數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200126>
+<eE0200127>
+<name>
+IFO_MVR_E_MVOB_RESTRICTION</name>
+<title>
+影片 VOB 的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+影片 VOB 的數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200127>
+<eE0200128>
+<name>
+IFO_MVR_E_SVOG_RESTRICTION</name>
+<title>
+靜態圖片 VOG 的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+靜態圖片 VOG 的數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200128>
+<eE0200129>
+<name>
+IFO_MVR_E_SVOB_RESTRICTION</name>
+<title>
+靜態圖片 VOB 的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+靜態圖片 VOB 的數量大於 64。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE0200129>
+<eE020012A>
+<name>
+IFO_MVR_E_SAAG_RESTRICTION</name>
+<title>
+靜態圖片外加音效群組的數量大於 999。</title>
+<reference>
+</reference>
+<description>
+靜態圖片外加音效群組的數量大於 999。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE020012A>
+<eE020012B>
+<name>
+IFO_MVR_E_SAA_RESTRICTION</name>
+<title>
+靜態圖片外加音效的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+靜態圖片外加音效的數量大於 64。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE020012B>
+<eE020012C>
+<name>
+IFO_MVR_E_MVOBSTI_RESTRICTION</name>
+<title>
+影片 VOB 串流資訊的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+影片 VOB 串流資訊的數量大於 64。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE020012C>
+<eE020012D>
+<name>
+IFO_MVR_E_SAASTI_RESTRICTION</name>
+<title>
+靜態圖片 VOB 串流資訊的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+靜態圖片 VOB 串流資訊的數量大於 64。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE020012D>
+<eE020012E>
+<name>
+IFO_MVR_E_SAASTI_RESTRICTION</name>
+<title>
+靜態圖片外加音效串流資訊的數量大於 64。</title>
+<reference>
+</reference>
+<description>
+靜態圖片外加音效串流資訊的數量大於 64。
+
+	(此限制是來自於 DVD 影片錄製 1.0 規格。)
+</description>
+</eE020012E>
+<eE020012F>
+<name>
+IFO_MVR_E_NO_ENOUGH_SPACE</name>
+<title>
+空間不足，無法進行錄製。</title>
+<reference>
+</reference>
+<description>
+空間不足，無法進行錄製。
+
+可能光碟空間用完。
+</description>
+</eE020012F>
+<eE0200130>
+<name>
+IFO_MVR_E_CHAR_SET</name>
+<title>
+字元集設定錯誤。</title>
+<reference>
+</reference>
+<description>
+字元集設定錯誤。
+
+</description>
+</eE0200130>
+<eE0200131>
+<name>
+IFO_MVR_E_INVALID_IFO_FORMAT</name>
+<title>
+無效的 IFO 格式。</title>
+<reference>
+</reference>
+<description>
+無效的 IFO 格式。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 修改過。
+	2. VR_MANGR.IFO 中的部分欄位不正確。
+</description>
+</eE0200131>
+<eE0200132>
+<name>
+IFO_MVR_E_BAD_NAV_DATA</name>
+<title>
+錯誤的導覽資料，請確認 IFO 檔是否存在。</title>
+<reference>
+</reference>
+<description>
+錯誤的導覽資料，請確認 IFO 檔是否存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中的部分導覽欄位 (資訊) 不正確。
+</description>
+</eE0200132>
+<eE0200133>
+<name>
+IFO_MVR_E_OPEN_FILE</name>
+<title>
+無法在建立的 DVD 資料夾中開啟 IFO 檔案。</title>
+<reference>
+</reference>
+<description>
+無法在建立的 DVD 資料夾中開啟 IFO 檔案。
+
+可能是由下列原因造成：
+1. 系統資源不足。
+2. 檔案存在但其屬性為唯讀。
+</description>
+</eE0200133>
+<eE0210001>
+<name>
+RIPGRAPH_E_INVALIDPARAM</name>
+<title>
+用戶端傳送錯誤參數到 DVDRip 引擎。</title>
+<reference>
+</reference>
+<description>
+用戶端傳送錯誤參數到 DVDRip 引擎。
+
+	這是內部設定錯誤。
+</description>
+</eE0210001>
+<eE0210002>
+<name>
+RIPGRAPH_E_NOINTERFACE</name>
+<title>
+介面無法順利查詢。</title>
+<reference>
+</reference>
+<description>
+介面無法順利查詢。
+
+	這可能是因為以下的原因：
+	1. 對 COM 物件不適當的查詢。
+	2. COM 程式庫未初始化。
+	3. COM 元件未註冊成功。
+</description>
+</eE0210002>
+<eE0210003>
+<name>
+RIPGRAPH_E_NOMEDIATYPE</name>
+<title>
+媒體串流的格式有誤。</title>
+<reference>
+</reference>
+<description>
+媒體串流的格式有誤。
+
+	這可能是因為以下的原因：
+	1. 未支援該媒體檔案的格式。
+	2. 找不到檔案。
+	3. 應用到此函數的參數或設定不正確。 
+	4. DirectShow 篩選器未註冊成功。
+</description>
+</eE0210003>
+<eE0210004>
+<name>
+RIPGRAPH_E_NOTMATCHMEDIATYPE</name>
+<title>
+	媒體檔案不包含目標媒體串流。</title>
+<reference>
+</reference>
+<description>
+	媒體檔案不包含目標媒體串流。
+
+	這可能是因為以下的原因：
+	1. 未支援該媒體檔案的格式。
+	2. 找不到檔案。
+	3. 應用到此函數的參數或設定不正確。
+	4. DirectShow 篩選器未註冊成功。 
+</description>
+</eE0210004>
+<eE0210005>
+<name>
+RIPGRAPH_E_DISCFULL</name>
+<title>
+磁碟已滿。</title>
+<reference>
+</reference>
+<description>
+磁碟已滿。
+
+</description>
+</eE0210005>
+<eE0210006>
+<name>
+RIPGRAPH_E_NOFILTER</name>
+<title>
+	1. DirectShow 篩選器未註冊成功。 </title>
+<reference>
+</reference>
+<description>
+	1. DirectShow 篩選器未註冊成功。 
+
+	2. 尚未建立篩選器。 
+</description>
+</eE0210006>
+<eE0210007>
+<name>
+RIPGRAPH_E_DEVICEREMOVED</name>
+<title>
+裝置已經移除。 </title>
+<reference>
+</reference>
+<description>
+裝置已經移除。 
+
+</description>
+</eE0210007>
+<eE0210008>
+<name>
+RIPGRAPH_E_SAVEOUTPUT</name>
+<title>
+	1. 無法建立目錄。</title>
+<reference>
+</reference>
+<description>
+	1. 無法建立目錄。
+
+  2. 拒絕存取。
+</description>
+</eE0210008>
+<eE0210009>
+<name>
+RIPGRAPH_E_VIDEOFORMATNOTSUPPORT</name>
+<title>
+  	不支援影片格式</title>
+<reference>
+</reference>
+<description>
+	不支援影片格式
+
+</description>
+</eE0210009>
+<eE021000A>
+<name>
+RIPGRAPH_E_AUDIOFORMATNOTSUPPORT</name>
+<title>
+  	不支援音訊格式</title>
+<reference>
+</reference>
+<description>
+	不支援音訊格式
+
+</description>
+</eE021000A>
+<eE021000B>
+<name>
+RIPGRAPH_E_ERRORABORT</name>
+<title>
+  	因為圖形錯誤，作業被中止。</title>
+<reference>
+</reference>
+<description>
+	因為圖形錯誤，作業被中止。
+
+</description>
+</eE021000B>
+<eE021000C>
+<name>
+RIPGRAPH_E_USERABORT</name>
+<title>
+  	使用者中止圖形。</title>
+<reference>
+</reference>
+<description>
+	使用者中止圖形。
+
+</description>
+</eE021000C>
+<eE021000D>
+<name>
+RIPGRAPH_E_LOAD_MRF_TABLE</name>
+<title>
+	無法載入 MRF 表。</title>
+<reference>
+</reference>
+<description>
+	無法載入 MRF 表。
+
+</description>
+</eE021000D>
+<eE021000E>
+<name>
+RIPGRAPH_E_INVALIDSTREAM</name>
+<title>
+	目的串流無效。</title>
+<reference>
+</reference>
+<description>
+	目的串流無效。
+
+</description>
+</eE021000E>
+<eE021000F>
+<name>
+RIPGRAPH_E_DESTROY_INSTANCE</name>
+<title>
+  	無法清除程式庫的實體。</title>
+<reference>
+</reference>
+<description>
+	無法清除程式庫的實體。
+
+</description>
+</eE021000F>
+<eE0210010>
+<name>
+RIPGRAPH_E_CPRM_PROTECTED</name>
+<title>
+	連接混接模式受到 CPRM 保護。</title>
+<reference>
+</reference>
+<description>
+	連接混接模式受到 CPRM 保護。
+
+</description>
+</eE0210010>
+<eE0210011>
+<name>
+RIPGRAPH_E_FILE_EXISTS</name>
+<title>
+  	當該檔案已經存在的時候，就無法建立檔案。 </title>
+<reference>
+</reference>
+<description>
+	當該檔案已經存在的時候，就無法建立檔案。 
+
+</description>
+</eE0210011>
+<eE0210012>
+<name>
+RIPGRAPH_E_DISC_PACK_ERROR</name>
+<title>
+  光碟組的數目錯誤，已經超過我們的設定上限。</title>
+<reference>
+</reference>
+<description>
+光碟組的數目錯誤，已經超過我們的設定上限。
+
+  附註：目前只進行 RAM 記憶體的檢查    
+</description>
+</eE0210012>
+ RIP_FACILITY_AGLAIA
+<eE0210101>
+<name>
+AGLAIA_E_CREATE_DIRECTORY</name>
+<title>
+	無法建立目錄。</title>
+<reference>
+</reference>
+<description>
+	無法建立目錄。
+
+可能是由下列原因造成：
+1. 目錄已被鎖定。
+2. 可能系統資源已經耗盡。
+</description>
+</eE0210101>
+<eE0210102>
+<name>
+AGLAIA_E_CREATE_THREAD</name>
+<title>
+無法順利建立執行緒。</title>
+<reference>
+</reference>
+<description>
+無法順利建立執行緒。
+
+可能是因為系統資源不足的緣故。
+</description>
+</eE0210102>
+<eE0210103>
+<name>
+AGLAIA_E_WAIT_THREAD_COMPLETE</name>
+<title>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。
+
+這是因為已過逾時時間間隔，而執行緒狀態未發出通知。
+</description>
+</eE0210103>
+<eE0210104>
+<name>
+AGLAIA_E_ABORT_THREAD</name>
+<title>
+	使用者中斷執行緒。</title>
+<reference>
+</reference>
+<description>
+	使用者中斷執行緒。
+
+</description>
+</eE0210104>
+<eE0210105>
+<name>
+AGLAIA_E_PGC_NOT_MATCH</name>
+<title>
+  	在 PTL 區塊中，沒有符合「親職 ID」(Parental ID) 的 PGC。</title>
+<reference>
+</reference>
+<description>
+	在 PTL 區塊中，沒有符合「親職 ID」(Parental ID) 的 PGC。
+
+這是內部邏輯錯誤。
+</description>
+</eE0210105>
+<eE0210106>
+<name>
+AGLAIA_E_PTL_BLOCK_NOT_FOUND</name>
+<title>
+  	按照 (PGCN, PGN) 搜尋，無法發現 PTL 區塊。</title>
+<reference>
+</reference>
+<description>
+	按照 (PGCN, PGN) 搜尋，無法發現 PTL 區塊。
+
+這是內部邏輯錯誤。
+</description>
+</eE0210106>
+<eE0210107>
+<name>
+AGLAIA_E_OVER_TITLE_RANGE</name>
+<title>
+	查詢影片段的索引值已經超出影片段的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢影片段的索引值已經超出影片段的範圍。
+
+	找不到該影片段。
+</description>
+</eE0210107>
+<eE0210108>
+<name>
+AGLAIA_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	查詢章節的索引值已經超出章節的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢章節的索引值已經超出章節的範圍。
+
+	找不到該章節。
+</description>
+</eE0210108>
+<eE0210109>
+<name>
+AGLAIA_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	查詢錄製項目的索引值已經超出錄製項目的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢錄製項目的索引值已經超出錄製項目的範圍。
+
+	找不到錄製的項目。
+</description>
+</eE0210109>
+<eE021010A>
+<name>
+AGLAIA_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	查詢錄製檔案的索引值已經超出錄製檔案的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢錄製檔案的索引值已經超出錄製檔案的範圍。
+
+	找不到錄製的檔案。
+</description>
+</eE021010A>
+<eE021010B>
+<name>
+AGLAIA_E_OVER_CONTENT_RANGE</name>
+<title>
+  	指定內容的類型已經超出內容的範圍。</title>
+<reference>
+</reference>
+<description>
+	指定內容的類型已經超出內容的範圍。
+
+	找不到該內容。
+</description>
+</eE021010B>
+<eE021010C>
+<name>
+AGLAIA_E_OVER_COUNTRY_RANGE</name>
+<title>
+  	查詢的國碼索引值已經超出國碼的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的國碼索引值已經超出國碼的範圍。
+
+	找不到該國碼。
+</description>
+</eE021010C>
+<eE021010D>
+<name>
+AGLAIA_E_OVER_AUDIO_STREAM_RANGE</name>
+<title>
+  	查詢的音訊串流索引值已經超出音訊串流的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的音訊串流索引值已經超出音訊串流的範圍。
+
+	找不到該音訊串流。
+</description>
+</eE021010D>
+<eE021010E>
+<name>
+AGLAIA_E_OVER_SUBPIC_STREAM_RANGE</name>
+<title>
+  	查詢的字幕串流索引值已經超出字幕串流的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的字幕串流索引值已經超出字幕串流的範圍。
+
+	找不到該字幕串流。
+</description>
+</eE021010E>
+<eE021010F>
+<name>
+AGLAIA_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	查詢的檔案區段索引值已經超出檔案區段的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的檔案區段索引值已經超出檔案區段的範圍。
+
+	找不到該檔案區段。
+</description>
+</eE021010F>
+<eE0210110>
+<name>
+AGLAIA_E_DESTROY_INSTANCE</name>
+<title>
+  	無法清除程式庫的實體。</title>
+<reference>
+</reference>
+<description>
+	無法清除程式庫的實體。
+
+</description>
+</eE0210110>
+ RIP_FACILITY_THALIA
+<eE0210201>
+<name>
+THALIA_E_CREATE_DIRECTORY</name>
+<title>
+	無法建立目錄。</title>
+<reference>
+</reference>
+<description>
+	無法建立目錄。
+
+可能是由下列原因造成：
+1. 目錄已被鎖定。
+2. 可能系統資源已經耗盡。
+</description>
+</eE0210201>
+<eE0210202>
+<name>
+THALIA_E_CREATE_THREAD</name>
+<title>
+無法順利建立執行緒。</title>
+<reference>
+</reference>
+<description>
+無法順利建立執行緒。
+
+可能是因為系統資源不足的緣故。
+</description>
+</eE0210202>
+<eE0210203>
+<name>
+THALIA_E_WAIT_THREAD_COMPLETE</name>
+<title>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。
+
+這是因為已過逾時時間間隔，而執行緒狀態未發出通知。
+</description>
+</eE0210203>
+<eE0210204>
+<name>
+THALIA_E_ABORT_THREAD</name>
+<title>
+	使用者中斷執行緒。</title>
+<reference>
+</reference>
+<description>
+	使用者中斷執行緒。
+
+</description>
+</eE0210204>
+<eE0210205>
+<name>
+THALIA_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	查詢錄製項目的索引值已經超出錄製項目的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢錄製項目的索引值已經超出錄製項目的範圍。
+
+</description>
+</eE0210205>
+<eE0210206>
+<name>
+THALIA_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	查詢錄製檔案的索引值已經超出錄製檔案的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢錄製檔案的索引值已經超出錄製檔案的範圍。
+
+</description>
+</eE0210206>
+<eE0210207>
+<name>
+THALIA_E_OVER_VR_RECORDING_RANGE</name>
+<title>
+  	查詢的 VR 錄製索引值已經超出 VR 錄製的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的 VR 錄製索引值已經超出 VR 錄製的範圍。
+
+</description>
+</eE0210207>
+<eE0210208>
+<name>
+THALIA_E_OVER_VR_CHAPTER_RANGE</name>
+<title>
+  	查詢的 VR 章節索引值已經超出 VR 章節的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的 VR 章節索引值已經超出 VR 章節的範圍。
+
+</description>
+</eE0210208>
+<eE0210209>
+<name>
+THALIA_E_OVER_RECORDING_RANGE</name>
+<title>
+  	查詢的 VR 錄製索引值已經超出資料中心的 VR 錄製範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的 VR 錄製索引值已經超出資料中心的 VR 錄製範圍。
+
+</description>
+</eE0210209>
+<eE021020A>
+<name>
+THALIA_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	查詢的 VR 章節索引值已經超出資料中心的 VR 章節範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的 VR 章節索引值已經超出資料中心的 VR 章節範圍。
+
+</description>
+</eE021020A>
+<eE021020B>
+<name>
+THALIA_E_MATCH_VR_CHAPTER</name>
+<title>
+	沒有 DVD 章節符合 VR 章節。</title>
+<reference>
+</reference>
+<description>
+	沒有 DVD 章節符合 VR 章節。
+
+</description>
+</eE021020B>
+<eE021020C>
+<name>
+THALIA_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	查詢的檔案區段索引值已經超出檔案區段的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的檔案區段索引值已經超出檔案區段的範圍。
+
+	找不到該檔案區段。
+</description>
+</eE021020C>
+<eE021020D>
+<name>
+THALIA_E_OVER_AUDIO_STREAM_RANGE</name>
+<title>
+  	查詢的音訊串流索引值已經超出音訊串流的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的音訊串流索引值已經超出音訊串流的範圍。
+
+	找不到該音訊串流。
+</description>
+</eE021020D>
+<eE021020E>
+<name>
+THALIA_E_OVER_SUBPIC_STREAM_RANGE</name>
+<title>
+  	查詢的字幕串流索引值已經超出字幕串流的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的字幕串流索引值已經超出字幕串流的範圍。
+
+	找不到該字幕串流。
+</description>
+</eE021020E>
+ RIP_FACILITY_EUPHROSYNE
+<eE0210301>
+<name>
+EUPHROSYNE_E_CREATE_DIRECTORY</name>
+<title>
+	無法建立目錄。</title>
+<reference>
+</reference>
+<description>
+	無法建立目錄。
+
+可能是由下列原因造成：
+1. 目錄已被鎖定。
+2. 可能系統資源已經耗盡。
+</description>
+</eE0210301>
+<eE0210302>
+<name>
+EUPHROSYNE_E_CREATE_THREAD</name>
+<title>
+無法順利建立執行緒。</title>
+<reference>
+</reference>
+<description>
+無法順利建立執行緒。
+
+可能是因為系統資源不足的緣故。
+</description>
+</eE0210302>
+<eE0210303>
+<name>
+EUPHROSYNE_E_WAIT_THREAD_COMPLETE</name>
+<title>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。
+
+這是因為已過逾時時間間隔，而執行緒狀態未發出通知。
+</description>
+</eE0210303>
+<eE0210304>
+<name>
+EUPHROSYNE_E_ABORT_THREAD</name>
+<title>
+	使用者中斷執行緒。</title>
+<reference>
+</reference>
+<description>
+	使用者中斷執行緒。
+
+</description>
+</eE0210304>
+<eE0210305>
+<name>
+EUPHROSYNE_E_COPY_MVR_FILE</name>
+<title>
+無法複製 MVR IFO 檔案到硬碟。</title>
+<reference>
+</reference>
+<description>
+無法複製 MVR IFO 檔案到硬碟。
+
+可能是由下列原因造成：
+1. IFO 檔案不存在。
+2. 硬碟容量不足。
+</description>
+</eE0210305>
+<eE0210306>
+<name>
+EUPHROSYNE_E_CI_NOT_EXIST</name>
+<title>
+CI (影片單位資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+CI (影片單位資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 CI (影片單位資訊) 表。
+</description>
+</eE0210306>
+<eE0210307>
+<name>
+EUPHROSYNE_E_PTM_NOT_EXIST</name>
+<title>
+PTM 不存在。</title>
+<reference>
+</reference>
+<description>
+PTM 不存在。
+
+	這可能是因為以下的原因：
+	1. 可能是在 M_VOB 或者 S_VOB 中的 PTM 不夠精確。
+</description>
+</eE0210307>
+<eE0210308>
+<name>
+EUPHROSYNE_E_RELATIVE_FIELD_NOT_EXIST</name>
+<title>
+PTM 不存在。</title>
+<reference>
+</reference>
+<description>
+PTM 不存在。
+
+	這可能是因為以下的原因：
+	1. 可能是在 M_VOB 或者 S_VOB 中的相關欄位不夠精確。
+</description>
+</eE0210308>
+<eE0210309>
+<name>
+EUPHROSYNE_E_OVER_CONTENT_RANGE</name>
+<title>
+  	指定內容的類型已經超出內容的範圍。</title>
+<reference>
+</reference>
+<description>
+	指定內容的類型已經超出內容的範圍。
+
+	找不到該內容。
+</description>
+</eE0210309>
+<eE021030A>
+<name>
+EUPHROSYNE_E_OVER_TITLE_RANGE</name>
+<title>
+	查詢影片段的索引值已經超出影片段的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢影片段的索引值已經超出影片段的範圍。
+
+	找不到該影片段。
+</description>
+</eE021030A>
+<eE021030B>
+<name>
+EUPHROSYNE_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	查詢章節的索引值已經超出章節的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢章節的索引值已經超出章節的範圍。
+
+	找不到該章節。
+</description>
+</eE021030B>
+<eE021030C>
+<name>
+EUPHROSYNE_E_OVER_VR_ENTRY_POINT_RANGE</name>
+<title>
+  	查詢的 vr 進入點索引值已經超出 vr 進入點的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的 vr 進入點索引值已經超出 vr 進入點的範圍。
+
+	找不到該 vr 進入點。
+</description>
+</eE021030C>
+<eE021030D>
+<name>
+EUPHROSYNE_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	查詢的檔案區段索引值已經超出檔案區段的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的檔案區段索引值已經超出檔案區段的範圍。
+
+	找不到該檔案區段。
+</description>
+</eE021030D>
+<eE021030E>
+<name>
+EUPHROSYNE_E_OVER_MATERIAL_TYPE_RANGE</name>
+<title>
+  	查詢的資料類型索引值已經超出資料類型的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的資料類型索引值已經超出資料類型的範圍。
+
+	找不到該資料類型。
+</description>
+</eE021030E>
+<eE021030F>
+<name>
+EUPHROSYNE_E_NO_VOTED_VASATTR</name>
+<title>
+  	錄製元素沒有票決的影片、聲音和字幕屬性。</title>
+<reference>
+</reference>
+<description>
+	錄製元素沒有票決的影片、聲音和字幕屬性。
+
+	錄製元素的設定錯誤。
+	這是內部錯誤。
+</description>
+</eE021030F>
+<eE0210310>
+<name>
+EUPHROSYNE_E_OVER_STILL_PIC_RANGE</name>
+<title>
+  	超過 S_VOB 中靜態圖片的數目。</title>
+<reference>
+</reference>
+<description>
+	超過 S_VOB 中靜態圖片的數目。
+
+	這是內部錯誤。
+</description>
+</eE0210310>
+<eE0210311>
+<name>
+EUPHROSYNE_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	超過錄製項目的數目。</title>
+<reference>
+</reference>
+<description>
+	超過錄製項目的數目。
+
+</description>
+</eE0210311>
+<eE0210312>
+<name>
+EUPHROSYNE_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	查詢錄製檔案的索引值已經超出錄製檔案的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢錄製檔案的索引值已經超出錄製檔案的範圍。
+
+	找不到錄製的檔案。
+</description>
+</eE0210312>
+<eE0210313>
+<name>
+EUPHROSYNE_E_NO_SILENT_WAV</name>
+<title>
+	silent.wav 檔案不存在。</title>
+<reference>
+</reference>
+<description>
+	silent.wav 檔案不存在。
+
+</description>
+</eE0210313>
+ RIP_FACILITY_MUSES
+<eE0210401>
+<name>
+MUSES_E_CREATE_DIRECTORY</name>
+<title>
+	無法建立目錄。</title>
+<reference>
+</reference>
+<description>
+	無法建立目錄。
+
+可能是由下列原因造成：
+1. 目錄已被鎖定。
+2. 可能系統資源已經耗盡。
+</description>
+</eE0210401>
+<eE0210402>
+<name>
+MUSES_E_CREATE_THREAD</name>
+<title>
+無法順利建立執行緒。</title>
+<reference>
+</reference>
+<description>
+無法順利建立執行緒。
+
+可能是因為系統資源不足的緣故。
+</description>
+</eE0210402>
+<eE0210403>
+<name>
+MUSES_E_WAIT_THREAD_COMPLETE</name>
+<title>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+完成 Wait 執行緒時發生錯誤 (WaitForSingleObject)。
+
+這是因為已過逾時時間間隔，而執行緒狀態未發出通知。
+</description>
+</eE0210403>
+<eE0210404>
+<name>
+MUSES_E_ABORT_THREAD</name>
+<title>
+	使用者中斷執行緒。</title>
+<reference>
+</reference>
+<description>
+	使用者中斷執行緒。
+
+</description>
+</eE0210404>
+<eE0210405>
+<name>
+MUSES_E_COPY_BRM_FILE</name>
+<title>
+無法複製 BRM IFO 檔案到硬碟。</title>
+<reference>
+</reference>
+<description>
+無法複製 BRM IFO 檔案到硬碟。
+
+可能是由下列原因造成：
+1. IFO 檔案不存在。
+2. 硬碟容量不足。
+</description>
+</eE0210405>
+<eE0210406>
+<name>
+MUSES_E_CI_NOT_EXIST</name>
+<title>
+CI (影片單位資訊) 不存在。</title>
+<reference>
+</reference>
+<description>
+CI (影片單位資訊) 不存在。
+
+	這可能是因為以下的原因：
+	1. VR_MANGR.IFO 檔案不存在。
+	2. VR_MANGR.IFO 中沒有 CI (影片單位資訊) 表。
+</description>
+</eE0210406>
+<eE0210407>
+<name>
+MUSES_E_PTM_NOT_EXIST</name>
+<title>
+PTM 不存在。</title>
+<reference>
+</reference>
+<description>
+PTM 不存在。
+
+	這可能是因為以下的原因：
+	1. 可能是在 M_VOB 或者 S_VOB 中的 PTM 不夠精確。
+</description>
+</eE0210407>
+<eE0210408>
+<name>
+MUSES_E_RELATIVE_FIELD_NOT_EXIST</name>
+<title>
+PTM 不存在。</title>
+<reference>
+</reference>
+<description>
+PTM 不存在。
+
+	這可能是因為以下的原因：
+	1. 可能是在 M_VOB 或者 S_VOB 中的相關欄位不夠精確。
+</description>
+</eE0210408>
+<eE0210409>
+<name>
+MUSES_E_OVER_CONTENT_RANGE</name>
+<title>
+  	指定內容的類型已經超出內容的範圍。</title>
+<reference>
+</reference>
+<description>
+	指定內容的類型已經超出內容的範圍。
+
+	找不到該內容。
+</description>
+</eE0210409>
+<eE021040A>
+<name>
+MUSES_E_OVER_TITLE_RANGE</name>
+<title>
+	查詢影片段的索引值已經超出影片段的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢影片段的索引值已經超出影片段的範圍。
+
+	找不到該影片段。
+</description>
+</eE021040A>
+<eE021040B>
+<name>
+MUSES_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	查詢章節的索引值已經超出章節的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢章節的索引值已經超出章節的範圍。
+
+	找不到該章節。
+</description>
+</eE021040B>
+<eE021040C>
+<name>
+MUSES_E_OVER_VR_ENTRY_POINT_RANGE</name>
+<title>
+  	查詢的 vr 進入點索引值已經超出 vr 進入點的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的 vr 進入點索引值已經超出 vr 進入點的範圍。
+
+	找不到該 vr 進入點。
+</description>
+</eE021040C>
+<eE021040D>
+<name>
+MUSES_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	查詢的檔案區段索引值已經超出檔案區段的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的檔案區段索引值已經超出檔案區段的範圍。
+
+	找不到該檔案區段。
+</description>
+</eE021040D>
+<eE021040E>
+<name>
+MUSES_E_OVER_MATERIAL_TYPE_RANGE</name>
+<title>
+  	查詢的資料類型索引值已經超出資料類型的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢的資料類型索引值已經超出資料類型的範圍。
+
+	找不到該資料類型。
+</description>
+</eE021040E>
+<eE021040F>
+<name>
+MUSES_E_NO_VOTED_VASATTR</name>
+<title>
+  	錄製元素沒有票決的影片、聲音和字幕屬性。</title>
+<reference>
+</reference>
+<description>
+	錄製元素沒有票決的影片、聲音和字幕屬性。
+
+	錄製元素的設定錯誤。
+	這是內部錯誤。
+</description>
+</eE021040F>
+<eE0210410>
+<name>
+MUSES_E_OVER_STILL_PIC_RANGE</name>
+<title>
+  	超過 S_VOB 中靜態圖片的數目。</title>
+<reference>
+</reference>
+<description>
+	超過 S_VOB 中靜態圖片的數目。
+
+	這是內部錯誤。
+</description>
+</eE0210410>
+<eE0210411>
+<name>
+MUSES_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	超過錄製項目的數目。</title>
+<reference>
+</reference>
+<description>
+	超過錄製項目的數目。
+
+</description>
+</eE0210411>
+<eE0210412>
+<name>
+MUSES_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	查詢錄製檔案的索引值已經超出錄製檔案的範圍。</title>
+<reference>
+</reference>
+<description>
+	查詢錄製檔案的索引值已經超出錄製檔案的範圍。
+
+	找不到錄製的檔案。
+</description>
+</eE0210412>
+<eE0210413>
+<name>
+MUSES_E_NO_SILENT_WAV</name>
+<title>
+	silent.wav 檔案不存在。</title>
+<reference>
+</reference>
+<description>
+	silent.wav 檔案不存在。
+
+</description>
+</eE0210413>		
+<eE0210414>
+<name>
+MUSES_E_NO_SILENT_WAV</name>
+<title>
+  	This is an AACS protected disc.</title>
+<reference>
+</reference>
+<description>
+	This is an AACS protected disc.
+</description>
+</eE0210414>
+<eE0210415>
+<name>
+MUSES_E_AUDIO_UNSUPPORTED_FORMAT</name>
+<title>
+  	This audio format is not supported.</title>
+<reference>
+</reference>
+<description>
+	This audio format is not supported.
+</description>
+</eE0210415>
+</root>

@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <styleDesc id="Baby">
+    <name to="赤ちゃん"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズなものとなります。 明るくシンプルな色のエフェクトが使用されます。"/>
+    <title to="My Baby"/>
+    <EndingTitle to="The End"/>
+    <category to="子供"/>
+  </styleDesc>
+  <styleDesc id="Birthday">
+    <name to="誕生日"/>
+    <description to="鮮やかなトランジションと楽しいエフェクトが適用されます。 動きがあり、人々がおしゃべりをしているようなシーンの動画に適しています。"/>
+    <title to="Happy Birthday!"/>
+    <EndingTitle to="The End"/>
+    <category to="パーティー"/>
+  </styleDesc>
+  <styleDesc id="Fast Motion">
+    <name to="ファースト モーション"/>
+    <description to="ビデオ クリップは CyberLink MagicCut で選択されます。 動画はやや速く再生され、カット間にはフェード トランジションが適用されます。"/>
+    <title to="My Movie"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Original">
+    <name to="オリジナル"/>
+    <description to="ビデオ クリップは CyberLink MagicCut で選択されます。 カット間のフェード トランジション以外は、エフェクトは適用されません。"/>
+    <title to="My Movie"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Party">
+    <name to="パーティー"/>
+    <description to="楽しいビデオ エフェクトと速いトランジションが適用されます。 動画はやや速く再生されます。"/>
+    <title to="Party Time!"/>
+    <EndingTitle to="The End"/>
+    <category to="パーティー"/>
+  </styleDesc>
+  <styleDesc id="Pets">
+    <name to="ペット"/>
+    <description to="鮮やかなトランジションとソフト フォーカスが適用されます。 動きのある動画に適しています。"/>
+    <title to="My pet!"/>
+    <EndingTitle to="The End"/>
+    <category to="動物"/>
+  </styleDesc>
+  <styleDesc id="Romance">
+    <name to="ロマンス"/>
+    <description to="ソフトなビデオ エフェクトと、スムーズなトランジションが適用されます。"/>
+    <title to="True Love"/>
+    <EndingTitle to="The End"/>
+    <category to="ロマンス"/>
+  </styleDesc>
+  <styleDesc id="Slow Motion">
+    <name to="スロー モーション"/>
+    <description to="ビデオ クリップは CyberLink MagicCut で選択されます。 動画はやや遅く再生され、カット間にはフェード トランジションが適用されます。"/>
+    <title to="My Movie"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Sports">
+    <name to="スポーツ"/>
+    <description to="ビデオ クリップに複数のダイナミック エフェクトが適用されます。 トランジションは速く、動きの多いクリップに適しています。"/>
+    <title to="I love sports!"/>
+    <EndingTitle to="The End"/>
+    <category to="スポーツ"/>
+  </styleDesc>
+  <styleDesc id="Vacation">
+    <name to="バケーション"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="My Trip"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+  </styleDesc>
+  <styleDesc id="Wedding">
+    <name to="ウェディング"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはスムーズで、動画に楽しいウェディング シーンを追加します。"/>
+    <title to="Just Married!"/>
+    <EndingTitle to="The End"/>
+    <category to="ロマンス"/>
+  </styleDesc>
+  <styleDesc id="Christmas">
+    <name to="クリスマス"/>
+    <description to="クリスマス向けのフレームが適用されます。 動き (ズーム＆パン) のある動画に適しています。"/>
+    <title to="Merry Christmas!"/>
+    <EndingTitle to="The End"/>
+    <category to="クリスマス"/>
+  </styleDesc>
+  <styleDesc id="Modern Album">
+    <name to="モダン アルバム"/>
+    <description to="ビデオ クリップとモダンなフォトアルバムが合成されます。 ビデオ クリップ間にフォト アルバムを見ているようなトランジションが入ります。"/>
+    <title to="My Album"/>
+    <EndingTitle to="The End"/>
+    <category to="アルバム"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Balloon">
+    <name to="バルーン"/>
+    <description to="ビデオ クリップとパーティー イメージが合成されます。 ビデオ クリップ間に風船が飛んでいるトランジションが入ります。"/>
+    <title to="Balloon"/>
+    <EndingTitle to="The End"/>
+    <category to="バルーン"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Birthday 2">
+    <name to="誕生日 2"/>
+    <description to="鮮やかなトランジションと楽しいエフェクトが適用されます。 動きがあり、人々がおしゃべりをしているようなシーンの動画に適しています。"/>
+    <title to="Happy Birthday!"/>
+    <EndingTitle to="The End"/>
+    <category to="パーティー"/>
+  </styleDesc>
+  <styleDesc id="Comic">
+    <name to="コミック"/>
+    <description to="楽しいビデオ エフェクトと速いトランジションが適用されます。 動画はやや速く再生されます。"/>
+    <title to="My Story"/>
+    <EndingTitle to="To be continued"/>
+    <category to="コミック"/>
+  </styleDesc>
+  <styleDesc id="Extreme Sports">
+    <name to="エクストリーム スポーツ"/>
+    <description to="ビデオ クリップに複数のダイナミック エフェクトが適用されます。 トランジションは速く、動きの多いクリップに適しています。"/>
+    <title to="Extreme sports!"/>
+    <EndingTitle to="The End"/>
+    <category to="スポーツ"/>
+  </styleDesc>
+  <styleDesc id="Gallery">
+    <name to="ギャラリー"/>
+    <description to="ビデオ クリップとアート ギャラリー スタイルが合成されます。 ビデオ クリップ間にアート ギャラリーを見ているようなトランジションが入ります。"/>
+    <title to="Gallery"/>
+    <EndingTitle to="The End"/>
+    <category to="ギャラリー"/>
+  </styleDesc>
+  <styleDesc id="Reflection">
+    <name to="リフレクション"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="Reflection"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+  </styleDesc>
+  <styleDesc id="Romance 2">
+    <name to="ロマンス 2"/>
+    <description to="ソフトなビデオ エフェクトと、スムーズなトランジションが適用されます。"/>
+    <title to="True Love"/>
+    <EndingTitle to="The End"/>
+    <category to="ロマンス"/>
+  </styleDesc>
+  <styleDesc id="Navigation">
+    <name to="クルーズ"/>
+    <description to="ビデオ クリップとクルーズ スタイルが合成されます。ビデオ クリップ間に世界クルーズのイメージが入ります。"/>
+    <title to="Navigation"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+  </styleDesc>
+  <styleDesc id="Broadway">
+    <name to="ブロードウェイ"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+  </styleDesc>
+  <styleDesc id="Trip">
+    <name to="旅行"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="My Trip"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+  </styleDesc>
+  <styleDesc id="Babyroom">
+    <name to="ベビー ルーム"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+    <style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Beach">
+    <name to="ビーチ"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="&quot;Love is a journey not a destination.&quot;"/>
+    <TransitionTitle to="&quot;At the touch of love everyone becomes a poet.&quot;&#xA;&#xA;プラトー"/>
+    <TransitionTitle to="&quot;Being deeply loved by someone gives you&#xA; strength, while loving someone deeply gives&#xA; you courage.&quot;&#xA;&#xA;老子"/>
+    <TransitionTitle to="&quot;Life is the flower for which love is the honey.&quot;&#xA;&#xA;ヴィクトル・ユーゴー"/>
+    <TransitionTitle to="&quot;Love is the flower you've got to let grow.&quot;&#xA;&#xA;ジョン・レノン"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Fireworks">
+    <name to="花火"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="&quot;Love is a fire that reigns in the heart.&quot;"/>
+    <TransitionTitle to="&quot;Love is like friendship caught on fire.&quot;&#xA;&#xA;ブルース・リー"/>
+    <TransitionTitle to="&quot;But true love is a durable fire, In the mind&#xA; ever burning, Never sick, never old, never dead,&#xA; From itself never turning.&quot;&#xA;&#xA;Sir ウォルター・ローリー"/>
+    <TransitionTitle to="&quot;Love in its essence is spiritual fire.&quot;&#xA;&#xA;エマヌエル・スヴェーデンボリ"/>
+    <EndingTitle to="&quot;A heart that loves is always young.&quot;"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Waltz">
+    <name to="ワルツ"/>
+    <description to="ビデオ クリップにソフト エッジ エフェクトが適用されます。 トランジションはゆるやかでスムーズで、シーンが多く含まれるクリップに適しています。"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+  </styleDesc>  
+  <styleDesc id="Posted Memories">
+    <name to="ポスト グリーティング"/>
+    <description to="クリスマスカードにメディア クリップが組み込まれ、家庭で思い出を回想するようなトランジションが適用されます。"/>
+    <title to="Merry Christmas"/>
+    <EndingTitle to="The End"/>
+    <category to="2011 ホリデー パック"/>
+  </styleDesc>
+  <styleDesc id="Xmas Concert">
+    <name to="クリスマス パレード"/>
+    <description to="クリスマスの場面にメディア クリップが組み込まれ、クリスマス パレードを見ているようなトランジションが適用されます。"/>
+    <title to="Merry Christmas"/>
+    <EndingTitle to="The End"/>
+    <category to="2011 ホリデー パック"/>
+  </styleDesc>
+  <styleDesc id="Present Memories">
+    <name to="マジック イブ"/>
+    <description to="クリスマスの飾りつけにメディア クリップが組み込まれ、マジックが思い出を紹介します。"/>
+    <title to="Merry Christmas"/>
+    <EndingTitle to="The End"/>
+    <category to="2011 ホリデー パック"/>
+  </styleDesc>
+  <styleDesc id="Santa's Memory-land">
+    <name to="サンタ ワンダーランド"/>
+    <description to="冬景色にメディア クリップが組み込まれ、サンタ クロースが思い出を紹介します。"/>
+    <title to="Merry Christmas"/>
+    <EndingTitle to="The End"/>
+    <category to="2011 ホリデー パック"/>
+  </styleDesc>
+  <styleDesc id="Snowy Xmas Memories">
+    <name to="ローリング メモリー"/>
+    <description to="冬の森から思い出が次々と表示されます。"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="2011 ホリデー パック"/>
+  </styleDesc>
+  <styleDesc id="Ornamental Memories">
+    <name to="ウィッシュ ポンド"/>
+    <description to="クリスマスの思い出と夢の池からメディア クリップが次々と表示されます。"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="2011 ホリデー パック"/>
+  </styleDesc>
+  <styleDesc id="Beach Modified">
+    <name to="ビーチ"/>
+    <description to="PDR 11 新規マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+	<style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Interactive">
+    <name to="インタラクティブ"/>
+    <description to="PDR 11 新規マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="フューチャー"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Travel Map">
+    <name to="ディスカバリー クルーズ 2.0"/>
+    <description to="3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="バケーション"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Ink Splatter">
+    <name to="インク スプラッター"/>
+    <description to="PDR 11 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="Ending Credits"/>
+    <category to="フューチャー"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Memory Field">
+    <name to="メモリー フィールド"/>
+    <description to="PDR 11 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="メモリー"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip">
+    <name to="フィルム ストリップ"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip (with transitions)">
+    <name to="フィルム ストリップ (トランジションあり)"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Picture Frames">
+    <name to="ピクチャー フレーム"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Notebook">
+    <name to="ノートブック"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Notebook (with transitions)">
+    <name to="ノートブック (トランジションあり)"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards">
+    <name to="ポストカード"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards (with transitions)">
+    <name to="ポストカード (トランジションあり)"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media">
+    <name to="メディア ウォレット"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media (with transitions)">
+    <name to="メディア ウォレット (トランジションあり)"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Grid (with transitions)">
+    <name to="グリッド (トランジションあり)"/>
+    <description to="PDR 12 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Social Media">
+    <name to="ソーシャル メディア"/>
+    <description to="PDR 13 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Action">
+    <name to="アクション"/>
+    <description to="PDR 13 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Travel">
+    <name to="旅行"/>
+    <description to="PDR 13 新規 3D マジック スタイル"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Revealing Lines">
+    <name to="ライン パターン"/>
+    <description to="ライン パターン"/>
+    <title to="マイ ビデオ"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Pastels">
+    <name to="パステル"/>
+    <description to="パステル"/>
+    <title to="マイ ビデオ"/>
+    <EndingTitle to="The End"/>
+    <category to="一般"/>
+  </styleDesc>
+</Language>

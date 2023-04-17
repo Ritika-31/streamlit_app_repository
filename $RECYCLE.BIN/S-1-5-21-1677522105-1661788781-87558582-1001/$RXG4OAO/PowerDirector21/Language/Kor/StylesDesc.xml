@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <styleDesc id="Baby">
+    <name to="아기"/>
+    <description to="비디오 클립에 부드러운 가장자리 효과를 적용합니다. 장면 전환은 부드럽고 느리게 진행됩니다. 밝고 간단한 색상이 적용된 테두리를 추가합니다."/>
+    <title to="우리 아기"/>
+    <EndingTitle to="끝"/>
+    <category to="어린이"/>
+  </styleDesc>
+  <styleDesc id="Birthday">
+    <name to="생일"/>
+    <description to="빠르고 생동감 넘치는 장면 전환과 생생한 테두리를 적용합니다. 움직임이 많고 사람들이 이야기하는 장면이 포함된 비디오에 적합합니다."/>
+    <title to="생일 축하!"/>
+    <EndingTitle to="끝"/>
+    <category to="파티"/>
+  </styleDesc>
+  <styleDesc id="Fast Motion">
+    <name to="빠른 움직임"/>
+    <description to="비디오 클립은 CyberLink MagicCut에서 선택됩니다. 비디오가 약간 가속되며 페이드 장면 전환 효과가 컷 사이에 적용됩니다."/>
+    <title to="내 영화"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+  </styleDesc>
+  <styleDesc id="Original">
+    <name to="원본"/>
+    <description to="비디오 클립은 CyberLink MagicCut에서 선택됩니다. 클립 사이의 페이드 장면 전환을 제외하고 효과가 적용되지 않습니다."/>
+    <title to="내 영화"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+  </styleDesc>
+  <styleDesc id="Party">
+    <name to="파티"/>
+    <description to="현란한 비디오 효과와 빠르게 변화하는 장면 전환이 적용됩니다. 비디오는 약간 속도가 증가하며 재미있고 산뜻한 테두리가 적용됩니다."/>
+    <title to="파티 타임!"/>
+    <EndingTitle to="끝"/>
+    <category to="파티"/>
+  </styleDesc>
+  <styleDesc id="Pets">
+    <name to="애완동물"/>
+    <description to="동물에 대해 부드러운 초점이 적용되며 빠르고 생동감 넘치는 장면 전환이 적용됩니다. 움직임이 포함되는 비디오에 적합합니다."/>
+    <title to="사랑스러운 우리 강아지!"/>
+    <EndingTitle to="끝"/>
+    <category to="동물"/>
+  </styleDesc>
+  <styleDesc id="Romance">
+    <name to="로맨스"/>
+    <description to="부드럽고 정교한 비디오 효과가 느리고 부드러운 장면 전환과 함께 적용됩니다."/>
+    <title to="우리 사랑"/>
+    <EndingTitle to="끝"/>
+    <category to="로맨스"/>
+  </styleDesc>
+  <styleDesc id="Slow Motion">
+    <name to="슬로우 모션"/>
+    <description to="비디오 클립은 CyberLink MagicCut에서 선택됩니다. 비디오 속도가 느려지며 페이드 장면 전환 효과가 컷 사이에 적용됩니다."/>
+    <title to="내 영화"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+  </styleDesc>
+  <styleDesc id="Sports">
+    <name to="스포츠"/>
+    <description to="비디오 클립에 여러 개의 다이내믹한 효과들이 적용됩니다. 장면 전환은 활동성이 넘치는 비디오 클립에 맞게 빠르고 에너지가 넘칩니다."/>
+    <title to="스포츠 사랑."/>
+    <EndingTitle to="끝"/>
+    <category to="스포츠"/>
+  </styleDesc>
+  <styleDesc id="Vacation">
+    <name to="휴가"/>
+    <description to="비디오 클립에 부드러운 가장자리 효과를 적용합니다. 장면 전환은 많은 장면을 포함하는 비디오에 적합하게 부드럽고 느리게 적용됩니다."/>
+    <title to="내 여행"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+  </styleDesc>
+  <styleDesc id="Wedding">
+    <name to="결혼식"/>
+    <description to="비디오 클립에 부드러운 가장자리 효과를 적용합니다. 장면 전환은 산뜻한 결혼 테두리와 함께 부드럽고 느리게 비디오에 적용됩니다."/>
+    <title to="신혼!"/>
+    <EndingTitle to="끝"/>
+    <category to="로맨스"/>
+  </styleDesc>
+  <styleDesc id="Christmas">
+    <name to="크리스마스"/>
+    <description to="시즌에 맞는 프레임과 부드러운 효과로 보다 산뜻하게 나타냅니다. 확대 및 이동 화면이 포함되는 비디오에 적합합니다."/>
+    <title to="메리 크리스마스!"/>
+    <EndingTitle to="끝"/>
+    <category to="크리스마스"/>
+  </styleDesc>
+  <styleDesc id="Modern Album">
+    <name to="최신 앨범"/>
+    <description to="비디오 클립이 현대 사진 앨범에 통합되어 있습니다. 비디오 클립 사이의 전환을 통해 사진 앨범에 담긴 추억을 훑어보는 느낌을 줍니다."/>
+    <title to="최신 앨범"/>
+    <EndingTitle to="끝"/>
+    <category to="앨범"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Balloon">
+    <name to="풍선"/>
+    <description to="비디오 클립이 파티 같은 분위기에서 재생됩니다. 추억이 풍선에 부착되어 전환이 여기 저기에서 떠오릅니다."/>
+    <title to="풍선"/>
+    <EndingTitle to="끝"/>
+    <category to="풍선"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Birthday 2">
+    <name to="생일 2"/>
+    <description to="빠르고 생동감 넘치는 장면 전환과 생생한 테두리를 적용합니다. 움직임이 많고 사람들이 이야기하는 장면이 포함된 비디오에 적합합니다."/>
+    <title to="생일 축하!"/>
+    <EndingTitle to="끝"/>
+    <category to="파티"/>
+  </styleDesc>
+  <styleDesc id="Comic">
+    <name to="코믹"/>
+    <description to="눈부심 비디오 효과와 빠른 변환을 적용합니다. 비디오가 약간 빨라지며, 재미있고 경쾌한 테두리가 적용됩니다."/>
+    <title to="내 스토리"/>
+    <EndingTitle to="계속"/>
+    <category to="코믹"/>
+  </styleDesc>
+  <styleDesc id="Extreme Sports">
+    <name to="익스트림 스포츠"/>
+    <description to="여러 동적인 효과를 비디오 클립에 적용합니다. 전환이 빠르고 효과적이어서 액션으로 가득 찬 비디오 클립에 적합합니다."/>
+    <title to="익스트림 스포츠!"/>
+    <EndingTitle to="끝"/>
+    <category to="스포츠"/>
+  </styleDesc>
+  <styleDesc id="Gallery">
+    <name to="갤러리"/>
+    <description to="비디오 클립이 아트 갤러리 전시에 통합되어 있습니다. 비디오 클립 사이의 전환을 통해 아트 갤러리에 전시되어 있는 추억을 보는 느낌을 줍니다."/>
+    <title to="갤러리"/>
+    <EndingTitle to="끝"/>
+    <category to="갤러리"/>
+  </styleDesc>
+  <styleDesc id="Reflection">
+    <name to="반사"/>
+    <description to="소프트 엣지 효과를 비디오 클립에 적용합니다. 전환이 느리고 부드러워 많은 배경을 포함한 비디오 클립에 적합합니다."/>
+    <title to="반사"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+  </styleDesc>
+  <styleDesc id="Romance 2">
+    <name to="로맨스 2"/>
+    <description to="부드럽고 정교한 비디오 효과가 느리고 부드러운 장면 전환과 함께 적용됩니다."/>
+    <title to="우리 사랑"/>
+    <EndingTitle to="끝"/>
+    <category to="로맨스"/>
+  </styleDesc>
+  <styleDesc id="Navigation">
+    <name to="항해"/>
+    <description to="크루즈 여행선을 타고 비디오 클립을 탐색하며 전환이 기억 속으로의 여행을 안내합니다."/>
+    <title to="항해"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+  </styleDesc>
+  <styleDesc id="Broadway">
+    <name to="브로드웨이"/>
+    <description to="소프트 엣지 효과를 비디오 클립에 적용합니다. 전환이 느리고 부드러워 많은 배경을 포함한 비디오 클립에 적합합니다."/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+  </styleDesc>
+  <styleDesc id="Trip">
+    <name to="방학"/>
+    <description to="비디오 클립에 부드러운 가장자리 효과를 적용합니다. 장면 전환은 많은 장면을 포함하는 비디오에 적합하게 부드럽고 느리게 적용됩니다."/>
+    <title to="내 여행"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+  </styleDesc>
+  <styleDesc id="Babyroom">
+    <name to="아기 룸"/>
+    <description to="소프트 엣지 효과를 비디오 클립에 적용합니다. 전환이 느리고 부드러워 많은 배경을 포함한 비디오 클립에 적합합니다."/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+    <style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Beach">
+    <name to="해변"/>
+    <description to="비디오 클립에 부드러운 가장자리 효과를 적용합니다. 장면 전환은 많은 장면을 포함하는 비디오에 적합하게 부드럽고 느리게 적용됩니다."/>
+    <title to="&quot;사랑은 목적지가 아니라 여정이다..&quot;"/>
+    <TransitionTitle to="&quot;사랑을 느끼는 순간 모두 시인이 된다.&quot;&#xA;&#xA;플라톤"/>
+    <TransitionTitle to="&quot;깊은 사랑을 받고 있는 사람은 힘이 생기고,&#xA; 깊은 사랑을 하고 있는 사람은 용기가 생긴다.&#xA;&quot;&#xA;&#xA;노자"/>
+    <TransitionTitle to="&quot;인생은 사랑이란 꿀이 담긴 꽃이다.&quot;&#xA;&#xA;빅토르 위고"/>
+    <TransitionTitle to="&quot;사랑은 자라도록 길러야 하는 화초와 같다.&quot;&#xA;&#xA;존 레논"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+  </styleDesc>
+  <styleDesc id="Fireworks">
+    <name to="불꽃놀이"/>
+    <description to="비디오 클립에 부드러운 가장자리 효과를 적용합니다. 장면 전환은 많은 장면을 포함하는 비디오에 적합하게 부드럽고 느리게 적용됩니다."/>
+    <title to="&quot;사랑은 심장에 가득찬 불과 같다.&quot;"/>
+    <TransitionTitle to="&quot;사랑은 불을 품은 우정과 같다.&quot;&#xA;&#xA;이소룡"/>
+    <TransitionTitle to="&quot;하지만 진정한 사랑은 꺼지지 않는 불이고 마음 속에서&#xA; 영원히 타오르고 병에 걸리지도 늙지도 죽지도 않으며&#xA; 그 자체로 결코 변하지 않는다.&quot;&#xA;&#xA;월터 롤리 경"/>
+    <TransitionTitle to="&quot;사랑은 그 본질상 영혼의 불꽃이다.&quot;&#xA;&#xA;에마누엘 스베덴보리"/>
+    <EndingTitle to="&quot;사랑이 있는 마음은 영원히 젊다.&quot;"/>
+    <category to="일반"/>
+  </styleDesc>
+  <styleDesc id="Waltz">
+    <name to="왈츠"/>
+    <description to="비디오 클립에 부드러운 가장자리 효과를 적용합니다. 장면 전환은 많은 장면을 포함하는 비디오에 적합하게 부드럽고 느리게 적용됩니다."/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+  </styleDesc>  
+  <styleDesc id="Posted Memories">
+    <name to="게시된 인사말"/>
+    <description to="미디어 클립이 클립 간에 전환되어 가족 축제의 추억을 보는 것처럼 느껴지도록 장식되어 게시됩니다."/>
+    <title to="메리 크리스마스"/>
+    <EndingTitle to="끝"/>
+    <category to="2011 홀리데이 팩"/>
+  </styleDesc>
+  <styleDesc id="Xmas Concert">
+    <name to="크리스마스 퍼레이드"/>
+    <description to="미디어 클립이 크리스마스 퍼레이드를 직접 감상하는 것처럼 연속된 축제 장면에 삽입됩니다."/>
+    <title to="메리 크리스마스"/>
+    <EndingTitle to="끝"/>
+    <category to="2011 홀리데이 팩"/>
+  </styleDesc>
+  <styleDesc id="Present Memories">
+    <name to="매직 이브"/>
+    <description to="시즌의 마법이 크리스마스 추억으로 안내하듯이 미디어 클립이 홀리데이 축제 설정에 표시됩니다."/>
+    <title to="메리 크리스마스"/>
+    <EndingTitle to="끝"/>
+    <category to="2011 홀리데이 팩"/>
+  </styleDesc>
+  <styleDesc id="Santa's Memory-land">
+    <name to="동화 속 산타의 나라"/>
+    <description to="미디어 클립이 썰매를 탄 산타클로즈가 안내하는 동화 속 눈 내리는 겨울 나라에 표시됩니다."/>
+    <title to="메리 크리스마스"/>
+    <EndingTitle to="끝"/>
+    <category to="2011 홀리데이 팩"/>
+  </styleDesc>
+  <styleDesc id="Snowy Xmas Memories">
+    <name to="롤링 메모리"/>
+    <description to="홀리데이 추억의 숲을 가로질러 겨울 분위기로 전환됩니다."/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="2011 홀리데이 팩"/>
+  </styleDesc>
+  <styleDesc id="Ornamental Memories">
+    <name to="소망의 연못"/>
+    <description to="미디어 클립이 크리스마스 추억과 꿈의 연못에서 떠오르듯이 모든 홀리데이 소망이 소생합니다."/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="2011 홀리데이 팩"/>
+  </styleDesc>
+  <styleDesc id="Beach Modified">
+    <name to="해변"/>
+    <description to="PDR 11 새로운 Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+	<style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Interactive">
+    <name to="대화형"/>
+    <description to="PDR 11 새로운 Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="미래"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Travel Map">
+    <name to="세계일주 2.0"/>
+    <description to="3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="휴가"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Ink Splatter">
+    <name to="잉크 스플래터"/>
+    <description to="PDR 11 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="엔딩 크레딧"/>
+    <category to="미래"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Memory Field">
+    <name to="메모리 필드"/>
+    <description to="PDR 11 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="메모리"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip">
+    <name to="필름 스트립"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip (with transitions)">
+    <name to="필름 스트립(장면 전환 포함)"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Picture Frames">
+    <name to="픽처 프레임"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Notebook">
+    <name to="노트북"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Notebook (with transitions)">
+    <name to="노트북(장면 전환 포함)"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards">
+    <name to="그림엽서"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards (with transitions)">
+    <name to="그림엽서(장면 전환 포함)"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media">
+    <name to="미디어 지갑"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media (with transitions)">
+    <name to="미디어 지갑(장면 전환 포함)"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Grid (with transitions)">
+    <name to="격자(장면 전환 포함)"/>
+    <description to="PDR 12 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Social Media">
+    <name to="소셜 미디어"/>
+    <description to="PDR 13 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Action">
+    <name to="액션"/>
+    <description to="PDR 13 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Travel">
+    <name to="여행"/>
+    <description to="PDR 13 새로운 3D Magic Style"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Revealing Lines">
+    <name to="선 패턴"/>
+    <description to="선 패턴"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+  </styleDesc>
+  <styleDesc id="Pastels">
+    <name to="파스텔"/>
+    <description to="파스텔"/>
+    <title to="내 비디오"/>
+    <EndingTitle to="끝"/>
+    <category to="일반"/>
+  </styleDesc>
+</Language>

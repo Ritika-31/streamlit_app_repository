@@ -1,0 +1,80 @@
+{
+    "Category": "5 Cells",
+    "DurationInMs": 2400,
+    "FriendlyName": " Script 5 Cells 5-1 (9_16)",
+    "Guid": "12C6F12F-CF90-4D64-841B-48FBA9F16AED",
+    "MajorVersion": 1,
+    "MinorVersion": 0,
+    "RatioX": 9,
+    "RatioY": 16,
+    "ShapeFilePath": "5-1.aep_Dump_9_16.xml",
+    "ThumbnailFilePath": "5-1.png",
+    "TrackList": [
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v01.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 0,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v02.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 1,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v03.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 2,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v04.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 3,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v05.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 4,
+                    "TLUType": "Shape"
+                }
+            ]
+        }
+    ],
+    "Type": "Video Collage"
+}

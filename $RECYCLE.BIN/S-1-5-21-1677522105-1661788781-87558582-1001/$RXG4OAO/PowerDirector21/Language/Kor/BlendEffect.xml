@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Light Leak" to="누광"/>
+<L from="Lens Flare" to="렌즈 불빛"/>
+<L from="Grunge" to="그런지"/>
+</CATEGORY>
+<ALIAS>
+<L from="Analog Film" to="아날로그 필름"/>
+<L from="Lens Flare 1" to="렌즈 불빛 1"/>
+<L from="Lens Flare 2" to="렌즈 불빛 2"/>
+<L from="Light Leak - Side" to="누광 - 사이드"/>
+<L from="Light Leak - Top" to="누광 - 상단"/>
+<L from="Light Spots" to="라이트 스팟"/>
+<L from="Page on Screen" to="화면의 페이지"/>
+<L from="Light Leak- bottom" to="누광 - 아래쪽"/>
+<L from="Light Spots 2" to="라이트 스팟 2"/>
+<L from="Film strip" to="필름 스트립"/>
+<L from="White noise 1" to="화이트 노이즈 1"/>
+<L from="White noise 2" to="화이트 노이즈 2"/>
+<L from="Light Spots 3" to="라이트 스팟 3"/>
+<L from="Analog Film 02" to="아날로그 필름 02"/>
+<L from="Analog Film 03" to="아날로그 필름 03"/>
+<L from="Light Leak 02" to="누광 02"/>
+<L from="Rain" to="비"/>
+</ALIAS>
+</Language>

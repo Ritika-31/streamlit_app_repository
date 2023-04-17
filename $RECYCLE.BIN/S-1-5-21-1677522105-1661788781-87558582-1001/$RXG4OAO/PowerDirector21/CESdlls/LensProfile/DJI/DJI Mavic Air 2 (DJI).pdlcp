@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>{43c13ed6-5cad-4e44-8733-bac62615f172}</guid>
+  <name><def>DJI Mavic Air 2 (DJI)</def></name>
+  <type>lensprofile</type>
+  <preset_type>System</preset_type>
+  <version>5.0</version>
+  <creator>Cyberlink</creator>
+  <application_name>PhotoDirector</application_name>
+  <application_version>5.0</application_version>
+  <info>
+    <lens_maker>DJI</lens_maker>
+    <lens_friendly_name>Mavic Air 2</lens_friendly_name>
+    <lens_name>24.0 mm f/2.8</lens_name>
+    <lens_name_ex>24.0 mm f/2.8</lens_name_ex>
+    <lens_id>0</lens_id>
+    <lens_type>normal</lens_type>
+    <camera_maker>DJI</camera_maker>
+    <camera_model>FC3170</camera_model>
+    <sensor_format_factor>5.333333</sensor_format_factor>
+    <image_x_center>0.5</image_x_center>
+    <image_y_center>0.5</image_y_center>
+    <lens_info>(240, 10, 240, 10, 280, 100, 280, 100)</lens_info>
+  </info>
+  <body>
+    <profile>
+      <flength>4.5</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>0.60</fdistance>
+      <israw>1</israw>
+      <dt_k1>0.059540</dt_k1>
+      <dt_k2>-0.039657</dt_k2>
+      <dt_k3>-0.003737</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.704469</vn_k1>
+      <vn_k2>-0.432032</vn_k2>
+      <vn_k3>0.932783</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>4.5</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>1.20</fdistance>
+      <israw>0</israw>
+      <dt_k1>-0.001615</dt_k1>
+      <dt_k2>-0.016118</dt_k2>
+      <dt_k3>-0.000495</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.821743</vn_k1>
+      <vn_k2>-2.164093</vn_k2>
+      <vn_k3>1.681655</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>4.5</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>2.40</fdistance>
+      <israw>0</israw>
+      <dt_k1>-0.021561</dt_k1>
+      <dt_k2>0.001023</dt_k2>
+      <dt_k3>0.001359</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.717745</vn_k1>
+      <vn_k2>-1.600024</vn_k2>
+      <vn_k3>1.204305</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+  </body>
+</preset>
+ 

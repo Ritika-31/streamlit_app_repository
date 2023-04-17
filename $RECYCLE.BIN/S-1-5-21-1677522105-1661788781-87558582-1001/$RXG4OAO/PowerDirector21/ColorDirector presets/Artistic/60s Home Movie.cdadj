@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {a0480d18-cc2d-4997-b2a3-0f340ad9dfc5}
+  </guid>
+  <name>
+    <def>
+      60s Home Movie
+    </def>
+    <chs>
+      60 年代家庭影片
+    </chs>
+    <cht>
+      60 年代家庭影片
+    </cht>
+    <deu>
+      60er Amateurfilm
+    </deu>
+    <enu>
+      60s Home Movie
+    </enu>
+    <esp>
+      Película doméstica de los 60
+    </esp>
+    <fra>
+      Film perso années 60
+    </fra>
+    <ita>
+      Film anni '60
+    </ita>
+    <jpn>
+      60s ホーム ムービー
+    </jpn>
+    <kor>
+      60년대 홈 무비
+    </kor>
+    <nld>
+      Jaren '60 homevideo
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        as_shot
+      </white_balance_mode>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.0
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        66
+      </brightness>
+      <contrast>
+        86
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        93
+      </clarity>
+      <vibrancy>
+        100
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 40)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

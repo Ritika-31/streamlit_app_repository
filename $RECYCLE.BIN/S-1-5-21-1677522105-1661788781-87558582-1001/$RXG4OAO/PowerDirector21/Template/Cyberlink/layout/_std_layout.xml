@@ -1,0 +1,110 @@
+<?xml version="1.0"?>
+<LAYOUT>
+<MENULAYOUTLIST tvType="PAL">
+	<MENULAYOUT id="1" buttons="1" width="720" height="540">
+		<TITLE left="201" top="44" width="330" height="70" align="CENTER" valign="TOP"/>
+		<BUTTON id="1" left="218" top="175" width="287" height="192">
+			<CAPTION left="218" top="370" width="287" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<PREVPAGE id="98" left="490" top="500" width="43" height="32"/>
+		<NEXTPAGE id="99" left="545" top="500" width="43" height="32"/>
+		<HOMEPAGE id="100" left="600" top="500" width="43" height="32"/>
+		<FIRSTPAGE id="97" left="435" top="500" width="43" height="32"/>
+	</MENULAYOUT>
+	<MENULAYOUT id="2" buttons="2" width="720" height="540">
+		<TITLE left="173" top="44" width="330" height="70" align="CENTER" valign="TOP"/>
+		<BUTTON id="1" left="86" top="200" width="253" height="177">
+			<CAPTION left="85" top="395" width="254" height="27" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="2" left="370" top="200" width="243" height="183">
+			<CAPTION left="369" top="395" width="243" height="27" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<PREVPAGE id="98" left="490" top="500" width="43" height="32"/>
+		<NEXTPAGE id="99" left="545" top="500" width="43" height="32"/>
+		<HOMEPAGE id="100" left="600" top="500" width="43" height="32"/>
+		<FIRSTPAGE id="97" left="435" top="500" width="43" height="32"/>
+	</MENULAYOUT>
+	<MENULAYOUT id="3" buttons="3" width="720" height="540">
+		<TITLE left="200" top="40" width="330" height="70" align="CENTER" valign="TOP"/>
+		<BUTTON id="1" left="80" top="230" width="150" height="100">
+			<CAPTION left="80" top="340" width="150" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="2" left="274" top="230" width="150" height="100">
+			<CAPTION left="275" top="340" width="150" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="3" left="480" top="230" width="150" height="100">
+			<CAPTION left="480" top="340" width="150" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<PREVPAGE id="98" left="490" top="500" width="43" height="32"/>
+		<NEXTPAGE id="99" left="545" top="500" width="43" height="32"/>
+		<HOMEPAGE id="100" left="600" top="500" width="43" height="32"/>
+		<FIRSTPAGE id="97" left="435" top="500" width="43" height="32"/>
+	</MENULAYOUT>
+	<MENULAYOUT id="4" buttons="4" width="720" height="540">
+		<TITLE left="332" top="45" width="330" height="70" align="CENTER" valign="TOP"/>
+		<BUTTON id="1" left="408" top="150" width="150" height="100">
+			<CAPTION left="408" top="257" width="150" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="2" left="408" top="315" width="150" height="100">
+			<CAPTION left="408" top="422" width="150" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="3" left="140" top="150" width="150" height="100">
+			<CAPTION left="140" top="257" width="150" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="4" left="140" top="315" width="150" height="100">
+			<CAPTION left="140" top="422" width="150" height="21" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<PREVPAGE id="98" left="490" top="500" width="43" height="32"/>
+		<NEXTPAGE id="99" left="545" top="500" width="43" height="32"/>
+		<HOMEPAGE id="100" left="600" top="500" width="43" height="32"/>
+		<FIRSTPAGE id="97" left="435" top="500" width="43" height="32"/>
+	</MENULAYOUT>
+	<MENULAYOUT id="5" buttons="5" width="720" height="540">
+		<TITLE left="59" top="43" width="553" height="44" align="CENTER" valign="TOP"/>
+		<BUTTON id="1" left="58" top="108" width="180" height="135">
+			<CAPTION left="58" top="250" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="2" left="268" top="105" width="180" height="135">
+			<CAPTION left="270" top="250" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="3" left="481" top="105" width="180" height="135">
+			<CAPTION left="482" top="250" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="4" left="59" top="300" width="180" height="135">
+			<CAPTION left="58" top="450" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="5" left="270" top="300" width="180" height="135">
+			<CAPTION left="266" top="450" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<PREVPAGE id="98" left="499" top="496" width="43" height="32"/>
+		<NEXTPAGE id="99" left="556" top="496" width="43" height="32"/>
+		<HOMEPAGE id="100" left="607" top="496" width="43" height="32"/>
+		<FIRSTPAGE id="97" left="447" top="497" width="43" height="32"/>
+	</MENULAYOUT>
+	<MENULAYOUT id="6" buttons="6" width="720" height="540">
+		<TITLE left="59" top="43" width="553" height="44" align="CENTER" valign="TOP"/>
+		<BUTTON id="1" left="58" top="100" width="180" height="135">
+			<CAPTION left="58" top="240" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="2" left="268" top="100" width="180" height="135">
+			<CAPTION left="270" top="240" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="3" left="481" top="100" width="180" height="135">
+			<CAPTION left="482" top="240" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="4" left="59" top="300" width="180" height="135">
+			<CAPTION left="58" top="440" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="5" left="270" top="300" width="180" height="135">
+			<CAPTION left="266" top="440" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<BUTTON id="6" left="481" top="300" width="180" height="135">
+			<CAPTION left="481" top="440" width="180" height="40" align="LEFT" valign="MIDDLE"/>
+		</BUTTON>
+		<PREVPAGE id="98" left="446" top="493" width="43" height="32"/>
+		<NEXTPAGE id="99" left="499" top="493" width="43" height="32"/>
+		<HOMEPAGE id="100" left="554" top="493" width="43" height="32"/>
+		<FIRSTPAGE id="97" left="393" top="493" width="43" height="32"/>
+	</MENULAYOUT>
+</MENULAYOUTLIST>
+</LAYOUT>

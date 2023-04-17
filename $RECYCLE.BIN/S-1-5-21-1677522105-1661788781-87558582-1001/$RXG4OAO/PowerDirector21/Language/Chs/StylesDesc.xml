@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <styleDesc id="Baby">
+    <name to="宝贝"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅。添加色彩简单的明亮边框。"/>
+    <title to="我的宝贝"/>
+    <EndingTitle to="结束"/>
+    <category to="小孩"/>
+  </styleDesc>
+  <styleDesc id="Birthday">
+    <name to="生日"/>
+    <description to="应用快速、生动转场和有趣的边框。适用于包含动态和谈话场景的视频。"/>
+    <title to="生日快乐！"/>
+    <EndingTitle to="结束"/>
+    <category to="聚会"/>
+  </styleDesc>
+  <styleDesc id="Fast Motion">
+    <name to="快速移动"/>
+    <description to="视频剪辑由 CyberLink MagicCut 选定。视频稍有加速，片断之间应用淡出转场。"/>
+    <title to="我的电影"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Original">
+    <name to="原始"/>
+    <description to="视频剪辑由 CyberLink MagicCut 选定。除了片断之间的淡出效果，没有应用其它效果。"/>
+    <title to="我的电影"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Party">
+    <name to="聚会"/>
+    <description to="应用眩目视频效果和快速切换转场。视频稍有加速，应用有趣而热闹的边框。"/>
+    <title to="欢乐聚会！"/>
+    <EndingTitle to="结束"/>
+    <category to="聚会"/>
+  </styleDesc>
+  <styleDesc id="Pets">
+    <name to="宠物"/>
+    <description to="应用快速生动转场，柔光聚焦在动物身上。适用于包括动态场景的视频。"/>
+    <title to="我的可爱宠物！"/>
+    <EndingTitle to="结束"/>
+    <category to="动物"/>
+  </styleDesc>
+  <styleDesc id="Romance">
+    <name to="浪漫"/>
+    <description to="应用柔和精致的视频效果，流畅的转场。为视频添加浪漫主题的边框。"/>
+    <title to="真爱永恒"/>
+    <EndingTitle to="结束"/>
+    <category to="浪漫"/>
+  </styleDesc>
+  <styleDesc id="Slow Motion">
+    <name to="慢速移动"/>
+    <description to="视频剪辑由 CyberLink MagicCut 选定。视频稍有减速，片断之间应用淡出转场。"/>
+    <title to="我的电影"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Sports">
+    <name to="运动"/>
+    <description to="为视频剪辑应用多重动态效果。转场快速且动感十足以适应动作较多的视频剪辑。"/>
+    <title to="我爱运动！"/>
+    <EndingTitle to="结束"/>
+    <category to="运动"/>
+  </styleDesc>
+  <styleDesc id="Vacation">
+    <name to="假期"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="我的旅程"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Wedding">
+    <name to="婚礼"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅，视频添加节日婚礼边框。"/>
+    <title to="新婚燕尔！"/>
+    <EndingTitle to="结束"/>
+    <category to="浪漫"/>
+  </styleDesc>
+  <styleDesc id="Christmas">
+    <name to="圣诞节"/>
+    <description to="节日边框和柔化效果使该样式充满节日气息。适用于包含缩放和平移的视频。"/>
+    <title to="圣诞快乐！"/>
+    <EndingTitle to="结束"/>
+    <category to="圣诞节"/>
+  </styleDesc>
+  <styleDesc id="Modern Album">
+    <name to="现代相册"/>
+    <description to="您的视频剪辑已被纳入当代相册。视频剪辑间的转场让您在浏览相册之余去回味当时的感觉。"/>
+    <title to="现代相册"/>
+    <EndingTitle to="结束"/>
+    <category to="相册"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Balloon">
+    <name to="气球"/>
+    <description to="视频剪辑在派对一样的气氛中播放。您的回忆附着在气球上，就像是从一个飘向另一个的转场。"/>
+    <title to="气球"/>
+    <EndingTitle to="结束"/>
+    <category to="气球"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Birthday 2">
+    <name to="生日 2"/>
+    <description to="应用快速、生动转场和有趣的边框。适用于包含动态和谈话场景的视频。"/>
+    <title to="生日快乐！"/>
+    <EndingTitle to="结束"/>
+    <category to="聚会"/>
+  </styleDesc>
+  <styleDesc id="Comic">
+    <name to="漫画"/>
+    <description to="应用眩目视频效果和快速切换转场。视频稍有加速，应用有趣而热闹的边框。"/>
+    <title to="我的故事"/>
+    <EndingTitle to="待续"/>
+    <category to="漫画"/>
+  </styleDesc>
+  <styleDesc id="Extreme Sports">
+    <name to="极限运动"/>
+    <description to="为视频剪辑应用多重动态效果。转场快速且动感十足以适应动作较多的视频剪辑。"/>
+    <title to="极限运动!"/>
+    <EndingTitle to="结束"/>
+    <category to="运动"/>
+  </styleDesc>
+  <styleDesc id="Gallery">
+    <name to="画廊"/>
+    <description to="您的视频剪辑已被纳入艺术展览会。视频剪辑间的转场让您在观看艺廊展品之余去回味当时的感觉。"/>
+    <title to="画廊"/>
+    <EndingTitle to="结束"/>
+    <category to="画廊"/>
+  </styleDesc>
+  <styleDesc id="Reflection">
+    <name to="倒影"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="倒影"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Romance 2">
+    <name to="浪漫 2"/>
+    <description to="应用柔和精致的视频效果，流畅的转场。为视频添加浪漫主题的边框。"/>
+    <title to="真爱永恒"/>
+    <EndingTitle to="结束"/>
+    <category to="浪漫"/>
+  </styleDesc>
+  <styleDesc id="Navigation">
+    <name to="航行"/>
+    <description to="在游船上浏览您的视频剪辑，就像是带您进入回忆之门的转场。"/>
+    <title to="航行"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Broadway">
+    <name to="百老汇"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Trip">
+    <name to="旅程"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="我的旅程"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Babyroom">
+    <name to="婴儿室"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+    <style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Beach">
+    <name to="海滩"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="&quot;爱情是一段旅程，而不是终点站。.&quot;"/>
+    <TransitionTitle to="&quot;每一个沐浴在爱河中的人都是诗人。&quot;&#xA;&#xA;柏拉图"/>
+    <TransitionTitle to="&quot;慈故能勇&#xA;（被爱给你力量，&#xA;爱人给你勇气）。&quot;&#xA;&#xA;老子"/>
+    <TransitionTitle to="&quot;人生是花，而爱便是花的蜜。&quot;&#xA;&#xA;维克多•雨果"/>
+    <TransitionTitle to="&quot;爱情是花朵，需要你的呵护才能成长。&quot;&#xA;&#xA;约翰•列侬"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Fireworks">
+    <name to="烟火"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="&quot;爱就是心中涌动的火焰。&quot;"/>
+    <TransitionTitle to="&quot;爱就像火焰中燃烧的友情。&quot;&#xA;&#xA;李小龙"/>
+    <TransitionTitle to="&quot;但是真爱是一团永恒的火焰，&#xA;永远在心中燃烧，&#xA;海枯石烂，永不回头。&quot;&#xA;&#xA;沃尔特•瑞利爵士"/>
+    <TransitionTitle to="&quot;爱情究其本质是精神之火。&quot;&#xA;&#xA;伊曼紐•斯威登堡"/>
+    <EndingTitle to="&quot;有爱的心永远年轻。&quot;"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Waltz">
+    <name to="华尔滋舞"/>
+    <description to="对视频剪辑应用柔化边缘效果。转场缓慢且流畅以适应包括各种风景的视频剪辑。"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+  </styleDesc>  
+  <styleDesc id="Posted Memories">
+    <name to="张贴祝福"/>
+    <description to="将您的媒体片段装饰性张贴出来，片段间的转换让您感觉在翻阅欢乐家庭中的记忆。"/>
+    <title to="圣诞快乐"/>
+    <EndingTitle to="结束"/>
+    <category to="2011 节日包"/>
+  </styleDesc>
+  <styleDesc id="Xmas Concert">
+    <name to="圣诞巡游"/>
+    <description to="您的媒体片段被组成一系列欢快的场面，让您在每个片段之间转换时宛如观看圣诞巡游。"/>
+    <title to="圣诞快乐"/>
+    <EndingTitle to="结束"/>
+    <category to="2011 节日包"/>
+  </styleDesc>
+  <styleDesc id="Present Memories">
+    <name to="魔幻前夜"/>
+    <description to="您的媒体片段在欢快的节日氛围中显示，如同季节的魔法带您走过圣诞记忆。"/>
+    <title to="圣诞快乐"/>
+    <EndingTitle to="结束"/>
+    <category to="2011 节日包"/>
+  </styleDesc>
+  <styleDesc id="Santa's Memory-land">
+    <name to="圣诞老人的仙境"/>
+    <description to="您的媒体片段在冰天雪地的仙境中显示，您就随着圣诞老人的雪橇上畅游。。"/>
+    <title to="圣诞快乐"/>
+    <EndingTitle to="结束"/>
+    <category to="2011 节日包"/>
+  </styleDesc>
+  <styleDesc id="Snowy Xmas Memories">
+    <name to="滚动的记忆"/>
+    <description to="冰天雪地中节日记忆之林滚过您的脑海。"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="2011 节日包"/>
+  </styleDesc>
+  <styleDesc id="Ornamental Memories">
+    <name to="许愿池"/>
+    <description to="在您的媒体片段从圣诞记忆和梦想的池塘中升起之时，您所有的节日愿望变得真真切切。"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="2011 节日包"/>
+  </styleDesc>
+  <styleDesc id="Beach Modified">
+    <name to="海滩"/>
+    <description to="PDR 11 新 Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+	<style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Interactive">
+    <name to="互动"/>
+    <description to="PDR 11 新 Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="未来"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Travel Map">
+    <name to="探险之旅 2.0"/>
+    <description to="3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="假期"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Ink Splatter">
+    <name to="墨水喷溅"/>
+    <description to="PDR 11 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结尾鸣谢字幕"/>
+    <category to="未来"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Memory Field">
+    <name to="记忆场域"/>
+    <description to="PDR 11 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="回忆"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip">
+    <name to="胶卷条"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip (with transitions)">
+    <name to="胶卷条（带转场效果）"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Picture Frames">
+    <name to="相框"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Notebook">
+    <name to="笔记本"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Notebook (with transitions)">
+    <name to="笔记本（带转场效果）"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards">
+    <name to="明信片"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards (with transitions)">
+    <name to="明信片（带转场效果）"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media">
+    <name to="媒体库"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media (with transitions)">
+    <name to="媒体库（带转场效果）"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Grid (with transitions)">
+    <name to="网格（带转场效果）"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Social Media">
+    <name to="社交媒体"/>
+    <description to="PDR 13 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Action">
+    <name to="开拍"/>
+    <description to="PDR 13 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Travel">
+    <name to="旅行"/>
+    <description to="PDR 13 新 3D Magic Style"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Revealing Lines">
+    <name to="线条图案"/>
+    <description to="线条图案"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Pastels">
+    <name to="彩笔"/>
+    <description to="彩笔"/>
+    <title to="我的视频"/>
+    <EndingTitle to="结束"/>
+    <category to="一般"/>
+  </styleDesc>
+</Language>

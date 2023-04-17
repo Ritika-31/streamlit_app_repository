@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+   <CATEGORY>
+      <L from="News &amp; Politics" to="Nieuws &amp; Politiek"/>
+      <L from="Funny" to="Humor"/>
+      <L from="Film &amp; TV" to="Films &amp; TV"/>
+      <L from="Music" to="Muziek"/>
+      <L from="Auto-Moto" to="Auto &amp; Motor"/>
+      <L from="Travel" to="Reizen"/>
+      <L from="Arts" to="Kunst &amp; Creatie"/>
+      <L from="Gaming" to="Games"/>
+      <L from="Webcam &amp; Vlogs" to="Webcam en vlogs"/>
+      <L from="Sports &amp; Extreme" to="Sport"/>
+      <L from="Animals" to="Dieren"/>
+      <L from="People &amp; Family" to="Familie &amp; Vrienden"/>
+      <L from="Tech &amp; Science" to="Techniek en wetenschape"/>
+      <L from="College" to="Studie"/>
+      <L from="Life &amp; Style" to="Life &amp; Style"/>
+      <L from="Sexy" to="Sexy"/>
+      <L from="Latino" to="Latino"/>
+      <L from="Gay &amp; Lesbian" to="Gay &amp; Lesbian"/>
+      <L from="Celeb" to="Celeb"/>
+      <L from="Geek Out" to="Geek Out"/>
+      <L from="Lifestyle" to="Lifestyle"/>
+      <L from="Movies" to="Films"/>
+      <L from="News" to="Nieuws"/>
+      <L from="Sports" to="Sport"/>
+      <L from="TV" to="TV"/>
+   </CATEGORY>
+</Language>

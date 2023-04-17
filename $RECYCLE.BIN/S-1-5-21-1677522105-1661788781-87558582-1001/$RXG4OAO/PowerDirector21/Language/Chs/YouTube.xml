@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <CATEGORY>
+    <L from="Autos &amp; Vehicles" to="汽车和交通工具"/>
+    <L from="Comedy" to="喜剧"/>
+    <L from="Education" to="教育"/>
+    <L from="Entertainment" to="娱乐"/>
+    <L from="Film &amp; Animation" to="电影和动画"/>
+    <L from="Gaming" to="游戏"/>
+    <L from="Howto &amp; Style" to="DIY 和生活百科"/>
+    <L from="Music" to="音乐"/>
+    <L from="News &amp; Politics" to="新闻和政治"/>
+    <L from="Nonprofits &amp; Activism" to="非盈利与行动主义"/>
+    <L from="People &amp; Blogs" to="人物和博客"/>
+    <L from="Pets &amp; Animals" to="宠物和动物"/>
+    <L from="Science &amp; Technology" to="科学和技术"/>
+    <L from="Sports" to="体育"/>
+    <L from="Travel &amp; Events" to="旅游和事件"/>
+  </CATEGORY>
+</Language>

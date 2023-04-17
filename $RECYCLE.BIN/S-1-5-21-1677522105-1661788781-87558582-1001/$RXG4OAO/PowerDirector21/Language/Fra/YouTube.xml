@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <CATEGORY>
+    <L from="Autos &amp; Vehicles" to="Véhicules"/>
+    <L from="Comedy" to="Humour"/>
+    <L from="Education" to="Éducation"/>
+    <L from="Entertainment" to="Divertissement"/>
+    <L from="Film &amp; Animation" to="Films et animations"/>
+    <L from="Gaming" to="Jeux"/>
+    <L from="Howto &amp; Style" to="Vie pratique et style"/>
+    <L from="Music" to="Musique"/>
+    <L from="News &amp; Politics" to="Actualités et politique"/>
+    <L from="Nonprofits &amp; Activism" to="Associations et organismes"/>
+    <L from="People &amp; Blogs" to="People"/>
+    <L from="Pets &amp; Animals" to="Animaux"/>
+    <L from="Science &amp; Technology" to="Science et technologie"/>
+    <L from="Sports" to="Sport"/>
+    <L from="Travel &amp; Events" to="Voyages et événements"/>
+  </CATEGORY>
+</Language>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+   <CATEGORY>
+      <L from="News &amp; Politics" to="뉴스 &amp; 정치"/>
+      <L from="Funny" to="퍼니"/>
+      <L from="Film &amp; TV" to="영화 &amp; TV"/>
+      <L from="Music" to="음악"/>
+      <L from="Auto-Moto" to="자동차 &amp; 오토바이"/>
+      <L from="Travel" to="여행"/>
+      <L from="Arts" to="예술"/>
+      <L from="Gaming" to="게임"/>
+      <L from="Webcam &amp; Vlogs" to="웹캠 &amp; 블로그"/>
+      <L from="Sports &amp; Extreme" to="스포츠"/>
+      <L from="Animals" to="동물"/>
+      <L from="People &amp; Family" to="사람 &amp; 가족"/>
+      <L from="Tech &amp; Science" to="기술 과학"/>
+      <L from="College" to="교정"/>
+      <L from="Life &amp; Style" to="라이프 스타일"/>
+      <L from="Sexy" to="섹시한"/>
+      <L from="Latino" to="라틴계"/>
+      <L from="Gay &amp; Lesbian" to="게이 &amp; 레즈비언"/>
+      <L from="Celeb" to="유명인사"/>
+      <L from="Geek Out" to="긱 아웃"/>
+      <L from="Lifestyle" to="라이프 스타일"/>
+      <L from="Movies" to="영화"/>
+      <L from="News" to="뉴스"/>
+      <L from="Sports" to="스포츠"/>
+      <L from="TV" to="TV"/>
+   </CATEGORY>
+</Language>

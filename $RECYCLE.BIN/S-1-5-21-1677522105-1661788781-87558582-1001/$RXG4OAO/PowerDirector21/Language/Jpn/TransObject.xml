@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Alpha" to="アルファ"/>
+</CATEGORY>
+<ALIAS>
+<L from="faint02" to="蒸発 - 中"/>
+<L from="faint03" to="蒸発 - 上"/>
+<L from="faint05" to="氷結"/>
+<L from="regular01" to="ダイアモンド 1"/>
+<L from="regular07" to="ダイアモンド 5"/>
+<L from="regular03" to="ダイアモンド 2"/>
+<L from="regular04" to="ダイアモンド 3"/>
+<L from="regular05" to="干渉 2"/>
+<L from="regular06" to="ダイアモンド 4"/>
+<L from="regular08" to="渦"/>
+<L from="Crystalize" to="クリスタル"/>
+<L from="Evaporate" to="蒸発"/>
+<L from="Evaporate - Bubble" to="蒸発 - バブル"/>
+<L from="Evaporate - Painted Lines" to="蒸発 - ペイント ライン"/>
+<L from="Evaporate - Ripple" to="蒸発 - リップル"/>
+<L from="Sift 1" to="ふるい 1"/>
+<L from="Sift 2" to="ふるい 2"/>
+<L from="Sift 3" to="ふるい 3"/>
+<L from="Water Droplets" to="水滴"/>
+<L from="Binary 1" to="2 進数 1"/>
+<L from="Binary 2" to="2 進数 2"/>
+<L from="Passing Time" to="歳月"/>
+<L from="Evaporate - Ripple 2" to="蒸発 - リップル 2"/>
+</ALIAS>
+</Language>

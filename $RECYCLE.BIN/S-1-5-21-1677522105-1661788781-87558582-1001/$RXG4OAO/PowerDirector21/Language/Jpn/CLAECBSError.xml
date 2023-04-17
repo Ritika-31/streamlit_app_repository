@@ -1,0 +1,9790 @@
+<?xml version="1.0" encoding="Shift-JIS"?>
+<root lang="JPN">
+<!-- HwCtrlMgr -->
+	<eE0FD0001>
+		<name>HCM_E_OPEN_FILE</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 既存ファイルを展開またはファイルを作成できませんでした。\r\n
+(2) ドライブ ハンドルを作成できませんでした。\r\n
+(3) 「mciSendCommand()」 でデバイス ID を開くことはできません。</description>
+	</eE0FD0001>
+	<eE0FD0002>
+		<name>HCM_E_GET_FILE_SIZE</name>
+		<title></title><reference></reference><description>ファイル サイズの取得中にエラーが発生しました。</description>
+	</eE0FD0002>
+	<eE0FD0003>
+		<name>HCM_E_FUNC_CALL</name>
+		<title></title><reference></reference><description>いくつかの機能は応答がない、または実行に失敗しました。</description>
+	</eE0FD0003>
+	<eE0FD0004>
+		<name>HCM_E_OUT_OF_MEMORY</name>
+		<title></title><reference></reference><description>システム メモリーが不足しています。</description>
+	</eE0FD0004>
+	<eE0FD0005>
+		<name>HCM_E_READ</name>
+		<title></title><reference></reference><description>ファイル、システム パイプ、ディスクからデータを読み込めませんでした。</description>
+	</eE0FD0005>
+	<eE0FD0006>
+		<name>HCM_E_WRITE</name>
+		<title></title><reference></reference><description>データをファイル、またはシステムに書き込みます。</description>
+	</eE0FD0006>
+	<eE0FD0007>
+		<name>HCM_E_SYSTEM_VER</name>
+		<title></title><reference></reference><description>Windows のバージョンを取得できませんでした。</description>
+	</eE0FD0007>
+	<eE0FD0008>
+		<name>HCM_E_SYS_REGISTRY</name>
+		<title></title><reference></reference><description>レジストリー キー値の展開/作成/確認中にエラーが発生しました。</description>
+	</eE0FD0008>
+	<eE0FD0009>
+		<name>HCM_E_NULL_STR</name>
+		<title></title><reference></reference><description>使用される文字列は NULL です。</description>
+	</eE0FD0009>
+	<eE0FD000A>
+		<name>HCM_E_HANDLE</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 書き込みハンドルが無効です。\r\n
+(2) モジュール ハンドルを取得できませんでした。\r\n
+(3) ハンドルを終了できませんでした。\r\n</description>
+	</eE0FD000A>
+	<eE0FD000B>
+		<name>HCM_E_OVER_SIZE</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ソース データの合計サイズが、挿入されたディスクまたはハード ディスクの空き容量を超えています。\r\n
+(2) VCD/SVCD の作成時に、セグメント プレイ アイテム エリアのファイルの合計サイズが制限 (297000 セクター) を超えています。\r\n
+(3) 入力バッファーのサイズが、出力用に取得したデータを格納するのに十分ではありません。</description>
+	</eE0FD000B>
+	<eE0FD000C>
+		<name>HCM_E_FIND</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 検索中のディレクトリーからファイルが見つかりません。\r\n
+(2) レジストリー キーが見つかりません。</description>
+	</eE0FD000C>
+	<eE0FD000D>
+		<name>HCM_E_DIR</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 現在のディレクトリーを取得または設定できませんでした。\r\n
+(2) Windows のインストール ディレクトリーを取得できませんでした。\r\n
+(3) ディレクトリーを作成できませんでした。</description>
+	</eE0FD000D>
+	<eE0FD000E>
+		<name>HCM_E_COPY</name>
+		<title></title><reference></reference><description>文字列、ファイル、フォルダーのコピー中にエラーが発生しました。</description>
+	</eE0FD000E>
+	<eE0FD000F>
+		<name>HCM_E_ATTRIB</name>
+		<title></title><reference></reference><description>ファイルの属性を変更できませんでした。</description>
+	</eE0FD000F>
+	<eE0FD0010>
+		<name>HCM_E_DEL</name>
+		<title></title><reference></reference><description>文字列、ファイル、フォルダーの削除中にエラーが発生しました。</description>
+	</eE0FD0010>
+	<eE0FD0011>
+		<name>HCM_E_LOAD_DLL</name>
+		<title></title><reference></reference><description>DLL ファイルを読み込めませんでした。\r\n </description>
+	</eE0FD0011>
+	<eE0FD0012>
+		<name>HCM_E_FREE_DLL</name>
+		<title></title><reference></reference><description>DLL ファイルを読み込み解放できませんでした。</description>
+	</eE0FD0012>
+	<eE0FD0013>
+		<name>HCM_E_REBOOT</name>
+		<title></title><reference></reference><description>レジストリー値「UpperFilters」の「asapi」データが見つかりません。\r\n 書き込みエンジンがこのデータを追加しています。</description>
+	</eE0FD0013>
+	<eE0FD0014>
+		<name>HCM_E_GET_PROC_ADDR</name>
+		<title></title><reference></reference><description>プロシージャー アドレスを取得できませんでした。</description>
+	</eE0FD0014>
+	<eE0FD0015>
+		<name>HCM_E_KERNEL_OBJ</name>
+		<title></title><reference></reference><description>Windows カーネル オブジェクトを作成またはリリースできませんでした (e.\r\ng.\r\n イベント、スレッド、ミューテック、セマフォなど)。</description>
+	</eE0FD0015>
+	<eE0FD0016>
+		<name>HCM_E_WAIT_FUNC</name>
+		<title></title><reference></reference><description>Windows SDK 待ち機能が完了できませんでした。</description>
+	</eE0FD0016>
+	<eE0FD0017>
+		<name>HCM_E_ASPI_MGR</name>
+		<title></title><reference></reference><description>コマンドを実行時に、ASPI マネージャーはエラーを返しました。</description>
+	</eE0FD0017>
+	<eE0FD0018>
+		<name>HCM_E_NOT_READY</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 選択されたドライブの準備ができていません。\r\n
+(2) 選択したドライブにディスクが入っていません。</description>
+	</eE0FD0018>
+	<eE0FD0019>
+		<name>HCM_E_COPY_PROTECT</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このディスクはコピー プロテクトされています。\r\n
+(2) 認証できませんでした。\r\n
+(3) 認証キーが存在しません。\r\n
+(4) 認証キーが確立されません。</description>
+	</eE0FD0019>
+	<eE0FD001A>
+		<name>HCM_E_REGION_CODE</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) メディアのリージョン コードが一致しません。\r\n
+(2) リージョン リセット エラー。</description>
+	</eE0FD001A>
+	<eE0FD001B>
+		<name>HCM_E_TIMEOUT</name>
+		<title></title><reference></reference><description>コマンドがタイムアウトしました。</description>
+	</eE0FD001B>
+	<eE0FD001C>
+		<name>HCM_E_NOT_INIT</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) デバイス I/O コントロール レイヤーは初期化されていません。\r\n
+(2) ドライブ コマンド レイヤーは初期化されていません。</description>
+	</eE0FD001C>
+	<eE0FD001D>
+		<name>HCM_E_NTDIO</name>
+		<title></title><reference></reference><description>数回試行後、DeviceIOControl() 機能は完了できませんでした。</description>
+	</eE0FD001D>
+	<eE0FD001E>
+		<name>HCM_E_FUNC_PARA</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 機能呼び出しまたはオプション選択のパラメーターが無効です。\r\n
+(2) 配列アクセスまたはドライブ選択のインデックスが範囲外です。</description>
+	</eE0FD001E>
+	<eE0FD001F>
+		<name>HCM_E_MEMORY</name>
+		<title></title><reference></reference><description>メモリーは書き込み/読み込みできません。</description>
+	</eE0FD001F>
+	<eE0FD0020>
+		<name>HCM_E_NOT_IMPL</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 選択された機能は、まだ実行されていません。\r\n
+(2) この Windows バージョンでは、この操作はサポートしていません。</description>
+	</eE0FD0020>
+	<eE0FD0021>
+		<name>HCM_E_MEDIA_NOT_PRESENT</name>
+		<title></title><reference></reference><description>選択したドライブにメディアが入っていません。</description>
+	</eE0FD0021>
+	<eE0FD0022>
+		<name>HCM_E_BAD_MEDIA</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入されたメディアにエラーがあります。 互換性のないメディア、不明または互換性のない形式、またはメディアが逆さに挿入されている可能性があります。\r\n
+(2) 挿入されたディスクは消去できません。</description>
+	</eE0FD0022>
+	<eE0FD0023>
+		<name>HCM_E_IN_PROGRESS</name>
+		<title></title><reference></reference><description>いくつかの操作は、まだ実行中です。</description>
+	</eE0FD0023>
+	<eE0FD0024>
+		<name>HCM_E_CAST</name>
+		<title></title><reference></reference><description>1 つの操作(「dynamic_cast」や「static_cast」など) が完了できませんでした。</description>
+	</eE0FD0024>
+	<eE0FD0025>
+		<name>HCM_E_EOF</name>
+		<title></title><reference></reference><description>ファイルの最後です。</description>
+	</eE0FD0025>
+	<eE0FD0026>
+		<name>HCM_E_SEEK</name>
+		<title></title><reference></reference><description>ファイルのポインターを移動できませんでした。</description>
+	</eE0FD0026>
+	<eE0FD0027>
+		<name>HCM_E_IMAGE</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) イメージ ファイル形式 (*.\r\nRIF) は正しくありません。\r\n
+(2) 対応するイメージ ファイル リストが見つかりません。</description>
+	</eE0FD0027>
+	<eE0FD0028>
+		<name>HCM_E_WRITE_PROTECTED</name>
+		<title></title><reference></reference><description>ディスクは書き込み禁止です。\r\n.</description>
+	</eE0FD0028>
+	<eE0FD0030>
+		<name>HCM_E_DRV_MALFUNC</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ドライブに不明なエラーが発生しました。 ドライブは正しく機能しません。\r\n
+(2) 実行中のデバイスは現在利用できません。</description>
+	</eE0FD0030>
+
+<!-- CBS -->
+	
+	<eEB000002>
+		<name>E_OUTOFMEMORY_0000</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB000002>
+	<eEB000208>
+		<name>E_NOTFOUND_0002</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 選択したドライブが見つかりません。</description>
+	</eEB000208>
+	<eEB000305>
+		<name>E_NOINTERFACE_0003</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 選択したドライブのインタフェースを取得できませんでした。 .</description>
+	</eEB000305>
+	<eEB000302>
+		<name>E_OUTOFMEMORY_0003</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB000302>
+	<eEB000402>
+		<name>E_OUTOFMEMORY_0004</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB000402>
+	<eEB010581>
+		<name>E_HCM_TESTUNITREADY_0105</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) TEST UNIT READY コマンドが実行できませんでした。 このドライブ内にエラーが発生しました。</description>
+	</eEB010581>
+	<eEB010682>
+		<name>E_HCM_DISCTYPE_0106</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブは挿入されるディスク タイプを報告できませんでした。</description>
+	</eEB010682>
+	<eEB010981>
+		<name>E_HCM_LOCKTRAY_0109</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブのトレイをロックできませんでした。</description>
+	</eEB010981>
+	<eEB010982>
+		<name>E_HCM_UNLOCKTRAY_0109</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブのトレイをロック解除できませんでした。</description>
+	</eEB010982>
+	<eEB010A81>
+		<name>E_HCM_OPENTRAY_010A</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブのトレイを開くことができませんでした。</description>
+	</eEB010A81>
+	<eEB010A82>
+		<name>E_HCM_CLOSETRAY_010A</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブのトレイを閉じることができませんでした。</description>
+	</eEB010A82>
+	<eEB010B81>
+		<name>E_LOCK_BY_OTHERSV_010B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブは現在別の書き込みサービスが使用しています。</description>
+	</eEB010B81>
+	<eEB010B82>
+		<name>E_LOCK_BY_OTHERAP_010B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブは現在別のアプリケーションが使用しています。</description>
+	</eEB010B82>
+	<eEB010E81>
+		<name>E_HCM_GET_DRV_INFO_010E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブのステータスを確認できませんでした。</description>
+	</eEB010E81>
+	<eEB020083>
+		<name>E_DRV_SUPPORT_0200</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブではこの操作は行えません。</description>
+	</eEB020083>
+	<eEB020281>
+		<name>E_DRV_NOTREADY_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ドライブの準備ができていません。</description>
+	</eEB020281>
+	<eEB020282>
+		<name>E_INVALID_DISC_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入したディスクはこの操作に適していません。</description>
+	</eEB020282>
+	<eEB020283>
+		<name>E_DISC_NOTBLANK_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入したディスクは空のディスクではありません。</description>
+	</eEB020283>
+	<eEB020202>
+		<name>E_OUTOFMEMORY_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB020202>
+	<eEB020285>
+		<name>E_DISC_NOTAPPENDABLE_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクは追記できません。</description>
+	</eEB020285>
+	<eEB020286>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイル名が正しくありません。</description>
+	</eEB020286>
+	<eEB020287>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイルの情報を取得できませんでした。</description>
+	</eEB020287>
+	<eEB020288>
+		<name>E_GETFSIZE_IMAGE_SDK_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このディスク イメージ ファイルの形式はサポートされていません。</description>
+	</eEB020288>
+	<eEB020289>
+		<name>E_GETFSIZE_IMAGE_NOTEXIST_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイルは存在しません。</description>
+	</eEB020289>
+	<eEB02028C>
+		<name>E_INVALID_IMAGE_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイルが無効です。</description>
+	</eEB02028C>
+	<eEB02028E>
+		<name>E_DRV_SUPPORT_0202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブではこの操作は行えません。</description>
+	</eEB02028E>
+	<eEB020881>
+		<name>E_INVALID_DISC_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入したディスクはこの操作に適していません。</description>
+	</eEB020881>
+	<eEB020882>
+		<name>E_DRV_SUPPORT_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブではこの操作は行えません。</description>
+	</eEB020882>
+	<eEB020883>
+		<name>E_DISC_NOTBLANK_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入したディスクは空のディスクではありません。</description>
+	</eEB020883>
+	<eEB020885>
+		<name>E_CONFORMITY_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) DVD-Video フォルダーは、DVD-Video の仕様要件に対応していません。</description>
+	</eEB020885>
+	<eEB020887>
+		<name>E_HCM_TRACK_INFO_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクのトラック情報を取得できませんでした。</description>
+	</eEB020887>
+	<eEB020889>
+		<name>E_DISC_BLANK_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが空です。</description>
+	</eEB020889>
+	<eEB02088B>
+		<name>E_DVD_PROTECTED_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ソースディスクは著作権保護されています。</description>
+	</eEB02088B>
+	<eEB02088C>
+		<name>E_OVER_SIZE_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲット ディスクの空き容量が不足しています。</description>
+	</eEB02088C>
+	<eEB02088E>
+		<name>E_RAM_PROTECTED_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲットディスクは書込み禁止になっています。</description>
+	</eEB02088E>
+	<eEB02088F>
+		<name>E_OUTOFMEMORY_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB02088F>
+	<eEB020892>
+		<name>E_HCM_GET_HDD_FSPACE_0208</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲットの空き容量を確認できませんでした。</description>
+	</eEB020892>
+	<eEB020A06>
+		<name>E_TIMEOUT_020A</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 待機機能がタイムアウトしました。</description>
+	</eEB020A06>
+	<eEB020B02>
+		<name>E_OUTOFMEMORY_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB020B02>
+	<eEB020B84>
+		<name>E_HCM_QERASE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを消去できませんでした。</description>
+	</eEB020B84>
+	<eEB020B85>
+		<name>E_HCM_FERASE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを消去できませんでした。</description>
+	</eEB020B85>
+	<eEB020B86>
+		<name>E_HCM_QFORMAT_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクをフォーマットできませんでした。</description>
+	</eEB020B86>
+	<eEB020B87>
+		<name>E_HCM_FFORMAT_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクをフォーマットできませんでした。</description>
+	</eEB020B87>
+	<eEB020B88>
+		<name>E_BURN_FAIL_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 書込みが完了していません。</description>
+	</eEB020B88>
+	<eEB020B8A>
+		<name>E_HCM_CLOSE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクをクローズできませんでした。</description>
+	</eEB020B8A>
+	<eEB020B8C>
+		<name>E_HCM_SETDL_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) DVD+R DL ディスクのレイヤー ジャンプ アドレスを設定できませんでした。</description>
+	</eEB020B8C>
+	<eEB020B8D>
+		<name>E_HCM_RSVTRK_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) トラックを予約できませんでした。</description>
+	</eEB020B8D>
+	<eEB020B8E>
+		<name>E_USER_ABORT_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 現在の操作はユーザーによって中止されます。</description>
+	</eEB020B8E>
+	<eEB020B99>
+		<name>E_EMPTY_DISC_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 読み込みディスクは空です。</description>
+	</eEB020B99>
+	<eEB020B9A>
+		<name>E_NOT_EDITABLE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクは編集できません。</description>
+	</eEB020B9A>
+	<eEB020B9B>
+		<name>E_LOAD_DISC_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを読み込めませんでした。</description>
+	</eEB020B9B>
+	<eEB020B9C>
+		<name>E_HCM_WRITE_020B</name>
+		<title></title><reference></reference><description>ディスクに書き込めませんでした。ディスクが破損しているか、書き込みドライブがこのディスクに対応していません。他のディスクを挿入して、もう一度実行してください。</description>
+	</eEB020B9C>
+	<eEB020B9D>
+		<name>E_HCM_FLUSHCACHE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ドライブのキャッシュを同期できませんでした。</description>
+	</eEB020B9D>
+	<eEB020BA0>
+		<name>E_HCM_READ_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを読み込めませんでした。</description>
+	</eEB020BA0>
+	<eEB020BAD>
+		<name>E_HW_BAD_MEDIA_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このディスクは破損しているか、現在の操作に適していません。</description>
+	</eEB020BAD>
+	<eEB020BAE>
+		<name>E_COPY_LOAD_CD_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを読み込めませんでした。</description>
+	</eEB020BAE>
+	<eEB020BB3>
+		<name>E_HCM_DRV_NOTREADY_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ドライブの準備ができていません。</description>
+	</eEB020BB3>
+	<eEB020BB6>
+		<name>E_ABORT_PROCESS_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 現在の操作はユーザーによって中止されます。</description>
+	</eEB020BB6>
+	<eEB020BB8>
+		<name>E_LOAD_ISOTRK_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを読み込めませんでした。</description>
+	</eEB020BB8>
+	<eEB020BB9>
+		<name>E_LOAD_SESSION_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを読み込めませんでした。</description>
+	</eEB020BB9>
+	<eEB020BBA>
+		<name>E_LOAD_DISC_CONTNTS_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを読み込めませんでした。</description>
+	</eEB020BBA>
+	<eEB020BC5>
+		<name>E_WRT_VERIFY_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) データを確認できませんでした。\r\n
+(2) ディスクが破損している可能性があります。</description>
+	</eEB020BC5>	
+	<eEB020BC6>
+		<name>E_WRT_IMG_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ハード ドライブに書き込めませんでした。</description>
+	</eEB020BC6>	
+	<eEB030D02>
+		<name>E_OUTOFMEMORY_030D</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB030D02>
+	<eEB030E81>
+		<name>E_LOAD_CDTEXT_030E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) CD-TEXT の情報を取得できませんでした。</description>
+	</eEB030E81>
+	<eEB030E82>
+		<name>E_GET_CDTEXT_FIRST_TRK_030E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) CD-TEXT の情報を取得できませんでした。</description>
+	</eEB030E82>
+	<eEB030E83>
+		<name>E_GET_ALBUM_TITLE_030E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) CD-TEXT の情報を取得できませんでした。</description>
+	</eEB030E83>
+	<eEB030E84>
+		<name>E_GET_ALBUM_ARTIST_030E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) CD-TEXT の情報を取得できませんでした。</description>
+	</eEB030E84>
+	<eEB030E85>
+		<name>E_BLANK_DISC_030E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが空です。</description>
+	</eEB030E85>
+	<eEB031081>
+		<name>E_HW_INVALID_DISC_0310</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このディスクには著作権情報がありません。</description>
+	</eEB031081>
+	<eEB0E0081>
+		<name>E_LOCKDRV_0E00</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブは他の書き込みサービスまたはアプリケーションが使用している可能性があります。</description>
+	</eEB0E0081>
+	<eEB0E028B>
+		<name>E_INVALID_IMAGE_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイルが無効です。</description>
+	</eEB0E028B>
+	<eEB040081>
+		<name>E_LOCKDRV_0400</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブは他の書き込みサービスまたはアプリケーションが使用している可能性があります。</description>
+	</eEB040081>
+	<eEB0E0281>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイル名が正しくありません。</description>
+	</eEB0E0281>
+	<eEB0E0284>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイルの情報を取得できませんでした。</description>
+	</eEB0E0284>
+	<eEB0E0285>
+		<name>E_GETFSIZE_IMAGE_SDK_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このディスク イメージ ファイルの形式はサポートされていません。</description>
+	</eEB0E0285>
+	<eEB0E0287>
+		<name>E_GETFSIZE_DRV_NOTREADY_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ドライブの準備ができていません。</description>
+	</eEB0E0287>
+	<eEB0E0288>
+		<name>E_DISC_BLANK_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが空です。</description>
+	</eEB0E0288>
+	<eEB0E0289>
+		<name>E_INVALID_DISC_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入したディスクはこの操作に適していません。</description>
+	</eEB0E0289>
+	<eEB0E0289>
+		<name>E_INVALID_DISC_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入したディスクはこの操作に適していません。</description>
+	</eEB0E0289>
+	<eEB0E028A>
+		<name>E_GETFSIZE_IMAGE_NOTEXIST_0E02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイルは存在しません。</description>
+	</eEB0E028A>
+	<eEB040202>
+		<name>E_GETFSIZE_DISC_OUTOFMEMORY_0402</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) システム メモリーが不足しています。</description>
+	</eEB040202>
+	<eEB040281>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0402</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイル名が正しくありません。</description>
+	</eEB040281>
+	<eEB040284>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0402</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク イメージ ファイルの情報を取得できませんでした。</description>
+	</eEB040284>
+	<eEB04028B>
+		<name>E_DISC_BLANK_0402</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが空です。</description>
+	</eEB04028B>
+	<eEB04028C>
+		<name>E_INVALID_DISC_0402</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 挿入したディスクはこの操作に適していません。</description>
+	</eEB04028C>
+        <eEB130783>
+                <name>E_WRITE_FILE_1307</name>
+                <title></title><reference></reference><description>DVD ビデオ ディスクを書き込めませんでした。ディスクが破損しているか、書き込みドライブがこのディスクに対応していません。他の DVD ディスクを挿入して、もう一度実行してください。</description>
+        </eEB130783>
+			
+	<!-- IDataBurning -->
+	<eEB0B0A82>
+		<name>E_INVALID_FILENAME_LEN_0B0A</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ファイル名の長さが無効です。\r\n</description>
+	</eEB0B0A82>
+	<e0xEB0B0586>
+		<name>E_BOOT_IMAGE_EXIST_0B05</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 追加されたファイルの名前が起動用イメージと同じです。\r\n</description>
+	</e0xEB0B0586>
+	<eEB100981>
+		<name>E_INVALID_FILENAME_LEN_1009</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ファイル名の長さが無効です。\r\n</description>
+	</eEB100981>
+	<eEB100407>
+		<name>E_NOTFOUND_1004</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 追加されたファイルが存在しません。\r\n</description>
+	</eEB100407>
+	<eEB100485>
+		<name>E_BOOT_IMAGE_EXIST_1004</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 追加されたファイルの名前が起動用イメージと同じです。\r\n</description>
+	</eEB100485>
+	<eEB100A07>
+		<name>E_NOTFOUND_100A</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 起動用イメージ ファイルが存在しません。\r\n</description>
+	</eEB100A07>
+	<eEB100A83>
+		<name>E_IMAGE_ALREADY_EXIST_100A</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 追加されたファイルの名前が起動用イメージのファイル名と同じです。\r\n</description>
+	</eEB100A83>
+	<eEB020BD4>
+		<name>E_BOOT_IMAGE_EXIST_020B</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 追加されたファイルの名前が起動用イメージのファイル名と同じです。\r\n</description>
+	</eEB020BD4>
+	<eEB0B0585>
+		<name>E_FILE_NOTEXIST_0B05</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 追加されたファイルが存在しません。\r\n</description>
+	</eEB0B0585>
+	<eEB100483>
+		<name>E_OVER_SIZE_1004</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 追加したファイル サイズの合計が範囲を超えています。\r\n</description>
+	</eEB100483>	
+	<eEB020BAC>
+		<name>E_UPDATE_FS_020B</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ディスクのファイル システム情報を更新できませんでした。\r\n</description>
+	</eEB020BAC>		
+	<eEB020BCB>
+		<name>E_UPDATE_FILE_ADDR_020B</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ディスクのファイル アドレスを更新できませんでした。\r\n</description>
+	</eEB020BCB>	
+	<eEB100582>
+		<name>E_CREATE_FILE_1005</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ディスクにファイルを作成できませんでした。\r\n</description>
+	</eEB100582>	
+	<eEB0B0C85>
+		<name>E_HCM_DISC_STATUS_0B0C</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ディスク情報を取得できませんでした。\r\n</description>
+	</eEB0B0C85>
+	<eEB021684>
+		<name>E_READ_DISC_0216</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ディスクを読み込み中にエラーが発生しました。\r\n</description>
+	</eEB021684>		
+
+	<!-- IDataStreaming -->
+	<eEB0C0182>
+		<name>E_HCM_DRV_NOTREADY_0C01</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ドライブの準備ができていません。\r\n</description>
+	</eEB0C0182>
+	<eEB0C0483>
+		<name>E_WRITE_FILE_0C04</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 書き込み処理中にエラーが発生しました。\r\n</description>
+	</eEB0C0483>
+	<eEB0C0584>
+		<name>E_WRITE_FILE_0C05</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 書き込み処理中にエラーが発生しました。\r\n</description>
+	</eEB0C0584>
+	<eEB0C0684>
+		<name>E_WRITE_FILE_0C06</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 書き込み処理中にエラーが発生しました。\r\n</description>
+	</eEB0C0684>
+
+	<!-- IDVDPVR -->
+	<eEB0D0183>
+		<name>E_HCM_WRITE_0D01</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ディスク書き込み中にエラーが発生しました。\r\n</description>
+	</eEB0D0183>
+	<eEB0D0284>
+		<name>E_HCM_READ_0D02</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) ディスクを読み込み中にエラーが発生しました。\r\n</description>
+	</eEB0D0284>
+	<eEB0D0582>
+		<name>E_OVER_SIZE_0D05</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) 合計のデータ サイズがディスク容量を超えています。\r\n</description>
+	</eEB0D0582>
+	<eEB0D0D02>
+		<name>E_OUTOFMEMORY_0D0D</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) システム メモリーが不足しています。\r\n</description>
+	</eEB0D0D02>
+		
+	<!-- ICDDABurning -->
+	<eEB080181>
+		<name>E_TOTAL_TRK_0801</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 音声トラック数は 99 以下である必要があります。</description>
+	</eEB080181>
+	<eEB090081>
+		<name>E_DRV_NOT_SUPPORT_0900</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) このドライブは、ミックス モード CD 書き込み用の CD-TEXT に対応していません。</description>
+	</eEB090081>
+	
+	<!-- IMixCDBurning -->	
+	<eEB090382>
+		<name>E_TOTAL_TRK_0903</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 音声トラック数は 99 以下である必要があります。</description>
+	</eEB090382>
+	<eEB090185>
+		<name>E_FILE_NOTEXIST_0901</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ソース ファイルが存在しません。</description>
+	</eEB090185>
+		
+	<!-- ICDExtraBurning -->	
+	<eEB0A0382>
+		<name>E_TOTAL_TRK_0A03</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 音声トラック数は 99 以下である必要があります。</description>
+	</eEB0A0382>	
+	<eEB0A0185>
+		<name>E_FILE_NOTEXIST_0A01</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ソース ファイルが存在しません。</description>
+	</eEB0A0185>	
+
+	<!-- IVCDBurning -->	
+	<eEB060681>
+		<name>E_FILE_NOTEXIST_0606</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ソース ファイルが存在しません。</description>
+	</eEB060681>
+	<eEB060683>
+		<name>E_PARENT_PATH_NOTEXIST_0606</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ユーザー フォルダーが存在しません。</description>
+	</eEB060683>	
+	<eEB060684>
+		<name>E_USER_FILE_NAME_NOT_ACCEPT_0606</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ユーザーのバックアップ ファイル名に、Unicode 文字が含まれます。</description>
+	</eEB060684>
+	
+	<!-- ISVCDBurning -->	
+	<eEB070681>
+		<name>E_FILE_NOTEXIST_0706</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ソース ファイルが存在しません。</description>
+	</eEB070681>
+	<eEB070683>
+		<name>E_PARENT_PATH_NOTEXIST_0706</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ユーザー フォルダーが存在しません。</description>
+	</eEB070683>	
+	<eEB070684>
+		<name>E_USER_FILE_NAME_NOT_ACCEPT_0706</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ユーザーのバックアップ ファイル名に、Unicode 文字が含まれます。</description>
+	</eEB070684>
+	
+	<!-- IDataReading -->	
+	<eEB110584>
+		<name>E_HCM_READ_1105</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを読み込めませんでした。</description>
+	</eEB110584>
+
+		
+	<!-- IDVDFolderBurning -->
+	<eEB050181>
+		<name>E_WRONG_PATH_0501</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲット フォルダーが無効です。</description>
+	</eEB050181>		
+	<eEB050281>
+		<name>E_WRONG_PATH_0502</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲット フォルダーが無効です。</description>
+	</eEB050281>
+	<eEB050382>
+		<name>E_CONFORMITY_0503</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) DVD-Video フォルダーは、DVD-Video の仕様要件に対応していません。</description>
+	</eEB050382>
+	<eEB050383>
+		<name>E_CONFORMITY_FILE_OVERLAP_0503</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) DVD-Video フォルダーは、DVD-Video の仕様要件に対応していません。</description>
+	</eEB050383>
+	<eEB050581>
+		<name>E_WRONG_PATH_0505</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲット フォルダーが無効です。</description>
+	</eEB050581>
+	<eEB050681>
+		<name>E_FILE_NOTEXIST_0506</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 追加するファイルが存在しません。</description>
+	</eEB050681>
+	<eEB050682>
+		<name>E_DUPLICATED_FILENAME_0506</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイル名が前に追加されたファイルと重複します。</description>
+	</eEB050682>
+
+
+	<!-- IDVDMVR -->
+	<eEB020B8F>
+		<name>E_HCM_GETDISCINFO_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク情報を取得できませんでした。</description>
+	</eEB020B8F>
+	<eEB020B83>
+		<name>E_GET_HWCTRL_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) HCM モジュールを取得できませんでした。</description>
+	</eEB020B83>		
+	<eEB020BC8>
+		<name>E_FS_VERIFY_DISC_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイル システム情報を確認できませんでした。</description>
+	</eEB020BC8>				
+	<eEB020BC9>
+		<name>E_DAMAGED_DISC_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが破損している可能性があります。</description>
+	</eEB020BC9>	
+	<eEB121A81>
+		<name>E_FS_SET_INFO_121A</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクのボリューム ラベルを設定できませんでした。</description>
+	</eEB121A81>							
+	<eEB120181>
+		<name>E_CREATE_FILE_1201</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB120181>								
+	<eEB120281>
+		<name>E_OPEN_FILE_1202</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを開くことができませんでした。</description>
+	</eEB120281>									
+	<eEB120381>
+		<name>E_CREATE_DIR_1203</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディレクトリーを作成できませんでした。</description>
+	</eEB120381>										
+	<eEB120581>
+		<name>E_DEL_FILE_1205</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB120581>
+	<eEB120B81>
+		<name>E_INVALID_FILENAME_120B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルのパス名が無効です。</description>
+	</eEB120B81>
+	<eEB020BD6>
+		<name>E_GET_DIR_SIZE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディレクトリー サイズを取得できませんでした。</description>
+	</eEB020BD6>	
+	<eEB020BD7>
+		<name>E_WRITE_DIR_FROM_HDD_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディレクトリーをハード ドライブからディスクに書き込めませんでした。</description>
+	</eEB020BD7>	
+	<eEB020BD8>
+		<name>E_INIT_DISC_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクを初期化できませんでした。</description>
+	</eEB020BD8>	
+	<eEB020BD9>
+		<name>E_FS_RESET_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクのファイル システム情報をリセットできませんでした。</description>
+	</eEB020BD9>	
+	<eEB020BDA>
+		<name>E_DEFECT_MAGNT_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 欠陥管理処理を実行できませんでした。</description>
+	</eEB020BDA>					
+			
+
+	<!-- IDVDPVR -->
+	<eEB020B01>
+		<name>E_NOTIMPL_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 指定の機能はサポートされていません。</description>
+	</eEB020B01>	
+	<eEB020B94>
+		<name>E_FS_SET_INFO_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクのファイル システム情報を設定できませんでした。</description>
+	</eEB020B94>		
+	<eEB020B91>
+		<name>E_CREATE_FILE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 一時ファイル システム ファイルを作成できませんでした。</description>
+	</eEB020B91>		
+	<eEB020B9A>
+		<name>E_NOT_EDITABLE_020B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクは編集できません。</description>
+	</eEB020B9A>			
+	<eEB0D0D82>
+		<name>E_CREATE_DIR_0D0D</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディレクトリーを作成できませんでした。</description>
+	</eEB0D0D82>
+	<eEB0D1182>
+		<name>E_FILE_NOTEXIST_0D11</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルが存在しません。</description>
+	</eEB0D1182>
+	<eEB0D1704>
+		<name>E_INVALIDARG_0D17</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ボリューム ラベル パラメーターが無効です。</description>
+	</eEB0D1704>
+					
+	
+	<!-- IBDVR -->
+	<eEB151A81>
+		<name>E_FS_SET_INFO_151A</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクのボリューム ラベルを設定できませんでした。</description>
+	</eEB151A81>
+	<eEB150181>
+		<name>E_CREATE_FILE_1501</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB150181>	
+	<eEB150281>
+		<name>E_OPEN_FILE_1502</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを開くことができませんでした。</description>
+	</eEB150281>		
+	<eEB150381>
+		<name>E_CREATE_DIR_1503</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディレクトリーを作成できませんでした。</description>
+	</eEB150381>			
+	<eEB150581>
+		<name>E_DEL_FILE_1505</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB150581>			
+	<eEB151087>
+		<name>E_HCM_WRITE_1510</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 書込みが完了していません。</description>
+	</eEB151087>
+	<eEB151089>
+		<name>E_HCM_DRIVE_UNIT_1510</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが破損している可能性があります。</description>
+	</eEB151089>			
+	<eEB151782>
+		<name>E_HCM_GET_DISCINFO_1517</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク情報を取得できませんでした。</description>
+	</eEB151782>			
+	<eEB151784>
+		<name>E_HCM_FORMAT_DISC_1517</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクをフォーマットできませんでした。</description>
+	</eEB151784>				
+	<eEB151789>
+		<name>E_HCM_WRITE_1517</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) データをディスクに書き込めませんでした。</description>
+	</eEB151789>				
+	<eEB15178A>
+		<name>E_HCM_READ_1517</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクからデータを読み込めませんでした。</description>
+	</eEB15178A>				
+	<eEB15178C>
+		<name>E_DAMAGED_DISC_1517</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが破損している可能性があります。</description>
+	</eEB15178C>	
+	<eEB151085>
+		<name>E_NO_ENOUGH_SPACE_1510</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 書き込みできるディスクの空き容量がありません。</description>
+	</eEB151085>
+	<eEB151183>
+		<name>E_HCM_READ_1511</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク セクターを読み込めませんでした。</description>
+	</eEB151183>
+	<eEB151E82>
+		<name>E_END_WRITE_151E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 書込みが完了していません。</description>
+	</eEB151E82>
+	<eEB151E86>
+		<name>E_HCM_DRIVE_UNIT_151E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが破損している可能性があります。</description>
+	</eEB151E86>
+
+	<!-- IHDDVDFolderBurning -->
+	<eEB170181>
+		<name>E_WRONG_PATH_1701</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲット フォルダーが無効です。</description>
+	</eEB170181>		
+	<eEB170382>
+		<name>E_CONFORMITY_1703</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) HD DVD-Video フォルダーは、HD DVD-Video の仕様要件に対応していません。</description>
+	</eEB170382>
+	<eEB170383>
+		<name>E_CONFORMITY_FILE_OVERLAP_1703</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) HD DVD-Video フォルダーは、HD DVD-Video の仕様要件に対応していません。</description>
+	</eEB170383>
+	<eEB170581>
+		<name>E_WRONG_PATH_1705</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ターゲット フォルダーが無効です。</description>
+	</eEB170581>
+	<eEB170681>
+		<name>E_FILE_NOTEXIST_1706</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 追加するファイルが存在しません。</description>
+	</eEB170681>
+	<eEB170682>
+		<name>E_DUPLICATED_FILENAME_1706</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイル名が前に追加されたファイルと重複します。</description>
+	</eEB170682>
+
+	<!-- IBDMV -->
+	<eEB191A81>
+		<name>E_FS_SET_INFO_191A</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクのボリューム ラベルを設定できませんでした。</description>
+	</eEB191A81>
+	<eEB190181>
+		<name>E_CREATE_FILE_1901</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB190181>	
+	<eEB190281>
+		<name>E_OPEN_FILE_1902</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを開くことができませんでした。</description>
+	</eEB190281>		
+	<eEB190381>
+		<name>E_CREATE_DIR_1903</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディレクトリーを作成できませんでした。</description>
+	</eEB190381>			
+	<eEB190581>
+		<name>E_DEL_FILE_1905</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB190581>
+	<eEB191087>
+		<name>E_HCM_WRITE_1910</name>
+		<title></title><reference></reference><description>この BD ディスクに書き込めませんでした。ディスクが破損しているか、書き込みドライブがこのディスクに対応していません。他のディスクを挿入して、もう一度実行してください。</description>
+	</eEB191087>
+	<eEB191089>
+		<name>E_HCM_DRIVE_UNIT_1910</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが破損している可能性があります。</description>
+	</eEB191089>			
+	<eEB191782>
+		<name>E_HCM_GET_DISCINFO_1917</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク情報を取得できませんでした。</description>
+	</eEB191782>			
+	<eEB191784>
+		<name>E_HCM_FORMAT_DISC_1917</name>
+		<title></title><reference></reference><description>この BD ディスクをフォーマットできませんでした。書き込みドライブは、このディスクに対応していません。</description>
+	</eEB191784>				
+	<eEB191789>
+		<name>E_HCM_WRITE_1917</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) データをディスクに書き込めませんでした。</description>
+	</eEB191789>					
+	<eEB191085>
+		<name>E_NO_ENOUGH_SPACE_1910</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) 書き込みできるディスクの空き容量がありません。</description>
+	</eEB191085>
+	<eEB191183>
+		<name>E_HCM_READ_1911</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスク セクターを読み込めませんでした。</description>
+	</eEB191183>
+	<eEB191E86>
+		<name>E_HCM_DRIVE_UNIT_191E</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクが破損している可能性があります。</description>
+	</eEB191E86>
+
+	<!-- IHDVR -->
+	<eEB1A1A81>
+		<name>E_FS_SET_INFO_1A1A</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディスクのボリューム ラベルを設定できませんでした。</description>
+	</eEB1A1A81>
+	<eEB1A0181>
+		<name>E_CREATE_FILE_1A01</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB1A0181>	
+	<eEB1A0281>
+		<name>E_OPEN_FILE_1A02</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを開くことができませんでした。</description>
+	</eEB1A0281>		
+	<eEB1A0381>
+		<name>E_CREATE_DIR_1A03</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ディレクトリーを作成できませんでした。</description>
+	</eEB1A0381>			
+	<eEB1A0581>
+		<name>E_DEL_FILE_1A05</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルを作成できませんでした。</description>
+	</eEB1A0581>			
+	<eEB1A0B81>
+		<name>E_INVALID_FILENAME_1A0B</name>
+		<title></title><reference></reference><description>説明:\r\n
+(1) ファイルのパス名が無効です。</description>
+	</eEB1A0B81>			
+
+	<!-- IDiscCopy -->
+	<eEB020BAF>
+		<name>E_COPY_ONTHEFLY_020B</name>
+		<title></title><reference></reference>
+		<description>説明:\r\n
+(1) オンザフライ ディスク コピー処理が完了しませんでした。\r\n</description>
+	</eEB020BAF>
+	<eEB020BE2>
+		<name>E_WRT_MEDIUM_ERR_020B</name>
+		<title></title><reference></reference>
+		<description>ディスクに書き込めませんでした。ディスクが破損しているか、書き込みドライブがこのディスクに対応していません。他のディスクを挿入して、もう一度実行してください。\r\n</description>
+	</eEB020BE2>	
+	<eEB020BE3>
+		<name>E_WRT_HARDWARE_ERR_020B</name>
+		<title></title><reference></reference>
+		<description>ディスクに書き込めませんでした。書き込みドライブは、機械のエラーが発生しました。
+このエラーが続く場合、今後の書き込みタスクでは他の書き込みドライブの使用を検討してください。\r\n</description>
+	</eEB020BE3>				
+	<eEB130581>
+		<name>E_WRITE_FILE_1305</name>
+		<title></title><reference></reference>
+		<description>コンピューターのハード ドライブに一時動画ファイルを作成できませんでした。書き込みを行う一時フォルダーのドライブに十分な容量があり、フォルダーに書き込み権限があることを確認してください。\r\n</description>
+	</eEB130581>
+
+<!-- Authoring Engine -->
+<eA0000000>
+<name>
+MUX_E_NOT_INITIALIZED</name>
+<title>
+  マルチプレクサーを初期化できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  マルチプレクサーを初期化できません。
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eA0000000>
+<eA0000001>
+<name>
+MUX_E_WRITE_TARGET_MEDIUM</name>
+<title>
+	データをターゲット ディスクまたはファイルに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	データをターゲット ディスクまたはファイルに書き込めませんでした。
+	次の原因が考えられます。
+	1. ターゲット ディスクまたはファイルが破損しています。
+	2. 書き込みエンジンにエラーが発生しました。
+</description>
+</eA0000001>
+<eA0000002>
+<name>
+MUX_E_START_UP_WRITER</name>
+<title>
+	書き込みを実行できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	書き込みを実行できません。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA0000002>
+<eA0000003>
+<name>
+MUX_E_FORK_BURN_THREAD</name>
+<title>
+  書き込みスレッドを分岐できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  書き込みスレッドを分岐できません。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA0000003>
+<eA0000004>
+<name>
+MUX_E_GET_MUXINFO</name>
+<title>
+  Muxer が無効な MuxWrapInfo を取得しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Muxer が無効な MuxWrapInfo を取得しました。
+</description>
+</eA0000004>
+<eA0000005>
+<name>
+MUX_E_PACKQUEUE_EMPTY</name>
+<title>
+  パック キューが空です。  Muxer は多重化を続行できません。</title>
+<reference>
+</reference>
+<description>
+書き込みに必要なファイルを作成できませんでした。
+提案:
+ 1. 元のファイルにエラーが含まれる可能性があるため、他のソース ファイルを使用します。
+ 2. コンピューターのすべてのドライバーをアップデートします。
+ 3. OS を最新バージョンにアップデートします。
+ 4. ハードウェア アクセラレーション エンコーディングを使用しません。
+</description>
+</eA0000005>
+<eA0000006>
+<name>
+MUX_E_GET_BITRATE</name>
+<title>
+  Muxer が無効なビットレートを取得しました。</title>
+<reference>
+</reference>
+<description>
+書き込みに必要なファイルを作成できませんでした。
+提案:
+ 1. 元のファイルにエラーが含まれる可能性があるため、他のソース ファイルを使用します。
+ 2. コンピューターのすべてのドライバーをアップデートします。
+ 3. OS を最新バージョンにアップデートします。
+</description>
+</eA0000006>
+<eA0000007>
+<name>
+MUX_E_SET_SRCREADER</name>
+<title>
+  Muxer はソース リーダーををプロデューサーに設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Muxer はソース リーダーををプロデューサーに設定できませんでした。
+</description>
+</eA0000007>
+<eA0000008>
+<name>
+MUX_E_CP_MODE</name>
+<title>
+  コンテンツ保護モードは間違っています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  コンテンツ保護モードは間違っています。
+	プロテクト関連 API の呼び出しではなく CP_DISABLE の設定が原因である可能性があります。
+</description>
+</eA0000008>
+<eA0000009>
+<name>
+MUX_E_CP_NOT_SUPPORT</name>
+<title>
+  1. ドライブまたはディスクがコンテンツ保護をサポートしません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  1. ドライブまたはディスクがコンテンツ保護をサポートしません。
+	2. AuthoringMgr がコンテンツ保護をサポートしません。
+</description>
+</eA0000009>
+<eA000000A>
+<name>
+MUX_E_ACCESS_TMPFILE</name>
+<title>
+  AuthoringMgr は一時ファイルへアクセスできませんでした。</title>
+<reference>
+</reference>
+<description>
+書き込みに必要なファイルを作成できませんでした。 一時 (書き出し) フォルダーの空き容量が不足しているか、このフォルダーへアクセスできません。
+提案:
+ 1. ハード ドライブの空き容量を確保する。
+ 2. ファイルの環境設定で書き出しフォルダー パスを変更する。
+</description>
+</eA000000A>
+<e20000000>
+<name>
+MUX_S_VOBU_COMPLETE</name>
+<title>
+  VOBU が生成されました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOBU が生成されました。
+	内部ステータスです。
+</description>
+</e20000000>
+<e20000001>
+<name>
+MUX_S_END_OF_STREAM</name>
+<title>
+  ターゲット ストリームが足りません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ターゲット ストリームが足りません。
+	内部ステータスです。
+</description>
+</e20000001>
+<e20000002>
+<name>
+MUX_S_REACH_END_ADDRESS</name>
+<title>
+  マルチプレクサーが指定した終了セクターに達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  マルチプレクサーが指定した終了セクターに達しました。
+	内部ステータスです。
+</description>
+</e20000002>
+<e20000003>
+<name>
+MUX_S_SUSPENDED</name>
+<title>
+  マルチプレクサーは上部決定で停止されています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  マルチプレクサーは上部決定で停止されています。
+	内部ステータスです。
+</description>
+</e20000003>
+<eA0010000>
+<name>
+ARCHON_E_GEN_DUMP_FILE</name>
+<title>
+  Archon のデバッグ メッセージ ファイルを生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Archon のデバッグ メッセージ ファイルを生成できませんでした。
+  これは内部使用のみです。
+</description>
+</eA0010000>
+<eA0010001>
+<name>
+ARCHON_E_GEN_VIDEO_FILE</name>
+<title>
+  VOB ファイルを生成できませんでした ("VTS_01_1.VOB")。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOB ファイルを生成できませんでした ("VTS_01_1.VOB")。
+	次の原因が考えられます。
+	1. ファイルが破損しています。
+  2. ターゲット ハード ドライブのパスが無効です。
+</description>
+</eA0010001>
+<eA0010002>
+<name>
+ARCHON_E_GEN_MENU_FILE</name>
+<title>
+	メニュー VOB ファイルを生成できませんでした ("VTS_01_0.VOB")。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	メニュー VOB ファイルを生成できませんでした ("VTS_01_0.VOB")。
+	次の原因が考えられます。
+	1. ファイルが破損しています。
+  2. ターゲット ハード ドライブのパスが無効です。
+</description>
+</eA0010002>
+<eA0010003>
+<name>
+ARCHON_E_TE_ABORT</name>
+<title>
+  オーサリング処理がユーザーによって中止されます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーサリング処理がユーザーによって中止されます。
+	ユーザーが中止ボタンを押した場合に起こります。
+</description>
+</eA0010003>
+<eA0010004>
+<name>
+ARCHON_E_NO_WRITER</name>
+<title>
+  書き込みインスタンスが作成されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  書き込みインスタンスが作成されていません。
+	BurningMgr インターフェイス (DiscWriter) をエンジンに設定しない場合に起こる可能性があります。
+</description>
+</eA0010004>
+<eA0010005>
+<name>
+ARCHON_E_NO_DIRECTORY</name>
+<title>
+  DVD- Video の生成先ディレクトリーが設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  DVD- Video の生成先ディレクトリーが設定されていません。
+	コンテンツを書き込むパスをエンジンに設定しない場合に起こる可能性があります。
+</description>
+</eA0010005>
+<eA0010006>
+<name>
+ARCHON_E_GET_MUXINFO</name>
+<title>
+  Muxer は範囲以外の無効なセル インデックスを取得しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Muxer は範囲以外の無効なセル インデックスを取得しました。
+</description>
+</eA0010006>
+<eA0010007>
+<name>
+ARCHON_E_GET_CHAPTER_MARK</name>
+<title>
+  無効なインデックスによる muxinfo を取得しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  無効なインデックスによる muxinfo を取得しました。
+</description>
+</eA0010007>
+<eA0010008>
+<name>
+ARCHON_E_VTSN_RESTRICTION</name>
+<title>
+  VTS 数が 99 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VTS 数が 99 を超えています。
+	(DVD-Video 1.0 の仕様上の制限となります。)
+</description>
+</eA0010008>
+<eA0010009>
+<name>
+ARCHON_E_NO_TRANSCODER</name>
+<title>
+  トランスコーダーが設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  トランスコーダーが設定されていません。
+</description>
+</eA0010009>
+<eA001000D>
+<name>
+ARCHON_E_PATCH_IFO</name>
+<title>
+  DVD テーブル ファイルは存在しません。</title>
+<reference>
+</reference>
+<description>
+提案: 先にディスク フォルダーとして出力し、Power2Go などのライティング ソフトを使用して、そのフォルダーをディスクに書き込みます。
+</description>
+</eA001000D>
+<eA0020000>
+<name>
+GUARDIAN_E_NO_VIDEO_DEFINED</name>
+<title>
+  VCD オーサリング データには、ビデオ クリップが含まれません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VCD オーサリング データには、ビデオ クリップが含まれません。
+	作品には有効なムービー/スライドショー/ストリーム ノードが含まれません。
+</description>
+</eA0020000>
+<eA0020001>
+<name>
+GUARDIAN_E_NO_BUTTON_DEFINED</name>
+<title>
+  VCD オーサリング データにはメニューが含まれますが、ボタンは定義されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VCD オーサリング データにはメニューが含まれますが、ボタンは定義されていません。
+</description>
+</eA0020001>
+<eA0020002>
+<name>
+GUARDIAN_E_NO_CHAPTER_DEFINED</name>
+<title>
+  VCD オーサリング データには動画が含まれますが、チャプター ポイントは定義されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VCD オーサリング データには動画が含まれますが、チャプター ポイントは定義されていません。
+</description>
+</eA0020002>
+<eA0020003>
+<name>
+GUARDIAN_E_INFO_INITIALIZED</name>
+<title>
+  info.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  info.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA0020003>
+<eA0020004>
+<name>
+GUARDIAN_E_INFO_GENERATED</name>
+<title>
+  info.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  info.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eA0020004>
+<eA0020005>
+<name>
+GUARDIAN_E_ENTRIES_INITIALIZED</name>
+<title>
+  entries.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  entries.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA0020005>
+<eA0020006>
+<name>
+GUARDIAN_E_ENTRIES_GENERATED</name>
+<title>
+  entries.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  entries.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eA0020006>
+<eA0020007>
+<name>
+GUARDIAN_E_LOT_INITIALIZED</name>
+<title>
+  lot.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  lot.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA0020007>
+<eA0020008>
+<name>
+GUARDIAN_E_LOT_GENERATED</name>
+<title>
+  lot.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  lot.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eA0020008>
+<eA0020009>
+<name>
+GUARDIAN_E_PSD_INITIALIZED</name>
+<title>
+  psd.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  psd.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA0020009>
+<eA002000A>
+<name>
+GUARDIAN_E_PSD_GENERATED</name>
+<title>
+  psd.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  psd.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eA002000A>
+<eA002000B>
+<name>
+GUARDIAN_E_TRACKS_INITIALIZED</name>
+<title>
+  tracks.svd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  tracks.svd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA002000B>
+<eA002000C>
+<name>
+GUARDIAN_E_TRACKS_GENERATED</name>
+<title>
+  psd.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  psd.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eA002000C>
+<eA002000D>
+<name>
+GUARDIAN_E_SEARCH_INITIALIZED</name>
+<title>
+  search.dat を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  search.dat を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eA002000D>
+<eA002000E>
+<name>
+GUARDIAN_E_SEARCH_GENERATED</name>
+<title>
+  search.dat を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  search.dat を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eA002000E>
+<eA002000F>
+<name>
+GUARDIAN_E_TE_NO_STREAM</name>
+<title>
+  トランスコード エンジンには、ビデオおよびオーディオ ストリームが含まれません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  トランスコード エンジンには、ビデオおよびオーディオ ストリームが含まれません。
+	次の原因が考えられます。
+  1. 入力した動画および音声ソース ファイルが破損しています。
+  2. 入力した動画および音声ソース ファイルは有効な動画ファイルではありません。
+</description>
+</eA002000F>
+<eA0020010>
+<name>
+GUARDIAN_E_TE_ABORT</name>
+<title>
+  ビデオまたはメニュー ファイルのトランスコードを中止します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ビデオまたはメニュー ファイルのトランスコードを中止します。
+	ユーザーが中止ボタンを押した場合に起こる可能性があります。
+</description>
+</eA0020010>
+<eA0020011>
+<name>
+GUARDIAN_E_NO_WRITER</name>
+<title>
+  書き込みインスタンスが作成されません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  書き込みインスタンスが作成されません。
+	BurningMgr インターフェイス (DiscWriter) をエンジンに設定しない場合に起こる可能性があります。
+</description>
+</eA0020011>
+<eA0020012>
+<name>
+GUARDIAN_E_NO_DIRECTORY</name>
+<title>
+  書き込みを行うディレクトリーがありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  書き込みを行うディレクトリーがありません。
+	ソース VCD/SVCD セミフォルダーをエンジンに設定しない場合に起こる可能性があります。
+</description>
+</eA0020012>
+<eA0020013>
+<name>
+GUARDIAN_E_DIFFERENT_VCDDIR</name>
+<title>
+  エンジンの出力フォルダーは書き込みエンジンの入力フォルダーではありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  エンジンの出力フォルダーは書き込みエンジンの入力フォルダーではありません。
+	これは内部設定エラーです。
+</description>
+</eA0020013>
+<eA0020014>
+<name>
+GUARDIAN_E_COPY_SRC_SLIDE</name>
+<title>
+  スライドショーのソース ファイルをターゲット フォルダーにコピーできませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スライドショーのソース ファイルをターゲット フォルダーにコピーできませんでした。
+	ターゲット スライドショー ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eA0020014>
+<eA0020015>
+<name>
+GUARDIAN_E_NO_TRANSCODER</name>
+<title>
+  トランスコーダーが設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  トランスコーダーが設定されていません。
+</description>
+</eA0020015>
+<eA0030000>
+<name>
+GATE_E_VIDEO_STREAM</name>
+<title>
+  ビデオ ストリームが適切に設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ビデオ ストリームが適切に設定されていません。
+  ビデオ ストリームのファイル名が正しく設定されていない場合に起こる可能性があります。
+</description>
+</eA0030000>
+<eA0030001>
+<name>
+GATE_E_AUDIO_STREAM</name>
+<title>
+  オーディオ ストリームが適切に設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーディオ ストリームが適切に設定されていません。
+  オーディオ ストリームのファイル名が正しく設定されていない場合に起こる可能性があります。
+</description>
+</eA0030001>
+<eA0030002>
+<name>
+GATE_E_SP_STREAM</name>
+<title>
+  サブピクチャー ストリームが適切に設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  サブピクチャー ストリームが適切に設定されていません。
+  サブピクチャー ストリームのファイル名が正しく設定されていない場合に起こる可能性があります。
+</description>
+</eA0030002>
+<eA0030003>
+<name>
+GATE_E_INVALID_CHAPTER</name>
+<title>
+  このチャプターのハンドルは無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  このチャプターのハンドルは無効です。
+  合計チャプター数以上のチャプター ハンドルに設定した場合に起こる可能性があります。
+</description>
+</eA0030003>
+<eA0030004>
+<name>
+GATE_E_INVALID_PAGE</name>
+<title>
+  このページ数は無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  このページ数は無効です。
+  合計ページ数以上のページ ハンドルに設定した場合に起こる可能性があります。
+</description>
+</eA0030004>
+<eA0030005>
+<name>
+GATE_E_INVALID_BUTTON</name>
+<title>
+  このボタンのハンドルは無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  このボタンのハンドルは無効です。
+  合計ボタン数以上のボタン ハンドルに設定した場合に起こる可能性があります。
+</description>
+</eA0030005>
+<eA0030006>
+<name>
+GATE_E_BUTTON_GROUP_NOT_CREATED</name>
+<title>
+  ボタン グループが作成されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ボタン グループが作成されていません。
+  ボタン グループを作成せずに直接ボタンが追加される場合に起こる可能性があります。
+</description>
+</eA0030006>
+<eA0030007>
+<name>
+GATE_E_BUTTON_TABLE_FULL</name>
+<title>
+  ボタン テーブルが一杯です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ボタン テーブルが一杯です。
+  合計ボタン数は、1 グループでは 36 未満、
+  2 グループでは 18 未満、3 グループでは 12 ボタン未満である必要があります。
+</description>
+</eA0030007>
+<eA0030008>
+<name>
+GATE_E_INCORRECT_VIDEO_MODE</name>
+<title>
+  この操作は、動画モードでは実行できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は、動画モードでは実行できません。
+</description>
+</eA0030008>
+<eA0030009>
+<name>
+GATE_E_INCORRECT_PROJECT_TYPE</name>
+<title>
+  この操作は、このプロジェクト種類では実行できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は、このプロジェクト種類では実行できません。
+</description>
+</eA0030009>
+<eA003000A>
+<name>
+GATE_E_IMAGE_FILE_NAME</name>
+<title>
+  「Recording Image File"/"Image Description File」名が割り当てられていないか、見つかりません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  「Recording Image File"/"Image Description File」名が割り当てられていないか、見つかりません。
+</description>
+</eA003000A>
+<eA003000B>
+<name>
+GATE_E_OPEN_FILE</name>
+<title>
+  指定したファイルを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  指定したファイルを開くことができませんでした。
+  不明なエラーコードです。 このエラー コードは内部エラーとみなします。
+</description>
+</eA003000B>
+<eA003000C>
+<name>
+GATE_E_IMAGE_TYPE</name>
+<title>
+  このバージョンでは「Recording Image File」タイプには対応していません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  このバージョンでは「Recording Image File」タイプには対応していません。
+</description>
+</eA003000C>
+<eA003000D>
+<name>
+GATE_E_BASE_DIR_PATH</name>
+<title>
+  出力ウィザードのアプリケーションのディレクトリー パスは正しくありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  出力ウィザードのアプリケーションのディレクトリー パスは正しくありません。
+</description>
+</eA003000D>
+<eA003000E>
+<name>
+GATE_E_INVALID_CHAPTER_MARK</name>
+<title>
+  このチャプター マーカーのハンドルは無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  このチャプター マーカーのハンドルは無効です。
+  合計チャプター マーカー数以上のチャプター マーカー ハンドルに設定した場合に起こる可能性があります。
+</description>
+</eA003000E>
+<eA003000F>
+<name>
+GATE_E_INVALID_PARTOFTITLE</name>
+<title>
+  タイトルのこの部分のハンドルは無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトルのこの部分のハンドルは無効です。
+  タイトルの合計パーツ数以上のタイトル パーツ ハンドルに設定した場合に起こる可能性があります。
+</description>
+</eA003000F>
+<eA0030010>
+<name>
+GATE_E_TITLE_NAME</name>
+<title>
+  タイトル名が適切に設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトル名が適切に設定されていません。
+  タイトル名が正しく設定されていない場合に起こる可能性があります。
+</description>
+</eA0030010>
+<eA0030011>
+<name>
+GATE_E_INVALID_ERASE_PTT</name>
+<title>
+  この消去 ptt は無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この消去 ptt は無効です。
+  タイトルの合計消去パーツ数以上のタイトル消去パーツ ハンドルに設定した場合に起こる可能性があります。
+</description>
+</eA0030011>
+<e20030000>
+<name>
+GATE_S_DEFAULT_ATTRIBUTE</name>
+<title>
+  デフォルトの属性を使用するようにしてください。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  デフォルトの属性を使用するようにしてください。
+</description>
+</e20030000>
+<eA0040001>
+<name>
+TRANSCODE_E_SET_INVALIDPARAM</name>
+<title>
+  トランスコード エンジンに無効なパラメーターが送信されました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  トランスコード エンジンに無効なパラメーターが送信されました。
+	これは内部設定エラーです。
+</description>
+</eA0040001>
+<eA0040002>
+<name>
+TRANSCODE_E_NOINTERFACE</name>
+<title>
+  インターフェイスが見つかりません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  インターフェイスが見つかりません。
+	次の原因が考えられます。
+	1. COM オブジェクトの検索が不適切です。
+	2. COM ライブラリーが初期化されていません。
+	3. COM コンポーネントが登録されていません。
+</description>
+</eA0040002>
+<eA0040003>
+<name>
+TRANSCODE_E_NOMEDIATYPE</name>
+<title>
+  メディア ストリームの形式が無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メディア ストリームの形式が無効です。
+	次の原因が考えられます。
+	1. メディア ファイルの形式はサポートされていません。
+	2. ファイルが見つかりません。
+	3. パラメーターまたはこの機能に適用された設定は無効です。 
+	4. DirectShow のフィルターが登録さてていません。
+</description>
+</eA0040003>
+<eA0040004>
+<name>
+TRANSCODE_E_NOTMATCHMEDIATYPE</name>
+<title>
+	メディア ファイルにはターゲット メディア ストリームが含まれません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	メディア ファイルにはターゲット メディア ストリームが含まれません。
+	次の原因が考えられます。
+	1. メディア ファイルの形式はサポートされていません。
+	2. ファイルが見つかりません。
+	3. パラメーターまたはこの機能に適用された設定は無効です。
+	4. DirectShow のフィルターが登録さてていません。 
+</description>
+</eA0040004>
+<eA0040005>
+<name>
+TRANSCODE_E_DISKFULL</name>
+<title>
+  ディスクの容量が一杯です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクの容量が一杯です。
+</description>
+</eA0040005>
+<eA0040006>
+<name>
+TRANSCODE_E_OPENFILEFAIL</name>
+<title>
+  ファイルを作成または開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを作成または開くことができませんでした。
+	次の原因が考えられます。
+	1. ファイル名またはファイル モードが正しくありません。
+	2. 読み取り専用メディアでファイルを作成してください。
+	3. システム リソースが不足しています。
+</description>
+</eA0040006>
+<eA0040007>
+<name>
+TRANSCODE_E_ADDVCDSDFAIL</name>
+<title>
+  画像を VCD スライドに挿入できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  画像を VCD スライドに挿入できませんでした。
+	これは内部論理エラーです。
+</description>
+</eA0040007>
+<eA0040008>
+<name>
+TRANSCODE_E_CLOSEFILEFAIL</name>
+<title>
+  ファイルを閉じることができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを閉じることができませんでした。
+	これは内部論理エラーです。
+</description>
+</eA0040008>
+<eA0040009>
+<name>
+TRANSCODE_E_ADDSVCDSDFAIL</name>
+<title>
+  画像を SVCD スライドに挿入できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  画像を SVCD スライドに挿入できませんでした。
+	これは内部論理エラーです。
+</description>
+</eA0040009>
+<eA004000A>
+<name>
+TRANSCODE_E_SET_DV_RESOLUTION</name>
+<title>
+  DV デコーダーの解像度を設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  DV デコーダーの解像度を設定できませんでした。
+	DV デコーダ設定に関連する書き込み不能なレジストリー キーで起こる可能性があります。
+</description>
+</eA004000A>
+<eA004000B>
+<name>
+TRANSCODE_E_STREAMING_CONNECT</name>
+<title>
+  ストリーミング グラフの接続ができません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ストリーミング グラフの接続ができません。
+	ストリーミング グラフを構築するトランスコーディングに対して
+	不十分なアップストリームによって起こる可能性があります。
+</description>
+</eA004000B>
+<eA004000C>
+<name>
+TRANSCODE_E_GET_PROFILE</name>
+<title>
+  設定に基づいたプロファイルを取得できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  設定に基づいたプロファイルを取得できませんでした。
+	無効な設定またはパラメーターで起こる可能性があります。
+</description>
+</eA004000C>
+<eA004000D>
+<name>
+TRANSCODE_E_LOAD_PROFILE</name>
+<title>
+  *.prx ファイルからプロファイル設定を読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  *.prx ファイルからプロファイル設定を読み込めませんでした。
+	*.prx ファイルが壊れている可能性があります。
+</description>
+</eA004000D>
+<eE0050001>
+<name>
+BUFMGR_E_OUTOFMEMORY</name>
+<title>
+  システム メモリーが不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  システム メモリーが不足しています。
+	システム リソースの不足によって起こります。
+</description>
+</eE0050001>
+<eE0050002>
+<name>
+BUFMGR_E_CREATE_MUTEX</name>
+<title>
+  システム ミューテックスを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  システム ミューテックスを作成できませんでした。
+	システム リソースの不足によって起こります。
+</description>
+</eE0050002>
+<eE0050003>
+<name>
+BUFMGR_E_CREATE_EVENT</name>
+<title>
+  システム イベントを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  システム イベントを作成できませんでした。
+	システム リソースの不足によって起こります。
+</description>
+</eE0050003>
+<eE0060001>
+<name>
+IFO_E_OPEN_FILE</name>
+<title>
+  IFO ファイルを開いて DVD フォルダーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  IFO ファイルを開いて DVD フォルダーを作成できませんでした。
+  次の原因が考えられます。
+  1. システム リソースが不足しています。
+  2. ファイルは存在しますが、属性は読み取り専用です。
+</description>
+</eE0060001>
+<eE0060002>
+<name>
+IFO_E_WRITE_FILE</name>
+<title>
+  DVD フォルダーの作成中、データを IFO ファイルに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  DVD フォルダーの作成中、データを IFO ファイルに書き込めませんでした。
+  ハード ドライブの容量不足時に起こる可能性があります。
+</description>
+</eE0060002>
+<eE0060003>
+<name>
+IFO_E_MOVE_FILE_POINTER</name>
+<title>
+  IFO ファイルのファイル ポインターの位置を移動できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  IFO ファイルのファイル ポインターの位置を移動できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE0060003>
+<eE0060004>
+<name>
+IFO_E_OUTOFMEMORY</name>
+<title>
+  システム メモリーが不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  システム メモリーが不足しています。
+  システム リソースの不足によって起こります。
+</description>
+</eE0060004>
+<eE0060005>
+<name>
+IFO_E_DIM_SIZE</name>
+<title>
+  配列の次元が正しくありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  配列の次元が正しくありません。
+  これは内部論理エラーです。
+</description>
+</eE0060005>
+<eE0060006>
+<name>
+IFO_E_INDEX_OUT_OF_RANGE</name>
+<title>
+  配列のインデックスが SP パレットの範囲外です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  配列のインデックスが SP パレットの範囲外です。
+  これは内部論理エラーです。
+</description>
+</eE0060006>
+<eE0060007>
+<name>
+IFO_E_GET_FILE_POS</name>
+<title>
+  ファイル ポインターの現在の位置を取得できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイル ポインターの現在の位置を取得できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE0060007>
+<eE0060008>
+<name>
+IFO_E_INVALID_PARA</name>
+<title>
+  機能パラメーターが正しくありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  機能パラメーターが正しくありません。
+  これは内部論理エラーです。
+</description>
+</eE0060008>
+<eE0060009>
+<name>
+IFO_E_COPY_FILE</name>
+<title>
+  DVD フォルダーを作成中に、IFO ファイルをBUP ファイルにコピーできませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  DVD フォルダーを作成中に、IFO ファイルをBUP ファイルにコピーできませんでした。
+  次の原因が考えられます。
+  1. IFO ファイルは存在しません。
+  2. BUP ファイルは存在しますが、属性は読み取り専用です。
+  3. ハード ドライブの空き容量が不足しています。
+</description>
+</eE0060009>
+<e60060000> 
+<name>
+IFO_S_NONEEDED_INITIAL_DISC</name>
+<title>
+  ディスクは InitDisc 機能で初期化されましたが、記録されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ ディスクを InitDisc 機能で初期化し、記録されない場合に起こります。
+ 次の原因が考えられます。
+ 1. IFO ファイルは存在しません。
+ 2. ディスクは MVRDisc::InitDisc() などのディスク初期化機能で初期化されました。
+</description>
+</e60060000>
+<eE0070001>
+<name>
+ARBITER_E_DEL_EMPTY_REC</name>
+<title>
+  空の記録は削除できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  空の記録は削除できません。
+  これは内部論理エラーです。
+</description>
+</eE0070001>
+<eE0070002>
+<name>
+ARBITER_E_RECOVER_NONEMPTY_REC</name>
+<title>
+  空でない記録は復元できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  空でない記録は復元できません。
+  これは内部論理エラーです。
+</description>
+</eE0070002>
+<eE0070003>
+<name>
+ARBITER_E_NO_TITLE_THUMBNAIL</name>
+<title>
+  タイトル サムネイルを取得できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトル サムネイルを取得できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE0070003>
+<eE0070004>
+<name>
+ARBITER_E_SEEK_OUT_OF_REC</name>
+<title>
+  記録オフセット LBN が記録サイズ外であるかを確認します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録オフセット LBN が記録サイズ外であるかを確認します。
+  これは内部論理エラーです。
+</description>
+</eE0070004>
+<eE0070005>
+<name>
+ARBITER_E_MERGE_BOUNDARY</name>
+<title>
+  境界線条件の記録エラーを結合します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  境界線条件の記録エラーを結合します。
+	次の原因が考えられます。
+	1. 記録が 1 つしかありません。
+	2. 最初の記録が前の記録に結合されます。
+	3. 最後の記録が次の記録に結合されます。
+</description>
+</eE0070005>
+<eE0070006>
+<name>
+ARBITER_E_MERGE_EMPTY_REC</name>
+<title>
+  空の記録は結合できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  空の記録は結合できません。
+  これは内部論理エラーです。
+</description>
+</eE0070006>
+<eE0070007>
+<name>
+ARBITER_E_VRCHP_EXIST</name>
+<title>
+  挿入された VR チャプターはすでに存在します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  挿入された VR チャプターがすでに存在するか、挿入された VR チャプター ポイントが既存のチャプター ポイントと近すぎます。
+</description>
+</eE0070007>
+<eE0070008>
+<name>
+ARBITER_E_REMOVE_FIRST_VRCHP</name>
+<title>
+  各記録の最初の vr チャプターを削除できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  各記録の最初の vr チャプターを削除できません。
+  これは内部論理エラーです。
+</description>
+</eE0070008>
+<eE0070009>
+<name>
+ARBITER_E_VRCHP_SHOW</name>
+<title>
+  表示する vr チャプターはすでに表示されています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  表示する vr チャプターはすでに表示されています。
+  これは内部論理エラーです。
+</description>
+</eE0070009>
+<eE007000A>
+<name>
+ARBITER_E_VRCHP_HIDE</name>
+<title>
+  非表示にする vr チャプターはすでに非表示になっています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  非表示にする vr チャプターはすでに非表示になっています。
+  これは内部論理エラーです。
+</description>
+</eE007000A>
+<eE007000B>
+<name>
+ARBITER_E_WRITE_PROTECT_REC</name>
+<title>
+  保護されている録画領域に記録しようとする場合に起こる可能性があります。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  保護されている録画領域に記録しようとする場合に起こる可能性があります。
+</description>
+</eE007000B>
+<eE007000C>
+<name>
+ARBITER_E_LOAD_the hard drive</name>
+<title>
+  ハード ドライブから DVD フォルダーを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブから DVD フォルダーを読み込めませんでした。
+  ハード ドライブに未完成の DVD フォルダーがある場合に起こる可能性があります。
+</description>
+</eE007000C>
+<eE007000D>
+<name>
+ARBITER_E_BURN_the hard drive</name>
+<title>
+  ハード ドライブに DVD フォルダーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブに DVD フォルダーを作成できませんでした。
+  次の原因が考えられます。
+  1. ハード ドライブの空き容量が不足しています。
+  2. DVD フォルダーにファイルが存在しますが、属性は読み取り専用です。
+</description>
+</eE007000D>
+<eE007000E>
+<name>
+ARBITER_E_WRITE_SCRATCH</name>
+<title>
+  スクラッチ ファイルに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スクラッチ ファイルに書き込めませんでした。
+  ハード ドライブの容量不足時に起こる可能性があります。
+</description>
+</eE007000E>
+<eE007000F>
+<name>
+ARBITER_E_LOAD_VIDEO_FILE</name>
+<title>
+  ディスクからファイルをコピーできませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクからファイルをコピーできませんでした。
+  次の原因が考えられます。
+  1. ディスクにソース ファイルは存在しません。
+  2. ソース ファイルのサイズは 0 です。
+  3. システム リソースが不足しています。
+  4. ハード ドライブの空き容量が不足しています。
+</description>
+</eE007000F>
+<eE0070010>
+<name>
+ARBITER_E_BURN_VIDEO_FILE</name>
+<title>
+  ディスクに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクに書き込めませんでした。
+  次の原因が考えられます。
+  1. ハード ドライブにソース ファイルは存在しません。
+  2. ソース ファイルが破損している可能性があります。
+</description>
+</eE0070010>
+<eE0070011>
+<name>
+ARBITER_E_GET_DVD_CHP</name>
+<title>
+  データ センターの DVD チャプターを取得できませんでした。チャプター ID が最大数に達している可能性があります。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  データ センターの DVD チャプターを取得できませんでした。チャプター ID が最大数に達している可能性があります。
+  これは内部論理エラーです。
+</description>
+</eE0070011>
+<eE0070012>
+<name>
+ARBITER_E_GET_VR_CHP</name>
+<title>
+  データ センターの vr チャプターを取得できませんでした。チャプター ID が最大数に達している可能性があります。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  データ センターの vr チャプターを取得できませんでした。チャプター ID が最大数に達している可能性があります。
+  これは内部論理エラーです。
+</description>
+</eE0070012>
+<eE0070013>
+<name>
+ARBITER_E_ACTION_ON_EMPTY_REC</name>
+<title>
+  この操作は空の記録では動作しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は空の記録では動作しません。
+  これは内部論理エラーです。
+</description>
+</eE0070013>
+<eE0070014>
+<name>
+ARBITER_E_PROHIBIT_ON_EMPTY_DISC</name>
+<title>
+  この操作は新しいディスクでは動作しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は新しいディスクでは動作しません。
+  新しいディスクの読み込みによって起こる可能性があります。
+</description>
+</eE0070014>
+<eE0070015>
+<name>
+ARBITER_E_PROHIBIT_ON_EMPTY_CONTENT_DISC</name>
+<title>
+  この操作は空のディスクでは動作しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は空のディスクでは動作しません。
+  空ディスクの読み込みによって起こる可能性があります。
+</description>
+</eE0070015>
+<eE0070016>
+<name>
+ARBITER_E_PROHIBIT_ON_PLUSR_DISC</name>
+<title>
+  この操作は -R/+R ディスクでは動作しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は -R/+R ディスクでは動作しません。
+</description>
+</eE0070016>
+<eE0070017>
+<name>
+ARBITER_E_PROHIBIT_ON_PLUSR_CLOSED_DISC</name>
+<title>
+  この操作は -R/+R クローズ ディスクでは動作しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は -R/+R クローズ ディスクでは動作しません。
+</description>
+</eE0070017>
+<eE0070018>
+<name>
+ARBITER_E_MUST_ON_PLUSR_LAST_EMPTY_REC</name>
+<title>
+  この操作は -R/+R ディスクの最後の空の記録ポイントで行う必要があります。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は -R/+R ディスクの最後の空の記録ポイントで行う必要があります。これは内部エラーです。
+</description>
+</eE0070018>
+<eE0070019>
+<name>
+ARBITER_E_ADAPT_ON_CLOSED_PLUSR_DISC</name>
+<title>
+  この操作は -R/+R クローズ ディスクでは動作しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は -R/+R クローズ ディスクでは動作しません。
+</description>
+</eE0070019>
+<eE007001A>
+<name>
+ARBITER_E_PROHIBIT_DEFRAGMENT</name>
+<title>
+  +RW ディスクまたは -RW ディスク (上書きモードでのみ) でのみ操作することができます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  +RW ディスクまたは -RW ディスク (上書きモードでのみ) でのみ操作することができます。
+</description>
+</eE007001A>
+<eE007001B>
+<name>
+ARBITER_E_CREATE_THREAD</name>
+<title>
+  オーサリング スレッドを作成できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーサリング スレッドを作成できません。
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eE007001B>
+<eE007001C>
+<name>
+ARBITER_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スレッド終了待機エラー (WaitForSingleObject)。
+  タイムアウト時間が過ぎ、スレッドの状態が非シグナルの場合に起こります。
+</description>
+</eE007001C>
+<eE007001D>
+<name>
+ARBITER_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  不明な操作のクエリー時間または lbn 進行状況。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  不明な操作のクエリー時間または lbn 進行状況。
+  これは内部論理エラーです。
+</description>
+</eE007001D>
+<eE007001E>
+<name>
+ARBITER_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  非サポート操作のクエリー時間または lbn 進行状況。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  非サポート操作のクエリー時間または lbn 進行状況。
+  これは内部論理エラーです。
+</description>
+</eE007001E>
+<eE007001F>
+<name>
+ARBITER_E_INCORRECT_VIDEO_MODE</name>
+<title>
+  この操作は、動画モードでは実行できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  この操作は、動画モードでは実行できません。
+  これは内部論理エラーです。
+</description>
+</eE007001F>
+<eE0070020>
+<name>
+ARBITER_E_NO_VRCHP_THUMBNAIL</name>
+<title>
+  vr チャプター サムネイルを取得できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  vr チャプター サムネイルを取得できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE0070020>
+<eE0070021>
+<name>
+ARBITER_E_RUNTIME_PALYER</name>
+<title>
+  ランタイム プレーヤーが見つからないか、フォルダーが完全ではありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ランタイム プレーヤーが見つからないか、フォルダーが完全ではありません。
+</description>
+</eE0070021>
+<eE0070022>
+<name>
+ARBITER_E_NO_ENOUGH_SPACE</name>
+<title>
+  記録するディスクの容量が不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録するディスクの容量が不足しています。
+  ディスクの空き容量が不足している可能性があります。
+</description>
+</eE0070022>
+<eE0070023>
+<name>
+ARBITER_E_NO_FRESH_THUMBNAIL</name>
+<title>
+  サムネイルが更新されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  サムネイルが更新されていません。
+  これは内部論理エラーです。
+</description>
+</eE0070023>
+<eE0070024>
+<name>
+ARBITER_E_NOT_VR_FORMAT</name>
+<title>
+  このディスクの動画形式は DVD+VR ではありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  このディスクの動画形式は DVD+VR ではありません。
+</description>
+</eE0070024>
+<e60070001>
+<name>
+ARBITER_I_NEED_ADAPTED</name>
+<title>
+  ディスクを更新する必要があります。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクを更新する必要があります。
+  これは内部論理情報です。
+</description>
+</e60070001>
+<eE0080001>
+<name>
+FORGEWRAP_E_INIT_MUXER</name>
+<title>
+  マルチプレクサーを初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  マルチプレクサーを初期化できませんでした。
+  不明なエラーコードです。 このエラー コードは内部エラーとみなします。
+</description>
+</eE0080001>
+<eE0080002>
+<name>
+FORGEWRAP_E_SEEK_MUXER</name>
+<title>
+  ディスクから指定するアドレスを検索できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクから指定するアドレスを検索できませんでした。
+  ディスクの不具合またはドライブ アクセス エラー時に頻繁に起こります。
+</description>
+</eE0080002>
+<eE0080003>
+<name>
+FORGEWRAP_E_RUN_MUXER</name>
+<title>
+  マルチプレクサー スレッドを起動できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  マルチプレクサー スレッドを起動できませんでした。
+  システム リソースの不足によって起こります。
+</description>
+</eE0080003>
+<eE0080004>
+<name>
+FORGEWRAP_E_COMPLETE_MUXER</name>
+<title>
+  マルチプレクサー スレッドが完了するまで待機できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  マルチプレクサー スレッドが完了するまで待機できませんでした。
+  これは内部エラーです。
+</description>
+</eE0080004>
+<eE0080005>
+<name>
+FORGEWRAP_E_ABORT_MUXER</name>
+<title>
+  マルチプレクサー スレッドを中断できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  マルチプレクサー スレッドを中断できませんでした。
+  マルチプレクサーがビジーの場合に起こる可能性があります。 内部エラーとみなします。
+</description>
+</eE0080005>
+<eE0080006>
+<name>
+FORGEWRAP_E_POSTPROCESS_MUXER</name>
+<title>
+  ナビゲーション データを VOB ファイルに挿入できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ナビゲーション データを VOB ファイルに挿入できませんでした。
+  システム ファイル I/O エラーで起こる可能性があります。
+</description>
+</eE0080006>
+<eE0080007>
+<name>
+FORGEWRAP_E_GETVOBUCOUNT_MUXER</name>
+<title>
+	マルチプレクサーから VOB 番号を照会できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	マルチプレクサーから VOB 番号を照会できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE0080007>
+<eE0080008>
+<name>
+FORGEWRAP_E_GETVOBULBN_MUXER</name>
+<title>
+	マルチプレクサーから VOB アドレスを照会できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	マルチプレクサーから VOB アドレスを照会できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE0080008>
+<eE0080009>
+<name>
+FORGEWRAP_E_GETTMUCOUNT_MUXER</name>
+<title>
+	マルチプレクサーから TMU 番号を照会できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	マルチプレクサーから TMU 番号を照会できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE0080009>
+<eE008000A>
+<name>
+FORGEWRAP_E_GETTMULBN_MUXER</name>
+<title>
+	マルチプレクサーから TMU アドレスを照会できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	マルチプレクサーから TMU アドレスを照会できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE008000A>
+<eE008000B>
+<name>
+FORGEWRAP_E_INIT_SPENC</name>
+<title>
+  サブピクチャー データのバッファーを初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  サブピクチャー データのバッファーを初期化できませんでした。
+  これは使用されていません。 内部エラーとみなします。
+</description>
+</eE008000B>
+<eE008000C>
+<name>
+FORGEWRAP_E_GEN_SPBUF</name>
+<title>
+  サブピクチャーデータをバッファーに生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  サブピクチャーデータをバッファーに生成できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eE008000C>
+<eE008000D>
+<name>
+FORGEWRAP_E_ABORT_BUFMGR</name>
+<title>
+  バッファー マネージャーを中断できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  バッファー マネージャーを中断できませんでした。
+  これは内部エラーです。
+</description>
+</eE008000D>
+<eE008000E>
+<name>
+FORGEWRAP_E_SET_DISCFILEIO</name>
+<title>
+  ディスク ライターを設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスク ライターを設定できませんでした。
+  これは内部エラーです。
+</description>
+</eE008000E>
+<eE008000F>
+<name>
+FORGEWRAP_E_WRITER_LOAD</name>
+<title>
+  ディスクまたはフォルダーを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクまたはフォルダーを読み込めませんでした。
+  挿入ディスクが破損しているか、システムに認識されない場合に起こる可能性があります。
+</description>
+</eE008000F>
+<eE0080010>
+<name>
+FORGEWRAP_E_WRITER_OPEN</name>
+<title>
+  ディスクを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクを開くことができませんでした。
+  挿入ディスクが破損しているか、+VR 形式でない場合に起こる可能性があります。
+</description>
+</eE0080010>
+<eE0080011>
+<name>
+FORGEWRAP_E_WRITER_SEEK</name>
+<title>
+  ディスクから指定するアドレスを検索できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクから指定するアドレスを検索できませんでした。
+  ディスクの不具合またはドライブ アクセス エラー時に頻繁に起こります。
+</description>
+</eE0080011>
+<eE0080012>
+<name>
+FORGEWRAP_E_WRITER_FIND_TAIL</name>
+<title>
+  VOBU のテール ブロックが見つかりません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOBU のテール ブロックが見つかりません。
+  このエラー コードは現在のプロジェクトで使用されていません。 内部エラーとみなします。
+</description>
+</eE0080012>
+<eE0080013>
+<name>
+FORGEWRAP_E_WRITER_READ_DATA</name>
+<title>
+  ディスクからデータを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクからデータを読み込めませんでした。
+  ディスクの不具合またはドライブ アクセス エラー時に頻繁に起こります。
+</description>
+</eE0080013>
+<eE0080014>
+<name>
+FORGEWRAP_E_WRITE_PAD</name>
+<title>
+  ディスクに追加データを書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクに追加データを書き込めませんでした。
+  ディスクの不具合またはドライブ アクセス エラー時に頻繁に起こります。
+</description>
+</eE0080014>
+<eE0080015>
+<name>
+FORGEWRAP_E_DETACH_CELL</name>
+<title>
+  ディスクのセルを分割できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクのセルを分割できませんでした。
+  ディスクの不具合またはドライブ アクセス エラー時に頻繁に起こります。
+</description>
+</eE0080015>
+<eE0080016>
+<name>
+FORGEWRAP_E_ATTACH_CELL</name>
+<title>
+  ディスクの 2 つのセルを結合できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクの 2 つのセルを結合できませんでした。
+  ディスクの不具合またはドライブ アクセス エラー時に頻繁に起こります。
+</description>
+</eE0080016>
+<eE0080017>
+<name>
+FORGEWRAP_E_GET_TEMPFILE</name>
+<title>
+  OS から一時ファイル名を取得できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  OS から一時ファイル名を取得できませんでした。
+  これは内部エラーです。
+</description>
+</eE0080017>
+<eE0080018>
+<name>
+FORGEWRAP_E_OPEN_TEMPFILE</name>
+<title>
+  一時ファイルを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  一時ファイルを開くことができませんでした。
+	次の原因が考えられます。
+	1. ファイルが破損しています。
+  2. ターゲット ハード ドライブのパスが無効です。
+</description>
+</eE0080018>
+<eE0080019>
+<name>
+FORGEWRAP_E_NO_AUDIO_STREAM</name>
+<title>
+  指定するファイルからオーディオ ストリームが見つかりません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  指定するファイルからオーディオ ストリームが見つかりません。
+  メディア ファイルに音声データが含まれない場合に起こる可能性があります。
+</description>
+</eE0080019>
+<eE008001A>
+<name>
+FORGEWRAP_E_GET_AUDIO_DURATION</name>
+<title>
+  現在のメディア ファイルの音声長さは 0 です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  現在のメディア ファイルの音声長さは 0 です。
+</description>
+</eE008001A>
+<eE008001B>
+<name>
+FORGEWRAP_E_TRUNCATE_VOB</name>
+<title>
+  VTSTT_VOBS を切り捨て中にエラーが発生しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VTSTT_VOBS を切り捨て中にエラーが発生しました。
+</description>
+</eE008001B>
+<eE008001C>
+<name>
+FORGEWRAP_E_DEFRAGMENT</name>
+<title>
+  +VR ディスクのデータを移動できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  +VR ディスクのデータを移動できませんでした。
+  ディスクの不具合またはドライブ アクセス エラー時に頻繁に起こります。
+</description>
+</eE008001C>
+<eE008001D>
+<name>
+FORGEWRAP_E_CONNECT_READER</name>
+<title>
+  ストリーミング ソース リーダーに接続できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ストリーミング ソース リーダーに接続できませんでした。
+  オーディオまたはビデオ ストリームにすでに接続される場合に起こる可能性があります。
+</description>
+</eE008001D>
+<eE008001E>
+<name>
+FORGEWRAPR_E_QRY_PTS_NONE_SUPPORT_SRC_TYPE</name>
+<title>
+  現在のソースの合計時間を確認できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  現在のソースの合計時間を確認できません。
+  時間検索が現在のソース タイプをサポートしていない場合に起こります。
+  内部エラーとみなします。
+</description>
+</eE008001E>
+<eE008001F>
+<name>
+FORGEWRAP_E_OUT_OF_DISC_SPACE</name>
+<title>
+  記録するディスクの容量が不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録するディスクの容量が不足しています。
+</description>
+</eE008001F>
+<eE0080020>
+<name>
+FORGEWRAP_E_FIND_VOBU_END_ADDRESS</name>
+<title>
+  vob アドレスが範囲外または検索に失敗しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  vob アドレスが範囲外または検索に失敗しました。
+  内部エラーとみなします。
+</description>
+</eE0080020>
+<eE0080021>
+<name>
+FORGEWRAP_E_GET_KEY_FRAME_NUMBER</name>
+<title>
+  Muxer がキー フレーム番号エラーを取得します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Muxer がキー フレーム番号エラーを取得します。
+  内部エラーとみなします。
+</description>
+</eE0080021>
+<eE0080022>
+<name>
+FORGEWRAP_E_OUT_OF_CIDN</name>
+<title>
+  C_IDN がありません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  C_IDN がありません
+  内部エラーとみなします。
+</description>
+</eE0080022>
+<eE0080023>
+<name>
+FORGEWRAP_E_OUT_OF_VOBIDN</name>
+<title>
+  VOB_IDN がありません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOB_IDN がありません
+  内部エラーとみなします。
+</description>
+</eE0080023>
+<eE0080024>
+<name>
+FORGEWRAP_E_OUT_OF_CELL_IN_PGC</name>
+<title>
+	1 PGC のセル数が 255 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	1 PGC のセル数が 255 を超えています。
+	これは内部論理エラーです。
+</description>
+</eE0080024>
+<eE0080025>
+<name>
+FORGEWRAP_E_GET_CHAPTER_MARK</name>
+<title>
+  無効なインデックスにより muxinfo を取得しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  無効なインデックスにより muxinfo を取得しました。
+</description>
+</eE0080025>
+<eE0080026>
+<name>
+FORGEWRAP_E_MENU_TRANSCODER</name>
+<title>
+  メニュー トランスコーダーが MuxerGenMenu の前に設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー トランスコーダーが MuxerGenMenu の前に設定されていません。
+</description>
+</eE0080026>
+<eE0090001>
+<name>
+MENUWRAP_E_OPEN_FILE</name>
+<title>
+  メニュー作成用に指定したリソース ファイルを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー作成用に指定したリソース ファイルを開くことができませんでした。
+	ファイル名またはファイル モードが正しくない場合に起こる可能性があります。
+</description>
+</eE0090001>
+<eE0090002>
+<name>
+MENUWRAP_E_CREATE_TEMP_FILE</name>
+<title>
+  メニュー作成用の一時ファイルを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー作成用の一時ファイルを作成できませんでした。
+	次の原因が考えられます。
+	1. ファイル名またはファイル モードが正しくありません。
+	2. 読み取り専用メディアでファイルを作成してください。
+	3. システム リソースが不足しています。
+</description>
+</eE0090002>
+<eE0090003>
+<name>
+MENUWRAP_E_LOAD_MENU_LAYOUT</name>
+<title>
+  ディスクからメニュー レイアウトを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクからメニュー レイアウトを読み込めませんでした。
+  メニュー レイアウト ファイルが壊れているか、ファイルがディスクにない場合に起こります。
+</description>
+</eE0090003>
+<eE0090004>
+<name>
+MENUWRAP_E_MATERIAL_LOSS</name>
+<title>
+  メニュー レイアウト ファイルが必要なすべての素材を含んでいません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー レイアウト ファイルが必要なすべての素材を含んでいません。
+  メニュー レイアウト ファイルが正しくないか、壊れている場合に起こります。
+</description>
+</eE0090004>
+<eE0090005>
+<name>
+MENUWRAP_E_READ_FILE</name>
+<title>
+  メニュー レイアウト ファイルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー レイアウト ファイルを読み込めませんでした。
+  メニュー レイアウト ファイルが正しくないか、壊れている場合に起こります。
+</description>
+</eE0090005>
+<eE0090006>
+<name>
+MENUWRAP_E_WRITE_FILE</name>
+<title>
+  メニュー レイアウト ファイルに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー レイアウト ファイルに書き込めませんでした。
+	次の原因が考えられます。
+	1. ファイル名またはファイル モードが正しくありません。
+	2. 読み取り専用メディアでファイルを作成してください。
+	3. システム リソースが不足しています。
+</description>
+</eE0090006>
+<eE0090007>
+<name>
+MENUWRAP_E_WRONG_DESCRIPTION_FILE</name>
+<title>
+  メニュー レイアウトの記述ファイルが破損しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー レイアウトの記述ファイルが破損しています。
+</description>
+</eE0090007>
+<eE0090008>
+<name>
+MENUWRAP_E_DESCRIPTION_FILE_NOT_EXIST</name>
+<title>
+  メニュー レイアウトの記述ファイルが存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー レイアウトの記述ファイルが存在しません。
+</description>
+</eE0090008>
+<eE00A0001>
+<name>
+VRMIWRAP_E_OPEN_FILE</name>
+<title>
+  ファイルを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを開くことができませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00A0001>
+<eE00A0002>
+<name>
+VRMIWRAP_E_READ_TABLE</name>
+<title>
+  VRMI テーブルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VRMI テーブルを読み込めませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00A0002>
+<eE00A0003>
+<name>
+VRMIWRAP_E_CHAR_SET</name>
+<title>
+  VRMI テーブルを生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VRMI テーブルを生成できませんでした。
+  無効の文字セットによって起こる可能性があります。
+</description>
+</eE00A0003>
+<eE00B0001>
+<name>
+BURN_E_UNKNOWN_DISC</name>
+<title>
+  ディスク タイプが不明です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスク タイプが不明です。
+  不適切または不良ディスクによって起こる可能性があります。
+</description>
+</eE00B0001>
+<eE00B0002>
+<name>
+BURN_E_CREATE_DIR</name>
+<title>
+  ディレクトリーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディレクトリーを作成できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0002>
+<eE00B0003>
+<name>
+BURN_E_CREATE_FILE</name>
+<title>
+  ファイルを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを作成できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0003>
+<eE00B0004>
+<name>
+BURN_E_OPEN_FILE</name>
+<title>
+  ファイルを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを開くことができませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0004>
+<eE00B0005>
+<name>
+BURN_E_READ_FILE</name>
+<title>
+  ファイルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを読み込めませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0005>
+<eE00B0006>
+<name>
+BURN_E_WRITE_FILE</name>
+<title>
+  ファイルを書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを書き込めませんでした。
+  次の原因が考えられます。
+  1. ディスクが不良しています。
+  2. ディスクの容量が一杯です。
+</description>
+</eE00B0006>
+<eE00B0007>
+<name>
+BURN_E_FILE_NOT_EXIST</name>
+<title>
+  ファイルが存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルが存在しません。
+  これは内部論理エラーです。
+</description>
+</eE00B0007>
+<eE00B0008>
+<name>
+BURN_E_DRIVE_NUM</name>
+<title>
+  ドライブ数が 26 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ドライブ数が 26 を超えています。
+  これは内部論理エラーです。
+</description>
+</eE00B0008>
+<eE00B0009>
+<name>
+BURN_E_DRIVE_NOT_FOUND</name>
+<title>
+  選択したドライブが見つかりません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  選択したドライブが見つかりません。
+  これは内部論理エラーです。
+</description>
+</eE00B0009>
+<eE00B000A>
+<name>
+BURN_E_PROHIBIT_FORMAT_DISC</name>
+<title>
+  ディスクをフォーマットできませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクをフォーマットできませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B000A>
+<eE00B000B>
+<name>
+BURN_E_PROHIBIT_ERASE_DISC</name>
+<title>
+  ディスクを消去できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクを消去できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B000B>
+<eE00B000C>
+<name>
+BURN_E_PROHIBIT_QUERY_PROGRESS</name>
+<title>
+  ディスクのフォーマットまたは消去進捗情報がありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクのフォーマットまたは消去進捗情報がありません。
+  これは内部論理エラーです。
+</description>
+</eE00B000C>
+<eE00B000D>
+<name>
+BURN_E_PROHIBIT_WRITE_TEMP_LEADOUT</name>
+<title>
+  ディスクにリード アウトを書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクにリード アウトを書き込めませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B000D>
+<eE00B000E>
+<name>
+BURN_E_PROHIBIT_FINALIZE_DISC</name>
+<title>
+  ディスクをファイナライズできませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクをファイナライズできませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B000E>
+<eE00B000F>
+<name>
+BURN_E_PROHIBIT_RESERVE_TRACK</name>
+<title>
+  ディスクのトラック予約ができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクのトラック予約ができませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B000F>
+<eE00B0010>
+<name>
+BURN_E_PROHIBIT_RESERVE_BUFFER</name>
+<title>
+  ディスクのバッファー予約ができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクのバッファー予約ができませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0010>
+<eE00B0011>
+<name>
+BURN_E_PROHIBIT_QUICK_FORMAT</name>
+<title>
+  ディスクをクイック フォーマットできませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクをクイック フォーマットできませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0011>
+<eE00B0012>
+<name>
+BURN_E_NO_FILES_TO_GEN_DISC_ID</name>
+<title>
+  ディスク ID を生成するファイルがありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスク ID を生成するファイルがありません。
+  ディスク ID を生成するソース ファイルがない場合に起こる可能性があります。
+</description>
+</eE00B0012>
+<eE00B0013>
+<name>
+BURN_E_DISC_ID_NOT_MATCH</name>
+<title>
+  ディスク ID が一致しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスク ID が一致しません。
+  これは内部論理エラーです。
+</description>
+</eE00B0013>
+<eE00B0014>
+<name>
+BURN_E_DRIVE_SPEED_NUM</name>
+<title>
+  範囲外の速度を選択しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  範囲外の速度を選択しています。
+  これは内部論理エラーです。
+</description>
+</eE00B0014>
+<eE00B0015>
+<name>
+BURN_E_DELETE_FILE</name>
+<title>
+  ファイルを削除できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを削除できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0015>
+<eE00B0016>
+<name>
+BURN_E_OPEN_the hard drive_FILE</name>
+<title>
+  ハード ドライブのファイルを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブのファイルを開くことができませんでした。
+  次の原因が考えられます。
+  1. システム リソースが不足しています。
+  2. ファイルは存在しますが、属性は読み取り専用です。
+</description>
+</eE00B0016>
+<eE00B0017>
+<name>
+BURN_E_IFO_BASE_ADDRESS</name>
+<title>
+  (FS + IFO データ) > 32M.</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  (FS + IFO データ) > 32M.
+  これは内部論理エラーです。
+</description>
+</eE00B0017>
+<eE00B0018>
+<name>
+BURN_E_READ_the hard drive_FILE</name>
+<title>
+  ハード ドライブからファイルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブからファイルを読み込めませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B0018>
+<eE00B0019>
+<name>
+BURN_E_WRITE_the hard drive_FILE</name>
+<title>
+  ハード ドライブにファイルを書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブにファイルを書き込めませんでした。
+  ハード ドライブが一杯の可能性があります。
+</description>
+</eE00B0019>
+<eE00B001A>
+<name>
+BURN_E_the hard drive_FULL</name>
+<title>
+  ハード ドライブの容量が一杯です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブの容量が一杯です。
+</description>
+</eE00B001A>
+<eE00B001B>
+<name>
+BURN_E_CLOSE_the hard drive_FILE</name>
+<title>
+  ハード ドライブのファイルを閉じることができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブのファイルを閉じることができませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B001B>
+<eE00B001C>
+<name>
+BURN_E_DISC_FINALIZED</name>
+<title>
+  ディスクはすでにファイナライズされています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクはすでにファイナライズされています。
+  ファイナライズされた +R/-R ディスクを初期化する場合に起こる可能性があります。
+</description>
+</eE00B001C>
+<eE00B001D>
+<name>
+BURN_E_NOT_SUPPORT_DISC_TYPE</name>
+<title>
+  新しい -RW ディスク (SR モード) には対応していません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  新しい -RW ディスク (SR モード) には対応していません。
+</description>
+</eE00B001D>
+<eE00B001E>
+<name>
+BURN_E_DELETE_DIR</name>
+<title>
+  ディレクトリーを削除できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディレクトリーを削除できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B001E>
+<eE00B001F>
+<name>
+BURN_E_PROHIBIT_SEND_OPC_INFO</name>
+<title>
+  ディスクに OPC 情報を送信できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクに OPC 情報を送信できませんでした。
+  これは内部論理エラーです。
+</description>
+</eE00B001F>
+<eE00C0001>
+<name>
+UTILITY_E_PHOTOCOLLECTOR_VIDEO_STREAM</name>
+<title>
+  ビデオ ストリームがありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ビデオ ストリームがありません。
+  これは内部論理エラーです。
+</description>
+</eE00C0001>
+<eE00C0002>
+<name>
+UTILITY_E_PHOTOCOLLECTOR_AUDIO_STREAM</name>
+<title>
+  オーディオ ストリームがありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーディオ ストリームがありません。
+  これは内部論理エラーです。
+</description>
+</eE00C0002>
+<eE00D0001>
+<name>
+STARGATE_E_NO_CONNECT_ARBITER</name>
+<title>
+  アービター エンジンが接続されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  アービター エンジンが接続されていません。
+  初期化エンジンに InitAuthorPVR() を呼び出さない場合に起こる可能性があります。
+</description>
+</eE00D0001>
+<eE00D0002>
+<name>
+STARGATE_E_ABORT_BATCH_MODE</name>
+<title>
+  オーサリング処理がユーザーによって中止されます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーサリング処理がユーザーによって中止されます。
+	ユーザーが初期化中止を行うことで起こります。
+</description>
+</eE00D0002>
+<eE00D0003>
+<name>
+STARGATE_E_RUN_BATCH_ON_FINALIZE_PLUSR</name>
+<title>
+  ファイナライズ済み +R ディスクでバッチ モードを実行します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイナライズ済み +R ディスクでバッチ モードを実行します。
+  ファイナライズされたディスクは編集できません。
+</description>
+</eE00D0003>
+<eE00D0004>
+<name>
+STARGATE_E_NO_EMPTY_SPACE</name>
+<title>
+  記録する空き容量がありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録する空き容量がありません。
+  バッチ モードは必ずしも空のタイトルを表示するわけではないので、現在のプロジェクトでは使用されていません。
+  内部エラーとみなします。
+</description>
+</eE00D0004>
+<eE00D0005>
+<name>
+STARGATE_E_PLUSR_RECORD_ON_DELETED_REC</name>
+<title>
+  + R の削除済み記録に記録されます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  + R の削除済み記録に記録されます。
+  + R ディスクの削除済み記録タイトルに上書きできません。 このエラー コードは内部エラーとみなします。
+</description>
+</eE00D0005>
+<eE00D0006>
+<name>
+STARGATE_E_NO_CREATE_ARBITER</name>
+<title>
+  アービター エンジンが作成されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  アービター エンジンが作成されていません。
+  初期化エンジンに InitAuthorPVR() を呼び出さない場合に起こる可能性があります。
+</description>
+</eE00D0006>
+<eE00D0007>
+<name>
+STARGATE_E_NOT_SUPPORT_DISC_TYPE</name>
+<title>
+  バッチ モードはこのディスク タイプに対応していません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  バッチ モードはこのディスク タイプに対応していません。
+  -VR の -R / +R は無効です。 +VR の RAM は無効です。
+</description>
+</eE00D0007>
+<eE00D0008>
+<name>
+STARGATE_E_NOT_IMPLEMENT</name>
+<title>
+  このインターフェイスはこの API に対応していません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  このインターフェイスはこの API に対応していません。
+  この API を呼び出すことはできません。
+</description>
+</eE00D0008>
+<eE00D0009>
+<name>
+STARGATE_E_NOT_MATCH_TITLE</name>
+<title>
+  BATTitle 数とディスク タイトル数が一致しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BATTitle 数とディスク タイトル数が一致しません。
+  BATTitle のリンク リスト数は、ディスク タイトル数以下である必要があります。
+</description>
+</eE00D0009>
+<eE00D000A>
+<name>
+STARGATE_E_NOT_SUPPORT_ADAPT_TYPE</name>
+<title>
+  クエリー モードはこのアダプター タイプに対応していません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  クエリー モードはアダプター タイプに対応していません。
+  +R / -R ディスクのデフラグ ディスク操作の実行時に起こる可能性があります。
+</description>
+</eE00D000A>
+<eE00D000B>
+<name>
+STARGATE_E_NOT_PLAY_LIST_TITLE</name>
+<title>
+  再生リスト タイトル チェーンに再生リスト タイトル タイムライン以外のものがあります。 </title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  再生リスト タイトル チェーンに再生リスト タイトル タイムライン以外のものがあります。
+  BAT_TL_PLAYLIST タイプ以外の再生リストをエンジンに設定した場合に起こる可能性があります。
+  内部エラーとみなします。
+  
+</description>
+</eE00D000B>
+<eE00D000C>
+<name>
+STARGATE_E_NO_CREATE_AUTEUR</name>
+<title>
+  オーサー エンジンを作成しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーサー エンジンを作成しません。
+  初期化エンジンに InitAuthorMVR() を呼び出さない場合に起こる可能性があります。
+</description>
+</eE00D000C>
+<eE00D000D>
+<name>
+STARGATE_E_NOT_SUPPORT_CHP_REORDER</name>
+<title>
+  オーサーでは元プログラムのチャプター並べ替えはできません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーサーでは元プログラムのチャプター並べ替えはできません。
+  -VR では、現在この機能に対応していません。
+</description>
+</eE00D000D>
+<eE00D000E>
+<name>
+STARGATE_E_DISC_EMPTY</name>
+<title>
+  ディスクが空で、ナビゲーション構造を読み込めません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクが空で、ナビゲーション構造を読み込めません。
+  編集を行うために空ディスクを読み込もうとして起こる可能性があります。
+</description>
+</eE00D000E>
+<eE00D000F>
+<name>
+STARGATE_E_OUT_OF_FREE_SPACE</name>
+<title>
+	ディスクの空き容量が不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	ディスクの空き容量が不足しています。
+</description>
+</eE00D000F>
+<eE00D0010>
+<name>
+STARGATE_E_NO_TRANSCODER</name>
+<title>
+	トランスコーダーが設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	トランスコーダーが設定されていません。
+</description>
+</eE00D0010>
+<eE00D0011>
+<name>
+STARGATE_E_NOT_EDITABLE</name>
+<title>
+	挿入されたディスク コンテンツは編集できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	挿入されたディスク コンテンツは編集できません。
+</description>
+</eE00D0011>
+<eE00D0012>
+<name>
+STARGATE_E_NO_CREATE_AVATAR</name>
+<title>
+  アバター エンジンを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  アバター エンジンを作成できませんでした。
+  初期化エンジンに InitAuthorBRE() を呼び出さない場合に起こる可能性があります。
+</description>
+</eE00D0012>
+<eE00D0013>
+<name>
+STARGATE_E_NOT_BRE_PLAY_LIST</name>
+<title>
+  BRE 再生リスト チェーンに BRE 再生リスト タイムライン以外のものがあります。 </title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BRE 再生リスト チェーンに BRE 再生リスト タイムライン以外のものがあります。
+  BAT_TL_ORIREALPLAYLIST、BAT_TL_DISCREALPLAYLIST、BAT_TL_ORIVIRTUALPLAYLIST、BAT_TL_DISCVIRTUALPLAYLIST タイプ以外の再生リストをエンジンに設定した場合に起こる可能性があります。
+  内部エラーとみなします。
+  
+</description>
+</eE00D0013>
+<eA00E0000>
+<name>
+AUTEUR_E_INVALID_FORMAT</name>
+<title>
+  IFO 形式は無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  IFO 形式は無効です。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が修正されています。
+	2. VR_MANGR.IFO で一部のフィールドが無効です。
+</description>
+</eA00E0000>
+<eA00E0001>
+<name>
+AUTEUR_E_BAD_NAV_DATA</name>
+<title>
+  ナビゲーション データが無効です。IFO ファイルがあるかどうか確認してください。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ナビゲーション データが無効です。IFO ファイルがあるかどうか確認してください。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO で一部のナビゲーション フィールド(情報) が無効です。
+</description>
+</eA00E0001>
+<eA00E0002>
+<name>
+AUTEUR_E_DATA_NOT_EXIST</name>
+<title>
+  IFO データは存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  IFO データは存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO の一部のフィールドが無視されたか空です。
+</description>
+</eA00E0002>
+<eA00E0003>
+<name>
+AUTEUR_E_DATA_OUT_OF_RANGE</name>
+<title>
+  IFO データが範囲を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  IFO データが範囲を超えています。
+	次の原因が考えられます。
+	1. 検索データは VR_MANGR.IFO で範囲外です。
+</description>
+</eA00E0003>
+<eA00E0004>
+<name>
+AUTEUR_E_PGCI_NOT_EXIST</name>
+<title>
+  PGCI (プログラム チェーン情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  PGCI (プログラム チェーン情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には PGCI (プログラム チェーン情報) テーブルが含まれません。
+</description>
+</eA00E0004>
+<eA00E0005>
+<name>
+AUTEUR_E_PGI_NOT_EXIST</name>
+<title>
+  PGI (プログラム情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  PGI (プログラム情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には PGI (プログラム情報) テーブルが含まれません。
+</description>
+</eA00E0005>
+<eA00E0006>
+<name>
+AUTEUR_E_CI_NOT_EXIST</name>
+<title>
+  CI (セル情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  CI (セル情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には CI (セル情報) テーブルが含まれません。
+</description>
+</eA00E0006>
+<eA00E0007>
+<name>
+AUTEUR_E_EP_NOT_EXIST</name>
+<title>
+  EP (エントリー ポイント) が存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  EP (エントリー ポイント) が存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には EP (エントリー ポイント) テーブルが含まれません。
+</description>
+</eA00E0007>
+<eA00E0008>
+<name>
+AUTEUR_E_PL_SRP_NOT_EXIST</name>
+<title>
+  PL_SRP (プレイリスト検索ポイント) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  PL_SRP (プレイリスト検索ポイント) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には PL_SRP (プレイリスト検索ポイント) テーブルが含まれません。
+</description>
+</eA00E0008>
+<eA00E0009>
+<name>
+AUTEUR_E_M_VOBI_NOT_EXIST</name>
+<title>
+  M_VOBI (ムービー VOB 情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  M_VOBI (ムービー VOB 情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には M_VOBI (ムービー VOB 情報) テーブルが含まれません。
+</description>
+</eA00E0009>
+<eA00E000A>
+<name>
+AUTEUR_E_M_VOB_STI_NOT_EXIST</name>
+<title>
+	次の原因が考えられます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には M_VOBI (ムービー VOB 情報) テーブルが含まれません。
+</description>
+</eA00E000A>
+<eA00E000B>
+<name>
+AUTEUR_E_TMAP_GI_NOT_EXIST</name>
+<title>
+  TMAP_GI (タイム マップ一般情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  TMAP_GI (タイム マップ一般情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には TMAP_GI (タイム マップ一般情報) テーブルが含まれません。
+</description>
+</eA00E000B>
+<eA00E000C>
+<name>
+AUTEUR_E_TM_ENT_NOT_EXIST</name>
+<title>
+  TM_ENT (タイム エントリー) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  TM_ENT (タイム エントリー) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には TM_ENT (タイム エントリー) テーブルが含まれません。
+</description>
+</eA00E000C>
+<eA00E000D>
+<name>
+AUTEUR_E_VOBU_ENT_NOT_EXIST</name>
+<title>
+  VOBU_ENT (VOBU エントリー) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOBU_ENT (VOBU エントリー) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には VOBU_ENT (VOBU エントリー) テーブルが含まれません。
+</description>
+</eA00E000D>
+<eA00E000E>
+<name>
+AUTEUR_E_C_EPI_NOT_EXIST</name>
+<title>
+  C_EPI (セル エントリー ポイント情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  C_EPI (セル エントリー ポイント情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には C_EPI (セル エントリー ポイント情報) テーブルが含まれません。
+</description>
+</eA00E000E>
+<eA00E000F>
+<name>
+AUTEUR_E_S_VOGI_NOT_EXIST</name>
+<title>
+  S_VOGI (静止 VOB グループ情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  S_VOGI (静止 VOB グループ情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_VOGI (静止 VOB グループ情報) テーブルが含まれません。
+</description>
+</eA00E000F>
+<eA00E0010>
+<name>
+AUTEUR_E_S_VOB_STI_NOT_EXIST</name>
+<title>
+  S_VOB_STI (静止 VOB グループ ストリーム情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  S_VOB_STI (静止 VOB グループ ストリーム情報) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_VOB_STI (静止 VOB グループ ストリーム情報) テーブルが含まれません。
+</description>
+</eA00E0010>
+<eA00E0011>
+<name>
+AUTEUR_E_S_VOB_ENT_NOT_EXIST</name>
+<title>
+  S_VOB_ENT (静止 VOB エントリー) は存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  S_VOB_ENT (静止 VOB エントリー) は存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_VOB_ENT (静止 VOB エントリー) テーブルが含まれません。
+</description>
+</eA00E0011>
+<eA00E0012>
+<name>
+AUTEUR_E_S_AAGI_NOT_EXIST</name>
+<title>
+  S_AAGI (静止追加音声一般情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  S_AAGI (静止追加音声一般情報) が存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_AAGI (静止追加音声一般情報) テーブルが含まれません。
+</description>
+</eA00E0012>
+<eA00E0013>
+<name>
+AUTEUR_E_S_AA_STI_NOT_EXIST</name>
+<title>
+  S_AA_STI (静止追加音声ストリーム情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  S_AA_STI (静止追加音声ストリーム情報) が存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_AA_STI (静止追加音声ストリーム情報) テーブルが含まれません。
+</description>
+</eA00E0013>
+<eA00E0014>
+<name>
+AUTEUR_E_AAENT_NOT_EXIST</name>
+<title>
+  AAENT (静止追加音声エントリー) が存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  AAENT (静止追加音声エントリー) が存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には AAENT (静止追加音声エントリー) テーブルが含まれません。
+</description>
+</eA00E0014>
+<eA00E0015>
+<name>
+AUTEUR_E_TXTDTI_NOT_EXIST</name>
+<title>
+  TXTDTI (テキスト データ情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  TXTDTI (テキスト データ情報) が存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には TXTDTI (テキスト データ情報) テーブルが含まれません。
+</description>
+</eA00E0015>
+<eA00E0016>
+<name>
+AUTEUR_E_MNFITI_NOT_EXIST</name>
+<title>
+  MNFITI (製造元情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  MNFITI (製造元情報) が存在しません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には MNFITI (製造元情報) テーブルが含まれません。
+</description>
+</eA00E0016>
+<eA00E0017>
+<name>
+AUTEUR_E_OUT_OF_MEMORY</name>
+<title>
+  システム メモリーが不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  システム メモリーが不足しています。
+</description>
+</eA00E0017>
+<eA00E0018>
+<name>
+AUTEUR_E_WRITESIZE_NOT_BUFFERSIZE</name>
+<title>
+  書き込みサイズがバッファー サイズと等しくありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  書き込みサイズがバッファー サイズと等しくありません。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO を書き込み時に、書き込みサイズがバッファー サイズと一致しません。
+</description>
+</eA00E0018>
+<eA00E0019>
+<name>
+AUTEUR_E_FILE_SIZE_ZERO</name>
+<title>
+  ファイル サイズが 0 です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイル サイズが 0 です。
+</description>
+</eA00E0019>
+<eA00E001A>
+<name>
+AUTEUR_E_READ_FILE_FAIL</name>
+<title>
+  ファイルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルを読み込めませんでした。
+</description>
+</eA00E001A>
+<eA00E001B>
+<name>
+AUTEUR_E_WRITE_FILE_FAIL</name>
+<title>
+  ファイルに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ファイルに書き込めませんでした。
+</description>
+</eA00E001B>
+<eA00E001C>
+<name>
+AUTEUR_E_DELETE_PLAYLIST</name>
+<title>
+  プレイリストを削除できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストを削除できませんでした。
+	次の原因が考えられます。
+	1. 無効のプレイリスト番号を選択して削除しました。
+</description>
+</eA00E001C>
+<eA00E001D>
+<name>
+AUTEUR_E_DELETE_PLAYLIST_CHAPTER</name>
+<title>
+  プレイリストのチャプターを削除できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストのチャプターを削除できませんでした。
+	次の原因が考えられます。
+	1. 無効のプレイリストのチャプター番号を選択して削除しました。
+	2. チャプターが存在しません。
+</description>
+</eA00E001D>
+<eA00E001E>
+<name>
+AUTEUR_E_PLAYLIST_NOT_EXIST</name>
+<title>
+  プレイリストが存在しません。 </title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストが存在しません。 
+</description>
+</eA00E001E>
+<eA00E001F>
+<name>
+AUTEUR_E_LOAD_DISC</name>
+<title>
+  ディスクを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクを読み込めませんでした。
+	次の原因が考えられます。
+	1. ディスクが破損しています。
+	2. スライド ソースの読み込みが完了していません。
+</description>
+</eA00E001F>
+<eA00E0020>
+<name>
+AUTEUR_E_LOAD_IFO_FILE</name>
+<title>
+  ディスクから IFO ファイルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクから IFO ファイルを読み込めませんでした。
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO が破損しています。
+</description>
+</eA00E0020>
+<eA00E0021>
+<name>
+AUTEUR_E_BURN_IFO_FILE</name>
+<title>
+  IFO ファイルをディスクに生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  IFO ファイルをディスクに生成できませんでした。
+	次の原因が考えられます。
+	1. ディスクが破損しています。
+	2. VR_MANGR.IFO が存在しません。
+</description>
+</eA00E0021>
+<eA00E0022>
+<name>
+AUTEUR_E_RUNTIME_PLAYER_PATH</name>
+<title>
+  DVD ランタイム パスが正しくありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  DVD ランタイム パスが正しくありません。
+	次の原因が考えられます。
+	1. パスが存在しません。
+	2. パスに DVD ランタイムが含まれません。
+</description>
+</eA00E0022>
+<eA00E0023>
+<name>
+AUTEUR_E_DELETE_ORGPG_CHAPTER</name>
+<title>
+  元のプログラムからチャプターを削除できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元のプログラムからチャプターを削除できませんでした。
+	次の原因が考えられます。
+	1. 無効の元プログラムのチャプター番号を選択して削除しました。
+	2. チャプターが存在しません。
+</description>
+</eA00E0023>
+<eA00E0024>
+<name>
+AUTEUR_E_TMAP_SEARCH_FAIL</name>
+<title>
+  タイム マップを検索できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイム マップを検索できませんでした。
+	次の原因が考えられます。
+	1. TMU は 600(NTSC) または 500(PAL) と等しくありません。
+	2. タイム エントリーが存在しません。
+	3. VOBU エントリーが存在しません。
+</description>
+</eA00E0024>
+<eA00E0025>
+<name>
+AUTEUR_E_RECORD_CLIP</name>
+<title>
+  クリップを記録できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  クリップを記録できません。
+	次の原因が考えられます。
+	1. データを DataCenter に復元できませんでした。
+</description>
+</eA00E0025>
+<eA00E0026>
+<name>
+AUTEUR_E_WRONG_SOURCE</name>
+<title>
+  記録するソース タイプが間違っています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録するソース タイプが間違っています。
+	次の 3 タイプのみ利用可能です。
+	1. ファイル
+	2. スライド
+	3. ストリーム
+</description>
+</eA00E0026>
+<eA00E0027>
+<name>
+AUTEUR_E_WRONG_ORG_TITLECOUNT</name>
+<title>
+  元のタイトル数が間違っています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元のタイトル数が間違っています。
+	次の原因が考えられます。
+	1. IFO テーブルのタイトル数が範囲外です。
+</description>
+</eA00E0027>
+<eA00E0028>
+<name>
+AUTEUR_E_WRONG_DISC_REP_PICTI_CN</name>
+<title>
+  ディスク表示画像セル番号が間違っています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスク表示画像セル番号が間違っています。
+	次の原因が考えられます。
+	1. IFO テーブルの数が範囲外です。
+</description>
+</eA00E0028>
+<eA00E0029>
+<name>
+AUTEUR_E_WRONG_ORG_TITLEID</name>
+<title>
+  元のタイトル ID が無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元のタイトル ID が無効です。
+	次の原因が考えられます。
+	1. IFO テーブルのタイトル ID が範囲外です。
+</description>
+</eA00E0029>
+<eA00E002A>
+<name>
+AUTEUR_E_CREATE_THREAD</name>
+<title>
+  スレッドを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スレッドを作成できませんでした。
+	次の原因が考えられます。
+	1. システム リソースが不足しています。
+	2. スレッド ポインターは null です。
+</description>
+</eA00E002A>
+<eA00E002B>
+<name>
+AUTEUR_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スレッド終了待機エラー (WaitForSingleObject)。
+</description>
+</eA00E002B>
+<eA00E002C>
+<name>
+AUTEUR_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  不明な操作のクエリー時間または lbn 進行状況。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  不明な操作のクエリー時間または lbn 進行状況。
+	次の原因が考えられます。
+	1. 無効のアクション パラメーターを設定しました (MA_RECORD が必要)。
+  内部エラーとみなします。
+</description>
+</eA00E002C>
+<eA00E002D>
+<name>
+AUTEUR_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  非サポート操作のクエリー時間または lbn 進行状況。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  非サポート操作のクエリー時間または lbn 進行状況。
+	次の原因が考えられます。
+	1. 非対応のアクション パラメーターを設定しました。
+  内部エラーとみなします。
+</description>
+</eA00E002D>
+<eA00E002E>
+<name>
+AUTEUR_E_DRIVE_NOT_READY</name>
+<title>
+  ドライブの準備ができていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ドライブの準備ができていません。
+	次の原因が考えられます。
+	1. ドライブにディスクが入っていません。
+	2. ドライブの準備ができておらず、ハードウェアに問題が発生します。
+</description>
+</eA00E002E>
+<eA00E002F>
+<name>
+AUTEUR_E_SET_TITLEPROTECT</name>
+<title>
+  タイトル保護を設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトル保護を設定できませんでした。
+	次の原因が考えられます。
+	1. タイトルが存在しません。
+	2. タイトルが一時的に削除されています。
+</description>
+</eA00E002F>
+<eA00E0030>
+<name>
+AUTEUR_E_SET_DISCPROTECT</name>
+<title>
+  ディスク保護を設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスク保護を設定できませんでした。
+	次の原因が考えられます。
+	1. このディスクの 1 つ以上のタイトルが一時的に削除されています。
+	   ディスク保護を設定できません。
+</description>
+</eA00E0030>
+<eA00E0031>
+<name>
+AUTEUR_E_WRONG_PL_TITLECOUNT</name>
+<title>
+  プレイリストのタイトル ID が無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストのタイトル ID が無効です。
+	次の原因が考えられます。
+	1. IFO のタイトル ID が範囲外の可能性があります。
+</description>
+</eA00E0031>
+<eA00E0032>
+<name>
+AUTEUR_E_WRONG_PL_CHPCOUNT</name>
+<title>
+  プレイリストのチャプター数が無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストのチャプター数が無効です。
+	次の原因が考えられます。
+	1. IFO のプレイリスト チャプター数が範囲外の可能性があります。
+</description>
+</eA00E0032>
+<eA00E0033>
+<name>
+AUTEUR_E_SET_TITLENAME</name>
+<title>
+  タイトル名を設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトル名を設定できませんでした。
+	次の原因が考えられます。
+	1. ストリング バッファー ポインターは NULL です。
+</description>
+</eA00E0033>
+<eA00E0034>
+<name>
+AUTEUR_E_BEGIN_RECORD_TITLE</name>
+<title>
+  タイトルの記録を開始できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトルの記録を開始できませんでした。
+	次の原因が考えられます。
+	1. PrgSign のポインターは NULL です。
+  内部エラーとみなします。
+</description>
+</eA00E0034>
+<eA00E0035>
+<name>
+AUTEUR_E_END_RECORD_TITLE</name>
+<title>
+  タイトルの記録を終了できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトルの記録を終了できませんでした。
+	次の原因が考えられます。
+	1. PrgSign のポインターは NULL です。
+</description>
+</eA00E0035>
+<eA00E0036>
+<name>
+AUTEUR_E_ERASE_CHAPTER</name>
+<title>
+  チャプターを消去できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  チャプターを消去できませんでした。
+	次の原因が考えられます。
+	1. チャプターが存在しません。
+</description>
+</eA00E0036>
+<eA00E0037>
+<name>
+AUTEUR_E_MOVE_CHAPTER</name>
+<title>
+  チャプターを移動できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  チャプターを移動できませんでした。
+	次の原因が考えられます。
+	1. チャプターが存在しません。
+</description>
+</eA00E0037>
+<eA00E0038>
+<name>
+AUTEUR_E_SET_DISC_NAME</name>
+<title>
+  ディスク名を設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスク名を設定できませんでした。
+	次の原因が考えられます。
+	1. ストリング バッファー ポインターは NULL です。
+</description>
+</eA00E0038>
+<eA00E0039>
+<name>
+AUTEUR_E_CREATE_PARTIAL_CELL</name>
+<title>
+  部分セルを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  部分セルを作成できませんでした。
+	次の原因が考えられます。
+	1. セルが存在しません。
+</description>
+</eA00E0039>
+<eA00E003A>
+<name>
+AUTEUR_E_SET_ORG_TITLE_REPPICTURE</name>
+<title>
+  元タイトルの代表ピクチャーを設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元タイトルの代表ピクチャーを設定できませんでした。
+	次の原因が考えられます。
+	1. 元タイトルの代表ピクチャー ポイントが範囲外です。
+</description>
+</eA00E003A>
+<eA00E003B>
+<name>
+AUTEUR_E_SET_PL_TITLE_REPPICTURE</name>
+<title>
+  プレイリスト タイトルの代表ピクチャーを設定できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリスト タイトルの代表ピクチャーを設定できませんでした。
+	次の原因が考えられます。
+	1. プレイリスト タイトルの代表ピクチャー ポイントが範囲外です。
+</description>
+</eA00E003B>
+<eA00E003C>
+<name>
+AUTEUR_E_NULL_UNEXPECTED</name>
+<title>
+  ポインターが NULL または無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ポインターが NULL または無効です。
+</description>
+</eA00E003C>
+<eA00E003D>
+<name>
+AUTEUR_E_PG_RESTRICTION</name>
+<title>
+  プレイリスト数が 99 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリスト数が 99 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E003D>
+<eA00E003E>
+<name>
+AUTEUR_E_PL_RESTRICTION</name>
+<title>
+  プレイリスト数が 99 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリスト数が 99 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E003E>
+<eA00E003F>
+<name>
+AUTEUR_E_ORGMC_RESTRICTION</name>
+<title>
+  元のムービー セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元のムービー セル数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E003F>
+<eA00E0040>
+<name>
+AUTEUR_E_ORGSC_RESTRICTION</name>
+<title>
+  元の静止セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元の静止セル数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0040>
+<eA00E0041>
+<name>
+AUTEUR_E_ORGEPI_RESTRICTION</name>
+<title>
+  元のエントリー ポイント数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元のエントリー ポイント数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0041>
+<eA00E0042>
+<name>
+AUTEUR_E_UDMC_RESTRICTION</name>
+<title>
+  ユーザー定義のムービー セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ユーザー定義のムービー セル数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0042>
+<eA00E0043>
+<name>
+AUTEUR_E_UDSC_RESTRICTION</name>
+<title>
+  ユーザー定義の静止セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ユーザー定義の静止セル数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0043>
+<eA00E0044>
+<name>
+AUTEUR_E_UDEPI_RESTRICTION</name>
+<title>
+  ユーザー定義のエントリー ポイント数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ユーザー定義のエントリー ポイント数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0044>
+<eA00E0045>
+<name>
+AUTEUR_E_MVOB_RESTRICTION</name>
+<title>
+  VOB (ムービー) 数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOB (ムービー) 数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0045>
+<eA00E0046>
+<name>
+AUTEUR_E_SVOG_RESTRICTION</name>
+<title>
+  VOG (静止画) 数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOG (静止画) 数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0046>
+<eA00E0047>
+<name>
+AUTEUR_E_SVOB_RESTRICTION</name>
+<title>
+  VOG (静止画) 数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VOG (静止画) 数が 64 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0047>
+<eA00E0048>
+<name>
+AUTEUR_E_SAAG_RESTRICTION</name>
+<title>
+  静止追加音声グループ数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  静止追加音声グループ数が 999 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0048>
+<eA00E0049>
+<name>
+AUTEUR_E_SAA_RESTRICTION</name>
+<title>
+  静止追加音声数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  静止追加音声数が 64 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E0049>
+<eA00E004A>
+<name>
+AUTEUR_E_MVOBSTI_RESTRICTION</name>
+<title>
+  ムービー VOB ストリーム情報数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ムービー VOB ストリーム情報数が 64 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E004A>
+<eA00E004B>
+<name>
+AUTEUR_E_SAASTI_RESTRICTION</name>
+<title>
+  静止 VOB ストリーム情報数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  静止 VOB ストリーム情報数が 64 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E004B>
+<eA00E004C>
+<name>
+AUTEUR_E_SAASTI_RESTRICTION</name>
+<title>
+  静止追加音声ストリーム情報数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  静止追加音声ストリーム情報数が 64 を超えています。
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eA00E004C>
+<eA00E004D>
+<name>
+AUTEUR_E_NO_ENOUGH_SPACE</name>
+<title>
+  記録するディスクの容量が不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録するディスクの容量が不足しています。
+  ディスクの容量が不足している可能性があります。
+</description>
+</eA00E004D>
+<eA00E004E>
+<name>
+AUTEUR_E_CHAR_SET</name>
+<title>
+  文字セットが無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  文字セットが無効です。
+</description>
+</eA00E004E>
+<eE00F0001>
+<name>
+ARMORY_E_OUT_OF_TITLE</name>
+<title>
+  タイトルが範囲を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  タイトルが範囲を超えています。
+	これは内部エラーです。
+</description>
+</eE00F0001>
+<eE00F0002>
+<name>
+ARMORY_E_CREATE_THREAD</name>
+<title>
+  オーサリング スレッドを作成できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーサリング スレッドを作成できません。
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eE00F0002>
+<eE00F0003>
+<name>
+ARMORY_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スレッド終了待機エラー (WaitForSingleObject)。
+  タイムアウト時間が過ぎ、スレッドの状態が非シグナルの場合に起こります。 これは内部エラーです。
+</description>
+</eE00F0003>
+<eE00F0004>
+<name>
+ARMORY_E_RUNTIME_PALYER</name>
+<title>
+  ランタイム プレーヤーが見つからないか、フォルダーが完全ではありません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ランタイム プレーヤーが見つからないか、フォルダーが完全ではありません。
+</description>
+</eE00F0004>
+<eE00F0005>
+<name>
+ARMORY_E_OUT_OF_AUDIO_STREAM</name>
+<title>
+  オーディオ ストリーム数がなくなりました (8 より大きい)。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーディオ ストリーム数がなくなりました (8 より大きい)。
+	これは内部論理エラーです。
+</description>
+</eE00F0005>
+<eE00F0006>
+<name>
+ARMORY_E_UNKNOWN_AUDIO_TYPE</name>
+<title>
+  音声の種類を認識できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  音声の種類を認識できません。
+	これは内部論理エラーです。
+</description>
+</eE00F0006>
+<eE00F0007>
+<name>
+ARMORY_E_NO_ENOUGH_SPACE</name>
+<title>
+  記録するディスクの容量が不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録するディスクの容量が不足しています。
+  ディスクの容量が不足している可能性があります。
+</description>
+</eE00F0007>
+<eE0100001>
+<name>
+KUBRICK_E_OUTOFRANGE</name>
+<title>
+  コンテナーの無効位置にアクセスしようとします。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  コンテナーの無効位置にアクセスしようとします。
+</description>
+</eE0100001>
+<eE0100002>
+<name>
+KUBRICK_E_INVALID_SUMMARYTYPE</name>
+<title>
+  プレイリストまたはメニューに無効な HighMAT サマリー タイプを割り当てます</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストまたはメニューに無効な HighMAT サマリー タイプを割り当てます
+</description>
+</eE0100002>
+<eE0100003>
+<name>
+KUBRICK_E_NULL_ROOT</name>
+<title>
+  UI が RootMenu を設定しないか、RootMenu が NULL です</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  UI が RootMenu を設定しないか、RootMenu が NULL です
+</description>
+</eE0100003>
+<eE0100004>
+<name>
+KUBRICK_E_CREATE_DIR</name>
+<title>
+  ハード ドライブにディレクトリーを作成できませんでした</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブにディレクトリーを作成できませんでした
+</description>
+</eE0100004>
+<eE0100005>
+<name>
+KUBRICK_E_ACCESS_FILEROOT</name>
+<title>
+  FileTree のルートにアクセスできませんでした</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  FileTree のルートにアクセスできませんでした
+</description>
+</eE0100005>
+<eE0100006>
+<name>
+KUBRICK_E_SEARCH_FILEMENU</name>
+<title>
+  ディレクトリー番号で FileTree のメニューを検索できませんでした</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディレクトリー番号で FileTree のメニューを検索できませんでした
+</description>
+</eE0100006>
+<eE0100007>
+<name>
+KUBRICK_E_OPEN_the hard drive_FILE</name>
+<title>
+  ハード ドライブ ファイルを開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブ ファイルを開くことができませんでした。
+</description>
+</eE0100007>
+<eE0100008>
+<name>
+KUBRICK_E_READ_the hard drive_FILE</name>
+<title>
+  ハード ドライブ ファイルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブ ファイルを読み込めませんでした。
+</description>
+</eE0100008>
+<eE0100009>
+<name>
+KUBRICK_E_STRLENGTH_OVERFLOW</name>
+<title>
+  文字列の長さが制限値を超えています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  文字列の長さが制限値を超えています。
+</description>
+</eE0100009>
+<eE010000A>
+<name>
+KUBRICK_E_WRITE_the hard drive_FILE</name>
+<title>
+  ハード ドライブにファイルを書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブにファイルを書き込めませんでした。
+</description>
+</eE010000A>
+<eE010000B>
+<name>
+KUBRICK_E_SEEK_the hard drive_FILE</name>
+<title>
+  ハード ドライブ ファイルが見つかりません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ハード ドライブ ファイルが見つかりません
+</description>
+</eE010000B>
+<eE010000C>
+<name>
+KUBRICK_E_MENU_GOTOROOT</name>
+<title>
+  メニュー ヘッダーをルート メニュー ヘッダーとして設定できませんでした</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  メニュー ヘッダーをルート メニュー ヘッダーとして設定できませんでした
+</description>
+</eE010000C>
+<eE010000D>
+<name>
+KUBRICK_E_ILLEGALARG</name>
+<title>
+  引数が無効です</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  引数が無効です
+</description>
+</eE010000D>
+<eE010000E>
+<name>
+KUBRICK_E_FILE_NOT_EXIST</name>
+<title>
+	指定するファイルが存在しません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	指定するファイルが存在しません
+</description>
+</eE010000E>
+<eE010000F>
+<name>
+KUBRIKC_E_HMT_LIMIT</name>
+<title>
+	HighMAT ディスク コンテンツの制限値に達しました</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	HighMAT ディスク コンテンツの制限値に達しました
+</description>
+</eE010000F>
+<eE0100010>
+<name>
+KUBRICK_E_MENU_NOITEM</name>
+<title>
+	メニューにはメニュー/プレイリストが含まれません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	メニューにはメニュー/プレイリストが含まれません
+</description>
+</eE0100010>
+<eE0100011>
+<name>
+KUBRICK_E_PLAYLIST_NOGROUP</name>
+<title>
+	プレイリストにはグループが含まれません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	プレイリストにはグループが含まれません
+</description>
+</eE0100011>
+<eE0100012>
+<name>
+KUBRICK_E_GROUP_NOFILE</name>
+<title>
+	プレイリストにはファイルが含まれません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	プレイリストにはファイルが含まれません
+</description>
+</eE0100012>
+<eE0100013>
+<name>
+KUBRICK_E_NO_PGRCALLBACK</name>
+<title>
+	進捗コールバックが設定されていません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	進捗コールバックが設定されていません
+</description>
+</eE0100013>
+<eE0100014>
+<name>
+KUBRICK_E_VOLFOLDER_NOT_EMPTY</name>
+<title>
+	BuildVolume() の時に、ボリューム フォルダーが空になっていません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	BuildVolume() の時に、ボリューム フォルダーが空になっていません
+</description>
+</eE0100014>
+<eE0100015>
+<name>
+KUBRICK_E_ABORT_BUILDVOLUME</name>
+<title>
+	BuildVolume を中止する</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	BuildVolume を中止する
+</description>
+</eE0100015>
+<eE0100016>
+<name>
+KUBRICK_E_INVALID_FILETYPE</name>
+<title>
+	トランスコーダーに未対応の無効なタイプのファイルをトランスコードできませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	トランスコーダーに未対応の無効なタイプのファイルをトランスコードできませんでした。 これは内部エラーです。
+</description>
+</eE0100016>
+<eE0100017>
+<name>
+KUBRICK_E_SET_PROFILE</name>
+<title>
+	プロファイルを設定中にエラーが発生しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	プロファイルを設定中にエラーが発生しました。
+	次の原因が考えられます。
+	a. *.prx ファイルが存在しません。
+	b. パスが _MAX_PATH を超えています。
+</description>
+</eE0100017>
+<eE0100018>
+<name>
+KUBRICK_E_PROCESS_IMAGE</name>
+<title>
+	イメージをプロセス中にエラーが発生しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+	イメージをプロセス中にエラーが発生しました。
+	次の原因が考えられます。
+	a. LeadTool でイメージを読み込めませんでした。
+	b. LeadTool でイメージをトランスコードできませんでした。
+	c. イメージをコピーできませんでした (例: ディスクが一杯)。
+</description>
+</eE0100018>
+<eE0110001>
+<name>
+EMULSION_E_NO_RESOURCE</name>
+<title>
+  リソースが設定されていません。  DataCenter、MenuCenter、ForgeWrap にアクセス時にエラーが発生します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  リソースが設定されていません。  DataCenter、MenuCenter、ForgeWrap にアクセス時にエラーが発生します。
+	これは内部エラーです。
+</description>
+</eE0110001>
+<eE0110002>
+<name>
+EMULSION_E_NO_VOLUMEFOLDER</name>
+<title>
+  ボリューム フォルダーが設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ボリューム フォルダーが設定されていません。
+	これは内部エラーです。
+</description>
+</eE0110002>
+<eE0110003>
+<name>
+EMULSION_E_NO_BURNINGMGR</name>
+<title>
+  BurningMgr が設定されていません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BurningMgr が設定されていません。
+	これは内部エラーです。
+</description>
+</eE0110003>
+<eE0110004>
+<name>
+EMULSION_E_CREATE_THREAD</name>
+<title>
+  オーサリング スレッドを作成できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  オーサリング スレッドを作成できません。
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eE0110004>
+<eE0110005>
+<name>
+EMULSION_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スレッド終了待機エラー (WaitForSingleObject)。
+  タイムアウト時間が過ぎ、スレッドの状態が非シグナルの場合に起こります。
+</description>
+</eE0110005>
+<eE0110006>
+<name>
+EMULSION_E_INVALID_MENUPAGE</name>
+<title>
+  無効なページにメニュー ページ スタイルを設定します。  現在 AuthorDVS は 1 ページのみ対応します。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  無効なページにメニュー ページ スタイルを設定します。  現在 AuthorDVS は 1 ページのみ対応します。
+</description>
+</eE0110006>
+<eE0110007>
+<name>
+EMULSION_E_VCD_STRUCTURE</name>
+<title>
+  VCD 構造が空です。 DataCenter でエラーが発生しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  VCD 構造が空です。  DataCenter でエラーが発生しました。
+	これは内部エラーです。
+</description>
+</eE0110007>
+<eE0110008>
+<name>
+EMULSION_E_INFO_INITIALIZED</name>
+<title>
+  info.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  info.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eE0110008>
+<eE0110009>
+<name>
+EMULSION_E_INFO_GENERATED</name>
+<title>
+  info.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  info.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eE0110009>
+<eE011000A>
+<name>
+EMULSION_E_ENTRIES_INITIALIZED</name>
+<title>
+  entries.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  entries.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eE011000A>
+<eE011000B>
+<name>
+EMULSION_E_ENTRIES_GENERATED</name>
+<title>
+  entries.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  entries.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eE011000B>
+<eE011000C>
+<name>
+EMULSION_E_LOT_INITIALIZED</name>
+<title>
+  lot.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  lot.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eE011000C>
+<eE011000D>
+<name>
+EMULSION_E_LOT_GENERATED</name>
+<title>
+  lot.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  lot.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eE011000D>
+<eE011000E>
+<name>
+EMULSION_E_PSD_INITIALIZED</name>
+<title>
+  psd.vcd を初期化できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  psd.vcd を初期化できませんでした。
+	システム リソースの不足時に起こる可能性があります。
+</description>
+</eE011000E>
+<eE011000F>
+<name>
+EMULSION_E_PSD_GENERATED</name>
+<title>
+  psd.vcd を生成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  psd.vcd を生成できませんでした。
+	ターゲット ファイルが壊れていて作成または上書きできない場合に起こる可能性があります。
+</description>
+</eE011000F>
+<eE0110010>
+<name>
+EMULSION_E_TE_NO_STREAM</name>
+<title>
+  トランスコード エンジンには、ビデオおよびオーディオ ストリームが含まれません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  トランスコード エンジンには、ビデオおよびオーディオ ストリームが含まれません。
+	次の原因が考えられます。
+  1. 入力した動画および音声ソース ファイルが破損しています。
+  2. 入力した動画および音声ソース ファイルは有効な動画ファイルではありません。
+</description>
+</eE0110010>
+<eE0120001>
+<name>
+AVATAR_E_BURN_IFO_FILE</name>
+<title>
+  ディスクに情報ファイルを書き込み中に、情報ファイルが失われました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ディスクに情報ファイルを書き込み中に、情報ファイルが失われました。情報ファイルには、
+  bdav.info、xxxxx.rpls、yyyyy.vpls、zzzzz.clpi などが含まれます。
+  これは内部エラーです。
+</description>
+</eE0120001>
+<eE0120002>
+<name>
+AVATAR_E_CREATE_FACTORY</name>
+<title>
+  アダプター クラス ファクトリーを作成できません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  アダプター クラス ファクトリーを作成できません。 このエラーは、クラス ファクトリーを作成前に不適切に設定された FrontController または
+  FrontStream によって起こります。
+  これは内部エラーです。
+</description>
+</eE0120002>
+<eE0120003>
+<name>
+AVATAR_E_DISC_NOT_EDITABLE</name>
+<title>
+  ターゲット ディスクは編集できません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ターゲット ディスクは編集できません
+</description>
+</eE0120003>
+<eE012002A>
+<name>
+AVATAR_E_CREATE_THREAD</name>
+<title>
+  スレッドを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スレッドを作成できませんでした。
+	次の原因が考えられます。
+	1. システム リソースが不足しています。
+	2. スレッド ポインターは null です。
+</description>
+</eE012002A>
+<eE012002B>
+<name>
+AVATAR_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  スレッド終了待機エラー (WaitForSingleObject)。
+</description>
+</eE012002B>
+<eE012002C>
+<name>
+AVATAR_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  不明な操作のクエリー時間または lbn 進行状況。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  不明な操作のクエリー時間または lbn 進行状況。
+	次の原因が考えられます。
+	1. 無効のアクション パラメーターを設定しました (例: BA_RECORD が必要)。
+  これは内部エラーです。
+</description>
+</eE012002C>
+<eE012002D>
+<name>
+AVATAR_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  非サポート操作のクエリー時間または lbn 進行状況。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  非サポート操作のクエリー時間または lbn 進行状況。
+	次の原因が考えられます。
+	1. 非対応のアクション パラメーターを設定しました。
+  これは内部エラーです。
+</description>
+</eE012002D>
+<eE012002E>
+<name>
+AVATAR_E_NO_ENOUGH_SPACE</name>
+<title>
+  記録するディスクの容量が不足しています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  記録するディスクの容量が不足しています。
+  ディスクの容量が不足している可能性があります。
+</description>
+</eE012002E>
+<eE007002F>
+<name>
+AVATAR_E_SAVE_HBITMAP_FAIL</name>
+<title>
+  イメージ ファイルを Menu.tdt1/Menu.tdt2/Mark.tdt1/Mark.tdt2 に保存できませんでした</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  イメージ ファイルを Menu.tdt1/Menu.tdt2/Mark.tdt1/Mark.tdt2 に保存できませんでした
+  1. TN_Block の容量を超えています
+  2. 縦横比と画像の横/縦が一致しません
+  3. Menu.tdt1/Menu.tdt2 or Mark.tdt1/Mark.tdt2 を保存可能なブロック数の制限値を超えています
+</description>
+</eE007002F>
+<eE0070030>
+<name>
+AVATAR_E_WRONG_ORG_PLCOUNT</name>
+<title>
+  元のプレイリスト数が間違っています。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  元のプレイリスト数が間違っています。
+	次の原因が考えられます。
+	1. IFO テーブルのプレイリスト数が範囲外です。
+</description>
+</eE0070030>
+<eE0070031>
+<name>
+AVATAR_E_PL_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計プレイリスト数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計プレイリスト数が制限値に達しました。
+	BDAV にプレイリストをこれ以上作成できません。
+</description>
+</eE0070031>
+<eE0070032>
+<name>
+AVATAR_E_CLIP_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計クリップ情報ファイル数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計クリップ情報ファイル数が制限値に達しました。
+	BDAV のクリップ情報ファイルをこれ以上作成できません。
+</description>
+</eE0070032>
+<eE0070033>
+<name>
+AVATAR_E_PLAYITEM_IN_PL_EXCEED</name>
+<title>
+  プレイリストの合計 PlayItem 数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストの合計 PlayItem 数が制限値に達しました。
+	プレイリストに PlayItem をこれ以上作成できません。
+</description>
+</eE0070033>
+<eE0070034>
+<name>
+AVATAR_E_SUBPLAYITEM_IN_PL_EXCEED</name>
+<title>
+  プレイリストの合計 SubPlayItem 数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストの合計 SubPlayItem 数が制限値に達しました。
+	プレイリストに SubPlayItem をこれ以上作成できません。
+</description>
+</eE0070034>
+<eE0070035>
+<name>
+AVATAR_E_PLAYLIST_MARK_IN_PL_EXCEED</name>
+<title>
+  プレイリストの合計プレイリスト マーク数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレイリストの合計プレイリスト マーク数が制限値に達しました。
+	プレイリストにプレイリスト マークをこれ以上作成できません。
+</description>
+</eE0070035>
+<eE0070036>
+<name>
+AVATAR_E_PLAYITEM_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計 PlayItem 数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計 PlayItem 数が制限値に達しました。
+	BDAV に PlayItem をこれ以上作成できません。
+</description>
+</eE0070036>
+<eE0070037>
+<name>
+AVATAR_E_PLAYLIST_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計プレイリスト マーク数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計プレイリスト マーク数が制限値に達しました。
+	BDAV にプレイリスト マークをこれ以上作成できません。
+</description>
+</eE0070037>
+<eE0070038>
+<name>
+AVATAR_E_REPRESENTATIVE_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計代表マーク数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計代表マーク数が制限値に達しました。
+	BDAV に代表マークをこれ以上作成できません。
+</description>
+</eE0070038>
+<eE0070039>
+<name>
+AVATAR_E_RESUME_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計再開マーク数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計再開マーク数が制限値に達しました。
+	BDAV に再開マークをこれ以上作成できません。
+</description>
+</eE0070039>
+<eE007003A>
+<name>
+AVATAR_E_EXCEPT_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計例外マーク (マークタイプは 0x01、0x02、0x03 以外) が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計例外マーク (マークタイプは 0x01、0x02、0x03 以外) が制限値に達しました。
+	BDAV に例外マークをこれ以上作成できません。
+</description>
+</eE007003A>
+<eE007003B>
+<name>
+AVATAR_E_ATC_IN_CLIP_EXCEED</name>
+<title>
+  クリップ情報ファイルの ATC シーケンス数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  クリップ情報ファイルの ATC シーケンス数が制限値に達しました。
+	クリップ情報ファイルに ATC シーケンスをこれ以上作成できません。
+</description>
+</eE007003B>
+<eE007003C>
+<name>
+AVATAR_E_STC_IN_CLIP_EXCEED</name>
+<title>
+  クリップ情報ファイルの STC シーケンス数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  クリップ情報ファイルの STC シーケンス数が制限値に達しました。
+	クリップ情報ファイルに STC シーケンスをこれ以上作成できません。
+</description>
+</eE007003C>
+<eE007003D>
+<name>
+AVATAR_E_PROGRAM_SEQUENCE_IN_CLIP_EXCEED</name>
+<title>
+  クリップ情報ファイルのプログラム シーケンス数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  クリップ情報ファイルのプログラム シーケンス数が制限値に達しました。
+	クリップ情報ファイルにプログラム シーケンスをこれ以上作成できません。
+</description>
+</eE007003D>
+<eE007003E>
+<name>
+AVATAR_E_STREAM_OF_PS_IN_CLIP_EXCEED</name>
+<title>
+  クリップ情報ファイルのプログラム シーケンス ストリーム数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  クリップ情報ファイルのプログラム シーケンス ストリーム数が制限値に達しました。
+	クリップ情報ファイルにプログラム シーケンス ストリームをこれ以上作成できません。
+</description>
+</eE007003E>
+<eE007003F>
+<name>
+AVATAR_E_GROUP_IN_CLIP_EXCEED</name>
+<title>
+  クリップ情報ファイルのプログラム シーケンス グループ数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  クリップ情報ファイルのプログラム シーケンス グループ数が制限値に達しました。
+	クリップ情報ファイルにプログラム シーケンス グループをこれ以上作成できません。
+</description>
+</eE007003F>
+<eE0070040>
+<name>
+AVATAR_E_PROGRAM_SEQUENCE_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計プログラム シーケンス数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計プログラム シーケンス数が制限値に達しました。
+	BDAV にプログラム シーケンスをこれ以上作成できません。
+</description>
+</eE0070040>
+<eE0070041>
+<name>
+AVATAR_E_STREAM_PID_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計ストリーム PID 数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計ストリーム PID 数が制限値に達しました。
+	BDAV にストリーム PID をこれ以上作成できません。
+</description>
+</eE0070041>
+<eE0070042>
+<name>
+AVATAR_E_CLIP_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV の合計クリップ マーク数が制限値に達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  BDAV の合計クリップ マーク数が制限値に達しました。
+	BDAV にクリップ マークをこれ以上作成できません。
+</description>
+</eE0070042>
+<eE0070043>
+<name>
+AVATAR_E_BD_SYSTEM_USE</name>
+<title>
+  UI がコンテンツ保護を使用します</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  UI がコンテンツ保護を使用します
+	1. AM はコンテンツ保護に対応していません
+	2. オリジナルはコンテンツ保護情報を含みません
+</description>
+</eE0070043>
+<eE0070044>
+<name>
+AVATAR_E_GET_PICTURE_FAIL</name>
+<title>
+  UI がサムネイル画像データまたは画像サイズを取得できません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  UI がサムネイル画像データまたは画像サイズを取得できません
+	1. 画像が存在しません
+	2. パラメーターが無効です
+  3. 画像が無効にマークされています
+</description>
+</eE0070044>
+<eE0070045>
+<name>
+AVATAR_E_WRONG_PLAYLIST_ID</name>
+<title>
+ プレイリスト ID のパラメーターが無効です</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ プレイリスト ID のパラメーターが無効です
+</description>
+</eE0070045>
+<eE0070046>
+<name>
+AVATAR_E_WRONG_PLAYITEM_ID</name>
+<title>
+ PlayItem ID のパラメーターが無効です</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ PlayItem ID のパラメーターが無効です
+</description>
+</eE0070046>
+<eE0070047>
+<name>
+AVATAR_E_WRONG_MARK_ID</name>
+<title>
+ マーク ID のパラメーターが無効です</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ マーク ID のパラメーターが無効です
+</description>
+</eE0070047>
+<eE0070048>
+<name>
+AVATAR_E_FILE_NOT_EXIST</name>
+<title>
+ ファイルが存在しません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ ファイルが存在しません
+</description>
+</eE0070048>
+<eE00E0049>
+<name>
+AVATAR_E_CHAR_SET</name>
+<title>
+  文字セットが無効です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  文字セットが無効です。
+</description>
+</eE00E0049>
+<eE00E004A>
+<name>
+AVATAR_E_PL_WRITE_PROTECT</name>
+<title>
+  選択したプレイリストは書き込み保護されています</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  選択したプレイリストは書き込み保護されています。
+</description>
+</eE00E004A>
+<eE00E004B>
+<name>
+AVATAR_E_LOAD_PICTURE_FAIL</name>
+<title>
+  ImageUtility から画像を読み込めません</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ImageUtility から画像を読み込めません。
+</description>
+</eE00E004B>
+<eE0130000>
+<name>
+SINKER_E_INVALID_STATE</name>
+<title>
+  DVSD Sinker は無効な状態です。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  DVSD Sinker は無効な状態です。
+  リーダー (ストリーム読み込み用)、ライター (ストリーム書き込み用)、
+  DVD タイプが適切に設定されていません
+</description>
+</eE0130000>
+<eE0130001>
+<name>
+SINKER_E_STREAM_ERROR</name>
+<title>
+  ストリームにアクセス中にエラーが発生しました</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ストリームにアクセス中にエラーが発生しました
+</description>
+</eE0130001>
+<eE0130002>
+<name>
+SINKER_E_STREAM_NOTSUPP</name>
+<title>
+  Sinker は M2TS ストリームの入力に対応していません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Sinker は M2TS ストリームの入力に対応していません。
+</description>
+</eE0130002>
+<eE0130003>
+<name>
+SINKER_E_PARSE_RESULT</name>
+<title>
+  Sinker の解析情報を取得中にエラーが発生しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Sinker の解析情報を取得中にエラーが発生しました。
+</description>
+</eE0130003>
+<eE0130004>
+<name>
+SINKER_E_NO_STC_DET</name>
+<title>
+ 記録後に STC シーケンスが検出されませんでした。無効なストリームが考えられます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 記録後に STC シーケンスが検出されませんでした。無効なストリームが考えられます。
+</description>
+</eE0130004>
+<eE0130005>
+<name>
+SINKER_E_NO_PROG_DET</name>
+<title>
+ 記録後に有効なプログラム シーケンスが検出されませんでした。無効なストリームが考えられます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 記録後に有効なプログラム シーケンスが検出されませんでした。無効なストリームが考えられます。
+</description>
+</eE0130005>
+<eE0130006>
+<name>
+SINKER_E_MEMBER_NOTEXIST</name>
+<title>
+ メンバーが存在しません。メモリー不足が考えられます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ メンバーが存在しません。メモリー不足が考えられます。
+</description>
+</eE0130006>
+<eE0130007>
+<name>
+SINKER_E_CANT_DET_PACKET_SIZE</name>
+<title>
+ フロント ストリーム パケット サイズを検出できません。無効な TS ストリームが考えられます。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ フロント ストリーム パケット サイズを検出できません。無効な TS ストリームが考えられます。
+</description>
+</eE0130007>
+<eE0130008>
+<name>
+SINKER_E_MAX_STCSEQ_OVERFLOW</name>
+<title>
+ 記録クリップにより STC シーケンス数のオーバーフローを起こした可能性があります。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 記録クリップにより STC シーケンス数のオーバーフローを起こした可能性があります。
+ 例えば、クリップの STC シーケンスが 255 を超えるか、ディスクのプレイ アイテムが 2000 を超える場合、
+ BDRE annex E.4.2、E.5.1 を参照してください。
+</description>
+</eE0130008>
+<eE0130009>
+<name>
+SINKER_E_MAX_STCSEQ_OVERFLOW</name>
+<title>
+ 記録クリップによりプログラム シーケンス数のオーバーフローを起こした可能性があります。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 記録クリップによりプログラム シーケンス数のオーバーフローを起こした可能性があります。
+ 例えば、クリップのプログラム シーケンスが 255 を超えるか、ディスクのプログラム シーケンスディスクが 1000 を超える場合、
+ BDRE annex E.4.2、E.5.1 を参照してください。
+</description>
+</eE0130009>
+<eE013000A>
+<name>
+SINKER_E_FRONT_STREAM_ERROR</name>
+<title>
+ フロントエンドから送信されたデータ ストリームの形式が正しくありません。
+</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ フロントエンドから送信されたデータ ストリームの形式が正しくありません。
+</description>
+</eE013000A>
+<eE014000A>
+<name>
+ANAY_E_NO_ENOUGH_SPACE</name>
+<title>
+ 記録用の空き容量が不足しています。
+</title>
+<reference>
+</reference>
+<description>
+提案: ハードウェア アクセラレーション エンコーディングを使用しません。
+</description>
+</eE014000A>
+<e20130000>
+<name>
+SINKER_S_END_OF_STREAM</name>
+<title>
+  ソース ストリームが足りません。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ソース ストリームが足りません。
+	内部ステータスです。
+</description>
+</e20130000>
+<e20130001>
+<name>
+SINKER_S_REACH_END_ADDRESS</name>
+<title>
+  Sinker が指定した終了セクターに達しました。</title>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Sinker が指定した終了セクターに達しました。
+	内部ステータスです。
+</description>
+</e20130001>
+
+<!-- System Layer: Aurora -->
+<eC0000000>
+<name>
+ARA_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  TemplateMgr を初期化できません。
+  テンプレート XML がエラーかどうか確認してください。
+</description>
+</eC0000000>
+
+<eC0000001>
+<name>
+ARA_E_DUP_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Aurora が初期化された状態で複製されています。
+  Aurora の初期化を解除してください。
+</description>
+</eC0000001>
+
+<eC0000002>
+<name>
+ARA_E_NOT_IMPLEMENT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Aurora API は、まだ実行されていません。
+</description>
+</eC0000002>
+
+<eC0000003>
+<name>
+ARA_E_BASIC_CLASS</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  ベーシック Aurora クラスを作成できませんでした。
+</description>
+</eC0000003>
+
+<eC0000004>
+<name>
+ARA_E_ADVANCE_CLASS</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  アドバンス Aurora クラスを作成できませんでした。
+</description>
+</eC0000004>
+
+<eC0000005>
+<name>
+ARA_E_TITLE_IS_LOAD</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレビュー ステータスは「LOADED」です。タイトルをアンロードしてから次のステップを行います。
+</description>
+</eC0000005>
+
+<eC0000006>
+<name>
+ARA_E_TITLE_NOT_LOAD</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  プレビュー ステータスは「NOT_LOADED」です。タイトルをロードしてから次のステップを行います。
+</description>
+</eC0000006>
+
+<eC0000007>
+<name>
+ARA_E_NOT_MEDIAPLAYER_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  Virtual Media Player が初期化されません。
+</description>
+</eC0000007>
+
+<eC0000008>
+<name>
+ARA_E_EXCEED_CHAPTER_POINT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ チャプターが制限値を超えました。
+</description>
+</eC0000008>
+
+<eC0000009>
+<name>
+ARA_E_CHAPTER_TIME</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ チャプターの間隔は 2 秒以上とる必要があります。
+</description>
+</eC0000009>
+
+<eC000000A>
+<name>
+ARA_E_DELETE_CHAPTER_ZERO</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 最初のチャプター ポイント (チャプター 0) は削除できません。
+</description>
+</eC000000A>
+
+<eC000000B>
+<name>
+ARA_E_NOT_DATABURNINGMGR_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ DataBurningMgr (DivX ディスク書き込み用) が初期化されていません。
+</description>
+</eC000000B>
+
+<eC000000C>
+<name>
+ARA_E_NOT_DEFRAGMENT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ デフラグ コンポーネントが初期化されていません。
+</description>
+</eC000000C>
+
+<eC000000D>
+<name>
+ARA_E_NOT_DEFRAGMENT_UNINITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ デフラグ コンポーネントを初期化解除できません。
+</description>
+</eC000000D>
+
+<eC000000E>
+<name>
+ARA_E_DEFRAGMENT_BEGING</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ デフラグを開始できませんでした。
+</description>
+</eC000000E>
+
+<eC000000F>
+<name>
+ARA_E_DEFRAGMENT_END</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ デフラグを終了できませんでした。
+</description>
+</eC000000F>
+
+<eC0000010>
+<name>
+ARA_E_DEFRAGMENT_IS_DONE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ デフラグの完了を確認できませんでした。
+</description>
+</eC0000010>
+
+<eC0000011>
+<name>
+ARA_E_DEFRAGMENT_ABORT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+  デフラグを中止できませんでした。
+</description>
+</eC0000011>
+
+<eC0000012>
+<name>
+ARA_E_DEFRAGMENT_QUERYINFO</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ デフラグ情報を確認できませんでした。
+</description>
+</eC0000012>
+
+<eC0000013>
+<name>
+ARA_E_SET_TL_CHAPTER_PL_INFO</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ チャプター/プレイリスト ポイントの情報を PDR プロジェクトに設定できませんでした。
+</description>
+</eC0000013>
+
+<eC0000014>
+<name>
+ARA_E_ADD_LOGOSLIDE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ BigBang) ロゴ スライドを追加できませんでした。
+</description>
+</eC0000014>
+
+<eC0000015>
+<name>
+ARA_E_NOT_DATA_BURNING_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ DataBurningMgr を初期化できませんでした。
+</description>
+</eC0000015>
+
+<eC0000016>
+<name>
+ARA_E_DATA_BURNING_GEN_DATATREE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ DataBurningMgr の DataTree を生成できませんでした。
+</description>
+</eC0000016>
+
+<eC0000017>
+<name>
+ARA_E_INVALID_BURNER_INDEX</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 選択した書き込みドライブのインデックスは無効です。
+</description>
+</eC0000017>
+
+<eC0000018>
+<name>
+ARA_E_SELECT_BURNER</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 書き込みドライブを選択できませんでした。
+</description>
+</eC0000018>
+
+<eC0000019>
+<name>
+ARA_E_MENU_MODE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuModeAuthor または MenuModePreview が選択されていません。
+</description>
+</eC0000019>
+
+<eC000001A>
+<name>
+ARA_E_PREPROCESSING</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MakeProduction 前の Aurora 前処理に失敗しました。
+</description>
+</eC000001A>
+
+<eC000001B>
+<name>
+ARA_E_ADJUST_SVRT_PROFILE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MakeProduction 前の新しいスマート レンダリング (SVRT) 規則に合わせたターゲット プロファイルを調整できませんでした。
+</description>
+</eC000001B>
+
+<eC000001C>
+<name>
+ARA_INF_NONEED_DEFRAG</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ デフラグは不要です。
+</description>
+</eC000001C>
+
+<eC000001D>
+<name>
+ARA_E_DRM_FILE_ADD</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ この DRM ファイルを追加できませんでした。
+ この DRM ファイルは追加されたことがないと思われます。
+</description>
+</eC000001D>
+
+<eC000002F>
+<name>
+ARA_E_PATH_NOT_EXIST</name>
+<reference>
+</reference>
+<description>
+一部のソース メディア ファイルが利用できないため、書き込みに必要なファイルを作成できませんでした。 タイムライン上のすべてのソース ファイルを確認して、もう一度実行してください。
+</description>
+</eC000002F>
+
+<eC0010000>
+<name>
+ARA_E_NOT_TEMPLATE_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ TemplateMgr を初期化できません。
+ テンプレート XML にエラーがないか確認してください。
+</description>
+</eC0010000>
+
+<eC0010001>
+<name>
+ARA_E_NOT_VALID_TEMPLATE_PATH</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ TemplateMgr のテンプレート パスは有効なパスではありません。
+</description>
+</eC0010001>
+
+<eC0010002>
+<name>
+ARA_E_FAVORITE_TYPE_UNKNOW</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ お気に入りのタイプが不明です。
+</description>
+</eC0010002>
+
+<eC0010003>
+<name>
+ARA_E_FAVORITE_LOAD</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ お気に入りを読み込めませんでした。
+</description>
+</eC0010003>
+
+<eC0020000>
+<name>
+ARA_DATAMGR_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ DataMg を初期化できません。
+</description>
+</eC0020000>
+
+<eC0030000>
+<name>
+ARA_MENUEDITOR_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ マルチプレクサーを初期化できません。
+</description>
+</eC0030000>
+
+<eC0030001>
+<name>
+ARA_DISCLOADER_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ マルチプレクサーを初期化できません。
+</description>
+</eC0030001>
+
+<eC0030002>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_TITLE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuEditor の DiscProducer でコンテンツを確認できませんでした。
+  次の原因が考えられます。
+  1. タイトルの数が制限値を超えました。
+  2. タイトル
+</description>
+</eC0030002>
+
+<eC0030003>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_CHAPTER</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuEditor の DiscProducer でコンテンツを確認できませんでした。
+  次の原因が考えられます。
+  1. チャプターの数が制限値を超えました。
+</description>
+</eC0030003>
+
+<eC0030004>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_MENU</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuEditor の DiscProducer でコンテンツを確認できませんでした。
+  次の原因が考えられます。
+  1. MenuSize が制限値 (1G) を超えました。
+  2. メニューの数が制限値を超えました。
+  3. MVR のページ数が制限値を超えました。
+</description>
+</eC0030004>
+
+<eC0030005>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PLAYLIST</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuEditor の DiscProducer でコンテンツを確認できませんでした。
+  次の原因が考えられます。
+  1. プレイリストの数が制限値を超えました。
+</description>
+</eC0030005>
+
+<eC0030006>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PL_CHAPTER</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuEditor の DiscProducer でコンテンツを確認できませんでした。
+  次の原因が考えられます。
+  1. プレイリストの数が制限値を超えました。
+</description>
+</eC0030006>
+
+<eC0030007>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PL_CELLL</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuEditor の DiscProducer でコンテンツを確認できませんでした。
+  次の原因が考えられます。
+  1. プレイリスト ムービー/静止セルの数が制限値を超えました。
+</description>
+</eC0030007>
+
+<eC0030008>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_SLIDESHOW</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MenuEditor の DiscProducer でコンテンツを確認できませんでした。
+  次の原因が考えられます。
+  1. スライドショーのサイズが制限値を超えました。
+</description>
+</eC0030008>
+
+<eC0030009>
+<name>
+ARA_MENU_E_NOT_SUPPORTMOTION</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ モーション メニューに対応していません。
+	次の原因が考えられます。
+	1. ディスク形式が DVD/VCD/SVCD ではない
+	2. PP バージョンに対応していない
+</description>
+</eC0030009>
+
+<eC0030010>
+<name>
+ARA_MENU_E_VIDEO_FILE_NOT_EXIST</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ 動画トラックに動画ファイルが存在しません。
+	次の原因が考えられます。
+	1. レイヤー テンプレートの定義が間違っている
+ 	2. ファイルが存在しない
+</description>
+</eC0030010>
+
+<eC0030011>
+<name>
+ARA_MENU_E_FRONT_END_ERROR</name>
+<reference>
+</reference>
+<description>
+書き込みに必要なファイルを作成できませんでした。 
+考えられる原因:
+ 1. プロジェクト中のソース ファイルが壊れているか存在しません。 
+ 2. コンピューターのシステム メモリーが不足しています。
+提案:
+ 1. タイムラインにすべてのソース ファイルがあることを確認します。 
+ 2. 元のファイルにエラーが含まれる可能性があるため、他のソース ファイルを使用します。
+ 3. コンピューターを再起動して、もう一度プロジェクトを書き込みます。
+</description>
+</eC0030011>
+
+<eC0030012>
+<name>
+ARA_DISCPRODUCER_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ ディスク作成者が初期化を正常に行いませんでした
+</description>
+</eC0030012>
+
+<eC0030013>
+<name>
+ARA_DISCLOADER_E_UNKNOW_TITLE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ ディスクにタイトルが見つかりません
+</description>
+</eC0030013>
+
+<eC0040000>
+<name>
+ARA_EMW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ メニュー エディターは正常に初期化できませんでした。
+</description>
+</eC0040000>
+
+<eC0040001>
+<name>
+ARA_EMW_E_INVALID_CESPATH</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ CES PlugInHost のパスが設定されていないか、無効です。
+</description>
+</eC0040001>
+
+<eC0040002>
+<name>
+ARA_EMW_E_QUERY_TLEDITOR</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ TLEditor (TimeLine Editor) を確認できませんでした。
+</description>
+</eC0040002>
+
+<eC0040003>
+<name>
+ARA_EMW_E_INVALID_TIMELINE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ Diego のタイムラインが無効です。
+</description>
+</eC0040003>
+
+<eC0040004>
+<name>
+ARA_EMW_E_CLIP_NOTSEEKABLE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ Diego で、追加したクリップが検索不能であることが検知されました。
+</description>
+</eC0040004>
+  <eC0040007>
+    <name>
+      ARA_EMW_E_SNAPSHOT_FAIL
+    </name>
+    <title>
+      システム メモリーが不足しています。
+    </title>
+    <reference>
+    </reference>
+    <description>
+      システム メモリーが不足しています。
+
+      システム リソースの不足によって起こります。
+    </description>
+  </eC0040007>
+  <eC0040008>
+    <name>
+      ARA_EMW_E_CACHE_DISK_FULL
+    </name>
+    <title>
+      ディスクの容量が不足しています。
+    </title>
+    <reference>
+    </reference>
+    <description>
+      ディスクの容量が不足しています。
+
+      キャッシュ ファイル作成用のディスク容量不足によって起こります。
+    </description>
+  </eC0040008>
+
+<eC00C0000>
+<name>
+ARA_SIMBA_E_EXCEEDFILELIMIT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0000>
+
+<eC00C0001>
+<name>
+ARA_SIMBA_E_WRITE_DISK_FULL</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0001>
+
+<eC00C0002>
+<name>
+ARA_SIMBA_E_FILE_OPEN_FAIL</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0002>
+
+<eC00C0003>
+<name>
+ARA_SIMBA_E_FRONTEND_ERROR</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0003>
+
+<eC00C0004>
+<name>
+ARA_SIMBA_E_PREPARE_ERROR</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0004>
+
+<eC00C0005>
+<name>
+ARA_SIMBA_E_MAKEMOVIE_ERROR</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0005>
+
+<eC00C0006>
+<name>
+ARA_SIMBA_E_FRONTEND_BUILD_FAIL</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0006>
+
+<eC00C0007>
+<name>
+ARA_SIMBA_E_FRONTEND_CONFIG_FAIL</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0007>
+
+<eC00C0008>
+<name>
+ARA_SIMBA_E_FRONTEND_STREAMING_FAIL</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0008>
+
+<eC00C0009>
+<name>
+ARA_SIMBA_E_OUT_OF_MEMORY</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ トランスコード エンジンのフロント エンド ストリーム エラー
+	次の原因が考えられます。
+	1. ファイルが壊れています
+	2. ファイルが存在しません
+	3. メモリーが不足しています
+</description>
+</eC00C0009>
+
+<eC0050000>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ PVRWrapper を初期化できません。
+</description>
+</eC0050000>
+
+<eC0050001>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MVRWrapper を初期化できません。
+</description>
+</eC0050001>
+
+<eC0050002>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ PVR/MVRWrapper は ARAPreview で検索/有効化を行えません。
+</description>
+</eC0050002>
+
+<eC0050003>
+<name>
+ARA_BREW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ BREWrapper を初期化できません。
+</description>
+</eC0050003>
+
+<eC0060000>
+<name>
+ARA_MEDIAOBJ_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ MediaObj を初期化できません。
+</description>
+</eC0060000>
+
+<eC0070000>
+<name>
+ARA_XCODE_E_ABORT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ XCODE から中止できませんでした。
+</description>
+</eC0070000>
+
+<eC0080000>
+<name>
+ARA_AURTHORUTI_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ AuthorUtility が初期化されていません。
+</description>
+</eC0080000>
+
+<eC0030018>
+<name>
+ARA_DISCPRODUCER_E_DISKFULL</name>
+<reference>
+</reference>
+<description>
+ 考えられる原因:
+  作業フォルダーのディスク容量が一杯です。
+</description>
+</eC0030018>
+
+<eC00B0001>
+  <name>
+    ARA_AED_E_WMVCODE_NOT_FOUND
+  </name>
+  <reference>
+  </reference>
+  <description>
+    考えられる原因:
+    システムから wmvcore.dll を読み込めません。 Windows Update から Media Player をアップデートしてください。
+  </description>
+</eC00B0001>
+
+<!-- System Layer: SysRipper -->
+<eE0EE0001>
+<name>
+SYSRIPPER_E_DISCUNLOADED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) ディスクが読み込まれていません。
+
+提案:
+
+ (1) ディスクを読み込みます。
+</description>
+</eE0EE0001>
+
+<eE0EE0002>
+<name>
+SYSRIPPER_E_NOINTERFACE</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) SysRipper の 1 つ以上のインターフェイスが無効です。
+</description>
+</eE0EE0002>
+
+<eE0EE0003>
+<name>
+SYSRIPPER_E_INVALIDARG</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) 1 つ以上の引数が無効です。
+ (2) 1 つ以上の引数が NULL です。
+</description>
+</eE0EE0003>
+
+<eE0EE0004>
+<name>
+SYSRIPPER_E_NULLARG</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) 1 つ以上の引数が NULL です。
+</description>
+</eE0EE0004>
+
+<eE0EE0005>
+<name>
+SYSRIPPER_E_TITLENUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) 引数のタイトル数が範囲を超えています。
+</description>
+</eE0EE0005>
+
+<eE0EE0006>
+<name>
+SYSRIPPER_E_CHAPTERNUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) 引数のチャプター数が範囲を超えています。
+</description>
+</eE0EE0006>
+
+<eE0EE0007>
+<name>
+SYSRIPPER_E_STILLNUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) 引数の静止数が範囲を超えています。
+</description>
+</eE0EE0007>
+
+<eE0EE0008>
+<name>
+SYSRIPPER_E_COPYDATA</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) データを取得しようとした際、データをコピーできませんでした。
+</description>
+</eE0EE0008>
+					
+<eE0EE0009>
+<name>
+SYSRIPPER_E_UNKNOWN</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) 不明なケースです。
+ (2) 予期しないエラーです。
+</description>
+</eE0EE0009>		
+
+<eE0EE000A>
+<name>
+SYSRIPPER_E_UNKNOWNCONTENTFORMAT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) コンテンツの形式を認識できません。
+ (2) コンテンツの形式に対応していません。 (DVD-Video、PVR、MVR ではない)
+</description>
+</eE0EE000A>	
+
+<eE0EE000B>
+<name>
+SYSRIPPER_E_NOSRCDIRSETTING</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) ソース ディレクトリーが設定されていません。
+</description>
+</eE0EE000B>	
+
+<eE0EE000C>
+<name>
+SYSRIPPER_E_NODSTDIRSETTING</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) ターゲット ディレクトリーが設定されていません。
+</description>
+</eE0EE000C>			
+
+<eE0EE000D>
+<name>
+SYSRIPPER_E_NOWORKDIRSETTING</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) 作業ディレクトリーが設定されていません。
+</description>
+</eE0EE000D>	
+
+<eE0EE000E>
+<name>
+SYSRIPPER_E_UNSUPPORTEDCONTENTFORMAT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) このコンテンツ形式は DVD-Video、PVR または MVR ですが、対応していません。
+</description>
+</eE0EE000E>	
+
+<eE0EE000F>
+<name>
+SYSRIPPER_E_ABORT</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) このタスクは正常に終了したため中止できません。
+</description>
+</eE0EE000F>	
+
+<eE0EE0010>
+<name>
+SYSRIPPER_E_DISCFULL</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) ディスクがいっぱいです。
+</description>
+</eE0EE0010>		
+
+<eE0EE0011>
+<name>
+SYSRIPPER_E_CPRM_PROTECTED</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) ディスクのタイトル コンテンツは CPRM で保護されています。
+</description>
+</eE0EE0011>
+
+<eE0EE0012>
+<name>
+SYSRIPPER_E_PACKERROR</name>
+<reference>
+</reference>
+<description>
+考えられる原因:
+ (1) ディスクに問題がある可能性があります。読み込んだエラー パックが多すぎます。
+</description>
+</eE0EE0012>
+
+<e8000FFFF>
+<name>
+E_UNEXPECTED</name>
+<reference>
+</reference>
+<description>
+(8000FFFF)
+</description>
+</e8000FFFF>
+				
+<!--Ripping -->
+<eE0200001>
+<name>
+IFO_DVDPVR_E_OPEN_FILE</name>
+<title>
+  IFO ファイルを作成した DVD フォルダーで開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+IFO ファイルを作成した DVD フォルダーで開くことができませんでした。
+
+  次の原因が考えられます。
+  1. システム リソースが不足しています。
+  2. ファイルは存在しますが、属性は読み取り専用です。
+</description>
+</eE0200001>
+<eE0200002>
+<name>
+IFO_DVDPVR_E_WRITE_FILE</name>
+<title>
+  DVD フォルダーの作成中、データを IFO ファイルに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+DVD フォルダーの作成中、データを IFO ファイルに書き込めませんでした。
+
+  ハード ドライブの容量不足時に起こる可能性があります。
+</description>
+</eE0200002>
+<eE0200003>
+<name>
+IFO_DVDPVR_E_MOVE_FILE_POINTER</name>
+<title>
+  IFO ファイルのファイル ポインターの位置を移動できませんでした。</title>
+<reference>
+</reference>
+<description>
+ IFO ファイルのファイル ポインターの位置を移動できませんでした。
+
+  これは内部論理エラーです。
+</description>
+</eE0200003>
+<eE0200004>
+<name>
+IFO_DVDPVR_E_OUTOFMEMORY</name>
+<title>
+  システム メモリーが不足しています。</title>
+<reference>
+</reference>
+<description>
+システム メモリーが不足しています。
+
+  システム リソースの不足によって起こります。
+</description>
+</eE0200004>
+<eE0200005>
+<name>
+IFO_DVDPVR_E_DIM_SIZE</name>
+<title>
+  配列の次元が正しくありません。</title>
+<reference>
+</reference>
+<description>
+配列の次元が正しくありません。
+
+  内部論理エラーが発生しました。
+</description>
+</eE0200005>
+<eE0200006>
+<name>
+IFO_DVDPVR_E_INDEX_OUT_OF_RANGE</name>
+<title>
+  配列のインデックスが SP パレットの範囲外です。</title>
+<reference>
+</reference>
+<description>
+配列のインデックスが SP パレットの範囲外です。
+
+  これは内部論理エラーです。
+</description>
+</eE0200006>
+<eE0200007>
+<name>
+IFO_DVDPVR_E_GET_FILE_POS</name>
+<title>
+  ファイル ポインターの現在の位置を取得できませんでした。</title>
+<reference>
+</reference>
+<description>
+ファイル ポインターの現在の位置を取得できませんでした。
+
+  これは内部論理エラーです。
+</description>
+</eE0200007>
+<eE0200008>
+<name>
+IFO_DVDPVR_E_INVALID_PARA</name>
+<title>
+  機能パラメーターが正しくありません。</title>
+<reference>
+</reference>
+<description>
+機能パラメーターが正しくありません。
+
+  これは内部論理エラーです。
+</description>
+</eE0200008>
+<eE0200009>
+<name>
+IFO_DVDPVR_E_COPY_FILE</name>
+<title>
+  DVD フォルダーを作成中に、IFO ファイルをBUP ファイルにコピーできませんでした。</title>
+<reference>
+</reference>
+<description>
+DVD フォルダーを作成中に、IFO ファイルをBUP ファイルにコピーできませんでした。
+
+  次の原因が考えられます。
+  1. IFO ファイルは存在しません。
+  2. BUP ファイルは存在しますが、属性は読み取り専用です。
+  3. ハード ドライブの空き容量が不足しています。
+</description>
+</eE0200009>
+<eE020000A>
+<name>
+IFO_DVDPVR_E_READ_FILE</name>
+<title>
+  IFO ファイルからデータを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+IFO ファイルからデータを読み込めませんでした。
+
+  ファイルが間違っている場合に起こる可能性があります。
+</description>
+</eE020000A>
+<eE020000B>
+<name>
+IFO_DVDPVR_E_CLOSE_FILE</name>
+<title>
+  IFO ファイルを閉じることができませんでした。</title>
+<reference>
+</reference>
+<description>
+IFO ファイルを閉じることができませんでした。
+
+  これは内部論理エラーです。
+</description>
+</eE020000B>
+<eE0200101>
+<name>
+IFO_MVR_E_DATA_NOT_EXIST</name>
+<title>
+  IFO データは存在しません。</title>
+<reference>
+</reference>
+<description>
+IFO データは存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO の一部のフィールドが無視されたか空です。
+</description>
+</eE0200101>
+<eE0200102>
+<name>
+IFO_MVR_E_DATA_OUT_OF_RANGE</name>
+<title>
+  IFO データが範囲を超えています。</title>
+<reference>
+</reference>
+<description>
+IFO データが範囲を超えています。
+
+	次の原因が考えられます。
+	1. 検索データは VR_MANGR.IFO で範囲外です。
+</description>
+</eE0200102>
+<eE0200103>
+<name>
+IFO_MVR_E_PGCI_NOT_EXIST</name>
+<title>
+  PGCI (プログラム チェーン情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+PGCI (プログラム チェーン情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には PGCI (プログラム チェーン情報) テーブルが含まれません。
+</description>
+</eE0200103>
+<eE0200104>
+<name>
+IFO_MVR_E_PGI_NOT_EXIST</name>
+<title>
+  	次の原因が考えられます。</title>
+<reference>
+</reference>
+<description>
+	次の原因が考えられます。
+
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には PGI (プログラム情報) テーブルが含まれません。
+</description>
+</eE0200104>
+<eE0200105>
+<name>
+IFO_MVR_E_CI_NOT_EXIST</name>
+<title>
+  CI (セル情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+CI (セル情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には CI (セル情報) テーブルが含まれません。
+</description>
+</eE0200105>
+<eE0200106>
+<name>
+IFO_MVR_E_EP_NOT_EXIST</name>
+<title>
+  EP (エントリー ポイント) が存在しません。</title>
+<reference>
+</reference>
+<description>
+EP (エントリー ポイント) が存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には EP (エントリー ポイント) テーブルが含まれません。
+</description>
+</eE0200106>
+<eE0200107>
+<name>
+IFO_MVR_E_PL_SRP_NOT_EXIST</name>
+<title>
+  PL_SRP (プレイリスト検索ポイント) は存在しません。</title>
+<reference>
+</reference>
+<description>
+PL_SRP (プレイリスト検索ポイント) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には PL_SRP (プレイリスト検索ポイント) テーブルが含まれません。
+</description>
+</eE0200107>
+<eE0200108>
+<name>
+IFO_MVR_E_M_VOBI_NOT_EXIST</name>
+<title>
+  M_VOBI (ムービー VOB 情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+M_VOBI (ムービー VOB 情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には M_VOBI (ムービー VOB 情報) テーブルが含まれません。
+</description>
+</eE0200108>
+<eE0200109>
+<name>
+IFO_MVR_E_M_VOB_STI_NOT_EXIST</name>
+<title>
+  	次の原因が考えられます。</title>
+<reference>
+</reference>
+<description>
+	次の原因が考えられます。
+
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には M_VOBI (ムービー VOB 情報) テーブルが含まれません。
+</description>
+</eE0200109>
+<eE020010A>
+<name>
+IFO_MVR_E_TMAP_GI_NOT_EXIST</name>
+<title>
+  TMAP_GI (タイム マップ一般情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+TMAP_GI (タイム マップ一般情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には TMAP_GI (タイム マップ一般情報) テーブルが含まれません。
+</description>
+</eE020010A>
+<eE020010B>
+<name>
+IFO_MVR_E_TM_ENT_NOT_EXIST</name>
+<title>
+  TM_ENT (タイム エントリー) は存在しません。</title>
+<reference>
+</reference>
+<description>
+TM_ENT (タイム エントリー) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には TM_ENT (タイム エントリー) テーブルが含まれません。
+</description>
+</eE020010B>
+<eE020010C>
+<name>
+IFO_MVR_E_VOBU_ENT_NOT_EXIST</name>
+<title>
+  VOBU_ENT (VOBU エントリー) は存在しません。</title>
+<reference>
+</reference>
+<description>
+VOBU_ENT (VOBU エントリー) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には VOBU_ENT (VOBU エントリー) テーブルが含まれません。
+</description>
+</eE020010C>
+<eE020010D>
+<name>
+IFO_MVR_E_C_EPI_NOT_EXIST</name>
+<title>
+  C_EPI (セル エントリー ポイント情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+C_EPI (セル エントリー ポイント情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には C_EPI (セル エントリー ポイント情報) テーブルが含まれません。
+</description>
+</eE020010D>
+<eE020010E>
+<name>
+IFO_MVR_E_S_VOGI_NOT_EXIST</name>
+<title>
+  S_VOGI (静止 VOB グループ情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+S_VOGI (静止 VOB グループ情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_VOGI (静止 VOB グループ情報) テーブルが含まれません。
+</description>
+</eE020010E>
+<eE020010F>
+<name>
+IFO_MVR_E_S_VOB_STI_NOT_EXIST</name>
+<title>
+  S_VOB_STI (静止 VOB グループ ストリーム情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+S_VOB_STI (静止 VOB グループ ストリーム情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_VOB_STI (静止 VOB グループ ストリーム情報) テーブルが含まれません。
+</description>
+</eE020010F>
+<eE0200110>
+<name>
+IFO_MVR_E_S_VOB_ENT_NOT_EXIST</name>
+<title>
+  S_VOB_ENT (静止 VOB エントリー) は存在しません。</title>
+<reference>
+</reference>
+<description>
+S_VOB_ENT (静止 VOB エントリー) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_VOB_ENT (静止 VOB エントリー) テーブルが含まれません。
+</description>
+</eE0200110>
+<eE0200111>
+<name>
+IFO_MVR_E_S_AAGI_NOT_EXIST</name>
+<title>
+  S_AAGI (静止追加音声一般情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+S_AAGI (静止追加音声一般情報) が存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_AAGI (静止追加音声一般情報) テーブルが含まれません。
+</description>
+</eE0200111>
+<eE0200112>
+<name>
+IFO_MVR_E_S_AA_STI_NOT_EXIST</name>
+<title>
+  S_AA_STI (静止追加音声ストリーム情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+S_AA_STI (静止追加音声ストリーム情報) が存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には S_AA_STI (静止追加音声ストリーム情報) テーブルが含まれません。
+</description>
+</eE0200112>
+<eE0200113>
+<name>
+IFO_MVR_E_AAENT_NOT_EXIST</name>
+<title>
+  AAENT (静止追加音声エントリー) が存在しません。</title>
+<reference>
+</reference>
+<description>
+AAENT (静止追加音声エントリー) が存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には AAENT (静止追加音声エントリー) テーブルが含まれません。
+</description>
+</eE0200113>
+<eE0200114>
+<name>
+IFO_MVR_E_TXTDTI_NOT_EXIST</name>
+<title>
+  TXTDTI (テキスト データ情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+TXTDTI (テキスト データ情報) が存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には TXTDTI (テキスト データ情報) テーブルが含まれません。
+</description>
+</eE0200114>
+<eE0200115>
+<name>
+IFO_MVR_E_MNFITI_NOT_EXIST</name>
+<title>
+  MNFITI (製造元情報) が存在しません。</title>
+<reference>
+</reference>
+<description>
+MNFITI (製造元情報) が存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には MNFITI (製造元情報) テーブルが含まれません。
+</description>
+</eE0200115>
+<eE0200116>
+<name>
+IFO_MVR_E_OUT_OF_MEMORY</name>
+<title>
+  システム メモリーが不足しています。</title>
+<reference>
+</reference>
+<description>
+システム メモリーが不足しています。
+
+</description>
+</eE0200116>
+<eE0200117>
+<name>
+IFO_MVR_E_WRITESIZE_NOT_BUFFERSIZE</name>
+<title>
+  書き込みサイズがバッファー サイズと等しくありません。</title>
+<reference>
+</reference>
+<description>
+書き込みサイズがバッファー サイズと等しくありません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO を書き込み時に、書き込みサイズがバッファー サイズと一致しません。
+</description>
+</eE0200117>
+<eE0200118>
+<name>
+IFO_MVR_E_FILE_SIZE_ZERO</name>
+<title>
+  ファイル サイズが 0 です。</title>
+<reference>
+</reference>
+<description>
+ファイル サイズが 0 です。
+
+</description>
+</eE0200118>
+<eE0200119>
+<name>
+IFO_MVR_E_READ_FILE_FAIL</name>
+<title>
+  ファイルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+ファイルを読み込めませんでした。
+
+</description>
+</eE0200119>
+<eE020011A>
+<name>
+IFO_MVR_E_WRITE_FILE_FAIL</name>
+<title>
+  ファイルに書き込めませんでした。</title>
+<reference>
+</reference>
+<description>
+ファイルに書き込めませんでした。
+
+</description>
+</eE020011A>
+<eE020011B>
+<name>
+IFO_MVR_E_DELETE_PLAYLIST</name>
+<title>
+  プレイリストを削除できませんでした。</title>
+<reference>
+</reference>
+<description>
+プレイリストを削除できませんでした。
+
+	次の原因が考えられます。
+	1. 無効のプレイリスト番号を選択して削除しました。
+</description>
+</eE020011B>
+<eE020011C>
+<name>
+IFO_MVR_E_DELETE_PLAYLIST_CHAPTER</name>
+<title>
+  プレイリストのチャプターを削除できませんでした。</title>
+<reference>
+</reference>
+<description>
+プレイリストのチャプターを削除できませんでした。
+
+	次の原因が考えられます。
+	1. 無効のプレイリストのチャプター番号を選択して削除しました。
+	2. チャプターが存在しません。
+</description>
+</eE020011C>
+<eE020011D>
+<name>
+IFO_MVR_E_PLAYLIST_NOT_EXIST</name>
+<title>
+  プレイリストが存在しません。 </title>
+<reference>
+</reference>
+<description>
+プレイリストが存在しません。 
+
+</description>
+</eE020011D>
+<eE020011E>
+<name>
+IFO_MVR_E_NULL_UNEXPECTED</name>
+<title>
+  ポインターが NULL または無効です。</title>
+<reference>
+</reference>
+<description>
+ポインターが NULL または無効です。
+
+</description>
+</eE020011E>
+<eE020011F>
+<name>
+IFO_MVR_E_PG_RESTRICTION</name>
+<title>
+  プレイリスト数が 99 を超えています。</title>
+<reference>
+</reference>
+<description>
+プレイリスト数が 99 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE020011F>
+<eE0200120>
+<name>
+IFO_MVR_E_PL_RESTRICTION</name>
+<title>
+  プレイリスト数が 99 を超えています。</title>
+<reference>
+</reference>
+<description>
+プレイリスト数が 99 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200120>
+<eE0200121>
+<name>
+IFO_MVR_E_ORGMC_RESTRICTION</name>
+<title>
+  元のムービー セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+元のムービー セル数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200121>
+<eE0200122>
+<name>
+IFO_MVR_E_ORGSC_RESTRICTION</name>
+<title>
+  元の静止セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+元の静止セル数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200122>
+<eE0200123>
+<name>
+IFO_MVR_E_ORGEPI_RESTRICTION</name>
+<title>
+  元のエントリー ポイント数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+元のエントリー ポイント数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200123>
+<eE0200124>
+<name>
+IFO_MVR_E_UDMC_RESTRICTION</name>
+<title>
+  ユーザー定義のムービー セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+ユーザー定義のムービー セル数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200124>
+<eE0200125>
+<name>
+IFO_MVR_E_UDSC_RESTRICTION</name>
+<title>
+  ユーザー定義の静止セル数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+ユーザー定義の静止セル数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200125>
+<eE0200126>
+<name>
+IFO_MVR_E_UDEPI_RESTRICTION</name>
+<title>
+  ユーザー定義のエントリー ポイント数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+ユーザー定義のエントリー ポイント数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200126>
+<eE0200127>
+<name>
+IFO_MVR_E_MVOB_RESTRICTION</name>
+<title>
+  VOB (ムービー) 数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+VOB (ムービー) 数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200127>
+<eE0200128>
+<name>
+IFO_MVR_E_SVOG_RESTRICTION</name>
+<title>
+  VOG (静止画) 数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+VOG (静止画) 数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200128>
+<eE0200129>
+<name>
+IFO_MVR_E_SVOB_RESTRICTION</name>
+<title>
+  VOG (静止画) 数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+VOG (静止画) 数が 64 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE0200129>
+<eE020012A>
+<name>
+IFO_MVR_E_SAAG_RESTRICTION</name>
+<title>
+  静止追加音声グループ数が 999 を超えています。</title>
+<reference>
+</reference>
+<description>
+静止追加音声グループ数が 999 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE020012A>
+<eE020012B>
+<name>
+IFO_MVR_E_SAA_RESTRICTION</name>
+<title>
+  静止追加音声数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+静止追加音声数が 64 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE020012B>
+<eE020012C>
+<name>
+IFO_MVR_E_MVOBSTI_RESTRICTION</name>
+<title>
+  ムービー VOB ストリーム情報数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+ムービー VOB ストリーム情報数が 64 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE020012C>
+<eE020012D>
+<name>
+IFO_MVR_E_SAASTI_RESTRICTION</name>
+<title>
+  静止 VOB ストリーム情報数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+静止 VOB ストリーム情報数が 64 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE020012D>
+<eE020012E>
+<name>
+IFO_MVR_E_SAASTI_RESTRICTION</name>
+<title>
+  静止追加音声ストリーム情報数が 64 を超えています。</title>
+<reference>
+</reference>
+<description>
+静止追加音声ストリーム情報数が 64 を超えています。
+
+	(DVD Video Recording 1.0 の仕様上の制限となります)
+</description>
+</eE020012E>
+<eE020012F>
+<name>
+IFO_MVR_E_NO_ENOUGH_SPACE</name>
+<title>
+  記録するディスクの容量が不足しています。</title>
+<reference>
+</reference>
+<description>
+記録するディスクの容量が不足しています。
+
+  ディスクの空き容量が不足している可能性があります。
+</description>
+</eE020012F>
+<eE0200130>
+<name>
+IFO_MVR_E_CHAR_SET</name>
+<title>
+  文字セットが無効です。</title>
+<reference>
+</reference>
+<description>
+文字セットが無効です。
+
+</description>
+</eE0200130>
+<eE0200131>
+<name>
+IFO_MVR_E_INVALID_IFO_FORMAT</name>
+<title>
+  IFO 形式は無効です。</title>
+<reference>
+</reference>
+<description>
+IFO 形式は無効です。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が修正されています。
+	2. VR_MANGR.IFO で一部のフィールドが無効です。
+</description>
+</eE0200131>
+<eE0200132>
+<name>
+IFO_MVR_E_BAD_NAV_DATA</name>
+<title>
+  ナビゲーション データが無効です。IFO ファイルがあるかどうか確認してください。</title>
+<reference>
+</reference>
+<description>
+ナビゲーション データが無効です。IFO ファイルがあるかどうか確認してください。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO で一部のナビゲーション フィールド(情報) が無効です。
+</description>
+</eE0200132>
+<eE0200133>
+<name>
+IFO_MVR_E_OPEN_FILE</name>
+<title>
+  IFO ファイルを作成した DVD フォルダーで開くことができませんでした。</title>
+<reference>
+</reference>
+<description>
+IFO ファイルを作成した DVD フォルダーで開くことができませんでした。
+
+  次の原因が考えられます。
+  1. システム リソースが不足しています。
+  2. ファイルは存在しますが、属性は読み取り専用です。
+</description>
+</eE0200133>
+<eE0210001>
+<name>
+RIPGRAPH_E_INVALIDPARAM</name>
+<title>
+  DVDRip エンジンに無効なパラメーターが送信されました。</title>
+<reference>
+</reference>
+<description>
+DVDRip エンジンに無効なパラメーターが送信されました。
+
+	これは内部設定エラーです。
+</description>
+</eE0210001>
+<eE0210002>
+<name>
+RIPGRAPH_E_NOINTERFACE</name>
+<title>
+  インターフェイスが見つかりません。</title>
+<reference>
+</reference>
+<description>
+インターフェイスが見つかりません。
+
+	次の原因が考えられます。
+	1. COM オブジェクトの検索が不適切です。
+	2. COM ライブラリーが初期化されていません。
+	3. COM コンポーネントが登録されていません。
+</description>
+</eE0210002>
+<eE0210003>
+<name>
+RIPGRAPH_E_NOMEDIATYPE</name>
+<title>
+  メディア ストリームの形式が無効です。</title>
+<reference>
+</reference>
+<description>
+メディア ストリームの形式が無効です。
+
+	次の原因が考えられます。
+	1. メディア ファイルの形式はサポートされていません。
+	2. ファイルが見つかりません。
+	3. パラメーターまたはこの機能に適用された設定は無効です。 
+	4. DirectShow のフィルターが登録さてていません。
+</description>
+</eE0210003>
+<eE0210004>
+<name>
+RIPGRAPH_E_NOTMATCHMEDIATYPE</name>
+<title>
+  	メディア ファイルにはターゲット メディア ストリームが含まれません。</title>
+<reference>
+</reference>
+<description>
+	メディア ファイルにはターゲット メディア ストリームが含まれません。
+
+	次の原因が考えられます。
+	1. メディア ファイルの形式はサポートされていません。
+	2. ファイルが見つかりません。
+	3. パラメーターまたはこの機能に適用された設定は無効です。
+	4. DirectShow のフィルターが登録さてていません。 
+</description>
+</eE0210004>
+<eE0210005>
+<name>
+RIPGRAPH_E_DISCFULL</name>
+<title>
+  ディスクの容量が一杯です。</title>
+<reference>
+</reference>
+<description>
+ディスクの容量が一杯です。
+
+</description>
+</eE0210005>
+<eE0210006>
+<name>
+RIPGRAPH_E_NOFILTER</name>
+<title>
+  	1. DirectShow のフィルターが登録さてていません。 </title>
+<reference>
+</reference>
+<description>
+	1. DirectShow のフィルターが登録さてていません。 
+
+	2. フィルターが作成されていません。 
+</description>
+</eE0210006>
+<eE0210007>
+<name>
+RIPGRAPH_E_DEVICEREMOVED</name>
+<title>
+  デバイスが取り外されています。 </title>
+<reference>
+</reference>
+<description>
+デバイスが取り外されています。 
+
+</description>
+</eE0210007>
+<eE0210008>
+<name>
+RIPGRAPH_E_SAVEOUTPUT</name>
+<title>
+  	1. ディレクトリーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+	1. ディレクトリーを作成できませんでした。
+
+  2. アクセスが拒否されました。
+</description>
+</eE0210008>
+<eE0210009>
+<name>
+RIPGRAPH_E_VIDEOFORMATNOTSUPPORT</name>
+<title>
+  	非対応の動画形式</title>
+<reference>
+</reference>
+<description>
+	非対応の動画形式
+
+</description>
+</eE0210009>
+<eE021000A>
+<name>
+RIPGRAPH_E_AUDIOFORMATNOTSUPPORT</name>
+<title>
+  	非対応の音声形式</title>
+<reference>
+</reference>
+<description>
+	非対応の音声形式
+
+</description>
+</eE021000A>
+<eE021000B>
+<name>
+RIPGRAPH_E_ERRORABORT</name>
+<title>
+  	グラフ エラーのため操作が中断されました。</title>
+<reference>
+</reference>
+<description>
+	グラフ エラーのため操作が中断されました。
+
+</description>
+</eE021000B>
+<eE021000C>
+<name>
+RIPGRAPH_E_USERABORT</name>
+<title>
+  	グラフが中断されました。</title>
+<reference>
+</reference>
+<description>
+	グラフが中断されました。
+
+</description>
+</eE021000C>
+<eE021000D>
+<name>
+RIPGRAPH_E_LOAD_MRF_TABLE</name>
+<title>
+  	MRF テーブルを読み込めませんでした。</title>
+<reference>
+</reference>
+<description>
+	MRF テーブルを読み込めませんでした。
+
+</description>
+</eE021000D>
+<eE021000E>
+<name>
+RIPGRAPH_E_INVALIDSTREAM</name>
+<title>
+  	ターゲット ストリームが無効の可能性があります。</title>
+<reference>
+</reference>
+<description>
+	ターゲット ストリームが無効の可能性があります。
+
+</description>
+</eE021000E>
+<eE021000F>
+<name>
+RIPGRAPH_E_DESTROY_INSTANCE</name>
+<title>
+  	ライブラリーのインスタンスを破棄できませんでした。</title>
+<reference>
+</reference>
+<description>
+	ライブラリーのインスタンスを破棄できませんでした。
+
+</description>
+</eE021000F>
+<eE0210010>
+<name>
+RIPGRAPH_E_CPRM_PROTECTED</name>
+<title>
+  	このコンテンツは CPRM で保護されています。</title>
+<reference>
+</reference>
+<description>
+	このコンテンツは CPRM で保護されています。
+
+</description>
+</eE0210010>
+<eE0210011>
+<name>
+RIPGRAPH_E_FILE_EXISTS</name>
+<title>
+  	すでに存在するファイルは作成できません。 </title>
+<reference>
+</reference>
+<description>
+	すでに存在するファイルは作成できません。 
+
+</description>
+</eE0210011>
+<eE0210012>
+<name>
+RIPGRAPH_E_DISC_PACK_ERROR</name>
+<title>
+  ディスク パック エラー数が設定しきい値を超えています。</title>
+<reference>
+</reference>
+<description>
+ディスク パック エラー数が設定しきい値を超えています。
+
+  ps. RAM 内のチェックはこのタイミングでのみ実施
+</description>
+</eE0210012>
+ RIP_FACILITY_AGLAIA
+<eE0210101>
+<name>
+AGLAIA_E_CREATE_DIRECTORY</name>
+<title>
+  	ディレクトリーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+	ディレクトリーを作成できませんでした。
+
+  次の原因が考えられます。
+  1. ディレクトリーがロックされています。
+  2. システム リソースが不足している可能性があります。
+</description>
+</eE0210101>
+<eE0210102>
+<name>
+AGLAIA_E_CREATE_THREAD</name>
+<title>
+  スレッドを作成できません。</title>
+<reference>
+</reference>
+<description>
+スレッドを作成できません。
+
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eE0210102>
+<eE0210103>
+<name>
+AGLAIA_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+スレッド終了待機エラー (WaitForSingleObject)。
+
+  タイムアウト時間が過ぎ、スレッドの状態が非シグナルの場合に起こります。
+</description>
+</eE0210103>
+<eE0210104>
+<name>
+AGLAIA_E_ABORT_THREAD</name>
+<title>
+  	ユーザーが中断しました。</title>
+<reference>
+</reference>
+<description>
+	ユーザーが中断しました。
+
+</description>
+</eE0210104>
+<eE0210105>
+<name>
+AGLAIA_E_PGC_NOT_MATCH</name>
+<title>
+  	PTL ブロックに Parental ID と一致する PGC がありません。</title>
+<reference>
+</reference>
+<description>
+	PTL ブロックに Parental ID と一致する PGC がありません。
+
+  これは内部論理エラーです。
+</description>
+</eE0210105>
+<eE0210106>
+<name>
+AGLAIA_E_PTL_BLOCK_NOT_FOUND</name>
+<title>
+  	(PGCN、PGN) で検索された PTL ブロックが見つかりません。</title>
+<reference>
+</reference>
+<description>
+	(PGCN、PGN) で検索された PTL ブロックが見つかりません。
+
+  これは内部論理エラーです。
+</description>
+</eE0210106>
+<eE0210107>
+<name>
+AGLAIA_E_OVER_TITLE_RANGE</name>
+<title>
+  	検索したタイトルのインデックスが、タイトルの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したタイトルのインデックスが、タイトルの範囲外です。
+
+	タイトルが見つかりません。
+</description>
+</eE0210107>
+<eE0210108>
+<name>
+AGLAIA_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	検索したチャプターのインデックスが、チャプターの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したチャプターのインデックスが、チャプターの範囲外です。
+
+	チャプターが見つかりません。
+</description>
+</eE0210108>
+<eE0210109>
+<name>
+AGLAIA_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	検索した取り込みアイテムのインデックスが、取り込みアイテムの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した取り込みアイテムのインデックスが、取り込みアイテムの範囲外です。
+
+	取り込みアイテムが見つかりません。
+</description>
+</eE0210109>
+<eE021010A>
+<name>
+AGLAIA_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。
+
+	取り込みファイルが見つかりません。
+</description>
+</eE021010A>
+<eE021010B>
+<name>
+AGLAIA_E_OVER_CONTENT_RANGE</name>
+<title>
+  	指定されたコンテンツの種類が、コンテンツの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	指定されたコンテンツの種類が、コンテンツの範囲外です。
+
+	コンテンツが見つかりません。
+</description>
+</eE021010B>
+<eE021010C>
+<name>
+AGLAIA_E_OVER_COUNTRY_RANGE</name>
+<title>
+  	検索した国コードのインデックスが、国コードの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した国コードのインデックスが、国コードの範囲外です。
+
+	国コードが見つかりません。
+</description>
+</eE021010C>
+<eE021010D>
+<name>
+AGLAIA_E_OVER_AUDIO_STREAM_RANGE</name>
+<title>
+  	検索したオーディオ ストリームのインデックスが、オーディオ ストリームの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したオーディオ ストリームのインデックスが、オーディオ ストリームの範囲外です。
+
+	オーディオ ストリームが見つかりません。
+</description>
+</eE021010D>
+<eE021010E>
+<name>
+AGLAIA_E_OVER_SUBPIC_STREAM_RANGE</name>
+<title>
+  	検索した subpic ストリームのインデックスが、subpic ストリームの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した subpic ストリームのインデックスが、subpic ストリームの範囲外です。
+
+	subpic ストリームが見つかりません。
+</description>
+</eE021010E>
+<eE021010F>
+<name>
+AGLAIA_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。
+
+	ファイル セグメントが見つかりません。
+</description>
+</eE021010F>
+<eE0210110>
+<name>
+AGLAIA_E_DESTROY_INSTANCE</name>
+<title>
+  	ライブラリーのインスタンスを破棄できませんでした。</title>
+<reference>
+</reference>
+<description>
+	ライブラリーのインスタンスを破棄できませんでした。
+
+</description>
+</eE0210110>
+ RIP_FACILITY_THALIA
+<eE0210201>
+<name>
+THALIA_E_CREATE_DIRECTORY</name>
+<title>
+  	ディレクトリーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+	ディレクトリーを作成できませんでした。
+
+  次の原因が考えられます。
+  1. ディレクトリーがロックされています。
+  2. システム リソースが不足している可能性があります。
+</description>
+</eE0210201>
+<eE0210202>
+<name>
+THALIA_E_CREATE_THREAD</name>
+<title>
+  スレッドを作成できません。</title>
+<reference>
+</reference>
+<description>
+スレッドを作成できません。
+
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eE0210202>
+<eE0210203>
+<name>
+THALIA_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+スレッド終了待機エラー (WaitForSingleObject)。
+
+  タイムアウト時間が過ぎ、スレッドの状態が非シグナルの場合に起こります。
+</description>
+</eE0210203>
+<eE0210204>
+<name>
+THALIA_E_ABORT_THREAD</name>
+<title>
+  	ユーザーが中断しました。</title>
+<reference>
+</reference>
+<description>
+	ユーザーが中断しました。
+
+</description>
+</eE0210204>
+<eE0210205>
+<name>
+THALIA_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	検索した取り込みアイテムのインデックスが、取り込みアイテムの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した取り込みアイテムのインデックスが、取り込みアイテムの範囲外です。
+
+</description>
+</eE0210205>
+<eE0210206>
+<name>
+THALIA_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。
+
+</description>
+</eE0210206>
+<eE0210207>
+<name>
+THALIA_E_OVER_VR_RECORDING_RANGE</name>
+<title>
+  	検索した VR レコーディングのインデックスが、VR レコーディングの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した VR レコーディングのインデックスが、VR レコーディングの範囲外です。
+
+</description>
+</eE0210207>
+<eE0210208>
+<name>
+THALIA_E_OVER_VR_CHAPTER_RANGE</name>
+<title>
+  	検索した VR チャプターのインデックスが、VR チャプターの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した VR チャプターのインデックスが、VR チャプターの範囲外です。
+
+</description>
+</eE0210208>
+<eE0210209>
+<name>
+THALIA_E_OVER_RECORDING_RANGE</name>
+<title>
+  	検索した VR レコーディングのインデックスが、データ センターの VR レコーディングの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した VR レコーディングのインデックスが、データ センターの VR レコーディングの範囲外です。
+
+</description>
+</eE0210209>
+<eE021020A>
+<name>
+THALIA_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	検索した VR チャプターのインデックスが、データ センターの VR チャプターの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した VR チャプターのインデックスが、データ センターの VR チャプターの範囲外です。
+
+</description>
+</eE021020A>
+<eE021020B>
+<name>
+THALIA_E_MATCH_VR_CHAPTER</name>
+<title>
+  	VR チャプターと一致する DVD チャプターがありません。</title>
+<reference>
+</reference>
+<description>
+	VR チャプターと一致する DVD チャプターがありません。
+
+</description>
+</eE021020B>
+<eE021020C>
+<name>
+THALIA_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。
+
+	ファイル セグメントが見つかりません。
+</description>
+</eE021020C>
+<eE021020D>
+<name>
+THALIA_E_OVER_AUDIO_STREAM_RANGE</name>
+<title>
+  	検索したオーディオ ストリームのインデックスが、オーディオ ストリームの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したオーディオ ストリームのインデックスが、オーディオ ストリームの範囲外です。
+
+	オーディオ ストリームが見つかりませんでした。
+</description>
+</eE021020D>
+<eE021020E>
+<name>
+THALIA_E_OVER_SUBPIC_STREAM_RANGE</name>
+<title>
+  	検索した subpic ストリームのインデックスが、subpic ストリームの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した subpic ストリームのインデックスが、subpic ストリームの範囲外です。
+
+	subpic ストリームが見つかりません。
+</description>
+</eE021020E>
+ RIP_FACILITY_EUPHROSYNE
+<eE0210301>
+<name>
+EUPHROSYNE_E_CREATE_DIRECTORY</name>
+<title>
+  	ディレクトリーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+	ディレクトリーを作成できませんでした。
+
+  次の原因が考えられます。
+  1. ディレクトリーがロックされています。
+  2. システム リソースが不足している可能性があります。
+</description>
+</eE0210301>
+<eE0210302>
+<name>
+EUPHROSYNE_E_CREATE_THREAD</name>
+<title>
+  スレッドを作成できません。</title>
+<reference>
+</reference>
+<description>
+スレッドを作成できません。
+
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eE0210302>
+<eE0210303>
+<name>
+EUPHROSYNE_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+スレッド終了待機エラー (WaitForSingleObject)。
+
+  タイムアウト時間が過ぎ、スレッドの状態が非シグナルの場合に起こります。
+</description>
+</eE0210303>
+<eE0210304>
+<name>
+EUPHROSYNE_E_ABORT_THREAD</name>
+<title>
+  	ユーザーが中断しました。</title>
+<reference>
+</reference>
+<description>
+	ユーザーが中断しました。
+
+</description>
+</eE0210304>
+<eE0210305>
+<name>
+EUPHROSYNE_E_COPY_MVR_FILE</name>
+<title>
+  MVR IFO ファイルをハード ドライブにコピーできませんでした。</title>
+<reference>
+</reference>
+<description>
+MVR IFO ファイルをハード ドライブにコピーできませんでした。
+
+  次の原因が考えられます。
+  1. IFO ファイルは存在しません。
+  2. ハード ドライブの空き容量が不足しています。
+</description>
+</eE0210305>
+<eE0210306>
+<name>
+EUPHROSYNE_E_CI_NOT_EXIST</name>
+<title>
+  CI (セル情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+CI (セル情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には CI (セル情報) テーブルが含まれません。
+</description>
+</eE0210306>
+<eE0210307>
+<name>
+EUPHROSYNE_E_PTM_NOT_EXIST</name>
+<title>
+  PTM が存在しません。</title>
+<reference>
+</reference>
+<description>
+PTM が存在しません。
+
+	次の原因が考えられます。
+	1. PTM が M_VOB または S_VOB において正確でない可能性があります。
+</description>
+</eE0210307>
+<eE0210308>
+<name>
+EUPHROSYNE_E_RELATIVE_FIELD_NOT_EXIST</name>
+<title>
+  PTM が存在しません。</title>
+<reference>
+</reference>
+<description>
+PTM が存在しません。
+
+	次の原因が考えられます。
+	1. 相対フィールドが M_VOB または S_VOB において正確でない可能性があります。
+</description>
+</eE0210308>
+<eE0210309>
+<name>
+EUPHROSYNE_E_OVER_CONTENT_RANGE</name>
+<title>
+  	指定されたコンテンツの種類が、コンテンツの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	指定されたコンテンツの種類が、コンテンツの範囲外です。
+
+	コンテンツが見つかりません。
+</description>
+</eE0210309>
+<eE021030A>
+<name>
+EUPHROSYNE_E_OVER_TITLE_RANGE</name>
+<title>
+  	検索したタイトルのインデックスが、タイトルの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したタイトルのインデックスが、タイトルの範囲外です。
+
+	タイトルが見つかりません。
+</description>
+</eE021030A>
+<eE021030B>
+<name>
+EUPHROSYNE_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	検索したチャプターのインデックスが、チャプターの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したチャプターのインデックスが、チャプターの範囲外です。
+
+	チャプターが見つかりません。
+</description>
+</eE021030B>
+<eE021030C>
+<name>
+EUPHROSYNE_E_OVER_VR_ENTRY_POINT_RANGE</name>
+<title>
+  	検索した vr エントリー ポイントのインデックスが、vr エントリー ポイントの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した vr エントリー ポイントのインデックスが、vr エントリー ポイントの範囲外です。
+
+	vr エントリー ポイントが見つかりません。
+</description>
+</eE021030C>
+<eE021030D>
+<name>
+EUPHROSYNE_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。
+
+	ファイル セグメントが見つかりません。
+</description>
+</eE021030D>
+<eE021030E>
+<name>
+EUPHROSYNE_E_OVER_MATERIAL_TYPE_RANGE</name>
+<title>
+  	検索したマテリアル タイプのインデックスが、マテリアル タイプの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したマテリアル タイプのインデックスが、マテリアル タイプの範囲外です。
+
+	マテリアル タイプが見つかりません。
+</description>
+</eE021030E>
+<eE021030F>
+<name>
+EUPHROSYNE_E_NO_VOTED_VASATTR</name>
+<title>
+  	取り込み要素に対する動画、音声、SubPic 属性がありません。</title>
+<reference>
+</reference>
+<description>
+	取り込み要素に対する動画、音声、SubPic 属性がありません。
+
+	取り込み要素の設定が間違っている可能性があります。
+	これは内部エラーです。
+</description>
+</eE021030F>
+<eE0210310>
+<name>
+EUPHROSYNE_E_OVER_STILL_PIC_RANGE</name>
+<title>
+  	S_VOB の静止画像数を超えています。</title>
+<reference>
+</reference>
+<description>
+	S_VOB の静止画像数を超えています。
+
+	これは内部エラーです。
+</description>
+</eE0210310>
+<eE0210311>
+<name>
+EUPHROSYNE_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	取り込みアイテムの数を超えています。</title>
+<reference>
+</reference>
+<description>
+	取り込みアイテムの数を超えています。
+
+</description>
+</eE0210311>
+<eE0210312>
+<name>
+EUPHROSYNE_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。
+
+	取り込みファイルが見つかりません。
+</description>
+</eE0210312>
+<eE0210313>
+<name>
+EUPHROSYNE_E_NO_SILENT_WAV</name>
+<title>
+  	silent.wav が存在しません。</title>
+<reference>
+</reference>
+<description>
+	silent.wav が存在しません。
+
+</description>
+</eE0210313>
+ RIP_FACILITY_MUSES
+<eE0210401>
+<name>
+MUSES_E_CREATE_DIRECTORY</name>
+<title>
+  	ディレクトリーを作成できませんでした。</title>
+<reference>
+</reference>
+<description>
+	ディレクトリーを作成できませんでした。
+
+  次の原因が考えられます。
+  1. ディレクトリーがロックされています。
+  2. システム リソースが不足している可能性があります。
+</description>
+</eE0210401>
+<eE0210402>
+<name>
+MUSES_E_CREATE_THREAD</name>
+<title>
+  スレッドを作成できません。</title>
+<reference>
+</reference>
+<description>
+スレッドを作成できません。
+
+  システム リソースの不足時に起こる可能性があります。
+</description>
+</eE0210402>
+<eE0210403>
+<name>
+MUSES_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  スレッド終了待機エラー (WaitForSingleObject)。</title>
+<reference>
+</reference>
+<description>
+スレッド終了待機エラー (WaitForSingleObject)。
+
+  タイムアウト時間が過ぎ、スレッドの状態が非シグナルの場合に起こります。
+</description>
+</eE0210403>
+<eE0210404>
+<name>
+MUSES_E_ABORT_THREAD</name>
+<title>
+  	ユーザーが中断しました。</title>
+<reference>
+</reference>
+<description>
+	ユーザーが中断しました。
+
+</description>
+</eE0210404>
+<eE0210405>
+<name>
+MUSES_E_COPY_BRM_FILE</name>
+<title>
+  BRM IFO ファイルをハード ドライブにコピーできませんでした。</title>
+<reference>
+</reference>
+<description>
+BRM IFO ファイルをハード ドライブにコピーできませんでした。
+
+  次の原因が考えられます。
+  1. IFO ファイルは存在しません。
+  2. ハード ドライブの空き容量が不足しています。
+</description>
+</eE0210405>
+<eE0210406>
+<name>
+MUSES_E_CI_NOT_EXIST</name>
+<title>
+  CI (セル情報) は存在しません。</title>
+<reference>
+</reference>
+<description>
+CI (セル情報) は存在しません。
+
+	次の原因が考えられます。
+	1. VR_MANGR.IFO が存在しません。
+	2. VR_MANGR.IFO には CI (セル情報) テーブルが含まれません。
+</description>
+</eE0210406>
+<eE0210407>
+<name>
+MUSES_E_PTM_NOT_EXIST</name>
+<title>
+  PTM が存在しません。</title>
+<reference>
+</reference>
+<description>
+PTM が存在しません。
+
+	次の原因が考えられます。
+	1. PTM が M_VOB または S_VOB において正確でない可能性があります。
+</description>
+</eE0210407>
+<eE0210408>
+<name>
+MUSES_E_RELATIVE_FIELD_NOT_EXIST</name>
+<title>
+  PTM が存在しません。</title>
+<reference>
+</reference>
+<description>
+PTM が存在しません。
+
+	次の原因が考えられます。
+	1. 相対フィールドが M_VOB または S_VOB において正確でない可能性があります。
+</description>
+</eE0210408>
+<eE0210409>
+<name>
+MUSES_E_OVER_CONTENT_RANGE</name>
+<title>
+  	指定されたコンテンツの種類が、コンテンツの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	指定されたコンテンツの種類が、コンテンツの範囲外です。
+
+	コンテンツが見つかりません。
+</description>
+</eE0210409>
+<eE021040A>
+<name>
+MUSES_E_OVER_TITLE_RANGE</name>
+<title>
+  	検索したタイトルのインデックスが、タイトルの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したタイトルのインデックスが、タイトルの範囲外です。
+
+	タイトルが見つかりません。
+</description>
+</eE021040A>
+<eE021040B>
+<name>
+MUSES_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	検索したチャプターのインデックスが、チャプターの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したチャプターのインデックスが、チャプターの範囲外です。
+
+	チャプターが見つかりません。
+</description>
+</eE021040B>
+<eE021040C>
+<name>
+MUSES_E_OVER_VR_ENTRY_POINT_RANGE</name>
+<title>
+  	検索した vr エントリー ポイントのインデックスが、vr エントリー ポイントの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した vr エントリー ポイントのインデックスが、vr エントリー ポイントの範囲外です。
+
+	vr エントリー ポイントが見つかりません。
+</description>
+</eE021040C>
+<eE021040D>
+<name>
+MUSES_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したファイル セグメントのインデックスが、ファイル セグメントの範囲外です。
+
+	ファイル セグメントが見つかりません。
+</description>
+</eE021040D>
+<eE021040E>
+<name>
+MUSES_E_OVER_MATERIAL_TYPE_RANGE</name>
+<title>
+  	検索したマテリアル タイプのインデックスが、マテリアル タイプの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索したマテリアル タイプのインデックスが、マテリアル タイプの範囲外です。
+
+	マテリアル タイプが見つかりません。
+</description>
+</eE021040E>
+<eE021040F>
+<name>
+MUSES_E_NO_VOTED_VASATTR</name>
+<title>
+  	取り込み要素に対する動画、音声、SubPic 属性がありません。</title>
+<reference>
+</reference>
+<description>
+	取り込み要素に対する動画、音声、SubPic 属性がありません。
+
+	取り込み要素の設定が間違っている可能性があります。
+	これは内部エラーです。
+</description>
+</eE021040F>
+<eE0210410>
+<name>
+MUSES_E_OVER_STILL_PIC_RANGE</name>
+<title>
+  	S_VOB の静止画像数を超えています。</title>
+<reference>
+</reference>
+<description>
+	S_VOB の静止画像数を超えています。
+
+	これは内部エラーです。
+</description>
+</eE0210410>
+<eE0210411>
+<name>
+MUSES_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	取り込みアイテムの数を超えています。</title>
+<reference>
+</reference>
+<description>
+	取り込みアイテムの数を超えています。
+
+</description>
+</eE0210411>
+<eE0210412>
+<name>
+MUSES_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。</title>
+<reference>
+</reference>
+<description>
+	検索した取り込みファイルのインデックスが、取り込みファイルの範囲外です。
+
+	取り込みファイルが見つかりません。
+</description>
+</eE0210412>
+<eE0210413>
+<name>
+MUSES_E_NO_SILENT_WAV</name>
+<title>
+  	silent.wav が存在しません。</title>
+<reference>
+</reference>
+<description>
+	silent.wav が存在しません。
+
+</description>
+</eE0210413>		
+<eE0210414>
+<name>
+MUSES_E_NO_SILENT_WAV</name>
+<title>
+  	これは AACS 保護ディスクです。</title>
+<reference>
+</reference>
+<description>
+	これは AACS 保護ディスクです。
+</description>
+</eE0210414>
+<eE0210415>
+<name>
+MUSES_E_AUDIO_UNSUPPORTED_FORMAT</name>
+<title>
+  	この音声形式には対応していません。</title>
+<reference>
+</reference>
+<description>
+	この音声形式には対応していません。
+</description>
+</eE0210415>
+</root>

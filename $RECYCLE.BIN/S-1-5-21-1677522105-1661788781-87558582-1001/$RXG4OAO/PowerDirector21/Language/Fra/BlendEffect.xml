@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Light Leak" to="Fuite lumière"/>
+<L from="Lens Flare" to="Reflet d'objectif"/>
+<L from="Grunge" to="Salir"/>
+</CATEGORY>
+<ALIAS>
+<L from="Analog Film" to="Film analogique"/>
+<L from="Lens Flare 1" to="Reflet d'objectif 1"/>
+<L from="Lens Flare 2" to="Reflet d'objectif 2"/>
+<L from="Light Leak - Side" to="Fuite lumière - Latérale"/>
+<L from="Light Leak - Top" to="Fuite lumière - Haut"/>
+<L from="Light Spots" to="Spots d'éclairage"/>
+<L from="Page on Screen" to="Page à l'écran"/>
+<L from="Light Leak- bottom" to="Fuite lumière - Bas"/>
+<L from="Light Spots 2" to="Spots d'éclairage 2"/>
+<L from="Film strip" to="Bande de film"/>
+<L from="White noise 1" to="Bruit blanc 1"/>
+<L from="White noise 2" to="Bruit blanc 2"/>
+<L from="Light Spots 3" to="Spots d'éclairage 3"/>
+<L from="Analog Film 02" to="Film analogique 02"/>
+<L from="Analog Film 03" to="Film analogique 03"/>
+<L from="Light Leak 02" to="Fuite lumière 02"/>
+<L from="Rain" to="Pluie"/>
+</ALIAS>
+</Language>

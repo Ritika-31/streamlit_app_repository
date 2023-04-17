@@ -1,0 +1,114 @@
+<CameraViewSlideBlockDefinition Version="2.0">
+  <!-- The 16 cells are defined as A B C D E F G H I J K L M N O P -->
+    <!-- Template Image : 1 - Template_BandCenter 2 - Template_Sky 3 - Template_Across 4 - Template_BandUp 5 - Template_BandDown 6 - Template_Rectangle 7 - Template_Focus 8 - Template_Photo 9 - Template_SmoothRectangle 10 - Template_PortraitFocus 11~14 - Template_Fan 15 - Template_PortraitRectangle 16 - Template_Gradient 17 - Template_Rectangle_Inverse 99 - Template_Random -->
+      <!-- default layout -->
+        <CellBlock Name="Start_01" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="1" nImH="0" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="1" EndLayout="0" Velocity="0.3" BGBorder="0.2">           
+          <cell CenterX="0.30" CenterY="0.44" RatioLength="0.66" Degree="-6.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="5" FadeInDuration="0"/>  
+        </CellBlock>
+        <CellBlock Name="Start_02" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="0" nImH="1" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="1" EndLayout="0" Velocity="0.3" BGBorder="0.2">           
+          <cell CenterX="0.30" CenterY="0.44" RatioLength="0.60" Degree="-5.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255"  frame="4" FadeInDuration="0"/>  
+        </CellBlock>
+        <CellBlock Name="Portrait_1H" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="0" nImH="1" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.50" CenterY="0.50" RatioLength="0.56" Degree="-5.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="10" FadeInDuration="0"/>
+        </CellBlock>
+        <CellBlock Name="Portrait_1H_2" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="0" nImH="1" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.50" CenterY="0.50" RatioLength="0.54" Degree="5.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="2" FadeInDuration="0"/>
+        </CellBlock>
+        <CellBlock Name="Portrait_1V" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="1" nImH="0" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.50" CenterY="0.50" RatioLength="0.75" Degree="-9.5" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="11" FadeInDuration="0"/>
+        </CellBlock>
+        <CellBlock Name="Portrait_1V_2" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="1" nImH="0" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.50" CenterY="0.50" RatioLength="0.75" Degree="9.5" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="3" FadeInDuration="0"/>
+        </CellBlock>
+        <CellBlock Name="Portrait_1H_1V" BeatCount="8" BeatInBar="8" ImageCount="2" nImV="1" nImH="1" ImageBorder = "0.05" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.68" CenterY="0.53" RatioLength="0.52" Degree="4" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="0" FadeInDuration="0"/>
+          <cell CenterX="0.26" CenterY="0.51" RatioLength="0.70" Degree="-5" BeginTime="1.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="3" FadeInDuration="1000"/>
+        </CellBlock>       
+        <CellBlock Name="Portrait_2V" BeatCount="8" BeatInBar="8" ImageCount="2" nImV="2" nImH="0" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.25" CenterY="0.46" RatioLength="0.72" Degree="-3" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="1" FadeInDuration="0"/>
+          <cell CenterX="0.70" CenterY="0.50" RatioLength="0.75" Degree="5" BeginTime="1.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="3" FadeInDuration="1000"/>
+        </CellBlock>
+        <CellBlock Name="Portrait_2H" BeatCount="8" BeatInBar="8" ImageCount="2" nImV="0" nImH="2" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.72" CenterY="0.66" RatioLength="0.45" Degree="4" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="0"  FadeInDuration="0"/>
+          <cell CenterX="0.33" CenterY="0.40" RatioLength="0.48" Degree="-7" BeginTime="1.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="2"  FadeInDuration="1000"/>
+        </CellBlock>     
+        <CellBlock Name="Portrait_3H" BeatCount="8" BeatInBar="8" ImageCount="3" nImV="0" nImH="3" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.74" CenterY="0.28" RatioLength="0.40" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="2"  FadeInDuration="0"/>
+          <cell CenterX="0.74" CenterY="0.68" RatioLength="0.4135" Degree="2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="2"  FadeInDuration="0"/>
+          <cell CenterX="0.31" CenterY="0.55" RatioLength="0.51" Degree="-4" BeginTime="1.0" EndTime="8.0" IsHori="1" Image="2" alpha="255" frame="2"  FadeInDuration="1000"/>            
+        </CellBlock>
+        <CellBlock Name="Portrait_3H_2" BeatCount="8" BeatInBar="8" ImageCount="3" nImV="0" nImH="3" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.28" CenterY="0.68" RatioLength="0.40" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="6"  FadeInDuration="0"/>
+          <cell CenterX="0.74" CenterY="0.68" RatioLength="0.4135" Degree="2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="6"  FadeInDuration="0"/>
+          <cell CenterX="0.5" CenterY="0.35" RatioLength="0.40" Degree="-4" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="2" alpha="255" frame="6"  FadeInDuration="0"/>            
+        </CellBlock> 
+        <CellBlock Name="Portrait_2H_1V" BeatCount="8" BeatInBar="8" ImageCount="3" nImV="1" nImH="2" ImageBorder = "0.03" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">                 
+          <cell CenterX="0.29" CenterY="0.68" RatioLength="0.47" Degree="-3.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="0"  FadeInDuration="0"/>
+          <cell CenterX="0.34" CenterY="0.29" RatioLength="0.44" Degree="4.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="0"  FadeInDuration="0"/>
+          <cell CenterX="0.72" CenterY="0.48" RatioLength="0.75" Degree="5.0" BeginTime="1.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="1"  FadeInDuration="1000"/>            
+        </CellBlock>
+        <CellBlock Name="Portrait_2H_1V_2" BeatCount="8" BeatInBar="8" ImageCount="3" nImV="1" nImH="2" ImageBorder = "0.03" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">                 
+          <cell CenterX="0.29" CenterY="0.68" RatioLength="0.41" Degree="3.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="2"  FadeInDuration="0"/>
+          <cell CenterX="0.34" CenterY="0.29" RatioLength="0.41" Degree="-4.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="2"  FadeInDuration="0"/>
+          <cell CenterX="0.72" CenterY="0.48" RatioLength="0.75" Degree="-5.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="3"  FadeInDuration="0"/>            
+        </CellBlock> 
+        <CellBlock Name="Portrait_1H_2V" BeatCount="8" BeatInBar="8" ImageCount="3" nImV="2" nImH="1" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">        
+          <cell CenterX="0.20" CenterY="0.66" RatioLength="0.60" Degree="-10" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="7"  FadeInDuration="0"/>          
+          <cell CenterX="0.39" CenterY="0.35" RatioLength="0.62" Degree="-4" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="7"  FadeInDuration="0"/>
+          <cell CenterX="0.71" CenterY="0.56" RatioLength="0.50" Degree="6.0" BeginTime="1.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="6"  FadeInDuration="1000"/>            
+        </CellBlock>
+        <CellBlock Name="Portrait_1H_2V_2" BeatCount="8" BeatInBar="8" ImageCount="3" nImV="2" nImH="1" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">        
+          <cell CenterX="0.50" CenterY="0.50" RatioLength="0.55" Degree="-3" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="0"  FadeInDuration="0"/>          
+          <cell CenterX="0.78" CenterY="0.31" RatioLength="0.62" Degree="4" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="1"  FadeInDuration="0"/>
+          <cell CenterX="0.21" CenterY="0.66" RatioLength="0.50" Degree="-6" BeginTime="1.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="1"  FadeInDuration="1000"/>            
+        </CellBlock> 
+        <CellBlock Name="Portrait_3V" BeatCount="8" BeatInBar="8" ImageCount="3" nImV="3" nImH="0" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.23" CenterY="0.63" RatioLength="0.55" Degree="-9.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="3"  FadeInDuration="0"/>
+          <cell CenterX="0.45" CenterY="0.38" RatioLength="0.60" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="3"  FadeInDuration="0"/>
+          <cell CenterX="0.74" CenterY="0.55" RatioLength="0.68" Degree="8.0" BeginTime="1.0" EndTime="8.0" IsHori="0" Image="2" alpha="255" frame="3"  FadeInDuration="1000"/>            
+        </CellBlock>        
+        <CellBlock Name="Portrait_4H" BeatCount="8" BeatInBar="8" ImageCount="4" nImV="0" nImH="4" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.65" CenterY="0.53" RatioLength="0.53" Degree="-9.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="3"  FadeInDuration="0"/>
+          <cell CenterX="0.25" CenterY="0.28" RatioLength="0.30" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="3"  FadeInDuration="0"/>
+          <cell CenterX="0.74" CenterY="0.25" RatioLength="0.33" Degree="2.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="2" alpha="255" frame="3"  FadeInDuration="0"/>
+          <cell CenterX="0.24" CenterY="0.72" RatioLength="0.33" Degree="8.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="3" alpha="255" frame="2"  FadeInDuration="0"/>            
+        </CellBlock>
+        <CellBlock Name="Portrait_3H1V" BeatCount="8" BeatInBar="8" ImageCount="4" nImV="1" nImH="3" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.35" CenterY="0.38" RatioLength="0.60" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="0"  FadeInDuration="0"/>
+          <cell CenterX="0.28" CenterY="0.68" RatioLength="0.41" Degree="-9.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="0"  FadeInDuration="0"/>
+          <cell CenterX="0.84" CenterY="0.25" RatioLength="0.48" Degree="8.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="1"  FadeInDuration="0"/>
+          <cell CenterX="0.74" CenterY="0.65" RatioLength="0.48" Degree="2.0" BeginTime="1.0" EndTime="8.0" IsHori="1" Image="2" alpha="255" frame="0"  FadeInDuration="1000"/>
+                      
+        </CellBlock>
+        <CellBlock Name="Portrait_2H2V" BeatCount="8" BeatInBar="8" ImageCount="4" nImV="2" nImH="2" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.40" CenterY="0.38" RatioLength="0.48" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="2"  FadeInDuration="0"/>
+          <cell CenterX="0.74" CenterY="0.65" RatioLength="0.68" Degree="2.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="3"  FadeInDuration="0"/>
+          <cell CenterX="0.84" CenterY="0.25" RatioLength="0.48" Degree="4.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="3"  FadeInDuration="0"/>
+          <cell CenterX="0.28" CenterY="0.60" RatioLength="0.45" Degree="-9.0" BeginTime="1.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="2"  FadeInDuration="1000"/>            
+        </CellBlock>
+        <CellBlock Name="Portrait_2H2V_2" BeatCount="8" BeatInBar="8" ImageCount="4" nImV="2" nImH="2" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.33" CenterY="0.38" RatioLength="0.48" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="10"  FadeInDuration="0"/>
+          <cell CenterX="0.70" CenterY="0.60" RatioLength="0.45" Degree="6.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="1" alpha="255" frame="10"  FadeInDuration="0"/>
+          <cell CenterX="0.21" CenterY="0.65" RatioLength="0.58" Degree="-5.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="11"  FadeInDuration="0"/>
+          <cell CenterX="0.84" CenterY="0.25" RatioLength="0.48" Degree="4.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="11"  FadeInDuration="0"/>
+                      
+        </CellBlock>
+        <CellBlock Name="Portrait_1H3V" BeatCount="8" BeatInBar="8" ImageCount="4" nImV="3" nImH="1" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.31" CenterY="0.60" RatioLength="0.45" Degree="-9.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255" frame="0"  FadeInDuration="0"/>
+          <cell CenterX="0.21" CenterY="0.28" RatioLength="0.60" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="1"  FadeInDuration="0"/>
+          <cell CenterX="0.64" CenterY="0.55" RatioLength="0.88" Degree="2.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="1"  FadeInDuration="0"/>
+          <cell CenterX="0.84" CenterY="0.25" RatioLength="0.48" Degree="-8.0" BeginTime="1.0" EndTime="8.0" IsHori="0" Image="2" alpha="255" frame="1"  FadeInDuration="800"/>            
+        </CellBlock>
+        <CellBlock Name="Portrait_4V" BeatCount="8" BeatInBar="8" ImageCount="4" nImV="4" nImH="0" ImageBorder = "0.04" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="0" Velocity="0.3" BGcellW="4" BGcellH="4">
+          <cell CenterX="0.15" CenterY="0.73" RatioLength="0.45" Degree="-9.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="3" alpha="255" frame="11"  FadeInDuration="0"/>
+          <cell CenterX="0.25" CenterY="0.31" RatioLength="0.60" Degree="-2.5" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="11"  FadeInDuration="0"/>
+          <cell CenterX="0.85" CenterY="0.55" RatioLength="0.48" Degree="2.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="1" alpha="255" frame="11"  FadeInDuration="0"/>
+          <cell CenterX="0.54" CenterY="0.50" RatioLength="0.82" Degree="-8.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="2" alpha="255" frame="11"  FadeInDuration="0"/>            
+        </CellBlock>
+        <CellBlock Name="End_01" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="1" nImH="0" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="1" Velocity="0.0" BGcellW="4" BGcellH="4">           
+          <cell CenterX="0.50" CenterY="0.50" RatioLength="0.8" Degree="0.0" BeginTime="0.0" EndTime="8.0" IsHori="0" Image="0" alpha="255" frame="11" FadeInDuration="0"/>  
+        </CellBlock>
+        <CellBlock Name="End_02" BeatCount="8" BeatInBar="8" ImageCount="1" nImV="0" nImH="1" ImageBorder = "0.07" BackgroundIndex="0" AlphaBG="255" BeginLayout="0" EndLayout="1" Velocity="0.0" BGcellW="4" BGcellH="4">           
+          <cell CenterX="0.50" CenterY="0.50" RatioLength="0.8" Degree="0.0" BeginTime="0.0" EndTime="8.0" IsHori="1" Image="0" alpha="255"  frame="10" FadeInDuration="0"/>                  
+        </CellBlock>
+      </CameraViewSlideBlockDefinition>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <CATEGORY>
+    <L from="TV" to="TV"/>
+    <L from="Movies" to="영화"/>
+    <L from="Variety" to="버라이어티"/>
+    <L from="Anime" to="애니메이션"/>
+    <L from="Music" to="음악"/>
+    <L from="Education" to="교육"/>
+    <L from="Documentary" to="다큐멘터리"/>
+    <L from="News" to="뉴스"/>
+    <L from="Entertainment" to="엔터테인먼트"/>
+    <L from="Original" to="원본"/>
+    <L from="Sports" to="스포츠"/>
+    <L from="Autos" to="자동차"/>
+    <L from="Tech" to="기술"/>
+    <L from="Games" to="게임"/>
+    <L from="LifeStyle" to="라이프 스타일"/>
+    <L from="Fashion" to="패션"/>
+    <L from="Travel" to="여행"/>
+    <L from="Parenting" to="육아"/>
+    <L from="Humor" to="유머"/>
+    <L from="Wdyg" to="단편 영화"/>
+    <L from="Wgju" to="웹 시리즈"/>
+    <L from="Zzhi" to="맞춤형 카테고리"/>
+    <L from="Pker" to="비디오 블로거"/>
+    <L from="Chyi" to="독창적 비디오"/>
+    <L from="Zpai" to="셀피"/>
+    <L from="Ads" to="광고"/>
+    <L from="Others" to="기타"/>
+  </CATEGORY>
+</Language>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {6ba282d3-ffd7-43c3-acdf-2f3d41bb7794}
+  </guid>
+  <name>
+    <def>
+      Grainy Film
+    </def>
+    <chs>
+      银盐胶卷
+    </chs>
+    <cht>
+      銀鹽膠卷
+    </cht>
+    <deu>
+      Körniger Film
+    </deu>
+    <enu>
+      Grainy Film
+    </enu>
+    <esp>
+      Película antigua
+    </esp>
+    <fra>
+      Film granuleux
+    </fra>
+    <ita>
+      Film sgranato
+    </ita>
+    <jpn>
+      グレイニー フィルム
+    </jpn>
+    <kor>
+      입자 필름
+    </kor>
+    <nld>
+      Korrelige film
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        6720.32
+      </temperature>
+      <tint>
+        -12.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        -0.67
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        -4
+      </brightness>
+      <contrast>
+        100
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        60
+      </clarity>
+      <vibrancy>
+        0
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

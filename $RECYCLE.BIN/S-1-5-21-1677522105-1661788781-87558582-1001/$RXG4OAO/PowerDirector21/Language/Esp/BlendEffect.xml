@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Light Leak" to="Gota de luz"/>
+<L from="Lens Flare" to="Destello"/>
+<L from="Grunge" to="Grunge"/>
+</CATEGORY>
+<ALIAS>
+<L from="Analog Film" to="Película analógica"/>
+<L from="Lens Flare 1" to="Destello 1"/>
+<L from="Lens Flare 2" to="Destello 2"/>
+<L from="Light Leak - Side" to="Gota de luz - lateral"/>
+<L from="Light Leak - Top" to="Gota de luz - superior"/>
+<L from="Light Spots" to="Puntos de luz"/>
+<L from="Page on Screen" to="Página en pantalla"/>
+<L from="Light Leak- bottom" to="Gota de luz - inferior"/>
+<L from="Light Spots 2" to="Puntos de luz 2"/>
+<L from="Film strip" to="Carrete de película"/>
+<L from="White noise 1" to="Ruido blanco 1"/>
+<L from="White noise 2" to="Ruido blanco 2"/>
+<L from="Light Spots 3" to="Puntos de luz 3"/>
+<L from="Analog Film 02" to="Película analógica 02"/>
+<L from="Analog Film 03" to="Película analógica 03"/>
+<L from="Light Leak 02" to="Gota de luz 02"/>
+<L from="Rain" to="Lluvia"/>
+</ALIAS>
+</Language>

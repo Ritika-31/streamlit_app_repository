@@ -1,0 +1,57 @@
+{
+    "Category": "3 Cells",
+    "DurationInMs": 4200,
+    "FriendlyName": "20170321_4_(3 cells)",
+    "Guid": "A83D0E32-EC64-4F56-A7F3-660EB2CCD6AE",
+    "MajorVersion": 1,
+    "MinorVersion": 0,
+    "RatioX": 16,
+    "RatioY": 9,
+    "ShapeFilePath": "3-4.aep_Dump.xml",
+    "ThumbnailFilePath": "3-4.png",
+    "TrackList": [
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v01.wmv",
+                    "IsUserContent": true,
+                    "PipFilePath": "video01.cpt",
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 0,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v02.wmv",
+                    "IsUserContent": true,
+                    "PipFilePath": "video02.cpt",
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 1,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v03.wmv",
+                    "IsUserContent": true,
+                    "PipFilePath": "video03.cpt",
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 2,
+                    "TLUType": "Shape"
+                }
+            ]
+        }
+    ],
+    "Type": "Video Collage"
+}

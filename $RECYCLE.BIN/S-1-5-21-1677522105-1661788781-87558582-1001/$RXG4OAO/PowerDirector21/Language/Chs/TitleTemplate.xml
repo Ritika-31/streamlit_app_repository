@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Business" to="商业"/>
+<L from="Christmas" to="圣诞节"/>
+<L from="Family" to="家庭"/>
+<L from="General" to="一般"/>
+<L from="Graduation" to="毕业"/>
+<L from="Kids" to="小孩"/>
+<L from="Party" to="聚会"/>
+<L from="Romance" to="浪漫"/>
+<L from="Sports" to="动感"/>
+<L from="Vacation" to="假期/旅行"/>
+<L from="Scroll" to="鸣谢字幕/滚动"/>
+<L from="Dialogue Balloons" to="对话圈"/>
+<L from="Effects" to="效果"/>
+<L from="Birthday" to="生日"/>
+<L from="Sparkling" to="闪光"/>
+<L from="Credits" to="鸣谢字幕/滚动"/>
+<L from="News" to="新闻"/>
+<L from="Social Media" to="社交媒体"/>
+<L from="Travel" to="假期/旅行"/>
+<L from="Tripod Cover" to="三脚架盖"/>
+<L from="Sporty" to="动感"/>
+<L from="Text only" to="仅文字"/>
+<L from="Motion" to="动态图形"/>
+<L from="Motion Graphics" to="动态图形"/>
+</CATEGORY>
+<ALIAS>
+<L from="Unite" to="水平聚集"/>
+<L from="Spiral" to="螺旋"/>
+<L from="Pop Up" to="弹出"/>
+<L from="Amplify Vertical" to="垂直放大"/>
+<L from="Assembly Line" to="流水线"/>
+<L from="Double Vision Vertical" to="垂直叠影"/>
+<L from="Flocking" to="聚集"/>
+<L from="Flocking Text" to="聚集文字"/>
+
+<L from="Glitter" to="波光"/>
+<L from="Balloon Deflated" to="重叠向下"/>
+<L from="Hide Left" to="重叠向左"/>
+<L from="Hide Right" to="重叠向右"/>
+<L from="Balloon" to="重叠向上"/>
+<L from="Icicles" to="伸缩"/>
+<L from="Magnets 01" to="落下 01"/>
+<L from="Magnets 02" to="落下 02"/>
+<L from="March" to="出列"/>
+<L from="Roller Coaster Left" to="向左翻滚"/>
+<L from="Rolling Left" to="向左滚入"/>
+<L from="Rotate Counterclockwise" to="逆时针旋转"/>
+<L from="Scroll Up" to="向上滚动"/>
+<L from="Solo Fall" to="向下单飞"/>
+<L from="Swarm" to="飞舞"/>
+<L from="Swarm Left" to="向左飞舞"/>
+<L from="Twinkle" to="闪烁"/>
+<L from="Flip" to="翻面"/>
+<L from="Fade" to="淡入淡出"/>
+<L from="Rotate In" to="旋入"/>
+<L from="Perspective Scroll" to="透视滚动"/>
+<L from="Glow" to="发光"/>
+<L from="Under the Sea 01" to="海底世界 01"/>
+<L from="Under the Sea 02" to="海底世界 02"/>
+<L from="Under the Sea 03" to="海底世界 03"/>
+<L from="Under the Sea 04" to="海底世界 04"/>
+<L from="Autumn Romance 01" to="浪漫秋色 01"/>
+<L from="Autumn Romance 02" to="浪漫秋色 02"/>
+<L from="Autumn Romance 03" to="浪漫秋色 03"/>
+<L from="Autumn Romance 04" to="浪漫秋色 04"/>
+<L from="Vintage Memories 01" to="葡萄酒回忆 01"/>
+<L from="Vintage Memories 02" to="葡萄酒回忆 02"/>
+<L from="Vintage Memories 03" to="葡萄酒回忆 03"/>
+<L from="Vintage Memories 04" to="葡萄酒回忆 04"/>
+<L from="Lovely Day 01" to="美好的一天 01"/>
+<L from="Lovely Day 02" to="美好的一天 02"/>
+<L from="Lovely Day 03" to="美好的一天 03"/>
+<L from="Lovely Day 04" to="美好的一天 04"/>
+<L from="Birthday Jolly 01" to="愉快的生日 01"/>
+<L from="Birthday Jolly 02" to="愉快的生日 02"/>
+<L from="Birthday Jolly 03" to="愉快的生日 03"/>
+<L from="Birthday Jolly 04" to="愉快的生日 04"/>
+<L from="Business_001" to="商业 001"/>
+<L from="Business 002" to="商业 002"/>
+<L from="Business 003" to="商业 003"/>
+<L from="Business 004" to="商业 004"/>
+<L from="Business 001" to="商业 001"/>
+<L from="Christmas 001" to="圣诞节 001"/>
+<L from="Christmas 002" to="圣诞节 002"/>
+<L from="Christmas 003" to="圣诞节 003"/>
+<L from="Christmas 004" to="圣诞节 004"/>
+<L from="Family 001" to="家庭 001"/>
+<L from="Family 002" to="家庭 002"/>
+<L from="Family 003" to="家庭 003"/>
+<L from="Family 004" to="家庭 004"/>
+<L from="General 001" to="一般 001"/>
+<L from="General 002" to="一般 002"/>
+<L from="General 003" to="一般 003"/>
+<L from="General 004" to="一般 004"/>
+<L from="Graduation 001" to="毕业 001"/>
+<L from="Graduation 002" to="毕业 002"/>
+<L from="Graduation 003" to="毕业 003"/>
+<L from="Graduation 004" to="毕业 004"/>
+<L from="Kids 001" to="小孩 001"/>
+<L from="Kids 002" to="小孩 002"/>
+<L from="Kids 003" to="小孩 003"/>
+<L from="Kids 004" to="小孩 004"/>
+<L from="Party 001" to="聚会 001"/>
+<L from="Party 002" to="聚会 002"/>
+<L from="Party 003" to="聚会 003"/>
+<L from="Party 004" to="聚会 004"/>
+<L from="Romance 001" to="浪漫 001"/>
+<L from="Romance 002" to="浪漫 002"/>
+<L from="Romance 003" to="浪漫 003"/>
+<L from="Romance 004" to="浪漫 004"/>
+<L from="Sports 001" to="运动 001"/>
+<L from="Sports 002" to="运动 002"/>
+<L from="Sports 003" to="运动 003"/>
+<L from="Sports 004" to="运动 004"/>
+<L from="Vacation 001" to="假期 001"/>
+<L from="Vacation 002" to="假期 002"/>
+<L from="Vacation 003" to="假期 003"/>
+<L from="Vacation 004" to="假期 004"/>
+<L from="Ending Credits 001" to="结尾鸣谢字幕 001"/>
+<L from="Ending Credits 002" to="结尾鸣谢字幕 002"/>
+<L from="Scroll Right" to="向右滚动"/>
+<L from="Scroll Left" to="向左滚动"/>
+<L from="Dialogue Balloon 001" to="对话圈 001"/>
+<L from="Dialogue Balloon 002" to="对话圈 002"/>
+<L from="Dialogue Balloon 003" to="对话圈 003"/>
+<L from="Dialogue Balloon 004" to="对话圈 004"/>
+<L from="Dialogue Balloon 005" to="对话圈 005"/>
+<L from="Dialogue Balloon 006" to="对话圈 006"/>
+<L from="Dialogue Balloon 007" to="对话圈 007"/>
+<L from="Dialogue Balloon 008" to="对话圈 008"/>
+<L from="Dialogue Balloon 009" to="对话圈 009"/>
+<L from="Dialogue Balloon 010" to="对话圈 010"/>
+<L from="Dialogue Balloon 011" to="对话圈 011"/>
+<L from="Dialogue Balloon 012" to="对话圈 012"/>
+<L from="Dialogue Balloon 013" to="对话圈 013"/>
+<L from="Dialogue Balloon 014" to="对话圈 014"/>
+<L from="Dialogue Balloon 015" to="对话圈 015"/>
+<L from="Dialogue Balloon 016" to="对话圈 016"/>
+<L from="Dialogue Balloon 017" to="对话圈 017"/>
+<L from="Dialogue Balloon 018" to="对话圈 018"/>
+<L from="Dialogue Balloon 019" to="对话圈 019"/>
+<L from="Dialogue Balloon 020" to="对话圈 020"/>
+<L from="Dialogue Balloon 021" to="对话圈 021"/>
+<L from="Dialogue Balloon 022" to="对话圈 022"/>
+<L from="Dialogue Balloon 023" to="对话圈 023"/>
+<L from="Dialogue Balloon 024" to="对话圈 024"/>
+<L from="Dialogue Balloon 025" to="对话圈 025"/>
+<L from="Clover_01" to="三叶草_01"/>
+<L from="Clover_02" to="三叶草_02"/>
+<L from="Clover_03" to="三叶草_03"/>
+<L from="Clover_04" to="三叶草_04"/>
+<L from="Travel_1" to="旅行_1"/>
+<L from="Travel_2" to="旅行_2"/>
+<L from="Travel_3" to="旅行_3"/>
+<L from="Travel_4" to="旅行_4"/>
+<L from="Baby_01" to="宝贝_01"/>
+<L from="Baby_02" to="宝贝_02"/>
+<L from="Baby_03" to="宝贝_03"/>
+<L from="Baby_04" to="宝贝_04"/>
+<L from="Party_01" to="聚会_01"/>
+<L from="Party_02" to="聚会_02"/>
+<L from="Party_03" to="聚会_03"/>
+<L from="Party_04" to="聚会_04"/>
+<L from="Brush_01" to="画笔_01"/>
+<L from="Brush_02" to="画笔_02"/>
+<L from="Brush_03" to="画笔_03"/>
+<L from="Brush_04" to="画笔_04"/>
+<L from="interaction01" to="交互_01"/>
+<L from="interaction02" to="交互_02"/>
+<L from="interaction03" to="交互_03"/>
+<L from="interaction04" to="交互_04"/>
+<L from="LowerThird01_01" to="下三分之一01_01"/>
+<L from="LowerThird01_02" to="下三分之一01_02"/>
+<L from="LowerThird01_03" to="下三分之一01_03"/>
+<L from="LowerThird01_04" to="下三分之一01_04"/>
+<L from="LowerThird02_01" to="下三分之一02_01"/>
+<L from="LowerThird02_02" to="下三分之一02_02"/>
+<L from="LowerThird02_03" to="下三分之一02_03"/>
+<L from="LowerThird02_04" to="下三分之一02_04"/>
+<L from="Business Lower Third 1" to="商业底部三分之一 1"/>
+<L from="Business Lower Third 2" to="商业底部三分之一 2"/>
+<L from="Business Lower Third 3" to="商业底部三分之一 3"/>
+<L from="Business Lower Third" to="商业底部三分之一"/>
+<L from="Cool Glass lower 1" to="酷炫玻璃底部 1"/>
+<L from="Cool Glass lower 2" to="酷炫玻璃底部 2"/>
+<L from="Soccer Ranking" to="足球排名"/>
+<L from="Basketball Game" to="篮球比赛"/>
+<L from="Light Lower Third" to="光晕底部三分之一"/>
+<L from="Movie - Opening Credits 1" to="电影 - 片头字幕 1"/>
+<L from="Movie - Opening Credits 2" to="电影 - 片头字幕 2"/>
+<L from="Tinted Glass 1" to="套色玻璃 1"/>
+<L from="Tinted Glass 2" to="套色玻璃 2"/>
+<L from="Tinted Glass 3" to="套色玻璃 3"/>
+<L from="Tinted Glass 4" to="套色玻璃 4"/>
+<L from="Frosted Glass 1" to="毛玻璃 1"/>
+<L from="Frosted Glass 2" to="毛玻璃 2"/>
+<L from="Frosted Glass 3" to="毛玻璃 3"/>
+<L from="Frosted Glass 4" to="毛玻璃 4"/>
+<L from="Music Video" to="音乐视频"/>
+<L from="News 1" to="新闻 1"/>
+<L from="News 2" to="新闻 2"/>
+<L from="Ribbon" to="彩带"/>
+<L from="Movie - Opening 1" to="电影 - 片头 1"/>
+<L from="Movie - Opening 2" to="电影 - 片头 2"/>
+<L from="Movie - Opening 3" to="电影 - 片头 3"/>
+<L from="Wedding Secrets" to="婚礼的秘密"/>
+<L from="Fashion Glitter" to="时尚辉耀"/>
+<L from="In Action 3" to="拍摄中 3"/>
+<L from="Social Media 1" to="社交媒体 1"/>
+<L from="Social Media 2" to="社交媒体 2"/>
+<L from="In Action 1" to="拍摄中 1"/>
+<L from="Tropical" to="热带"/>
+<L from="Biplane" to="双翼机"/>
+<L from="Click to Add" to="单击并添加"/>
+<L from="Jet" to="喷气式飞机"/>
+<L from="In Action 2" to="拍摄中 2"/>
+<L from="Swarm 2" to="飞舞 2"/>
+<L from="Crest" to="羽饰"/>
+<L from="Gyroscope" to="陀螺仪"/>
+<L from="Hot Air Balloon" to="热气球"/>
+<L from="Science Fiction" to="科幻小说"/>
+<L from="Spots" to="斑点"/>
+<L from="Sticker" to="贴纸"/>
+<L from="Water Colors" to="水彩"/>
+<L from="Blooming Hearts" to="盛开的心"/>
+<L from="Extreme 1" to="极限 1"/>
+<L from="Extreme 2" to="极限 2"/>
+<L from="Extreme 3" to="极限 3"/>
+<L from="Linear Circle" to="线型圆圈"/>
+<L from="Radar" to="雷达"/>
+<L from="Waveform" to="波形"/>
+<L from="Wedding 1" to="婚礼 1"/>
+<L from="Wedding 2" to="婚礼 2"/>
+<L from="Tripod Cover Text Dark" to="三脚架盖文本黑色"/>
+<L from="Tripod Cover Text Sun" to="三脚架盖文本太阳"/>
+<L from="In Actioin" to="拍摄中"/>
+<L from="Music Video 1" to="音乐视频 1"/>
+<L from="Music Video 2" to="音乐视频 2"/>
+<L from="Wave" to="波形"/>
+<L from="Windshield" to="滑入"/>
+<L from="Action 1" to="动作 1"/>
+<L from="Action 2" to="动作 2"/>
+<L from="Action 3" to="动作 3"/>
+<L from="Action 4" to="动作 4"/>
+<L from="Memory" to="记忆"/>
+<L from="Greeting Card" to="问候卡"/>
+<L from="Amplify" to="放大"/>
+<L from="Conjure" to="戏法"/>
+<L from="Credits/Scroll" to="鸣谢字幕/滚动"/>
+<L from="Double Vision" to="叠影"/>
+<L from="Pop-up" to="弹出"/>
+<L from="Shake" to="抖动"/>
+<L from="Lights" to="亮色调"/>
+<L from="80’s Retro 01" to="80 年代复古 01"/>
+<L from="Light waves" to="光波"/>
+<L from="80’s Retro 02" to="80 年代复古 02"/>
+<L from="Energy source" to="能量源"/>
+<L from="80’s Retro 03" to="80 年代复古 03"/>
+<L from="Flame" to="火焰"/>
+<L from="Lavender" to="薰衣草"/>
+<L from="LED" to="LED 灯"/>
+<L from="Neon" to="霓虹灯"/>
+<L from="Static" to="Static"/>
+<L from="Storm" to="风暴"/>
+<L from="Backdrop 01" to="背景 01"/>
+<L from="Backdrop 02" to="背景 02"/>
+<L from="Backdrop 03" to="背景 03"/>
+<L from="Backdrop 04" to="背景 04"/>
+<L from="Backdrop 05" to="背景 05"/>
+<L from="Backdrop 06" to="背景 06"/>
+<L from="Backdrop 07" to="背景 07"/>
+<L from="Motion Graphics_001" to="动态图形 001"/>
+<L from="Motion Graphics_002" to="动态图形 002"/>
+<L from="Motion Graphics_003" to="动态图形 003"/>
+<L from="Motion Graphics_004" to="动态图形 004"/>
+<L from="Motion Graphics_005" to="动态图形 005"/>
+<L from="Motion Graphics_006" to="动态图形 006"/>
+<L from="Motion Graphics_007" to="动态图形 007"/>
+<L from="Motion Graphics_008" to="动态图形 008"/>
+<L from="Motion Graphics_009" to="动态图形 009"/>
+<L from="Motion Graphics_010" to="动态图形 010"/>
+<L from="Motion Graphics_011" to="动态图形 011"/>
+<L from="Motion Graphics_012" to="动态图形 012"/>
+<L from="Motion Graphics_013" to="动态图形 013"/>
+<L from="Motion Graphics_014" to="动态图形 014"/>
+<L from="Motion Graphics_015" to="动态图形 015"/>
+<L from="Motion Graphics_016" to="动态图形 016"/>
+<L from="Motion Graphics_017" to="动态图形 017"/>
+<L from="Motion Graphics_018" to="动态图形 018"/>
+<L from="Motion Graphics_019" to="动态图形 019"/>
+<L from="Motion Graphics_020" to="动态图形 020"/>
+<L from="Motion Graphics_021" to="动态图形 021"/>
+<L from="Motion Graphics_022" to="动态图形 022"/>
+<L from="Motion Graphics_023" to="动态图形 023"/>
+<L from="Motion Graphics_024" to="动态图形 024"/>
+<L from="Motion Graphics_025" to="动态图形 025"/>
+<L from="Motion Graphics_026" to="动态图形 026"/>
+<L from="Motion Graphics_027" to="动态图形 027"/>
+<L from="Motion Graphics_028" to="动态图形 028"/>
+<L from="Motion Graphics_029" to="动态图形 029"/>
+<L from="Motion Graphics_030" to="动态图形 030"/>
+<L from="Motion Graphics_031" to="动态图形 031"/>
+<L from="Motion Graphics_032" to="动态图形 032"/>
+<L from="Motion Graphics_033" to="动态图形 033"/>
+<L from="Motion Graphics_034" to="动态图形 034"/>
+<L from="Motion Graphics_035" to="动态图形 035"/>
+<L from="Motion Graphics_036" to="动态图形 036"/>
+<L from="Motion Graphics_037" to="动态图形 037"/>
+<L from="Motion Graphics_038" to="动态图形 038"/>
+<L from="Motion Graphics_039" to="动态图形 039"/>
+<L from="Motion Graphics_040" to="动态图形 040"/>
+<L from="Motion Graphics_041" to="动态图形 041"/>
+<L from="Motion Graphics_042" to="动态图形 042"/>
+<L from="Motion Graphics_043" to="动态图形 043"/>
+<L from="Motion Graphics_044" to="动态图形 044"/>
+</ALIAS></Language>

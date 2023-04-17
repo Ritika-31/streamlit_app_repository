@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {d314d31a-3543-48ef-b52a-e0b8823957a1}
+  </guid>
+  <name>
+    <def>
+      Arctic Blue
+    </def>
+    <chs>
+      北极蓝光
+    </chs>
+    <cht>
+      北極藍光
+    </cht>
+    <deu>
+      Arktischblau
+    </deu>
+    <enu>
+      Arctic Blue
+    </enu>
+    <esp>
+      Azul ártico
+    </esp>
+    <fra>
+      Bleu Glacial
+    </fra>
+    <ita>
+      Blu artico
+    </ita>
+    <jpn>
+      アークティック ブルー
+    </jpn>
+    <kor>
+      아틱 블루
+    </kor>
+    <nld>
+      Arctisch blauw
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        2000
+      </temperature>
+      <tint>
+        0.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.0
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        0
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        0
+      </clarity>
+      <vibrancy>
+        0
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, -5)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

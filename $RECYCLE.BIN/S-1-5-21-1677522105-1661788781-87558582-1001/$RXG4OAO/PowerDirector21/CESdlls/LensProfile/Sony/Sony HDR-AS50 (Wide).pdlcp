@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>{4d95cd91-d643-48dd-b1bd-5dfb93de7d25}</guid>
+  <name><def>Sony HDR-AS50 (Wide)</def></name>
+  <type>lensprofile</type>
+  <preset_type>System</preset_type>
+  <version>5.0</version>
+  <creator>Cyberlink</creator>
+  <application_name>PhotoDirector</application_name>
+  <application_version>5.0</application_version>
+  <info>
+    <lens_maker>Sony</lens_maker>
+    <lens_friendly_name>Sony HDR-AS50</lens_friendly_name>
+    <lens_name>2.8 mm f/2.8</lens_name>
+    <lens_name_ex>2.8 mm f/2.8</lens_name_ex>
+    <lens_id>0</lens_id>
+    <lens_type>normal</lens_type>
+    <camera_maker>SONY</camera_maker>
+    <camera_model>HDR-AS50</camera_model>
+    <sensor_format_factor>1.000000</sensor_format_factor>
+    <image_x_center>0.5</image_x_center>
+    <image_y_center>0.5</image_y_center>
+    <lens_info>(28, 10, 28, 10, 28, 10, 28, 10)</lens_info>
+  </info>
+  <body>
+    <profile>
+      <flength>2.8</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>0.40</fdistance>
+      <israw>0</israw>
+      <dt_k1>0.291057</dt_k1>
+      <dt_k2>0.946459</dt_k2>
+      <dt_k3>0.103213</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>-0.000325</ca_b_k1>
+      <ca_b_k2>0.000333</ca_b_k2>
+      <ca_b_k3>-0.000314</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.270673</vn_k1>
+      <vn_k2>-1.208414</vn_k2>
+      <vn_k3>1.446068</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>2.8</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>0.80</fdistance>
+      <israw>0</israw>
+      <dt_k1>-3.271790</dt_k1>
+      <dt_k2>2.772799</dt_k2>
+      <dt_k3>0.114995</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.000000</vn_k1>
+      <vn_k2>0.000000</vn_k2>
+      <vn_k3>0.000000</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+  </body>
+</preset>
+ 

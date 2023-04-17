@@ -1,0 +1,142 @@
+﻿<?xml version="1.0"?>
+<STRINGS>
+	<LANGUAGE CountryCode="">
+		<STRING id="IDS_DESCRIPTION">General</STRING>
+		<STRING id="My Videos">My Videos</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="CHS">	
+		<STRING id="IDS_DESCRIPTION">一般</STRING>
+		<STRING id="My Videos">我的视频</STRING>
+		<STRING id="World Monopoly">地产大亨世界版</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="CHT">	
+		<STRING id="IDS_DESCRIPTION">一般</STRING>
+		<STRING id="My Videos">我的影片</STRING>
+		<STRING id="World Monopoly">世界大富翁</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="DEU">	
+		<STRING id="IDS_DESCRIPTION">Allgemein</STRING>
+		<STRING id="My Videos">Meine Videos</STRING>
+		<STRING id="World Monopoly">Welt-Monopoly</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="ENU">	
+		<STRING id="IDS_DESCRIPTION">General</STRING>
+		<STRING id="My Videos">My Videos</STRING>
+		<STRING id="World Monopoly">World Monopoly</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="ESP">	
+		<STRING id="IDS_DESCRIPTION">General</STRING>
+		<STRING id="My Videos">Mis vídeos</STRING>
+		<STRING id="World Monopoly">Monopolio mundial</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="FRA">	
+		<STRING id="IDS_DESCRIPTION">Général</STRING>
+		<STRING id="My Videos">Mes vidéos</STRING>
+		<STRING id="World Monopoly">Monopole mondial</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="ITA">	
+		<STRING id="IDS_DESCRIPTION">Generale</STRING>
+		<STRING id="My Videos">Video</STRING>
+		<STRING id="World Monopoly">World Monopoly</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="JPN">	
+		<STRING id="IDS_DESCRIPTION">一般</STRING>
+		<STRING id="My Videos">マイ ビデオ</STRING>
+		<STRING id="World Monopoly">ワールド モノポリー</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="KOR">	
+		<STRING id="IDS_DESCRIPTION">일반</STRING>
+		<STRING id="My Videos">내 비디오</STRING>
+		<STRING id="World Monopoly">월드 모노폴리</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="NLD">	
+		<STRING id="IDS_DESCRIPTION">Algemeen</STRING>
+		<STRING id="My Videos">Mijn Video's</STRING>
+		<STRING id="World Monopoly">Wereld Monopoly</STRING>
+		<STRING id="...">...</STRING>
+		</LANGUAGE>
+	<LANGUAGE CountryCode="ARA">
+		<STRING id="IDS_DESCRIPTION">عام</STRING>
+		<STRING id="My Videos">ملفات الفيديو</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="BGR">
+		<STRING id="IDS_DESCRIPTION">Общи</STRING>
+		<STRING id="My Videos">Моите видеоклипове</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="CSY">
+		<STRING id="IDS_DESCRIPTION">Obecné</STRING>
+		<STRING id="My Videos">Má videa</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="DAN">
+		<STRING id="IDS_DESCRIPTION">Generelt</STRING>
+		<STRING id="My Videos">Mine videoer</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="ELL">
+		<STRING id="IDS_DESCRIPTION">Γενικά</STRING>
+		<STRING id="My Videos">Τα βίντεό μου</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="ENG">
+		<STRING id="IDS_DESCRIPTION">General</STRING>
+		<STRING id="My Videos">My Videos</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="ETI">
+		<STRING id="IDS_DESCRIPTION">Općenito</STRING>
+		<STRING id="My Videos">Minu videod</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="FIN">
+		<STRING id="IDS_DESCRIPTION">Yleistä</STRING>
+		<STRING id="My Videos">Omat videot</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="FRC">
+		<STRING id="IDS_DESCRIPTION">Général</STRING>
+		<STRING id="My Videos">Mes vidéos</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="HEB">
+		<STRING id="IDS_DESCRIPTION">כללי</STRING>
+		<STRING id="My Videos">סרטי הווידיאו שלי</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="HRV">
+		<STRING id="IDS_DESCRIPTION">Općenito</STRING>
+		<STRING id="My Videos">Video zapise</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="HUN">
+		<STRING id="IDS_DESCRIPTION">Általános</STRING>
+		<STRING id="My Videos">Videók</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="LTH">
+		<STRING id="IDS_DESCRIPTION">Bendras</STRING>
+		<STRING id="My Videos">Mano vaizdo įrašai</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="LVI">
+		<STRING id="IDS_DESCRIPTION">Vispārīgi</STRING>
+		<STRING id="My Videos">Video</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="NOR">
+		<STRING id="IDS_DESCRIPTION">Generelt</STRING>
+		<STRING id="My Videos">Mine videoer</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="PLK">
+		<STRING id="IDS_DESCRIPTION">Ogólne</STRING>
+		<STRING id="My Videos">Moje wideo</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="PTB">
+		<STRING id="IDS_DESCRIPTION">Geral</STRING>
+		<STRING id="My Videos">Meus Vídeos</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="PTG">
+		<STRING id="IDS_DESCRIPTION">Geral</STRING>
+		<STRING id="My Videos">Os meus vídeos</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="ROM">
+		<STRING id="IDS_DESCRIPTION">Generalităţi</STRING>
+		<STRING id="My Videos">Fişierele mele video</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="RUS">
+		<STRING id="IDS_DESCRIPTION">Общие</STRING>
+		<STRING id="My Videos">Мои видео</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="SKY">
+		<STRING id="IDS_DESCRIPTION">Všeobecné</STRING>
+		<STRING id="My Videos">Moje videá</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="SLV">
+		<STRING id="IDS_DESCRIPTION">Splošno</STRING>
+		<STRING id="My Videos">Videi</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="SRL">
+		<STRING id="IDS_DESCRIPTION">Opљte</STRING>
+		<STRING id="My Videos">Moji video zapisi</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="SVE">
+		<STRING id="IDS_DESCRIPTION">Allmänt</STRING>
+		<STRING id="My Videos">Mina videoklipp</STRING><STRING id="...">...</STRING></LANGUAGE>
+	<LANGUAGE CountryCode="TRK">
+		<STRING id="IDS_DESCRIPTION">Genel</STRING>
+		<STRING id="My Videos">Videolarım</STRING><STRING id="...">...</STRING>
+</LANGUAGE>
+</STRINGS>

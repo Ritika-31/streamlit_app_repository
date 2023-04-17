@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language><CATEGORY>
+<L from="Frames" to="프레임"/>
+<L from="Motion Objects" to="모션 개체"/>
+<L from="Static Objects" to="정적 개체"/>
+<L from="General" to="일반"/>
+<L from="Animated Object" to="애니메이션 개체"/>
+<L from="Multiply Frame" to="증폭 프레임"/>
+<L from="Particle Frame" to="입자 프레임"/>
+<L from="Social Media" to="소셜 미디어"/>
+<L from="Travel" to="여행"/>
+<L from="Sports" to="스포츠"/>
+<L from="Romance" to="로맨스"/>
+<L from="Tripod Cover" to="삼각대 커버"/>
+<L from="Sporty" to="스포티"/>
+<L from="Shape" to="도형"/>
+</CATEGORY>
+<ALIAS>
+<L from="Target sight" to="표적 조준"/>
+<L from="Baby 001" to="아기 001"/>
+<L from="Baby 002" to="아기 002"/>
+<L from="Birthday 001" to="생일 001"/>
+<L from="Birthday 002" to="생일 002"/>
+<L from="Birthday 003" to="생일 003"/>
+<L from="Birthday 004" to="생일 004"/>
+<L from="Birthday 005" to="생일 005"/>
+<L from="Birthday 006" to="생일 006"/>
+<L from="Party 001" to="파티 001"/>
+<L from="Record" to="기록"/>
+<L from="Romance 001" to="로맨스 001"/>
+<L from="Romance 002" to="로맨스 002"/>
+<L from="Romance 003" to="로맨스 003"/>
+<L from="Romance 004" to="로맨스 004"/>
+<L from="Spring 001" to="봄 001"/>
+<L from="Travel 001" to="여행 001"/>
+<L from="Travel 002" to="여행 002"/>
+<L from="Travel 003" to="여행 003"/>
+<L from="Travel 004" to="여행 004"/>
+<L from="Wedding 001" to="결혼 001"/>
+<L from="Wedding 002" to="결혼 002"/>
+<L from="Wedding 003" to="결혼 003"/>
+<L from="Christmas 001" to="크리스마스 001"/>
+<L from="Crow" to="까마귀"/>
+<L from="Stars" to="별"/>
+<L from="Balloon - blue" to="풍선 - 파랑"/>
+<L from="Balloon - red" to="풍선 - 빨강"/>
+<L from="Boom" to="붐"/>
+<L from="Rubber ducky" to="오리 인형"/>
+<L from="Kiss" to="키스"/>
+<L from="Zap" to="잽"/>
+<L from="Zzzzz" to="Zzzzz"/>
+<L from="Black eye" to="멍든 눈"/>
+<L from="Candle" to="양초"/>
+<L from="Clock" to="시계"/>
+<L from="Crown 001" to="왕관 001"/>
+<L from="Crown 003" to="왕관 003"/>
+<L from="Crown 002" to="왕관 002"/>
+<L from="Eye mask" to="아이 마스크"/>
+<L from="Cartoon eyes" to="만화 눈"/>
+<L from="Gift" to="선물"/>
+<L from="Hypnotize Glasses" to="최면 안경"/>
+<L from="Top hat" to="중산모"/>
+<L from="Lines" to="선"/>
+<L from="Lion" to="사자"/>
+<L from="Orchids" to="난초"/>
+<L from="Reindeer" to="순록"/>
+<L from="Roses" to="장미"/>
+<L from="Moustache" to="콧수염"/>
+<L from="Scar" to="흉터"/>
+<L from="Sign - danger" to="표지 - 위험"/>
+<L from="Sign - no" to="표지 - 아니오"/>
+<L from="Sign - stop" to="표지 - 정지"/>
+<L from="Magic wand" to="마술 지팡이"/>
+<L from="Sunglasses 001" to="선글라스 001"/>
+<L from="Sunglasses 002" to="선글라스 002"/>
+<L from="Teddybear" to="테디베어"/>
+<L from="Wig 001" to="가발 001"/>
+<L from="Wig 002" to="가발 002"/>
+<L from="Wig 003" to="가발 003"/>
+<L from="Wig 004" to="가발 004"/>
+<L from="Wine glass" to="포도주 잔"/>
+<L from="Angry" to="화"/>
+<L from="Tears" to="눈물"/>
+<L from="Santa hat" to="산타클로스 모자"/>
+<L from="Hypnotize glasses" to="최면 안경"/>
+<L from="Teddy bear" to="테디베어"/>
+<L from="Autumn" to="가을"/>
+<L from="Winter" to="겨울"/>
+<L from="Firefly" to="개똥벌레"/>
+<L from="Hot water" to="온수"/>
+<L from="Cherry Blossoms" to="벚꽃"/>
+<L from="Lighting" to="번개"/>
+<L from="Star Trail 01" to="스타 트레일 01"/>
+<L from="Star Trail 02" to="스타 트레일 02"/>
+<L from="Fantasy" to="판타지"/>
+<L from="Fireworks" to="불꽃놀이"/>
+<L from="Graduation" to="졸업"/>
+<L from="Blue Bubble" to="파란 거품"/>
+<L from="Crystal Ball" to="수정 구슬"/>
+<L from="Fireplace" to="벽난로"/>
+<L from="Snow Tree" to="스노우 트리"/>
+<L from="Basketball" to="농구공"/>
+<L from="Love" to="사랑"/>
+<L from="Falling Text" to="폴링 텍스트"/>
+<L from="HotSpring" to="온천"/>
+<L from="Flash Light" to="섬광"/>
+<L from="01_Bulb" to="01_전구"/>
+<L from="01_Star" to="01_별"/>
+<L from="02_Light" to="02_광원"/>
+<L from="03_Flare" to="03_타오르는 불빛"/>
+<L from="04_Ink" to="04_잉크"/>
+<L from="05_Bubble" to="05_기포"/>
+<L from="06_Music" to="06_음악"/>
+<L from="07_Balloon" to="07_풍선"/>
+<L from="08_Cloud" to="08_구름"/>
+<L from="09_Snow" to="09_눈"/>
+<L from="10_Flower" to="10_꽃"/>
+<L from="11_Dandelion" to="11_민들레 홀씨"/>
+<L from="12_Sea" to="12_바다"/>
+<L from="13_Travel" to="13_여행"/>
+<L from="14_Birthday" to="14_생일"/>
+<L from="15_Wedding" to="15_결혼"/>
+<L from="16_Kid" to="16_아이"/>
+<L from="17_Romance" to="17_로맨스"/>
+<L from="18_Sky" to="18_하늘"/>
+<L from="Candles" to="양초"/>
+<L from="Dialog_01" to="대화 상자_01"/>
+<L from="Dialog_02" to="대화 상자_02"/>
+<L from="Dialog_03" to="대화 상자_03"/>
+<L from="Dialog_04" to="대화 상자_04"/>
+<L from="Dialog_05" to="대화 상자_05"/>
+<L from="Dialog_06" to="대화 상자_06"/>
+<L from="Dialog_07" to="대화 상자_07"/>
+<L from="Dialog_08" to="대화 상자_08"/>
+<L from="Dialog_09" to="대화 상자_09"/>
+<L from="Baby_01" to="아기_01"/>
+<L from="Baby_02" to="아기_02"/>
+<L from="Baby_03" to="아기_03"/>
+<L from="Baby_04" to="아기_04"/>
+<L from="Baby_05" to="아기_05"/>
+<L from="Baby_06" to="아기_06"/>
+<L from="Travel_01" to="여행_01"/>
+<L from="Travel_02" to="여행_02"/>
+<L from="Travel_03" to="여행_03"/>
+<L from="Travel_04" to="여행_04"/>
+<L from="Travel_05" to="여행_05"/>
+<L from="Travel_06" to="여행_06"/>
+<L from="Travel_07" to="여행_07"/>
+<L from="Travel_08" to="여행_08"/>
+<L from="Travel_09" to="여행_09"/>
+<L from="Travel_10" to="여행_10"/>
+<L from="Wedding_01" to="결혼_01"/>
+<L from="Wedding_02" to="결혼_02"/>
+<L from="Wedding_03" to="결혼_03"/>
+<L from="Wedding_04" to="결혼_04"/>
+<L from="Wedding_05" to="결혼_05"/>
+<L from="Wedding_06" to="결혼_06"/>
+<L from="Party_01" to="파티_01"/>
+<L from="Party_02" to="파티_02"/>
+<L from="Party_03" to="파티_03"/>
+<L from="Party_04" to="파티_04"/>
+<L from="Party_05" to="파티_05"/>
+<L from="Birthday_01" to="생일_01"/>
+<L from="Birthday_02" to="생일_02"/>
+<L from="Birthday_03" to="생일_03"/>
+<L from="Birthday_04" to="생일_04"/>
+<L from="Birthday_05" to="생일_05"/>
+<L from="Birthday_06" to="생일_06"/>
+<L from="Clover" to="클로버"/>
+<L from="Coins" to="동전"/>
+<L from="Dandelion" to="민들레"/>
+<L from="Fire" to="불"/>
+<L from="Fire02" to="불 2"/>
+<L from="Fly Fog" to="안개 흐림"/>
+<L from="Rain" to="비"/>
+<L from="Smoke" to="연기"/>
+<L from="Confetti-A" to="색종이 조각-A"/>
+<L from="Effect-A" to="효과-A"/>
+<L from="Maple" to="단풍나무"/>
+<L from="Butterfly" to="나비"/>
+<L from="Beach" to="해변"/>
+<L from="Gift" to="선물"/>
+<L from="Flower" to="꽃"/>
+<L from="Camera" to="카메라"/>
+<L from="Summer" to="여름"/>
+<L from="Cupcake" to="컵케잌은"/>
+<L from="Elk" to="고라니"/>
+<L from="Candy" to="사탕"/>
+<L from="Confetti" to="색종이 조각"/>
+<L from="Ribbons" to="리본"/>
+<L from="Star Trails" to="스타 트레일"/>
+<L from="Fairy Dust" to="요정 이야기"/>
+<L from="Feathers" to="깃털"/>
+<L from="Firework" to="불꽃놀이"/>
+<L from="Fog" to="안개"/>
+<L from="Neon" to="네온"/>
+<L from="Sakura" to="벚꽃"/>
+<L from="Snow" to="눈"/>
+<L from="Action" to="액션"/>
+<L from="Bird" to="새"/>
+<L from="Bomb" to="폭탄"/>
+<L from="Countdown" to="카운트다운"/>
+<L from="Global" to="글로벌"/>
+<L from="Magic" to="매직"/>
+<L from="Target" to="과녁"/>
+<L from="Comet" to="혜성"/>
+<L from="Cycle" to="사이클"/>
+<L from="Heart" to="하트"/>
+<L from="Wave" to="웨이브"/>
+<L from="Planet" to="행성"/>
+<L from="PDR12_FRAME_PHOTOFRAME" to="사진 프레임"/>
+<L from="PDR12_Frame_Tree_Reduce" to="프레임 트리"/>
+<L from="Multi-frame2" to="다중 프레임 2"/>
+<L from="Around the World" to="전 세계"/>
+<L from="Film Projector" to="영사기"/>
+<L from="Film Strip" to="필름 스트립"/>
+<L from="Blooming 1" to="만개 1"/>
+<L from="Gallery" to="갤러리"/>
+<L from="Polaroid Tree" to="폴라로이드 트리"/>
+<L from="Geo Tag" to="지형 태그"/>
+<L from="Las Vegas Sign" to="라스베가스 간판"/>
+<L from="Lens Flare 1" to="렌즈 불빛 1"/>
+<L from="Lens Flare 2" to="렌즈 불빛 2"/>
+<L from="Lens Flare 3" to="렌즈 불빛 3"/>
+<L from="Lens Flare 4" to="렌즈 불빛 4"/>
+<L from="Lens Flare 5" to="렌즈 불빛 5"/>
+<L from="Lens Flare 6" to="렌즈 불빛 6"/>
+<L from="Lens Flare 7" to="렌즈 불빛 7"/>
+<L from="Like" to="좋아요"/>
+<L from="Versus 1" to="상대 1"/>
+<L from="Versus 2" to="상대 2"/>
+<L from="Magic Book" to="매직 북"/>
+<L from="Two Tiered" to="2단"/>
+<L from="Blooming 2" to="만개 2"/>
+<L from="Popcorn" to="팝콘"/>
+<L from="Spotlight" to="스포트라이트"/>
+<L from="Henna Tattoo" to="헤나 문신"/>
+<L from="Record Player" to="레코드 플레이어"/>
+<L from="Audio Level Meter" to="오디오 레벨계"/>
+<L from="Pinhole" to="핀홀"/>
+<L from="MTV 3" to="MTV 3"/>
+<L from="MTV 2" to="MTV 2"/>
+<L from="Hail Storm" to="헤일스톰"/>
+<L from="Versus" to="상대"/>
+<L from="Flared Fashion" to="불빛 패션"/>
+<L from="Video Player" to="비디오 플레이어"/>
+<L from="Movie still" to="동영상 정지 화면"/>
+<L from="MTV 1" to="MTV 1"/>
+<L from="Framed Window" to="창틀"/>
+<L from="Sound of Music" to="음악 소리"/>
+<L from="Cards" to="카드"/>
+<L from="Stardust" to="우주 먼지"/>
+<L from="Pixie Dust" to="픽시 더스트"/>
+<L from="Prism" to="프리즘"/>
+<L from="City Skyline" to="도시 스카이라인"/>
+<L from="Eiffel Tower" to="에펠탑"/>
+<L from="Flowers" to="꽃"/>
+<L from="Flowers 2" to="꽃 2"/>
+<L from="Flowers 3" to="꽃 3"/>
+<L from="Flowers 4" to="꽃 4"/>
+<L from="Hot Air Balloon" to="애드벌룬"/>
+<L from="Chicklings" to="햇병아리"/>
+<L from="Birds on a Wire" to="전선위의 새"/>
+<L from="Village" to="마을"/>
+<L from="Postage Stamp" to="우표"/>
+<L from="Pink Party" to="핑크 파티"/>
+<L from="Painted Tree" to="색칠한 나무"/>
+<L from="Pastels" to="파스텔"/>
+<L from="Heart 1" to="하트 1"/>
+<L from="Heart 2" to="하트 2"/>
+<L from="Tree Line" to="트리 라인"/>
+<L from="All Over the World" to="전세계"/>
+<L from="Camera Focus" to="카메라 초점"/>
+<L from="Level" to="레벨"/>
+<L from="Like" to="좋아요"/>
+<L from="Passport Stamps" to="여권 스탬프"/>
+<L from="Tropical Island" to="열대의 섬"/>
+<L from="Time" to="시간"/>
+<L from="Travel Stuff" to="여행 용품"/>
+<L from="Heartbeats" to="심장 박동"/>
+<L from="Social Media Talk" to="소셜 미디어 토크"/>
+<L from="Tracer" to="추적자"/>
+<L from="Airplanes" to="비행기"/>
+<L from="Earth Launch" to="지구 발사"/>
+<L from="Social Media Action" to="소셜 미디어 활동"/>
+<L from="Diamonds" to="다이아몬드"/>
+<L from="Triangles" to="트라이앵글"/>
+<L from="Xs and Os" to="X와 O"/>
+<L from="Airport Baggage" to="공항 수하물"/>
+<L from="Lots of Likes" to="좋아하는 것들"/>
+<L from="Art" to="아트"/>
+<L from="Bicycle" to="자전거"/>
+<L from="Gyroscope" to="자이로스코프"/>
+<L from="Road Trip" to="자동차 여행"/>
+<L from="Stamp" to="스탬프"/>
+<L from="Subway Line" to="지하철 회선"/>
+<L from="Butterflies" to="나비"/>
+<L from="Geo Tags" to="지형 태그"/>
+<L from="Hearts" to="하트"/>
+<L from="Love Balloons" to="러브 풍선"/>
+<L from="Love Bubbles" to="러브 버블"/>
+<L from="Shards" to="조각"/>
+<L from="Travel Map" to="여행 지도"/>
+<L from="Extreme Altimeter" to="익스트림 고도계"/>
+<L from="Extreme Skydive" to="익스트림 스카이다이브"/>
+<L from="Extreme Throttle" to="익스트림 스로틀"/>
+<L from="Extreme Arrows" to="익스트림 화살표"/>
+<L from="Extreme Cursors" to="익스트림 커서"/>
+<L from="Extreme Diamonds" to="익스트림 다이아몬드"/>
+<L from="Linear Circle" to="선형 원"/>
+<L from="Linear Dust" to="선형 더스트"/>
+<L from="Pixels" to="픽셀"/>
+<L from="Wedding Gold Dust" to="웨딩 골드 더스트"/>
+<L from="Wedding Hearts 1" to="웨딩 하트 1"/>
+<L from="Wedding Hearts 2" to="웨딩 하트 2"/>
+<L from="On Air" to="온에어"/>
+<L from="Turntable" to="턴테이블"/>
+<L from="Waveform" to="파형"/>
+<L from="Wedding 1" to="웨딩 1"/>
+<L from="Wedding 2" to="웨딩 2"/>
+<L from="Wedding 3" to="웨딩 3"/>
+<L from="Tripod Cover CyberLink" to="삼각대 커버 CyberLink"/>
+<L from="Tripod Cover Diamond" to="삼각대 커버 다이아몬드"/>
+<L from="Tripod Cover PowerDirector" to="삼각대 커버 PowerDirector"/>
+<L from="Tripod Cover Text Dark" to="삼각대 커버 텍스트 다크"/>
+<L from="Tripod Cover Text Sun" to="삼각대 커버 텍스트 선"/>
+<L from="Digital Confetti 2" to="디지털 색종이 2"/>
+<L from="Speed lines" to="속도선"/>
+<L from="Diamond Grid" to="다이아몬드 그리드"/>
+<L from="Digital Fireworks" to="디지털 불꽃놀이"/>
+<L from="Contour lines" to="등고선"/>
+<L from="Extreme Squares" to="익스트림 스퀘어"/>
+<L from="RPM" to="RPM"/>
+<L from="Parks" to="공원"/>
+<L from="Goal" to="목표"/>
+<L from="Flower 5" to="꽃 5"/>
+<L from="Sailing" to="항해"/>
+<L from="Tire Tracks" to="타이어 자국"/>
+<L from="Cloud Frame" to="구름 프레임"/>
+<L from="Vines" to="덩굴"/>
+<L from="Coffee Frame" to="커피 프레임"/>
+<L from="Pennants" to="페넌트"/>
+<L from="Photo Holders" to="사진 액자"/>
+<L from="Diamonds" to="다이아몬드"/>
+<L from="Stitched Frame" to="스티치 프레임"/>
+<L from="Christmas Light" to="크리스마스 조명"/>
+<L from="Lanterns" to="랜턴"/>
+<L from="Bubbles Frame" to="버블 프레임"/>
+<L from="Bubbles" to="버블"/>
+<L from="Fire" to="불"/>
+<L from="Ball lightning" to="볼 번개"/>
+<L from="Lightning" to="번개"/>
+<L from="Smoke" to="연기"/>
+<L from="Raindrops" to="빗방울"/>
+<L from="Aurora" to="오로라"/>
+<L from="Bubbles" to="버블"/>
+<L from="Steam" to="증기"/>
+<L from="Leaves" to="나뭇잎"/>
+<L from="Lightning" to="번개"/>
+<L from="Raindrops" to="빗방울"/>
+<L from="Shape 01" to="도형 001"/>
+<L from="Shape 02" to="도형 002"/>
+<L from="Shape 03" to="도형 003"/>
+<L from="Shape 04" to="도형 004"/>
+<L from="Shape 05" to="도형 005"/>
+<L from="Shape 06" to="도형 006"/>
+<L from="Shape 07" to="도형 007"/>
+<L from="Shape 08" to="도형 008"/>
+<L from="Shape 09" to="도형 009"/>
+<L from="Shape 10" to="도형 010"/>
+<L from="Shape 11" to="도형 011"/>
+<L from="Shape 12" to="도형 012"/>
+<L from="Shape 13" to="도형 013"/>
+<L from="Shape 14" to="도형 014"/>
+<L from="Shape 15" to="도형 015"/>
+<L from="Shape 16" to="도형 016"/>
+<L from="Shape 17" to="도형 017"/>
+<L from="Shape 18" to="도형 018"/>
+<L from="Shape 19" to="도형 019"/>
+<L from="Shape 20" to="도형 020"/>
+<L from="Shape 21" to="도형 021"/>
+</ALIAS>
+</Language>

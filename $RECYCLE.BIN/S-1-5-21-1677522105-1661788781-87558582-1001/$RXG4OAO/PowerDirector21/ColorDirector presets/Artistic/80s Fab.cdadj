@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {ba34700b-7993-4248-b5d1-0d9f1e0d4eb5}
+  </guid>
+  <name>
+    <def>
+      80s Fab
+    </def>
+    <chs>
+      80 年代复古
+    </chs>
+    <cht>
+      80 年代復古
+    </cht>
+    <deu>
+      80er Stil
+    </deu>
+    <enu>
+      80s Fab
+    </enu>
+    <esp>
+      Los Fabulosos 80
+    </esp>
+    <fra>
+      Fabuleuses années 80
+    </fra>
+    <ita>
+      Favolosi anni '80
+    </ita>
+    <jpn>
+      80s ファブ
+    </jpn>
+    <kor>
+      80년대 스타일
+    </kor>
+    <nld>
+      Jaren '80 video
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        2697.4
+      </temperature>
+      <tint>
+        54.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        -3.33
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        0
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        0
+      </clarity>
+      <vibrancy>
+        0
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

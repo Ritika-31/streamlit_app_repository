@@ -1,0 +1,962 @@
+<SlideBlockDefinition>
+  <CellBlock Name="_b1m1_FullPage_e1" BeatCount="1.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.500000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b1m1_Ending" BeatCount="1.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.500000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_Ending" BeatCount="2.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b3m1_Ending" BeatCount="3.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b4m1_Ending" BeatCount="4.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_FullPage_e1.5" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="1.500000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b2m1_MiddlePage_2" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.400000">
+    <Cell4x3 Quad="BK" GroupQuad="x" BeginTime="0.000000" EndTime="1.500000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b3m1_FullPage_e3" BeatCount="3.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Left1_3" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="3.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Left1_3_Falling_A" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AK" GroupQuad="X" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="DL" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="DL" BeginTime="1.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="DL" BeginTime="1.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_Right3Brush_TtoB" BeatCount="2.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="D" GroupQuad="DL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="DL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="DL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m3_Left1_3_Falling" BeatCount="4.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="_Left1_3_Falling_A"/>
+    <SubCellBlock Name="_b2m1_Right3Brush_TtoB"/>
+  </CellBlock>
+  <CellBlock Name="_b2m4_Left1_3s" BeatCount="2.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="AK" GroupQuad="X" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="1.000000" EndTime="2.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="1.000000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m8_Left1_3sx2" BeatCount="4.000000" ImageCount="8" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <SubCellBlock Name="_b2m4_Left1_3s"/>
+    <SubCellBlock Name="_b2m4_Left1_3s"/>
+  </CellBlock>
+  <CellBlock Name="b4m2_TowardUpperRight" BeatCount="4.000000" ImageCount="2" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <SubCellBlock Name="_b2m1_Full_e4"/>
+    <SubCellBlock Name="_b2m1_Landscape"/>
+  </CellBlock>
+  <CellBlock Name="_Top2Bottom4" BeatCount="3.000000" ImageCount="6" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="2.900000">
+    <Cell4x3 Quad="AF" GroupQuad="X" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CH" GroupQuad="X" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="2.000000" EndTime="3.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="2.100000" EndTime="3.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="2.200000" EndTime="3.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="2.300000" EndTime="3.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_bottom4_Right" BeatCount="1.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.900000">
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="0.100000" EndTime="1.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="0.200000" EndTime="1.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="0.300000" EndTime="1.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4mA_Top2_bottom4x2" BeatCount="4.000000" ImageCount="10" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="2.900000">
+    <SubCellBlock Name="_Top2Bottom4"/>
+    <SubCellBlock Name="_bottom4_Right"/>
+  </CellBlock>
+  <CellBlock Name="b4m6_Top2_bottom4" BeatCount="4.000000" ImageCount="6" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AF" GroupQuad="X" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CH" GroupQuad="X" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="2.500000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="3.000000" EndTime="4.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="3.500000" EndTime="4.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m2e4_Top2Cube" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <Cell4x3 Quad="E" GroupQuad="AF" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="AF" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AF" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AF" BeginTime="0.300000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CH" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CH" BeginTime="1.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CH" BeginTime="1.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CH" BeginTime="1.300000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m2_Bottom2Cube" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <Cell4x3 Quad="I" GroupQuad="EJ" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="EJ" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="EJ" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="EJ" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="GL" BeginTime="1.000000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="GL" BeginTime="1.100000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="GL" BeginTime="1.200000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="GL" BeginTime="1.300000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Cube4_Clockwise" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <SubCellBlock Name="_b2m2e4_Top2Cube"/>
+    <SubCellBlock Name="_b2m2_Bottom2Cube"/>
+  </CellBlock>
+  <CellBlock Name="b4m7_Middle_L3_R3" BeatCount="4.000000" ImageCount="7" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="BK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="x" BeginTime="1.100000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="x" BeginTime="1.200000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.100000" EndTime="4.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="2.200000" EndTime="4.000000" Image="6" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m7_Middle_L3R3" BeatCount="4.000000" ImageCount="7" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="BK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="x" BeginTime="1.500000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="1.500000" EndTime="4.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="6" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b1m1_Full_e4" BeatCount="1.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.500000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Left_Right_3" BeatCount="3.000000" ImageCount="6" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="2.900000">
+    <Cell4x3 Quad="A" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="x" BeginTime="0.100000" EndTime="3.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="x" BeginTime="0.200000" EndTime="3.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="3.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="1.100000" EndTime="3.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="1.200000" EndTime="3.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m7_Full_L3_R3" BeatCount="4.000000" ImageCount="7" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.500000">
+    <SubCellBlock Name="_b1m1_Full_e4"/>
+    <SubCellBlock Name="_Left_Right_3"/>
+  </CellBlock>
+  <CellBlock Name="_Half_V_LeftRight" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="AJ" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CL" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Half_V_V" BeatCount="2.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="0.500000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="1.000000" EndTime="2.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m5_Half_V" BeatCount="4.000000" ImageCount="5" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <SubCellBlock Name="_Half_V_LeftRight"/>
+    <SubCellBlock Name="_Half_V_V"/>
+  </CellBlock>
+  <CellBlock Name="_Falling_V_Full" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.300000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.400000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.500000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.600000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.700000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.800000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.900000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="1.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="1.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="2.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Falling_V_V" BeatCount="2.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="0.100000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.200000" EndTime="2.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="0.300000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m5_Falling_V" BeatCount="4.000000" ImageCount="5" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <SubCellBlock Name="_Falling_V_Full"/>
+    <SubCellBlock Name="_Falling_V_V"/>
+  </CellBlock>
+  <CellBlock Name="_Falling_2beat" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.500000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.700000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.800000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.900000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="1.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="1.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m2_Falling_4" BeatCount="4.000000" ImageCount="2" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <SubCellBlock Name="_Falling_2beat"/>
+    <SubCellBlock Name="_Falling_2beat"/>
+  </CellBlock>
+  <CellBlock Name="_LeftRight_2" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AJ" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CL" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Right_1" BeatCount="1.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.900000">
+    <Cell4x3 Quad="CL" GroupQuad="x" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Half_half3" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="_LeftRight_2"/>
+    <SubCellBlock Name="_Right_1"/>
+    <SubCellBlock Name="_Right_1"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Stick4_full" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b1m1_FullPage_e1"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_BrushStick_LtoR" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <Cell4x3 Quad="AI" GroupQuad="AL" BeginTime="0.000000" EndTime="1.500000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="BJ" GroupQuad="AL" BeginTime="0.100000" EndTime="1.500000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CK" GroupQuad="AL" BeginTime="0.200000" EndTime="1.500000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="DL" GroupQuad="AL" BeginTime="0.300000" EndTime="1.500000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m3_Stick4_break" BeatCount="4.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b2m1_BrushStick_LtoR"/>
+  </CellBlock>
+  <CellBlock Name="_Clockwise12_A" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.050000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.150000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="0.250000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.350000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.450000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.500000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.550000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Clockwise12_B" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m2_Clockwise12" BeatCount="4.000000" ImageCount="2" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <SubCellBlock Name="_Clockwise12_A"/>
+    <SubCellBlock Name="_Clockwise12_B"/>
+  </CellBlock>
+  <CellBlock Name="b4m9_MiddleBlock" BeatCount="4.000000" ImageCount="9" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.000000">
+    <Cell4x3 Quad="BG" GroupQuad="X" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="1.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="1.000000" EndTime="4.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="2.000000" EndTime="4.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="2.100000" EndTime="4.000000" Image="6" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="2.200000" EndTime="4.000000" Image="7" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="2.300000" EndTime="4.000000" Image="8" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Middle2Stick" BeatCount="2.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="B" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="BK" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="BK" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="BK" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="BK" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="AI" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="DL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AI" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="DL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AI" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="DL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_LeftRightBoundary" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AI" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="DL" BeginTime="0.000000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AI" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="DL" BeginTime="0.000000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AI" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="DL" BeginTime="0.000000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m5_Middle2Stick" BeatCount="4.000000" ImageCount="5" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="_Middle2Stick"/>
+    <SubCellBlock Name="_LeftRightBoundary"/>
+  </CellBlock>
+  <CellBlock Name="_Falling_Full" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.500000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.700000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.800000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.900000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="1.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="1.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Falling_6img" BeatCount="2.000000" ImageCount="6" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AF" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AF" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="0.200000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AF" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AF" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="0.500000" EndTime="2.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CH" BeginTime="0.600000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CH" BeginTime="0.700000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="0.800000" EndTime="2.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CH" BeginTime="0.900000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CH" BeginTime="1.000000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="1.100000" EndTime="2.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m7_Falling_various" BeatCount="4.000000" ImageCount="7" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <SubCellBlock Name="_Falling_Full"/>
+    <SubCellBlock Name="_Falling_6img"/>
+  </CellBlock>
+  <CellBlock Name="_Falling2_Right" BeatCount="4.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="A" GroupQuad="AI" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AI" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AI" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="BJ" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="BJ" BeginTime="1.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="BJ" BeginTime="1.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CL" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Falling2_Left" BeatCount="1.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.600000">
+    <Cell4x3 Quad="A" GroupQuad="AJ" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AJ" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AJ" BeginTime="0.100000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AJ" BeginTime="0.100000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AJ" BeginTime="0.200000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AJ" BeginTime="0.200000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Falling2_Middle" BeatCount="1.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.600000">
+    <Cell4x3 Quad="B" GroupQuad="BK" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="BK" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="BK" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="BK" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="BK" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="BK" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="1.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Falling2_Right_Break" BeatCount="2.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.900000">
+    <Cell4x3 Quad="C" GroupQuad="CL" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CL" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CL" BeginTime="0.100000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CL" BeginTime="0.100000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="CL" BeginTime="0.200000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="CL" BeginTime="0.200000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m3_Falling2_MoveRight" BeatCount="4.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.600000">
+    <SubCellBlock Name="_Falling2_Left"/>
+    <SubCellBlock Name="_Falling2_Middle"/>
+    <SubCellBlock Name="_Falling2_Right_Break"/>
+  </CellBlock>
+  <CellBlock Name="b4m3_LeftRight_L2" BeatCount="4.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AF" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="IJ" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CL" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b4m2_LeftRight_BrushTB" BeatCount="4.000000" ImageCount="2" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="A" GroupQuad="AJ" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AJ" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AJ" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AJ" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AJ" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AJ" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CL" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CL" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CL" BeginTime="1.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CL" BeginTime="1.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="CL" BeginTime="1.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="CL" BeginTime="1.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Portrait" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="BK" GroupQuad="x" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_Landscape" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.150000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.150000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.150000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.450000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.450000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.750000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m2_PortraitLandscape" BeatCount="4.000000" ImageCount="2" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <SubCellBlock Name="_b2m1_Portrait_e4"/>
+    <SubCellBlock Name="_b2m1_Landscape"/>
+  </CellBlock>
+  <CellBlock Name="_b1m1_BrushStick_LtoR" BeatCount="1.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <Cell4x3 Quad="AI" GroupQuad="AL" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="BJ" GroupQuad="AL" BeginTime="0.100000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CK" GroupQuad="AL" BeginTime="0.200000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="DL" GroupQuad="AL" BeginTime="0.300000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b1m1_Middle" BeatCount="1.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.500000">
+    <Cell4x3 Quad="BK" GroupQuad="x" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Stick4_Middle" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR"/>
+    <SubCellBlock Name="_b1m1_Middle"/>
+  </CellBlock>
+  <CellBlock Name="_b2m2_LeftRight_e4" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="AJ" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CL" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m4_Bottom4" BeatCount="2.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="2.000000">
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="0.500000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="1.000000" EndTime="2.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="1.500000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m6_LeftRight_Bottom4" BeatCount="4.000000" ImageCount="6" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <SubCellBlock Name="_b2m2_LeftRight_e4"/>
+    <SubCellBlock Name="_b2m4_Bottom4"/>
+  </CellBlock>
+  <CellBlock Name="_Badboy" BeatCount="16.000000" ImageCount="4" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="1.500000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="4.000000" EndTime="6.000000" Image="1" Fadeout="1.500000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="8.000000" EndTime="10.000000" Image="2" Fadeout="1.500000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="12.000000" EndTime="14.000000" Image="3" Fadeout="1.500000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Badboy_Top2" BeatCount="8.000000" ImageCount="6" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="AF" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CH" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="2.000000" EndTime="8.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="3.000000" EndTime="8.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="4.000000" EndTime="8.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="5.000000" EndTime="8.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Badboy_Left1_3" BeatCount="6.000000" ImageCount="4" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="5.900000">
+    <Cell4x3 Quad="AK" GroupQuad="X" BeginTime="0.000000" EndTime="6.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="6.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.000000" EndTime="6.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="3.000000" EndTime="6.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Left2RightBrush" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_BrushLR_Top2" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="A" GroupQuad="AF" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AF" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="IJ" BeginTime="0.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AF" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AF" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="IJ" BeginTime="0.100000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CH" BeginTime="0.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CH" BeginTime="0.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="KL" BeginTime="0.200000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CH" BeginTime="0.300000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="KL" BeginTime="0.300000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CH" BeginTime="0.300000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_Middle2_LnR" BeatCount="4.000000" ImageCount="7" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="B" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="6" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="x_b4m3_LeftRight_L2RBrush" BeatCount="4.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="_LeftRight_2"/>
+    <SubCellBlock Name="_Left2RightBrush"/>
+  </CellBlock>
+  <CellBlock Name="_b7m1_Full" BeatCount="7.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="5.900000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="6.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_bGmA_Badboy" BeatCount="16.000000" ImageCount="10" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="15.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="16.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="16.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="2.000000" EndTime="16.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="3.000000" EndTime="16.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="4.000000" EndTime="16.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="5.000000" EndTime="16.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="6.000000" EndTime="16.000000" Image="6" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="7.000000" EndTime="16.000000" Image="7" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="8.000000" EndTime="16.000000" Image="8" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="9.000000" EndTime="16.000000" Image="9" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_BrushStickLR_R3" BeatCount="4.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR_e4"/>
+    <SubCellBlock Name="_b3m3_Right3"/>
+  </CellBlock>
+  <CellBlock Name="_Left_Right_3_Sameitme" BeatCount="3.000000" ImageCount="6" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="2.900000">
+    <Cell4x3 Quad="A" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m7_Full_L3_R3_SameTime" BeatCount="4.000000" ImageCount="7" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="0.500000">
+    <SubCellBlock Name="_b1m1_Full_e4"/>
+    <SubCellBlock Name="_Left_Right_3_Sameitme"/>
+  </CellBlock>
+  <CellBlock Name="b8m8_Left1_3x2" BeatCount="8.000000" ImageCount="8" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="b4m4_Left1_3"/>
+    <SubCellBlock Name="b4m4_Left1_3"/>
+  </CellBlock>
+  <CellBlock Name="_b1m1_BrushStick_LtoR_e4" BeatCount="1.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <Cell4x3 Quad="AI" GroupQuad="AL" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="BJ" GroupQuad="AL" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CK" GroupQuad="AL" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="DL" GroupQuad="AL" BeginTime="0.300000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b3m3_Right3" BeatCount="3.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.000000">
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="1.000000" EndTime="3.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="2.000000" EndTime="3.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b3m3_Right3s" BeatCount="3.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_BrushStickLR_R3S" BeatCount="4.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR_e4"/>
+    <SubCellBlock Name="_b3m3_Right3s"/>
+  </CellBlock>
+  <CellBlock Name="_b3m3_Right3Brush_TtoB" BeatCount="3.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="0.100000" EndTime="3.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="0.200000" EndTime="3.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_BrushStickLR_R3TB" BeatCount="4.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.800000">
+    <SubCellBlock Name="_b1m1_BrushStick_LtoR_e4"/>
+    <SubCellBlock Name="_b3m3_Right3Brush_TtoB"/>
+  </CellBlock>
+  <CellBlock Name="_b1m1_Full" BeatCount="1.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="0.500000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_Full" BeatCount="2.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b3m1_Full" BeatCount="3.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b4m1_Full" BeatCount="4.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="3.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b5m1_Full" BeatCount="5.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b6m1_Full" BeatCount="6.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="4.900000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="5.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m1_Full" BeatCount="8.000000" ImageCount="1" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="6.900000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="7.000000" Image="0" Fadeout="1.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_bCm1_Full" BeatCount="12.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="11.900000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="12.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_bGm1_Full" BeatCount="16.000000" ImageCount="1" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="15.900000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="16.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m8_Left1_3x2" BeatCount="8.000000" ImageCount="8" ComplexOnly="0" BeginLayout="1" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="b4m4_Left1_3"/>
+    <SubCellBlock Name="b4m4_Left1_3"/>
+  </CellBlock>
+  <CellBlock Name="_b4m3_LeftRight_BrushTB" BeatCount="4.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="A" GroupQuad="AJ" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AJ" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AJ" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AJ" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AJ" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AJ" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CH" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CH" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CH" BeginTime="1.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CH" BeginTime="1.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="KL" BeginTime="1.200000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="KL" BeginTime="1.200000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m8_Badboy" BeatCount="8.000000" ImageCount="8" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="2.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="3.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="4.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="5.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="6.000000" EndTime="8.000000" Image="6" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="7.000000" EndTime="8.000000" Image="7" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m7_Badboy" BeatCount="8.000000" ImageCount="7" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="2.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="3.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="4.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="5.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="6.000000" EndTime="8.000000" Image="6" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m6_Badboy" BeatCount="8.000000" ImageCount="6" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="2.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="3.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="4.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="5.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m5_Badboy" BeatCount="8.000000" ImageCount="5" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="2.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="3.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="4.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m4_Badboy" BeatCount="8.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="2.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="3.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m3_Badboy" BeatCount="8.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="2.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m2_Badboy" BeatCount="8.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="1.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b4m3_LeftRight_BrushTB_2" BeatCount="4.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="A" GroupQuad="AI" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="BJ" BeginTime="0.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AI" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="BJ" BeginTime="0.100000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AI" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="BJ" BeginTime="0.200000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CL" BeginTime="1.100000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CL" BeginTime="1.100000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="CL" BeginTime="1.200000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="CL" BeginTime="1.200000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m5_Badboy_Left1_3" BeatCount="8.000000" ImageCount="5" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="b4m4_Left1_3"/>
+    <SubCellBlock Name="_Parallel"/>
+  </CellBlock>
+  <CellBlock Name="_Parallel" BeatCount="4.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="AL" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AL" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AL" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AL" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AL" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AL" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m6_Badboy_Left1_3" BeatCount="8.000000" ImageCount="6" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="b4m4_Left1_3"/>
+    <SubCellBlock Name="_b4m2_Parallel"/>
+  </CellBlock>
+  <CellBlock Name="_b4m2_Parallel" BeatCount="4.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="A" GroupQuad="AJ" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AJ" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CL" BeginTime="0.000000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AJ" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AJ" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CL" BeginTime="0.200000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CL" BeginTime="0.400000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="CL" BeginTime="0.400000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AJ" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CL" BeginTime="0.600000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="CL" BeginTime="0.600000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AJ" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b4m3_Parallel" BeatCount="4.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="A" GroupQuad="AF" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="IJ" BeginTime="0.000000" EndTime="2.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CL" BeginTime="0.000000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AF" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="IJ" BeginTime="0.200000" EndTime="2.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CL" BeginTime="0.200000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CL" BeginTime="0.400000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="CL" BeginTime="0.400000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AF" BeginTime="0.400000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CL" BeginTime="0.600000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="CL" BeginTime="0.600000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AF" BeginTime="0.600000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Parallel" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <Cell4x3 Quad="A" GroupQuad="AF" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="IJ" BeginTime="0.000000" EndTime="2.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CH" BeginTime="0.000000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AF" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="IJ" BeginTime="0.100000" EndTime="2.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CH" BeginTime="0.100000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CH" BeginTime="0.200000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="KL" BeginTime="0.200000" EndTime="2.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AF" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CH" BeginTime="0.300000" EndTime="2.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="KL" BeginTime="0.300000" EndTime="2.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AF" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m7_Badboy_Left1_3" BeatCount="8.000000" ImageCount="7" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="b4m4_Left1_3"/>
+    <SubCellBlock Name="_b4m3_Parallel"/>
+  </CellBlock>
+  <CellBlock Name="_b8m8_Badboy_Left1_3" BeatCount="8.000000" ImageCount="8" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <SubCellBlock Name="b4m4_Left1_3"/>
+    <SubCellBlock Name="b4m4_Parallel"/>
+  </CellBlock>
+  <CellBlock Name="_b8m4_Badboy_2" BeatCount="8.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="5.900000">
+    <Cell4x3 Quad="A" GroupQuad="AF" BeginTime="0.000000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="IJ" BeginTime="0.000000" EndTime="6.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CH" BeginTime="0.000000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AF" BeginTime="0.200000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="IJ" BeginTime="0.200000" EndTime="6.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CH" BeginTime="0.200000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CH" BeginTime="0.400000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="KL" BeginTime="0.400000" EndTime="6.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AF" BeginTime="0.400000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CH" BeginTime="0.600000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="KL" BeginTime="0.600000" EndTime="6.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AF" BeginTime="0.600000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b8m3_Badboy_2" BeatCount="8.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="5.900000">
+    <Cell4x3 Quad="A" GroupQuad="AF" BeginTime="0.000000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="IJ" BeginTime="0.000000" EndTime="6.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="CL" BeginTime="0.000000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AF" BeginTime="0.200000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="IJ" BeginTime="0.200000" EndTime="6.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="CL" BeginTime="0.200000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="CL" BeginTime="0.400000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="CL" BeginTime="0.400000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AF" BeginTime="0.400000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="CL" BeginTime="0.600000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="CL" BeginTime="0.600000" EndTime="6.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AF" BeginTime="0.600000" EndTime="6.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_Full_e4" BeatCount="2.000000" ImageCount="1" ComplexOnly="1" BeginLayout="1" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m1_Portrait_e4" BeatCount="2.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.000000">
+    <Cell4x3 Quad="BK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m5_Clockwise12" BeatCount="4.000000" ImageCount="5" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.900000">
+    <SubCellBlock Name="_Clockwise12_A"/>
+    <SubCellBlock Name="_b2m4_Cross"/>
+  </CellBlock>
+  <CellBlock Name="_b2m4_Cross" BeatCount="2.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="A" GroupQuad="AK" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AK" BeginTime="0.000000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="0.000000" EndTime="2.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AK" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AK" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AK" BeginTime="0.100000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AK" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AK" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AK" BeginTime="0.200000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="0.300000" EndTime="2.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="0.300000" EndTime="2.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AK" BeginTime="0.300000" EndTime="2.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_b2m2_LeftRight_Stick" BeatCount="2.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="AJ" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="CK" GroupQuad="CL" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="DL" GroupQuad="CL" BeginTime="1.250000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="x_b4m3_LRStick_L2RBrush" BeatCount="4.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <SubCellBlock Name="_b2m2_LeftRight_Stick"/>
+    <SubCellBlock Name="_Left2RightBrush"/>
+  </CellBlock>
+  <CellBlock Name="_b4m3_Middle2Stick" BeatCount="4.000000" ImageCount="3" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="1.500000">
+    <Cell4x3 Quad="B" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="BK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="BK" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="BK" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="BK" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="BK" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="AI" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="DL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AI" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="DL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AI" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="DL" BeginTime="1.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m9_MiddleBlock_U" BeatCount="4.000000" ImageCount="9" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.000000">
+    <Cell4x3 Quad="BG" GroupQuad="X" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="1.100000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="1.200000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="1.300000" EndTime="4.000000" Image="4" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="X" BeginTime="1.400000" EndTime="4.000000" Image="5" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="X" BeginTime="1.500000" EndTime="4.000000" Image="6" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="1.600000" EndTime="4.000000" Image="7" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="1.700000" EndTime="4.000000" Image="8" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="x_b4m4_Left1_3s" BeatCount="4.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="x_b4m4_Snake_3" BeatCount="4.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="A" GroupQuad="AK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AK" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AK" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AK" BeginTime="0.300000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AK" BeginTime="0.400000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AK" BeginTime="0.500000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AK" BeginTime="0.600000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AK" BeginTime="0.700000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AK" BeginTime="0.800000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Clockwise_3" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="A" GroupQuad="AK" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="AK" BeginTime="0.100000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="AK" BeginTime="0.200000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="AK" BeginTime="0.300000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="K" GroupQuad="AK" BeginTime="0.400000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="AK" BeginTime="0.500000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="AK" BeginTime="0.600000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="AK" BeginTime="0.700000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="AK" BeginTime="0.800000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="x_b4m4_Left1_Falling" BeatCount="4.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.100000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="2.200000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Left1_3_2" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="3.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="b4m4_Left1_3_3" BeatCount="4.000000" ImageCount="4" ComplexOnly="0" BeginLayout="0" EndLayout="0" ThumbTime="3.900000">
+    <Cell4x3 Quad="AK" GroupQuad="x" BeginTime="0.000000" EndTime="4.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="x" BeginTime="1.000000" EndTime="4.000000" Image="1" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="x" BeginTime="2.000000" EndTime="4.000000" Image="2" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="L" GroupQuad="x" BeginTime="3.000000" EndTime="4.000000" Image="3" Fadeout="0.300000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup1" BeatCount="1.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup2" BeatCount="1.000000" ImageCount="2" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup3" BeatCount="1.000000" ImageCount="3" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup4" BeatCount="1.000000" ImageCount="4" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup5" BeatCount="1.000000" ImageCount="5" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup6" BeatCount="1.000000" ImageCount="6" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup7" BeatCount="1.000000" ImageCount="7" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="6" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup8" BeatCount="1.000000" ImageCount="8" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="6" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="7" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroup9" BeatCount="1.000000" ImageCount="9" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="6" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="7" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="8" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="_testgroupA" BeatCount="1.000000" ImageCount="10" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="7.900000">
+    <Cell4x3 Quad="A" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="0" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="B" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="1" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="C" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="2" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="D" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="3" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="E" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="4" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="F" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="5" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="G" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="6" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="H" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="7" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="I" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="8" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+    <Cell4x3 Quad="J" GroupQuad="X" BeginTime="0.000000" EndTime="8.000000" Image="9" Fadeout="2.000000" FadeBackground="0.000000" Fadein="300" ShowType="WhiteFlash"/>
+  </CellBlock>
+  <CellBlock Name="__TrimBegin" BeatCount="1.000000" ImageCount="1" ComplexOnly="1" BeginLayout="0" EndLayout="0" ThumbTime="0.900000">
+    <Cell4x3 Quad="AL" GroupQuad="x" BeginTime="0.000000" EndTime="1.000000" Image="0" Fadeout="0.300000" FadeBackground="0.000000" Fadein="1000" ShowType="FadeIn"/>
+  </CellBlock>
+</SlideBlockDefinition>

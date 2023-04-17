@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {3427bff8-107b-4978-b539-34603a810f00}
+  </guid>
+  <name>
+    <def>
+      Tangerine Dream
+    </def>
+    <chs>
+      橙色梦境
+    </chs>
+    <cht>
+      橙色夢境
+    </cht>
+    <deu>
+      Orangener Traum
+    </deu>
+    <enu>
+      Tangerine Dream
+    </enu>
+    <esp>
+      Sueños de color naranja
+    </esp>
+    <fra>
+      Rêve Orangé
+    </fra>
+    <ita>
+      Sogni Arancioni
+    </ita>
+    <jpn>
+      タンジェリン ドリーム
+    </jpn>
+    <kor>
+      귤색 꿈
+    </kor>
+    <nld>
+      Tangerine Dream
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        16476.52
+      </temperature>
+      <tint>
+        0.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.0
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        0
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        0
+      </clarity>
+      <vibrancy>
+        0
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 100, -48, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>{3183a325-2945-4fc1-932f-c7dffe8d19be}</guid>
+  <name><def>Sony FDR-X1000V 170D (SONY)</def></name>
+  <type>lensprofile</type>
+  <preset_type>System</preset_type>
+  <version>5.0</version>
+  <creator>Cyberlink</creator>
+  <application_name>PhotoDirector</application_name>
+  <application_version>5.0</application_version>
+  <info>
+    <lens_maker>Sony</lens_maker>
+    <lens_friendly_name>Sony FDR-X1000V</lens_friendly_name>
+    <lens_name>2.8 mm f/2.8</lens_name>
+    <lens_name_ex>2.8 mm f/2.8</lens_name_ex>
+    <lens_id>0</lens_id>
+    <lens_type>normal</lens_type>
+    <camera_maker>SONY</camera_maker>
+    <camera_model>FDR-X1000V</camera_model>
+    <sensor_format_factor>1.000000</sensor_format_factor>
+    <image_x_center>0.5</image_x_center>
+    <image_y_center>0.5</image_y_center>
+    <lens_info>(28, 10, 28, 10, 28, 10, 28, 10)</lens_info>
+  </info>
+  <body>
+    <profile>
+      <flength>2.8</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>0.30</fdistance>
+      <israw>0</israw>
+      <dt_k1>-0.011303</dt_k1>
+      <dt_k2>1.021543</dt_k2>
+      <dt_k3>0.372910</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.000000</vn_k1>
+      <vn_k2>0.000000</vn_k2>
+      <vn_k3>0.000000</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>2.8</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>1.80</fdistance>
+      <israw>0</israw>
+      <dt_k1>0.480358</dt_k1>
+      <dt_k2>0.195838</dt_k2>
+      <dt_k3>0.576043</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.000000</vn_k1>
+      <vn_k2>0.000000</vn_k2>
+      <vn_k3>0.000000</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+  </body>
+</preset>
+ 

@@ -1,0 +1,106 @@
+{
+    "Category": "7 Cells",
+    "DurationInMs": 5000,
+    "FriendlyName": " Script 7 Cells 7-1 (9_16)",
+    "Guid": "04DD62EF-9448-43A3-AAB5-CBF03E1B9862",
+    "MajorVersion": 1,
+    "MinorVersion": 0,
+    "RatioX": 9,
+    "RatioY": 16,
+    "ShapeFilePath": "7-1.aep_Dump_9_16.xml",
+    "ThumbnailFilePath": "7-1.png",
+    "TrackList": [
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v01.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 0,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v02.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 1,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v03.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 2,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v04.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 3,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v05.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 4,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v06.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 5,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v07.wmv",
+                    "IsUserContent": true,
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 6,
+                    "TLUType": "Shape"
+                }
+            ]
+        }
+    ],
+    "Type": "Video Collage"
+}

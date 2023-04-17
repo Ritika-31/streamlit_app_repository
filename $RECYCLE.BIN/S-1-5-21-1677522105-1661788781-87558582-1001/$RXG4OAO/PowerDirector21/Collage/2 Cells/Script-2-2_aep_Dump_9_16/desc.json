@@ -1,0 +1,43 @@
+{
+    "Category": "2 Cells",
+    "DurationInMs": 2530,
+    "FriendlyName": "20170321_2_(2 cells)9:16",
+    "Guid": "C27D2312-3C46-4918-A1BB-67C3A0B8D690",
+    "MajorVersion": 1,
+    "MinorVersion": 0,
+    "RatioX": 9,
+    "RatioY": 16,
+    "ShapeFilePath": "2-2.aep_Dump_9_16.xml",
+    "ThumbnailFilePath": "2-2.png",
+    "TrackList": [
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v01.wmv",
+                    "IsUserContent": true,
+                    "PipFilePath": "video01.cpt",
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 0,
+                    "TLUType": "Shape"
+                }
+            ]
+        },
+        {
+            "TLUList": [
+                {
+                    "FilePath": "v02.wmv",
+                    "IsUserContent": true,
+                    "PipFilePath": "video02.cpt",
+                    "TLUType": "Video"
+                },
+                {
+                    "ShapeIndex": 1,
+                    "TLUType": "Shape"
+                }
+            ]
+        }
+    ],
+    "Type": "Video Collage"
+}

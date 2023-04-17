@@ -1,0 +1,209 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>POU</title>
+<style type="text/css">
+<!--
+body {
+	background-color: #000000;
+	margin: 0px;
+	padding: 0px;
+}
+#main {
+	width: 600px;
+	height: 450px;
+	background-image: url(../image/Dialog_Final_bg.png);
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+#main h1 {
+	font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+	font-weight: 500;
+	color: #FFFFFF;
+	font-size: 18px;
+	line-height: 22px;
+	height: 78px;
+	margin: 0px;
+	padding-top: 25px;
+	padding-right: 35px;
+	padding-bottom: 10px;
+	padding-left: 105px;
+}
+#main h2 {
+	color: #00b0ff;
+	font-family: "Segoe UI",Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight:500;
+	line-height: 18px;
+	padding-right: 20px;
+	padding-left: 25px;
+	margin: 0px;
+	padding-top: 22px;
+	padding-bottom: 13px;
+	
+}
+#iframe_ctn {
+	float:left;
+	height: 282px;
+	width: 335px;
+}
+#iframe_ctn p {
+	font-family: "Segoe UI" Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 20px;
+	color: #FFFFFF;
+	font-weight: bold;
+	margin: 0px;
+	padding-right: 25px;
+	padding-left: 25px;
+	padding-top: 0px;
+	padding-bottom: 10px;
+	height: 18px;
+}
+#iframe_ctn ul {
+	font-family: "Segoe UI",Arial, Helvetica, sans-serif;
+	color: #f5f5f5;
+	font-size: 12px;
+	line-height: 14px;
+	margin-top: 0px;
+	margin-right: 25px;
+	margin-bottom: 10px;
+	height: 150px;
+	margin-left: 0px;
+	padding:1px 0px;
+}
+#iframe_ctn li {
+	margin-left: 40px;
+	margin-top: 0px;
+	margin-bottom: 8px;
+}
+#iframe_banner{
+	float:left;
+	padding-top: 29px;
+	padding-right: 0;
+	padding-bottom: 0;
+	padding-left: 2px;
+}
+#button {
+	height: 36px;
+	padding-top: 10px;
+	padding-bottom: 12px;
+	padding-right: 10px;
+	padding-left: 15px;
+}
+.btn {
+	float: left;
+	padding-right: 5px;
+}
+.btn a {
+	background-image: url(../image/btn_a.gif);
+	height: 27px;
+	width: 157px;
+	display: block;
+	color: #b7d4fc;
+	text-decoration: none;
+	text-align: center;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 12px;
+	padding-top: 7px;
+}
+.btn a:hover {
+	background-image: url(image/btn_h.gif);
+	height: 27px;
+	width: 157px;
+	display: block;
+	color: #FFFFFF;
+	text-decoration: none;
+	text-align: center;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 12px;
+	padding-top: 7px;
+}
+.btn1 {
+	padding-right: 5px;
+}
+.btn1 a {
+	background-image: url(../image/BuyNow_n.png);
+	height: 34px;
+	width: 142px;
+	display: block;
+	color: #FFFFFF;
+	text-decoration: none;
+	text-align: center;
+	line-height:32px;
+	font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+	font-weight: 500;
+	font-size: 14px;
+	padding-top: 0px;
+}
+.btn1 a:hover {
+	background-image: url(../image/BuyNow_h.png);
+	height: 34px;
+	width: 142px;
+	display: block;
+	color: #99FFFF;
+	text-decoration: none;
+	text-align: center;
+	font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+	font-weight: 500;
+	font-size: 14px;
+	padding-top: 0px;
+}
+.close{
+	padding-top: 15px;
+	padding-right: 15px;
+	padding-bottom: 0;
+	padding-left: 0;
+}
+-->
+</style>
+</head>
+
+<body>
+<div id="main">
+<h1>您的系統目前尚未安裝訊連科技 AudioDirector。</h1>
+
+<div id="iframe_ctn">
+<script>
+        var url = window.location.search;
+	if (url.substring(0, 1) == '?') 
+	{
+        	url = url.substring(1);    
+	}
+
+        try
+        {
+                oxmlhttp = new ActiveXObject("Msxml2.XMLHTTP");           //Use Msxml2.XMLHTTP to load file content.
+                oxmlhttp.open("GET",url,false);
+                oxmlhttp.send(null);                                
+                document.write(oxmlhttp.responseText);                              //Write the file content to this page.
+        }
+        catch(e)                                                                                           //Use default content when url is null or url can't be opened successfully.
+        {
+        
+        	document.write("<h2>立即購買 AudioDirector，享受優質的聲音設計。</h2>");
+                document.write("<ul>");
+			    document.write("<li>使用可編輯和修復音軌的先進解決方案製作更好的影片。</li>");
+			    document.write("<li>威力導演影像編輯軟體透過無縫編輯增強您的編輯工作流程。</li>");
+				document.write("<li>在所有現有單音或多聲道音訊檔案上，運用動態平移技術建立頂級的環繞聲專案。</li>");
+				document.write("<li>先進的視覺還原技術可消除錄音中的雜訊。</li>");
+				document.write("<li>在 DirectorZone 下載免費內容，將媒體和專案上傳到訊連科技雲端，需要時隨時都可以存取使用。</li>");
+                     
+                document.write("</ul>");
+        }
+</script>
+
+</div>
+<div id="iframe_banner"><img src="../image/banner_cyberlink.png" /></div>
+<div style="clear:both; height:1px; font-size:1px;"></div>
+<div id="button">
+<div class="btn1">
+<div align="center"><a href="#Cmd2">立即購買</a></div>
+</div>
+</div>
+</div>
+</body>
+</html>

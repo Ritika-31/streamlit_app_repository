@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {a311208d-9a8c-450a-bcb2-1930f0b13ead}
+  </guid>
+  <name>
+    <def>
+      True Blue
+    </def>
+    <chs>
+      真实蓝
+    </chs>
+    <cht>
+      真實藍
+    </cht>
+    <deu>
+      Waschechtes Blau
+    </deu>
+    <enu>
+      True Blue
+    </enu>
+    <esp>
+      Azul real
+    </esp>
+    <fra>
+      Vrai bleu
+    </fra>
+    <ita>
+      Vero Blu
+    </ita>
+    <jpn>
+      トゥルー ブルー
+    </jpn>
+    <kor>
+      트루 블루
+    </kor>
+    <nld>
+      True Blue
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        as_shot
+      </white_balance_mode>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.39
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        -69
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        0
+      </clarity>
+      <vibrancy>
+        0
+      </vibrancy>
+      <saturation>
+        5
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, -1, 0, 45, 67, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 81, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

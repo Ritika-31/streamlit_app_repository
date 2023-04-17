@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Business" to="商業"/>
+<L from="Christmas" to="クリスマス"/>
+<L from="Family" to="家族"/>
+<L from="General" to="一般"/>
+<L from="Graduation" to="卒業"/>
+<L from="Kids" to="子供"/>
+<L from="Party" to="パーティー"/>
+<L from="Romance" to="ロマンス"/>
+<L from="Sports" to="スポーティー"/>
+<L from="Vacation" to="バケーション/旅行"/>
+<L from="Scroll" to="クレジット/スクロール"/>
+<L from="Dialogue Balloons" to="ダイアログ吹出し"/>
+<L from="Effects" to="エフェクト"/>
+<L from="Birthday" to="誕生日"/>
+<L from="Sparkling" to="スパークリング"/>
+<L from="Credits" to="クレジット/スクロール"/>
+<L from="News" to="ニュース"/>
+<L from="Social Media" to="ソーシャル メディア"/>
+<L from="Travel" to="バケーション/旅行"/>
+<L from="Tripod Cover" to="トライポッド カバー"/>
+<L from="Sporty" to="スポーティー"/>
+<L from="Text only" to="テキストのみ"/>
+<L from="Motion" to="モーション グラフィック"/>
+<L from="Motion Graphics" to="モーション グラフィック"/>
+</CATEGORY>
+<ALIAS>
+<L from="Unite" to="結合"/>
+<L from="Spiral" to="らせん"/>
+<L from="Pop Up" to="ポップアップ"/>
+<L from="Amplify Vertical" to="拡大 (垂直)"/>
+<L from="Assembly Line" to="組立ライン"/>
+<L from="Double Vision Vertical" to="複眼 (垂直)"/>
+<L from="Flocking" to="フロッキング"/>
+<L from="Flocking Text" to="フロッキング文字"/>
+
+<L from="Glitter" to="きらめき"/>
+<L from="Balloon Deflated" to="しぼんだ風船"/>
+<L from="Hide Left" to="非表示 (左へ)"/>
+<L from="Hide Right" to="非表示 (右へ)"/>
+<L from="Balloon" to="風船"/>
+<L from="Icicles" to="つらら"/>
+<L from="Magnets 01" to="磁石 01"/>
+<L from="Magnets 02" to="磁石 02"/>
+<L from="March" to="マーチ"/>
+<L from="Roller Coaster Left" to="ジェット コースター (左へ)"/>
+<L from="Rolling Left" to="ロール (左へ)"/>
+<L from="Rotate Counterclockwise" to="回転 (左回り)"/>
+<L from="Scroll Up" to="スクロール (上へ)"/>
+<L from="Solo Fall" to="単独 (落下)"/>
+<L from="Swarm" to="スウォーム"/>
+<L from="Swarm Left" to="スウォーム (左へ)"/>
+<L from="Twinkle" to="点滅"/>
+<L from="Flip" to="フリップ"/>
+<L from="Fade" to="フェード"/>
+<L from="Rotate In" to="回転 (内側へ)"/>
+<L from="Perspective Scroll" to="視野のスクロール"/>
+<L from="Glow" to="輝き"/>
+<L from="Under the Sea 01" to="海底 01"/>
+<L from="Under the Sea 02" to="海底 02"/>
+<L from="Under the Sea 03" to="海底 03"/>
+<L from="Under the Sea 04" to="海底 04"/>
+<L from="Autumn Romance 01" to="ラブ ロマンス 01"/>
+<L from="Autumn Romance 02" to="ラブ ロマンス 02"/>
+<L from="Autumn Romance 03" to="ラブ ロマンス 03"/>
+<L from="Autumn Romance 04" to="ラブ ロマンス 04"/>
+<L from="Vintage Memories 01" to="昔の思い出 01"/>
+<L from="Vintage Memories 02" to="昔の思い出 02"/>
+<L from="Vintage Memories 03" to="昔の思い出 03"/>
+<L from="Vintage Memories 04" to="昔の思い出 04"/>
+<L from="Lovely Day 01" to="素敵な日 01"/>
+<L from="Lovely Day 02" to="素敵な日 02"/>
+<L from="Lovely Day 03" to="素敵な日 03"/>
+<L from="Lovely Day 04" to="素敵な日 04"/>
+<L from="Birthday Jolly 01" to="楽しい誕生日 01"/>
+<L from="Birthday Jolly 02" to="楽しい誕生日 02"/>
+<L from="Birthday Jolly 03" to="楽しい誕生日 03"/>
+<L from="Birthday Jolly 04" to="楽しい誕生日 04"/>
+<L from="Business_001" to="商業 001"/>
+<L from="Business 002" to="商業 002"/>
+<L from="Business 003" to="商業 003"/>
+<L from="Business 004" to="商業 004"/>
+<L from="Business 001" to="商業 001"/>
+<L from="Christmas 001" to="クリスマス 001"/>
+<L from="Christmas 002" to="クリスマス 002"/>
+<L from="Christmas 003" to="クリスマス 003"/>
+<L from="Christmas 004" to="クリスマス 004"/>
+<L from="Family 001" to="家族 001"/>
+<L from="Family 002" to="家族 002"/>
+<L from="Family 003" to="家族 003"/>
+<L from="Family 004" to="家族 004"/>
+<L from="General 001" to="一般 001"/>
+<L from="General 002" to="一般 002"/>
+<L from="General 003" to="一般 003"/>
+<L from="General 004" to="一般 004"/>
+<L from="Graduation 001" to="卒業 001"/>
+<L from="Graduation 002" to="卒業 002"/>
+<L from="Graduation 003" to="卒業 003"/>
+<L from="Graduation 004" to="卒業 004"/>
+<L from="Kids 001" to="子供 001"/>
+<L from="Kids 002" to="子供 002"/>
+<L from="Kids 003" to="子供 003"/>
+<L from="Kids 004" to="子供 004"/>
+<L from="Party 001" to="パーティー 001"/>
+<L from="Party 002" to="パーティー 002"/>
+<L from="Party 003" to="パーティー 003"/>
+<L from="Party 004" to="パーティー 004"/>
+<L from="Romance 001" to="ロマンス 001"/>
+<L from="Romance 002" to="ロマンス 002"/>
+<L from="Romance 003" to="ロマンス 003"/>
+<L from="Romance 004" to="ロマンス 004"/>
+<L from="Sports 001" to="スポーツ 001"/>
+<L from="Sports 002" to="スポーツ 002"/>
+<L from="Sports 003" to="スポーツ 003"/>
+<L from="Sports 004" to="スポーツ 004"/>
+<L from="Vacation 001" to="バケーション 001"/>
+<L from="Vacation 002" to="バケーション 002"/>
+<L from="Vacation 003" to="バケーション 003"/>
+<L from="Vacation 004" to="バケーション 004"/>
+<L from="Ending Credits 001" to="エンディング ロール 001"/>
+<L from="Ending Credits 002" to="エンディング ロール 002"/>
+<L from="Scroll Right" to="右へスクロール"/>
+<L from="Scroll Left" to="左へスクロール"/>
+<L from="Dialogue Balloon 001" to="コミック 001"/>
+<L from="Dialogue Balloon 002" to="コミック 002"/>
+<L from="Dialogue Balloon 003" to="コミック 003"/>
+<L from="Dialogue Balloon 004" to="コミック 004"/>
+<L from="Dialogue Balloon 005" to="コミック 005"/>
+<L from="Dialogue Balloon 006" to="コミック 006"/>
+<L from="Dialogue Balloon 007" to="コミック 007"/>
+<L from="Dialogue Balloon 008" to="コミック 008"/>
+<L from="Dialogue Balloon 009" to="コミック 009"/>
+<L from="Dialogue Balloon 010" to="コミック 010"/>
+<L from="Dialogue Balloon 011" to="コミック 011"/>
+<L from="Dialogue Balloon 012" to="コミック 012"/>
+<L from="Dialogue Balloon 013" to="コミック 013"/>
+<L from="Dialogue Balloon 014" to="コミック 014"/>
+<L from="Dialogue Balloon 015" to="コミック 015"/>
+<L from="Dialogue Balloon 016" to="コミック 016"/>
+<L from="Dialogue Balloon 017" to="コミック 017"/>
+<L from="Dialogue Balloon 018" to="コミック 018"/>
+<L from="Dialogue Balloon 019" to="コミック 019"/>
+<L from="Dialogue Balloon 020" to="コミック 020"/>
+<L from="Dialogue Balloon 021" to="コミック 021"/>
+<L from="Dialogue Balloon 022" to="コミック 022"/>
+<L from="Dialogue Balloon 023" to="コミック 023"/>
+<L from="Dialogue Balloon 024" to="コミック 024"/>
+<L from="Dialogue Balloon 025" to="コミック 025"/>
+<L from="Clover_01" to="クローバー_01"/>
+<L from="Clover_02" to="クローバー_02"/>
+<L from="Clover_03" to="クローバー_03"/>
+<L from="Clover_04" to="クローバー_04"/>
+<L from="Travel_1" to="旅行_1"/>
+<L from="Travel_2" to="旅行_2"/>
+<L from="Travel_3" to="旅行_3"/>
+<L from="Travel_4" to="旅行_4"/>
+<L from="Baby_01" to="赤ちゃん_01"/>
+<L from="Baby_02" to="赤ちゃん_02"/>
+<L from="Baby_03" to="赤ちゃん_03"/>
+<L from="Baby_04" to="赤ちゃん_04"/>
+<L from="Party_01" to="パーティー_01"/>
+<L from="Party_02" to="パーティー_02"/>
+<L from="Party_03" to="パーティー_03"/>
+<L from="Party_04" to="パーティー_04"/>
+<L from="Brush_01" to="ブラシ_01"/>
+<L from="Brush_02" to="ブラシ_02"/>
+<L from="Brush_03" to="ブラシ_03"/>
+<L from="Brush_04" to="ブラシ_04"/>
+<L from="interaction01" to="対話_01"/>
+<L from="interaction02" to="対話_02"/>
+<L from="interaction03" to="対話_03"/>
+<L from="interaction04" to="対話_04"/>
+<L from="LowerThird01_01" to="下 1/3 01_01"/>
+<L from="LowerThird01_02" to="下 1/3 01_02"/>
+<L from="LowerThird01_03" to="下 1/3 01_03"/>
+<L from="LowerThird01_04" to="下 1/3 01_04"/>
+<L from="LowerThird02_01" to="下 1/3 02_01"/>
+<L from="LowerThird02_02" to="下 1/3 02_02"/>
+<L from="LowerThird02_03" to="下 1/3 02_03"/>
+<L from="LowerThird02_04" to="下 1/3 02_04"/>
+<L from="Business Lower Third 1" to="ビジネス (下 1/3) 1"/>
+<L from="Business Lower Third 2" to="ビジネス (下 1/3) 2"/>
+<L from="Business Lower Third 3" to="ビジネス (下 1/3) 3"/>
+<L from="Business Lower Third" to="ビジネス (下 1/3)"/>
+<L from="Cool Glass lower 1" to="クール グラス (下) 1"/>
+<L from="Cool Glass lower 2" to="クール グラス (下) 2"/>
+<L from="Soccer Ranking" to="サッカー ランキング"/>
+<L from="Basketball Game" to="バスケットボール ゲーム"/>
+<L from="Light Lower Third" to="ライト (下 1/3)"/>
+<L from="Movie - Opening Credits 1" to="ムービー - オープニング クレジット 1"/>
+<L from="Movie - Opening Credits 2" to="ムービー - オープニング クレジット 2"/>
+<L from="Tinted Glass 1" to="着色ガラス 1"/>
+<L from="Tinted Glass 2" to="着色ガラス 2"/>
+<L from="Tinted Glass 3" to="着色ガラス 3"/>
+<L from="Tinted Glass 4" to="着色ガラス 4"/>
+<L from="Frosted Glass 1" to="すりガラス 1"/>
+<L from="Frosted Glass 2" to="すりガラス 2"/>
+<L from="Frosted Glass 3" to="すりガラス 3"/>
+<L from="Frosted Glass 4" to="すりガラス 4"/>
+<L from="Music Video" to="ミュージック ビデオ"/>
+<L from="News 1" to="ニュース 1"/>
+<L from="News 2" to="ニュース 2"/>
+<L from="Ribbon" to="リボン"/>
+<L from="Movie - Opening 1" to="ムービー - オープニング 1"/>
+<L from="Movie - Opening 2" to="ムービー - オープニング 2"/>
+<L from="Movie - Opening 3" to="ムービー - オープニング 3"/>
+<L from="Wedding Secrets" to="ウェディング シークレット"/>
+<L from="Fashion Glitter" to="ファッション グリッター"/>
+<L from="In Action 3" to="アクション 3"/>
+<L from="Social Media 1" to="ソーシャル メディア 1"/>
+<L from="Social Media 2" to="ソーシャル メディア 2"/>
+<L from="In Action 1" to="アクション 1"/>
+<L from="Tropical" to="トロピカル"/>
+<L from="Biplane" to="バイプレイン"/>
+<L from="Click to Add" to="クリックして追加"/>
+<L from="Jet" to="ジェット"/>
+<L from="In Action 2" to="アクション 2"/>
+<L from="Swarm 2" to="スウォーム 2"/>
+<L from="Crest" to="クレスト"/>
+<L from="Gyroscope" to="ジャイロスコープ"/>
+<L from="Hot Air Balloon" to="熱気球"/>
+<L from="Science Fiction" to="サイエンス フィクション"/>
+<L from="Spots" to="スポット"/>
+<L from="Sticker" to="ステッカー"/>
+<L from="Water Colors" to="水彩画"/>
+<L from="Blooming Hearts" to="ブルーミング ハート"/>
+<L from="Extreme 1" to="エクストリーム 1"/>
+<L from="Extreme 2" to="エクストリーム 2"/>
+<L from="Extreme 3" to="エクストリーム 3"/>
+<L from="Linear Circle" to="リニア サークル"/>
+<L from="Radar" to="レーダー"/>
+<L from="Waveform" to="波形"/>
+<L from="Wedding 1" to="ウェディング 1"/>
+<L from="Wedding 2" to="ウェディング 2"/>
+<L from="Tripod Cover Text Dark" to="トライポッド カバー テキスト (暗)"/>
+<L from="Tripod Cover Text Sun" to="トライポッド カバー テキスト (明)"/>
+<L from="In Actioin" to="アクション"/>
+<L from="Music Video 1" to="ミュージック ビデオ 1"/>
+<L from="Music Video 2" to="ミュージック ビデオ 2"/>
+<L from="Wave" to="ウェーブ"/>
+<L from="Windshield" to="フロントガラス"/>
+<L from="Action 1" to="アクション 1"/>
+<L from="Action 2" to="アクション 2"/>
+<L from="Action 3" to="アクション 3"/>
+<L from="Action 4" to="アクション 4"/>
+<L from="Memory" to="メモリー"/>
+<L from="Greeting Card" to="グリーティング カード"/>
+<L from="Amplify" to="拡大"/>
+<L from="Conjure" to="魔法"/>
+<L from="Credits/Scroll" to="クレジット/スクロール"/>
+<L from="Double Vision" to="複眼"/>
+<L from="Pop-up" to="ポップアップ"/>
+<L from="Shake" to="シェイク"/>
+<L from="Lights" to="ライト"/>
+<L from="80’s Retro 01" to="80’s レトロ 01"/>
+<L from="Light waves" to="ライト ウェーブ"/>
+<L from="80’s Retro 02" to="80’s レトロ 02"/>
+<L from="Energy source" to="エネルギー ソース"/>
+<L from="80’s Retro 03" to="80’s レトロ 03"/>
+<L from="Flame" to="フレイム"/>
+<L from="Lavender" to="ラベンダー"/>
+<L from="LED" to="LED"/>
+<L from="Neon" to="ネオン"/>
+<L from="Static" to="スタティック"/>
+<L from="Storm" to="ストーム"/>
+<L from="Backdrop 01" to="バックドロップ 01"/>
+<L from="Backdrop 02" to="バックドロップ 02"/>
+<L from="Backdrop 03" to="バックドロップ 03"/>
+<L from="Backdrop 04" to="バックドロップ 04"/>
+<L from="Backdrop 05" to="バックドロップ 05"/>
+<L from="Backdrop 06" to="バックドロップ 06"/>
+<L from="Backdrop 07" to="バックドロップ 07"/>
+<L from="Motion Graphics_001" to="モーション グラフィック 001"/>
+<L from="Motion Graphics_002" to="モーション グラフィック 002"/>
+<L from="Motion Graphics_003" to="モーション グラフィック 003"/>
+<L from="Motion Graphics_004" to="モーション グラフィック 004"/>
+<L from="Motion Graphics_005" to="モーション グラフィック 005"/>
+<L from="Motion Graphics_006" to="モーション グラフィック 006"/>
+<L from="Motion Graphics_007" to="モーション グラフィック 007"/>
+<L from="Motion Graphics_008" to="モーション グラフィック 008"/>
+<L from="Motion Graphics_009" to="モーション グラフィック 009"/>
+<L from="Motion Graphics_010" to="モーション グラフィック 010"/>
+<L from="Motion Graphics_011" to="モーション グラフィック 011"/>
+<L from="Motion Graphics_012" to="モーション グラフィック 012"/>
+<L from="Motion Graphics_013" to="モーション グラフィック 013"/>
+<L from="Motion Graphics_014" to="モーション グラフィック 014"/>
+<L from="Motion Graphics_015" to="モーション グラフィック 015"/>
+<L from="Motion Graphics_016" to="モーション グラフィック 016"/>
+<L from="Motion Graphics_017" to="モーション グラフィック 017"/>
+<L from="Motion Graphics_018" to="モーション グラフィック 018"/>
+<L from="Motion Graphics_019" to="モーション グラフィック 019"/>
+<L from="Motion Graphics_020" to="モーション グラフィック 020"/>
+<L from="Motion Graphics_021" to="モーション グラフィック 021"/>
+<L from="Motion Graphics_022" to="モーション グラフィック 022"/>
+<L from="Motion Graphics_023" to="モーション グラフィック 023"/>
+<L from="Motion Graphics_024" to="モーション グラフィック 024"/>
+<L from="Motion Graphics_025" to="モーション グラフィック 025"/>
+<L from="Motion Graphics_026" to="モーション グラフィック 026"/>
+<L from="Motion Graphics_027" to="モーション グラフィック 027"/>
+<L from="Motion Graphics_028" to="モーション グラフィック 028"/>
+<L from="Motion Graphics_029" to="モーション グラフィック 029"/>
+<L from="Motion Graphics_030" to="モーション グラフィック 030"/>
+<L from="Motion Graphics_031" to="モーション グラフィック 031"/>
+<L from="Motion Graphics_032" to="モーション グラフィック 032"/>
+<L from="Motion Graphics_033" to="モーション グラフィック 033"/>
+<L from="Motion Graphics_034" to="モーション グラフィック 034"/>
+<L from="Motion Graphics_035" to="モーション グラフィック 035"/>
+<L from="Motion Graphics_036" to="モーション グラフィック 036"/>
+<L from="Motion Graphics_037" to="モーション グラフィック 037"/>
+<L from="Motion Graphics_038" to="モーション グラフィック 038"/>
+<L from="Motion Graphics_039" to="モーション グラフィック 039"/>
+<L from="Motion Graphics_040" to="モーション グラフィック 040"/>
+<L from="Motion Graphics_041" to="モーション グラフィック 041"/>
+<L from="Motion Graphics_042" to="モーション グラフィック 042"/>
+<L from="Motion Graphics_043" to="モーション グラフィック 043"/>
+<L from="Motion Graphics_044" to="モーション グラフィック 044"/>
+</ALIAS></Language>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {c37d5848-ff76-48aa-a974-36d2c894df54}
+  </guid>
+  <name>
+    <def>
+      Brown Highlights
+    </def>
+    <chs>
+      棕色强调
+    </chs>
+    <cht>
+      棕色強調
+    </cht>
+    <deu>
+      Braune Lichter
+    </deu>
+    <enu>
+      Brown Highlights
+    </enu>
+    <esp>
+      Reflejos marrones
+    </esp>
+    <fra>
+      Reflets bruns
+    </fra>
+    <ita>
+      Riflessi marroni
+    </ita>
+    <jpn>
+      ブラウン ハイライツ
+    </jpn>
+    <kor>
+      갈색 강조
+    </kor>
+    <nld>
+      Bruine markeringen
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        11999.96
+      </temperature>
+      <tint>
+        -61.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.0
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        0
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        0
+      </clarity>
+      <vibrancy>
+        0
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, -100, -100, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

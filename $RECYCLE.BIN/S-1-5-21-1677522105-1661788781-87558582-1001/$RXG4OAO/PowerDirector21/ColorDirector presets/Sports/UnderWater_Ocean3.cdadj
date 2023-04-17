@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?><preset>
+  <guid>{8319b8b3-dcc2-480b-9c69-99546953a84d}</guid>
+  <name>
+    <def>UnderWater_Ocean3</def>
+    <chs>
+      水底世界
+    </chs>
+    <cht>
+      水底世界
+    </cht>
+    <deu>
+      Unterwasser
+    </deu>
+    <enu>
+      Underwater
+    </enu>
+    <esp>
+      Fondo marino
+    </esp>
+    <fra>
+      Fonds marins
+    </fra>
+    <ita>
+      Subacqueo
+    </ita>
+    <jpn>
+      水中
+    </jpn>
+    <kor>
+      해저 여행
+    </kor>
+    <nld>
+      Onderwater
+    </nld>
+  </name>
+  <type>adjustment</type>
+  <preset_type>User</preset_type>
+  <version>6.0</version>
+  <creator>Alexis_Wang</creator>
+  <application_name>ColorDirector</application_name>
+  <application_version>3.0</application_version>
+  <body>
+    <treatment>color</treatment>
+    <white_balance>
+      <white_balance_mode>as_shot</white_balance_mode>
+      <temperature>16800.32</temperature>
+      <tint>0.0</tint>
+    </white_balance>
+    <tone>
+      <exposure>0.0</exposure>
+      <black_point>-43</black_point>
+      <recovery>20</recovery>
+      <fill_light>44</fill_light>
+      <brightness>0</brightness>
+      <contrast>0</contrast>
+      <brightest>-20</brightest>
+    </tone>
+    <tinge>
+      <clarity>50</clarity>
+      <vibrancy>0</vibrancy>
+      <saturation>43</saturation>
+    </tinge>
+    <curve_pv>
+      <rgb_points>[(0, 0), (255, 255)]</rgb_points>
+      <curve_r_pivots>[(0, 0), (255, 255)]</curve_r_pivots>
+      <curve_g_pivots>[(0, 0), (255, 255)]</curve_g_pivots>
+      <curve_b_pivots>[(0, 0), (255, 255)]</curve_b_pivots>
+    </curve_pv>
+    <hsl_and_color>
+      <hue>(0, 0, 0, 0, 0, 0, 0, 0)</hue>
+      <saturation>(0, 0, 0, 0, 0, 0, 0, 0)</saturation>
+      <luminance>(0, 0, 0, 0, 0, 0, 0, 0)</luminance>
+    </hsl_and_color>
+    <color_replacement>
+      <src_color>(-1, -1, -1)</src_color>
+      <dst_color>(-1, -1, -1)</dst_color>
+      <src_tolerance>0.3</src_tolerance>
+    </color_replacement>
+    <split_toning>
+      <highlight_hue>289</highlight_hue>
+      <highlight_saturation>50.0</highlight_saturation>
+      <balance>-6.0</balance>
+      <shadows_hue>246.0</shadows_hue>
+      <shadows_saturation>86.0</shadows_saturation>
+    </split_toning>
+    <vignette>
+      <post_crop_effect>
+        <amount>0</amount>
+        <midpoint>50</midpoint>
+        <roundness>0</roundness>
+        <feather>50</feather>
+      </post_crop_effect>
+    </vignette>
+    <detail>
+      <sharpness>
+        <amount>0</amount>
+        <radius>2.0</radius>
+        <mask>0.0</mask>
+      </sharpness>
+      <noise>
+        <luminance_amount>0</luminance_amount>
+        <luminance_detail>50</luminance_detail>
+        <color_amount>0</color_amount>
+        <color_detail>50</color_detail>
+      </noise>
+    </detail>
+    <hdr>
+      <hdr_glow>
+        <hdr_glow_strength>0</hdr_glow_strength>
+        <hdr_glow_radius>5</hdr_glow_radius>
+        <hdr_glow_balance>0</hdr_glow_balance>
+      </hdr_glow>
+      <hdr_edge>
+        <hdr_edge_strength>0</hdr_edge_strength>
+        <hdr_edge_radius>5</hdr_edge_radius>
+        <hdr_edge_balance>0</hdr_edge_balance>
+      </hdr_edge>
+    </hdr>
+  </body>
+</preset>

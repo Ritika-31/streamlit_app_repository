@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Light Leak" to="ライト リーク"/>
+<L from="Lens Flare" to="レンズ フレア"/>
+<L from="Grunge" to="グランジ"/>
+</CATEGORY>
+<ALIAS>
+<L from="Analog Film" to="アナログ フィルム"/>
+<L from="Lens Flare 1" to="レンズ フレア 1"/>
+<L from="Lens Flare 2" to="レンズ フレア 2"/>
+<L from="Light Leak - Side" to="ライト リーク - 横から"/>
+<L from="Light Leak - Top" to="ライト リーク - 上から"/>
+<L from="Light Spots" to="ライト スポット"/>
+<L from="Page on Screen" to="ページ オン スクリーン"/>
+<L from="Light Leak- bottom" to="ライト リーク - 下から"/>
+<L from="Light Spots 2" to="ライト スポット 2"/>
+<L from="Film strip" to="フィルム ストリップ"/>
+<L from="White noise 1" to="ホワイト ノイズ 1"/>
+<L from="White noise 2" to="ホワイト ノイズ 2"/>
+<L from="Light Spots 3" to="ライト スポット 3"/>
+<L from="Analog Film 02" to="アナログ フィルム 02"/>
+<L from="Analog Film 03" to="アナログ フィルム 03"/>
+<L from="Light Leak 02" to="ライト リーク 02"/>
+<L from="Rain" to="雨"/>
+</ALIAS>
+</Language>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Alpha" to="Alfa"/>
+</CATEGORY>
+<ALIAS>
+<L from="faint02" to="Verdampen - Midden"/>
+<L from="faint03" to="Verdampen - Boven"/>
+<L from="faint05" to="Bevroren"/>
+<L from="regular01" to="Diamanten 1"/>
+<L from="regular07" to="Diamanten 5"/>
+<L from="regular03" to="Diamanten 2"/>
+<L from="regular04" to="Diamanten 3"/>
+<L from="regular05" to="Storing 2"/>
+<L from="regular06" to="Diamanten 4"/>
+<L from="regular08" to="Draaikolk"/>
+<L from="Crystalize" to="Kristallen"/>
+<L from="Evaporate" to="Verdampen"/>
+<L from="Evaporate - Bubble" to="Verdampen - Bel"/>
+<L from="Evaporate - Painted Lines" to="Verdampen - Geschilderde lijnen"/>
+<L from="Evaporate - Ripple" to="Verdampen - Rimpel"/>
+<L from="Sift 1" to="Zeef 1"/>
+<L from="Sift 2" to="Zeef 2"/>
+<L from="Sift 3" to="Zeef 3"/>
+<L from="Water Droplets" to="Waterdruppels"/>
+<L from="Binary 1" to="Binair 1"/>
+<L from="Binary 2" to="Binair 2"/>
+<L from="Passing Time" to="Tijdverloop"/>
+<L from="Evaporate - Ripple 2" to="Verdampen - Rimpel 2"/>
+</ALIAS>
+</Language>

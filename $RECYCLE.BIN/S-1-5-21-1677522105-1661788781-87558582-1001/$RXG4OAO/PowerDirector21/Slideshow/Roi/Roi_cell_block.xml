@@ -1,0 +1,369 @@
+<RoiSlideBlockDefinition Version="2.0">
+<!--
+The 16 cells are defined as
+A B C D
+E F G H
+I J K L
+M N O P 
+-->
+<!--
+Template Image :
+1 - Template_BandCenter
+2 - Template_Sky
+3 - Template_Across
+4 - Template_BandUp
+5 - Template_BandDown
+6 - Template_Rectangle
+7 - Template_Focus
+8 - Template_Photo
+9 - Template_SmoothRectangle
+10 - Template_PortraitFocus
+11~14 - Template_Fan
+15 - Template_PortraitRectangle
+16 - Template_Gradient
+17 - Template_Rectangle_Inverse
+
+99 - Template_Random
+-->
+<!-- default layout -->
+	<CellBlock Name="Portrait_1111" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="10" alpha="128"/>
+		
+		<cell Quad="BC" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="FG" BeginTime="1.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="JK" BeginTime="1.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="NO" BeginTime="1.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="BO" BeginTime="2.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1" Template="10" alpha="128"/>	
+			
+	</CellBlock>
+		
+	<CellBlock Name="Portrait_Circle" BeatCount="4" BeatInBar="4" ImageCount="8">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="10" alpha="128"/>
+		
+		<cell Quad="EI" BeginTime="1.0" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="JN" BeginTime="1.1" EndTime="2" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="KO" BeginTime="1.2" EndTime="2" Image="3" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="HL" BeginTime="1.3" EndTime="2" Image="4" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="CG" BeginTime="1.4" EndTime="2" Image="5" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="BF" BeginTime="1.5" EndTime="2" Image="6" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+		<cell Quad="BO" BeginTime="2.0" EndTime="4" Image="7" Fadeout="1.000000" GroupQuad="BO" FullFrame="1" Template="15" alpha="68"/>	
+			
+	</CellBlock>
+	
+	<CellBlock Name="Portrait_FourCell_Combine" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="10" alpha="128"/>
+		
+		<cell Quad="BF" BeginTime="1.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="JN" BeginTime="1.5" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="KO" BeginTime="2.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="CG" BeginTime="2.5" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+			
+	</CellBlock>
+
+	
+	<CellBlock Name="Portrait_Snake" BeatCount="4" BeatInBar="4" ImageCount="3">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="10" alpha="128"/>
+		
+		<cell Quad="B" BeginTime="1.0" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="C" BeginTime="1.1" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="G" BeginTime="1.2" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="F" BeginTime="1.3" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="J" BeginTime="1.5" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="K" BeginTime="1.6" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="O" BeginTime="1.7" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		<cell Quad="N" BeginTime="1.8" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="BO" FullFrame="1"/>
+		
+		<cell Quad="BO" BeginTime="2" EndTime="4" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Template="15" alpha="68"/>		
+	</CellBlock>
+
+	<CellBlock Name="Portrait_Hori4" BeatCount="4" BeatInBar="4" ImageCount="5">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="0" alpha="128"/>
+		
+		<cell Quad="EI" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="FJ" BeginTime="1.1" EndTime="3" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="GK" BeginTime="1.2" EndTime="3" Image="3" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="HL" BeginTime="1.3" EndTime="3" Image="4" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+		<cell Quad="HL" BeginTime="2.0" EndTime="4" Image="4" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="GK" BeginTime="2.1" EndTime="4" Image="3" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="FJ" BeginTime="2.2" EndTime="4" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="EI" BeginTime="2.3" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+	</CellBlock>
+
+	<CellBlock Name="Portrait_Overlap" BeatCount="4" BeatInBar="4" ImageCount="4">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="7" alpha="128"/>
+		
+		<cell Quad="AB" BeginTime="1.0" EndTime="3" Image="1" Fadeout="0.500000" GroupQuad="AN" FullFrame="1" alpha="255"/>
+		<cell Quad="EF" BeginTime="1.1" EndTime="3" Image="1" Fadeout="0.500000" GroupQuad="AN" FullFrame="1" alpha="255"/>
+		<cell Quad="IJ" BeginTime="1.2" EndTime="3" Image="1" Fadeout="0.500000" GroupQuad="AN" FullFrame="1" alpha="255"/>
+		<cell Quad="MN" BeginTime="1.3" EndTime="3" Image="1" Fadeout="0.500000" GroupQuad="AN" FullFrame="1" alpha="255"/>
+		
+		<cell Quad="CD" BeginTime="2.0" EndTime="3" Image="2" Fadeout="0.500000" GroupQuad="CP" FullFrame="1" alpha="255"/>
+		<cell Quad="GH" BeginTime="2.1" EndTime="3" Image="2" Fadeout="0.500000" GroupQuad="CP" FullFrame="1" alpha="255"/>
+		<cell Quad="KL" BeginTime="2.2" EndTime="3" Image="2" Fadeout="0.500000" GroupQuad="CP" FullFrame="1" alpha="255"/>
+		<cell Quad="OP" BeginTime="2.3" EndTime="3" Image="2" Fadeout="0.500000" GroupQuad="CP" FullFrame="1" alpha="255"/>	
+		
+		<cell Quad="BO" BeginTime="3.0" EndTime="4" Image="3" Fadeout="1.00000" GroupQuad="x" FullFrame="1" Template="15" alpha="68"/>
+	</CellBlock>
+	
+	
+	<CellBlock Name="Square" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="11" alpha="128"/>
+		
+		<cell Quad="BJ" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="BL" FullFrame="1"/>
+		<cell Quad="CK" BeginTime="1.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="BL" FullFrame="1"/>
+		<cell Quad="DL" BeginTime="1.6" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="BL" FullFrame="1"/>
+		
+		<cell Quad="BL" BeginTime="2" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="BL" FullFrame="1" Template="13" alpha="68"/>
+	</CellBlock>	
+
+	<CellBlock Name="Wide_1" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="16" alpha="128"/>
+		
+		<cell Quad="F" BeginTime="1" EndTime="3.0" Image="1" Fadeout="0.200000" GroupQuad="FL" FullFrame="1"/>
+		<cell Quad="J" BeginTime="1" EndTime="3.1" Image="1" Fadeout="0.200000" GroupQuad="FL" FullFrame="1"/>
+		<cell Quad="G" BeginTime="1" EndTime="3.2" Image="1" Fadeout="0.200000" GroupQuad="FL" FullFrame="1"/>
+		<cell Quad="K" BeginTime="1" EndTime="3.3" Image="1" Fadeout="0.200000" GroupQuad="FL" FullFrame="1"/>
+		<cell Quad="H" BeginTime="1" EndTime="3.4" Image="1" Fadeout="0.200000" GroupQuad="FL" FullFrame="1"/>
+		<cell Quad="L" BeginTime="1" EndTime="3.5" Image="1" Fadeout="0.200000" GroupQuad="FL" FullFrame="1"/>
+		
+		<cell Quad="FL" BeginTime="1.0" EndTime="3.0" Image="1" Fadeout="0.200000" GroupQuad="x" FullFrame="1"/>
+		
+	
+	</CellBlock>
+	
+	
+	<CellBlock Name="Photo_1" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="8" alpha="128"/>
+		
+		<cell Quad="FK" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Template="6" alpha="68"/>
+	</CellBlock>
+
+	<CellBlock Name="Moving_Fan" BeatCount="4" BeatInBar="4" ImageCount="5">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="7" alpha="128"/>
+		
+		<cell Quad="AF" BeginTime="1.0" EndTime="3.0" Image="1" Fadeout="0.200000" GroupQuad="x" FullFrame="1" Template="11" alpha="68"/>
+		<cell Quad="KP" BeginTime="1.0" EndTime="3.2" Image="2" Fadeout="0.200000" GroupQuad="x" FullFrame="1" Template="13" alpha="68"/>
+		<cell Quad="CH" BeginTime="2.0" EndTime="3.3" Image="3" Fadeout="0.200000" GroupQuad="x" FullFrame="1" Template="12" alpha="68"/>
+		<cell Quad="IN" BeginTime="2.0" EndTime="3.1" Image="4" Fadeout="0.200000" GroupQuad="x" FullFrame="1" Template="14" alpha="68"/>
+	</CellBlock>
+	
+	<CellBlock Name="FourCell_Combine" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="1" alpha="128"/>
+		
+		<cell Quad="AF" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="IN" BeginTime="1.5" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="KP" BeginTime="2.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="CH" BeginTime="2.5" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" />	
+		
+		<cell Quad="AP" BeginTime="3.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" Template="7" alpha="88"/>
+	</CellBlock>
+
+	<CellBlock Name="FourCell_Alone" BeatCount="4" BeatInBar="4" ImageCount="5">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="1" alpha="128"/>
+		
+		<cell Quad="CH" BeginTime="1.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="x" />
+		<cell Quad="KP" BeginTime="1.5" EndTime="4" Image="2" Fadeout="1.000000" GroupQuad="x" />
+		<cell Quad="IN" BeginTime="2.0" EndTime="4" Image="3" Fadeout="1.000000" GroupQuad="x" />
+		<cell Quad="AF" BeginTime="2.5" EndTime="4" Image="4" Fadeout="1.000000" GroupQuad="x" />
+		
+	</CellBlock>
+
+	
+	<CellBlock Name="LaneFour_Straight" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="6" alpha="128"/>
+	
+		<cell Quad="AM" BeginTime="1.1" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="BN" BeginTime="1.2" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="CO" BeginTime="1.3" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="DP" BeginTime="1.4" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />	
+		
+		<cell Quad="AP" BeginTime="2.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+				
+	</CellBlock>
+
+	<CellBlock Name="LaneFour_Hori" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="6" alpha="128"/>
+		
+		<cell Quad="AD" BeginTime="1.1" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="EH" BeginTime="1.2" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="IL" BeginTime="1.3" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="MP" BeginTime="1.4" EndTime="2" Image="1" Fadeout="1.000000" GroupQuad="AP" />	
+		
+		<cell Quad="AP" BeginTime="2.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+	</CellBlock>
+	
+	<CellBlock Name="HoriFour_Upper" BeatCount="4" BeatInBar="4" ImageCount="5">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="4" alpha="128"/>
+	
+		<cell Quad="E" BeginTime="1.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+		
+		<cell Quad="F" BeginTime="1.5" EndTime="4" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+		
+		<cell Quad="G" BeginTime="2.0" EndTime="4" Image="3" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+		
+		<cell Quad="H" BeginTime="2.5" EndTime="4" Image="4" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+	</CellBlock>
+	
+	<CellBlock Name="HoriFour_Lower" BeatCount="4" BeatInBar="4" ImageCount="5">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="5" alpha="128"/>
+	
+		<cell Quad="I" BeginTime="1.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+				
+		<cell Quad="J" BeginTime="1.5" EndTime="4" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+				
+		<cell Quad="K" BeginTime="2.0" EndTime="4" Image="3" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+				
+		<cell Quad="L" BeginTime="2.5" EndTime="4" Image="4" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		
+	</CellBlock>	
+
+	<CellBlock Name="HoriTwo_1" BeatCount="4" BeatInBar="4" ImageCount="3">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="2" alpha="128"/>
+	
+		<cell Quad="EJ" BeginTime="1.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Template="11" alpha="88"/>
+		
+		<cell Quad="GL" BeginTime="2.0" EndTime="4" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Template="13" alpha="88"/>
+	</CellBlock>	
+		
+	<CellBlock Name="Left1_2" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="1" alpha="128"/>
+	
+		<cell Quad="AN" BeginTime="1.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="CH" BeginTime="2.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="KP" BeginTime="3.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" />				
+	</CellBlock>
+	
+	<CellBlock Name="HighLight_Across3" BeatCount="3" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="3" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="3" alpha="128"/>
+		
+		<cell Quad="AP" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.500000" GroupQuad="x" Template="6" alpha="68"/>
+	</CellBlock>
+	
+	<CellBlock Name="HighLight_Across8" BeatCount="8" BeatInBar="8" ImageCount="1">
+		<cell Quad="AP" BeginTime="0.0" EndTime="6" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="6" alpha="128"/>
+		
+		<cell Quad="A" BeginTime="1.0" EndTime="3.9" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="B" BeginTime="1.1" EndTime="4.0" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="C" BeginTime="1.2" EndTime="4.1" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		
+		
+		<cell Quad="E" BeginTime="1.2" EndTime="4.2" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="D" BeginTime="1.3" EndTime="4.3" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="F" BeginTime="1.3" EndTime="4.3" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="G" BeginTime="1.4" EndTime="4.4" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="I" BeginTime="1.4" EndTime="4.4" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="H" BeginTime="1.5" EndTime="4.5" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		
+		
+		<cell Quad="J" BeginTime="1.5" EndTime="4.5" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="K" BeginTime="1.6" EndTime="4.6" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		
+		
+		<cell Quad="M" BeginTime="1.6" EndTime="4.6" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="L" BeginTime="1.7" EndTime="4.7" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="N" BeginTime="1.7" EndTime="4.7" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="O" BeginTime="1.8" EndTime="4.8" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="P" BeginTime="1.9" EndTime="4.9" Image="0" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="AP" BeginTime="2" EndTime="3.9" Image="0" Fadeout="1.000000" GroupQuad="x" />
+		
+	</CellBlock>	
+
+	<CellBlock Name="HighLight_TVWall" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="2" alpha="128"/>
+		
+		<cell Quad="A" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="E" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="B" BeginTime="1.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="F" BeginTime="1.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="C" BeginTime="1.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="G" BeginTime="1.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="D" BeginTime="1.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="H" BeginTime="1.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="I" BeginTime="2.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="M" BeginTime="2.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="J" BeginTime="2.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="N" BeginTime="2.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="K" BeginTime="2.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="O" BeginTime="2.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="L" BeginTime="2.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="P" BeginTime="2.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />	
+		
+		<cell Quad="AP" BeginTime="3" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="AP" BeginTime="3" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="x" Template="7" alpha="88"/>
+	</CellBlock>
+
+	<CellBlock Name="HighLight_TVWall2" BeatCount="4" BeatInBar="4" ImageCount="2">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="6" alpha="128"/>
+		
+		<cell Quad="A" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="B" BeginTime="1.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="E" BeginTime="1.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="F" BeginTime="1.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="I" BeginTime="1.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="J" BeginTime="1.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="M" BeginTime="1.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="N" BeginTime="1.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="C" BeginTime="2.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="D" BeginTime="2.0" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="G" BeginTime="2.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="H" BeginTime="2.1" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="K" BeginTime="2.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="L" BeginTime="2.2" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		
+		<cell Quad="O" BeginTime="2.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />
+		<cell Quad="P" BeginTime="2.3" EndTime="3" Image="1" Fadeout="1.000000" GroupQuad="AP" />	
+		
+		<cell Quad="AP" BeginTime="3" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="AP" Template="7" alpha="88" />
+	</CellBlock>	
+		
+	<CellBlock Name="HighLight_Lighting" BeatCount="4" BeatInBar="4" ImageCount="5">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="7" alpha="128"/>
+		
+		<cell Quad="O" BeginTime="1.0" EndTime="4" Image="1" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="J" BeginTime="1.5" EndTime="4" Image="2" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="G" BeginTime="2.0" EndTime="4" Image="3" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="B" BeginTime="2.5" EndTime="4" Image="4" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+
+	</CellBlock>	
+	
+	<CellBlock Name="Xtype_1" BeatCount="4" BeatInBar="4" ImageCount="10">
+		<cell Quad="AP" BeginTime="0.0" EndTime="4" Image="0" Fadeout="1.000000" GroupQuad="x" FullFrame="1" Background="1" Template="7" alpha="128"/>
+		
+		<cell Quad="A" BeginTime="0.1" EndTime="3" Image="1" Fadeout="0.300000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="F" BeginTime="0.2" EndTime="3" Image="2" Fadeout="0.300000" GroupQuad="FK" FullFrame="1"/>
+		<cell Quad="K" BeginTime="0.4" EndTime="3" Image="3" Fadeout="0.300000" GroupQuad="FK" FullFrame="1"/>
+		<cell Quad="P" BeginTime="0.6" EndTime="3" Image="4" Fadeout="0.300000" GroupQuad="x" FullFrame="1"/>
+		
+		<cell Quad="M" BeginTime="1.0" EndTime="3" Image="5" Fadeout="0.300000" GroupQuad="x" FullFrame="1"/>
+		<cell Quad="J" BeginTime="1.2" EndTime="3" Image="6" Fadeout="0.300000" GroupQuad="FK" FullFrame="1"/>
+		<cell Quad="G" BeginTime="1.4" EndTime="3" Image="7" Fadeout="0.300000" GroupQuad="FK" FullFrame="1"/>
+		<cell Quad="D" BeginTime="1.6" EndTime="3" Image="8" Fadeout="0.300000" GroupQuad="x" FullFrame="1"/>	
+		
+		<cell Quad="FK" BeginTime="3.0" EndTime="4" Image="9" Fadeout="1.000000" GroupQuad="x" FullFrame="1"/>
+	</CellBlock>		
+
+</RoiSlideBlockDefinition>

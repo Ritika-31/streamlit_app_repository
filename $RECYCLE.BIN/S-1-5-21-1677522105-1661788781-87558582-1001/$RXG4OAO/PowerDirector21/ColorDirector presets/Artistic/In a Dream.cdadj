@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {5d5ec1ea-f83c-4c01-9022-ff8dd5ed1389}
+  </guid>
+  <name>
+    <def>
+      In a Dream
+    </def>
+    <chs>
+      梦想园地
+    </chs>
+    <cht>
+      夢想園地
+    </cht>
+    <deu>
+      In einem Traum
+    </deu>
+    <enu>
+      In a Dream
+    </enu>
+    <esp>
+      En un sueño
+    </esp>
+    <fra>
+      Dans un rêve
+    </fra>
+    <ita>
+      In sogno
+    </ita>
+    <jpn>
+      イン ア ドリーム
+    </jpn>
+    <kor>
+      꿈
+    </kor>
+    <nld>
+      In een droom
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        as_shot
+      </white_balance_mode>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.82
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        0
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        -100
+      </clarity>
+      <vibrancy>
+        88
+      </vibrancy>
+      <saturation>
+        90
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (77, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

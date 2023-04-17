@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Alpha" to="알파"/>
+</CATEGORY>
+<ALIAS>
+<L from="faint02" to="증발 - 중간"/>
+<L from="faint03" to="증발 - 위쪽"/>
+<L from="faint05" to="결빙"/>
+<L from="regular01" to="다이아몬드 1"/>
+<L from="regular07" to="다이아몬드 5"/>
+<L from="regular03" to="다이아몬드 2"/>
+<L from="regular04" to="다이아몬드 3"/>
+<L from="regular05" to="방해 2"/>
+<L from="regular06" to="다이아몬드 4"/>
+<L from="regular08" to="소용돌이"/>
+<L from="Crystalize" to="결정"/>
+<L from="Evaporate" to="증발"/>
+<L from="Evaporate - Bubble" to="증발 - 물방울"/>
+<L from="Evaporate - Painted Lines" to="증발 - 색칠한 선"/>
+<L from="Evaporate - Ripple" to="증발 - 물결"/>
+<L from="Sift 1" to="시프트 1"/>
+<L from="Sift 2" to="시프트 2"/>
+<L from="Sift 3" to="시프트 3"/>
+<L from="Water Droplets" to="물방울"/>
+<L from="Binary 1" to="이진수 1"/>
+<L from="Binary 2" to="이진수 2"/>
+<L from="Passing Time" to="통과 시간"/>
+<L from="Evaporate - Ripple 2" to="증발 - 물결 2"/>
+</ALIAS>
+</Language>

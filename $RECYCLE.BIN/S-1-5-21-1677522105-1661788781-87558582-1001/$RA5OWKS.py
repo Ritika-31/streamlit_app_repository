@@ -1,0 +1,11 @@
+import streamlit as st
+st.title("hi! I am steamlit web app")
+st.subheader("I am a subheader")
+st.header("I am a header")
+st.text("dshjokdjwodijdokjde")
+st.markdown("**hello** *world*")
+st.markdown(">helloworld")
+st.markdown("---")
+st.markdown("[*Instagram*](https://www.instagram.com/ritika3151512/?hl=en)")
+st.caption("Hi I am Caption")
+st.latex()

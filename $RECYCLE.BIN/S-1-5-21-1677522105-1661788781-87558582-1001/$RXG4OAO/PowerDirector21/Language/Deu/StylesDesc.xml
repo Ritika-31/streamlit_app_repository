@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <styleDesc id="Baby">
+    <name to="Baby"/>
+    <description to="Wendet einen Kantenweichzeichner auf Videoclips an. Langsame, glatte Übergänge. Fügt einen Rahmen in hellen, schlichten Farben hinzu."/>
+    <title to="Mein kleines Baby"/>
+    <EndingTitle to="Ende"/>
+    <category to="Kinder"/>
+  </styleDesc>
+  <styleDesc id="Birthday">
+    <name to="Geburtstag"/>
+    <description to="Wendet flotte, lebhafte Übergänge und verspielte Rahmen an. Geeignet für Video mit viel Bewegung und Menschen, die reden."/>
+    <title to="Happy Birthday!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Party"/>
+  </styleDesc>
+  <styleDesc id="Fast Motion">
+    <name to="Zeitraffer"/>
+    <description to="Die Videoclips werden ausgewählt von CyberLink MagicCut. Das Video wird etwas schneller wiedergegeben, mit Überblendungen zwischen den Schnitten."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+  </styleDesc>
+  <styleDesc id="Original">
+    <name to="Original"/>
+    <description to="Die Videoclips werden ausgewählt von CyberLink MagicCut. Außer den Überblendungen zwischen den Schnitten werden keine weiteren Effekte angewendet."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+  </styleDesc>
+  <styleDesc id="Party">
+    <name to="Party"/>
+    <description to="Wendet fantastische Videoeffekte und schnell wechselnde Übergänge an. Das Video wird etwas schneller wiedergegeben und mit humorvollen, aber festlichen Rahmen versehen."/>
+    <title to="Partyzeit!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Party"/>
+  </styleDesc>
+  <styleDesc id="Pets">
+    <name to="Haustiere"/>
+    <description to="Wendet schnelle, lebhafte Übergänge an, mit einem weichen Fokus auf dem Tier. Geeignet für Video mit Bewegungsszenen."/>
+    <title to="Mein geliebtes Haustier!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Tiere"/>
+  </styleDesc>
+  <styleDesc id="Romance">
+    <name to="Romanze"/>
+    <description to="Wendet softe, zarte Videoeffekte mit langsamen, weichen Übergängen an."/>
+    <title to="Wahre Liebe"/>
+    <EndingTitle to="Ende"/>
+    <category to="Romanze"/>
+  </styleDesc>
+  <styleDesc id="Slow Motion">
+    <name to="Zeitlupe"/>
+    <description to="Die Videoclips werden ausgewählt von CyberLink MagicCut. Das Video wird etwas langsamer wiedergegeben, mit Überblendungen zwischen den Schnitten."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+  </styleDesc>
+  <styleDesc id="Sports">
+    <name to="Sport"/>
+    <description to="Wendet mehrfache dynamische Effekte auf Videoclips an. Schnelle, energiegeladene Übergänge für Videoclips voller Action."/>
+    <title to="Ich liebe Sport!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Sport"/>
+  </styleDesc>
+  <styleDesc id="Vacation">
+    <name to="Ferien"/>
+    <description to="Wendet einen Kantenweichzeichner auf Videoclips an. Langsame, weiche Übergänge für Videoclips mit vielen Landschaftsszenen."/>
+    <title to="Meine Reise"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+  </styleDesc>
+  <styleDesc id="Wedding">
+    <name to="Hochzeit"/>
+    <description to="Wendet einen Kantenweichzeichner auf Videoclips an. Langsame, weiche Übergänge mit einem festlichen Hochzeitsrahmen um das Video."/>
+    <title to="Frisch verheiratet!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Romanze"/>
+  </styleDesc>
+  <styleDesc id="Christmas">
+    <name to="Weihnachten"/>
+    <description to="Ein weihnachtlicher Rahmen und weiche Effekte erzeugen die feierliche Wirkung. Geeignet für Video mit Zoom- und Schwenkeffekten."/>
+    <title to="Fröhliche Weihnacht!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Weihnachten"/>
+  </styleDesc>
+  <styleDesc id="Modern Album">
+    <name to="Modernes Album"/>
+    <description to="Ihre Videoclips sind in einem modernen Fotoalbum eingebunden. Übergänge zwischen Videoclips vermitteln Ihnen das Gefühl, durch Erinnerungen in einem Fotoalbum zu blättern."/>
+    <title to="Modernes Album"/>
+    <EndingTitle to="Ende"/>
+    <category to="Album"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Balloon">
+    <name to="Luftballons"/>
+    <description to="Ihre Videoclips werden in einer Atmosphäre mit Partystimmung abgespielt. Ihre Erinnerungen werden an Luftballons angehangen, während die Übergänge von einem zum anderen schweben."/>
+    <title to="Luftballons"/>
+    <EndingTitle to="Ende"/>
+    <category to="Luftballons"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Birthday 2">
+    <name to="Geburtstag 2"/>
+    <description to="Wendet flotte, lebhafte Übergänge und verspielte Rahmen an. Geeignet für Video mit viel Bewegung und Menschen, die reden."/>
+    <title to="Happy Birthday!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Party"/>
+  </styleDesc>
+  <styleDesc id="Comic">
+    <name to="Comics"/>
+    <description to="Sorgt für glanzvolle Videoeffekte und sich schnell ändernde Übergangseffekte. Videos werden beschleunigt abgespielt und lustige, festliche Rahmen werden verwendet."/>
+    <title to="Meine Geschichte"/>
+    <EndingTitle to="Fortsetzung folgt"/>
+    <category to="Comics"/>
+  </styleDesc>
+  <styleDesc id="Extreme Sports">
+    <name to="Extremsportarten"/>
+    <description to="Wendet mehrere dynamische Effekte auf Videoclips an. Die Übergänge sind schnell und energisch, was zu aktionsbetonten Videoclips passt."/>
+    <title to="Extremsportarten!"/>
+    <EndingTitle to="Ende"/>
+    <category to="Sport"/>
+  </styleDesc>
+  <styleDesc id="Gallery">
+    <name to="Galerie"/>
+    <description to="Ihre Videoclips sind in eine Kunstgalerieausstellung eingebunden. Übergänge zwischen Videoclips vermitteln Ihnen das Gefühl, als ob Sie Ihre Erinnerungen in einer Kunstgalerieausstellung ansehen würden."/>
+    <title to="Galerie"/>
+    <EndingTitle to="Ende"/>
+    <category to="Galerie"/>
+  </styleDesc>
+  <styleDesc id="Reflection">
+    <name to="Besinnung"/>
+    <description to="Wendet einen Kanten-Weichzeichner auf Videoclips an. Die Übergänge sind langsam und glatt, was zu Videoclips mit viel Landschaft passt."/>
+    <title to="Besinnung"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+  </styleDesc>
+  <styleDesc id="Romance 2">
+    <name to="Romanze 2"/>
+    <description to="Wendet softe, zarte Videoeffekte mit langsamen, weichen Übergängen an."/>
+    <title to="Wahre Liebe"/>
+    <EndingTitle to="Ende"/>
+    <category to="Romanze"/>
+  </styleDesc>
+  <styleDesc id="Navigation">
+    <name to="Navigation"/>
+    <description to="Sie werden auf einem Kreuzfahrtschiff durch Ihre Videoclips navigiert, während die Übergänge Sie durch Ihre Erinnerungen leiten."/>
+    <title to="Navigation"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+  </styleDesc>
+  <styleDesc id="Broadway">
+    <name to="Broadway"/>
+    <description to="Wendet einen Kanten-Weichzeichner auf Videoclips an. Die Übergänge sind langsam und glatt, was zu Videoclips mit viel Landschaft passt."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+  </styleDesc>
+  <styleDesc id="Trip">
+    <name to="Reise"/>
+    <description to="Wendet einen Kantenweichzeichner auf Videoclips an. Langsame, weiche Übergänge für Videoclips mit vielen Landschaftsszenen."/>
+    <title to="Meine Reise"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+  </styleDesc>
+  <styleDesc id="Babyroom">
+    <name to="Babyzimmer"/>
+    <description to="Wendet einen Kanten-Weichzeichner auf Videoclips an. Die Übergänge sind langsam und glatt, was zu Videoclips mit viel Landschaft passt."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+    <style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Beach">
+    <name to="Strand"/>
+    <description to="Wendet einen Kantenweichzeichner auf Videoclips an. Langsame, weiche Übergänge für Videoclips mit vielen Landschaftsszenen."/>
+    <title to="&quot;Liebe ist eine Reise, kein Ziel.&quot;"/>
+    <TransitionTitle to="&quot;Wen die Liebe berührt, der wird zum Poeten.&quot;&#xA;&#xA;Plato"/>
+    <TransitionTitle to="&quot;Tief geliebt zu werden verleiht&#xA; Stärke, tief empfundene Liebe&#xA; macht Mut.&quot;&#xA;&#xA;Lao Tzu"/>
+    <TransitionTitle to="&quot;Leben ist die Blume, die als Honig die Liebe gibt.&quot;&#xA;&#xA;Victor Hugo"/>
+    <TransitionTitle to="&quot;Liebe ist die Blume, die Sie wachsen lassen müssen.&quot;&#xA;&#xA;John Lennon"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+  </styleDesc>
+  <styleDesc id="Fireworks">
+    <name to="Feuerwerk"/>
+    <description to="Wendet einen Kantenweichzeichner auf Videoclips an. Langsame, weiche Übergänge für Videoclips mit vielen Landschaftsszenen."/>
+    <title to="&quot;Liebe ist ein Feuer, dass im Herz regiert.&quot;"/>
+    <TransitionTitle to="&quot;Liebe ist wie eine Freundschaft, die Feuer gefangen hat.&quot;&#xA;&#xA;Bruce Lee"/>
+    <TransitionTitle to="&quot; Wahre Liebe ist ein beständiges Feuer, ewig in der Seele&#xA; flackernd, nie kränkelnd, nie alt, nie sterbend,&#xA; von sich aus niemals wandelnd. &quot;&#xA;&#xA;Sir Walter Raleigh"/>
+    <TransitionTitle to="&quot;Liebe ist im Grunde ein geistiges Feuer.&quot;&#xA;&#xA;Emanuel Swedenborg"/>
+    <EndingTitle to="&quot;Ein liebendes Herz bleibt auf ewig jung.&quot;"/>
+    <category to="Allgemein"/>
+  </styleDesc>
+  <styleDesc id="Waltz">
+    <name to="Walzer"/>
+    <description to="Wendet einen Kantenweichzeichner auf Videoclips an. Langsame, weiche Übergänge für Videoclips mit vielen Landschaftsszenen."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+  </styleDesc>  
+  <styleDesc id="Posted Memories">
+    <name to="Einsetzbare Grüße"/>
+    <description to="Ihre Medien-Clips sind dekorativ beschrieben. Die Übergänge zwischen den Clips geben Ihnen das Gefühl, dass Sie Ihre Erinnerungen in einer festlichen Umgebung  betrachten."/>
+    <title to="Frohe Weihnachten"/>
+    <EndingTitle to="Ende"/>
+    <category to="2011 Feiertagspaket"/>
+  </styleDesc>
+  <styleDesc id="Xmas Concert">
+    <name to="Weihnachtsparade"/>
+    <description to="Ihre Medien-Clips sind in eine Reihe von festlichen Rahmen eingebaut. Wenn Sie zwischen den einzelnen wechseln hat man das Gefühl, man nimmt an einer Weihnachtsparade teil."/>
+    <title to="Frohe Weihnachten"/>
+    <EndingTitle to="Ende"/>
+    <category to="2011 Feiertagspaket"/>
+  </styleDesc>
+  <styleDesc id="Present Memories">
+    <name to="Abendlicher Zauber"/>
+    <description to="Ihre Medien-Clips werden in einem festlichen Feiertagsrahmen angezeigt. Der Zauber der Saison führt Sie durch Ihre Weihnachtserinnerungen."/>
+    <title to="Frohe Weihnachten"/>
+    <EndingTitle to="Ende"/>
+    <category to="2011 Feiertagspaket"/>
+  </styleDesc>
+  <styleDesc id="Santa's Memory-land">
+    <name to="Wonderland des Weihnachtsmanns"/>
+    <description to="Ihre Medien-Clips werden in einer verschneiten Winterlandschaft angezeigt. Der Weihnachtsmann mit seinem Schlitten begleitet Sie durch die Clips."/>
+    <title to="Frohe Weihnachten"/>
+    <EndingTitle to="Ende"/>
+    <category to="2011 Feiertagspaket"/>
+  </styleDesc>
+  <styleDesc id="Snowy Xmas Memories">
+    <name to="Rollende Erinnerungen"/>
+    <description to="„Rollen“ Sie in einer winterlichen Umgebung durch den Wald der Feiertagserinnerungen."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="2011 Feiertagspaket"/>
+  </styleDesc>
+  <styleDesc id="Ornamental Memories">
+    <name to="Wunschteich"/>
+    <description to="Ihre Feiertagswünsche werden lebendig. Sobald der Medien-Clip aus dem Teich steigt, werden die Weihnachtserinnerungen und Träume wahr."/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="2011 Feiertagspaket"/>
+  </styleDesc>
+  <styleDesc id="Beach Modified">
+    <name to="Strand"/>
+    <description to="PDR 11 Neuer Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+	<style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Interactive">
+    <name to="Interaktiv"/>
+    <description to="PDR 11 Neuer Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Zukunft"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Travel Map">
+    <name to="Entdeckungsreise 2.0"/>
+    <description to="3D Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Ferien"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Ink Splatter">
+    <name to="Tintenspritzer"/>
+    <description to="PDR 11 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Abspann"/>
+    <category to="Zukunft"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Memory Field">
+    <name to="Unvergessen"/>
+    <description to="PDR 11 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Erinnerungen"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip">
+    <name to="Filmstreifen"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip (with transitions)">
+    <name to="Filmstreifen (mit Übergängen)"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Picture Frames">
+    <name to="Bilderrahmen"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Notebook">
+    <name to="Notizbuch"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Notebook (with transitions)">
+    <name to="Notizbuch (mit Übergängen)"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards">
+    <name to="Postkarten"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards (with transitions)">
+    <name to="Postkarten (mit Übergängen)"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media">
+    <name to="Medienbörse"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media (with transitions)">
+    <name to="Medienbörse (mit Übergängen)"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Grid (with transitions)">
+    <name to="Raster (mit Übergängen)"/>
+    <description to="PDR 12 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Social Media">
+    <name to="Soziale Medien"/>
+    <description to="PDR 13 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Action">
+    <name to="Aktion"/>
+    <description to="PDR 13 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Travel">
+    <name to="Reise"/>
+    <description to="PDR 13 Neuer 3D-Magic Style"/>
+    <title to="Mein Video"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Revealing Lines">
+    <name to="Linienmuster"/>
+    <description to="Linienmuster"/>
+    <title to="Meine Videos"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+  </styleDesc>
+  <styleDesc id="Pastels">
+    <name to="Pastellfarben"/>
+    <description to="Pastellfarben"/>
+    <title to="Meine Videos"/>
+    <EndingTitle to="Ende"/>
+    <category to="Allgemein"/>
+  </styleDesc>
+</Language>

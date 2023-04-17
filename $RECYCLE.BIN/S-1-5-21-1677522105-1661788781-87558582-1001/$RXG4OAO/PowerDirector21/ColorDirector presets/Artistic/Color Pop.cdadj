@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {cf34a6d7-1913-4120-aca0-c2ffb8fd34c2}
+  </guid>
+  <name>
+    <def>
+      Color Pop
+    </def>
+    <chs>
+      流行色彩
+    </chs>
+    <cht>
+      流行色彩
+    </cht>
+    <deu>
+      Poppige Farben
+    </deu>
+    <enu>
+      Color Pop
+    </enu>
+    <esp>
+      Pop de color
+    </esp>
+    <fra>
+      Couleur pétillante
+    </fra>
+    <ita>
+      Esplosione di colore
+    </ita>
+    <jpn>
+      カラー ポップ
+    </jpn>
+    <kor>
+      색 강조
+    </kor>
+    <nld>
+      Kleur &amp; pop
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        as_shot
+      </white_balance_mode>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.0
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        -24
+      </brightness>
+      <contrast>
+        41
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        100
+      </clarity>
+      <vibrancy>
+        78
+      </vibrancy>
+      <saturation>
+        -4
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (-100, -5, 0, 0, 0, -100, -100, -100)
+      </hue>
+      <saturation>
+        (100, 0, 0, 0, 0, 0, 0, 92)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

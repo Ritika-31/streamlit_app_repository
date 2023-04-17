@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Alpha" to="Alfa"/>
+</CATEGORY>
+<ALIAS>
+<L from="faint02" to="Evaporación - Centro"/>
+<L from="faint03" to="Evaporación - Arriba"/>
+<L from="faint05" to="Congelado"/>
+<L from="regular01" to="Diamantes 1"/>
+<L from="regular07" to="Diamantes 5"/>
+<L from="regular03" to="Diamantes 2"/>
+<L from="regular04" to="Diamantes 3"/>
+<L from="regular05" to="Interferir 2"/>
+<L from="regular06" to="Diamantes 4"/>
+<L from="regular08" to="Remolino"/>
+<L from="Crystalize" to="Cristalizar"/>
+<L from="Evaporate" to="Evaporación"/>
+<L from="Evaporate - Bubble" to="Evaporación - Burbuja"/>
+<L from="Evaporate - Painted Lines" to="Evaporación - Líneas pintadas"/>
+<L from="Evaporate - Ripple" to="Evaporación - Ondulaciones"/>
+<L from="Sift 1" to="Tamiz 1"/>
+<L from="Sift 2" to="Tamiz 2"/>
+<L from="Sift 3" to="Tamiz 3"/>
+<L from="Water Droplets" to="Gotas de agua"/>
+<L from="Binary 1" to="Binario 1"/>
+<L from="Binary 2" to="Binario 2"/>
+<L from="Passing Time" to="El tiempo pasa"/>
+<L from="Evaporate - Ripple 2" to="Evaporación - Ondulaciones 2"/>
+</ALIAS>
+</Language>

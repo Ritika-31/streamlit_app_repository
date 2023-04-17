@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>{c1c8b4f6-1d37-43bf-9d1e-b2071f7189d2}</guid>
+  <name><def>Apple iPhone 12 Pro back triple camera 1.54mm f/2.4 (Apple)</def></name>
+  <type>lensprofile</type>
+  <preset_type>System</preset_type>
+  <version>5.0</version>
+  <creator>Cyberlink</creator>
+  <application_name>PhotoDirector</application_name>
+  <application_version>5.0</application_version>
+  <info>
+    <lens_maker>Apple</lens_maker>
+    <lens_friendly_name>iPhone 12 Pro back triple camera 1.54mm f/2.4</lens_friendly_name>
+    <lens_name>iPhone 12 Pro back triple camera 1.54mm f/2.4</lens_name>
+    <lens_name_ex>1.5-6.0 mm f/1.6-2.4</lens_name_ex>
+    <lens_id>0</lens_id>
+    <lens_type>normal</lens_type>
+    <camera_maker>Apple</camera_maker>
+    <camera_model>iPhone 12 Pro</camera_model>
+    <sensor_format_factor>9.090909</sensor_format_factor>
+    <image_x_center>0.5</image_x_center>
+    <image_y_center>0.5</image_y_center>
+    <lens_info>(77, 50, 6, 1, 8, 5, 12, 5)</lens_info>
+  </info>
+  <body>
+    <profile>
+      <flength>1.5</flength>
+      <fnumber>2.4</fnumber>
+      <fdistance>0.30</fdistance>
+      <israw>0</israw>
+      <dt_k1>-0.000483</dt_k1>
+      <dt_k2>0.002066</dt_k2>
+      <dt_k3>0.001035</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.050085</vn_k1>
+      <vn_k2>-0.136448</vn_k2>
+      <vn_k3>0.144906</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>1.5</flength>
+      <fnumber>2.4</fnumber>
+      <fdistance>0.60</fdistance>
+      <israw>0</israw>
+      <dt_k1>-0.004555</dt_k1>
+      <dt_k2>-0.009469</dt_k2>
+      <dt_k3>-0.000149</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>-0.001996</vn_k1>
+      <vn_k2>0.000490</vn_k2>
+      <vn_k3>0.066001</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>1.5</flength>
+      <fnumber>2.4</fnumber>
+      <fdistance>1.20</fdistance>
+      <israw>0</israw>
+      <dt_k1>-0.034854</dt_k1>
+      <dt_k2>0.013961</dt_k2>
+      <dt_k3>0.000498</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>-0.012894</vn_k1>
+      <vn_k2>0.033093</vn_k2>
+      <vn_k3>0.026609</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+  </body>
+</preset>
+ 

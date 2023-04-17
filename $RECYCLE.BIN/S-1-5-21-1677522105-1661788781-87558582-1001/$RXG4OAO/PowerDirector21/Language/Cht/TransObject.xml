@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Alpha" to="Alpha"/>
+</CATEGORY>
+<ALIAS>
+<L from="faint02" to="消散 - 從中間開始"/>
+<L from="faint03" to="消散 - 從頂部開始"/>
+<L from="faint05" to="冰凍的"/>
+<L from="regular01" to="菱形 1"/>
+<L from="regular07" to="菱形 5"/>
+<L from="regular03" to="菱形 2"/>
+<L from="regular04" to="菱形 3"/>
+<L from="regular05" to="干擾 2"/>
+<L from="regular06" to="菱形 4"/>
+<L from="regular08" to="旋渦"/>
+<L from="Crystalize" to="結晶"/>
+<L from="Evaporate" to="消散"/>
+<L from="Evaporate - Bubble" to="消散 - 氣泡"/>
+<L from="Evaporate - Painted Lines" to="消散 - 油漆劃線"/>
+<L from="Evaporate - Ripple" to="消散 - 漣漪"/>
+<L from="Sift 1" to="篩選 1"/>
+<L from="Sift 2" to="篩選 2"/>
+<L from="Sift 3" to="篩選 3"/>
+<L from="Water Droplets" to="小水滴"/>
+<L from="Binary 1" to="二進位 1"/>
+<L from="Binary 2" to="二進位 2"/>
+<L from="Passing Time" to="時光流逝"/>
+<L from="Evaporate - Ripple 2" to="消散 - 漣漪 2"/>
+</ALIAS>
+</Language>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>{cc81cdfc-c8f4-4718-b287-16aa0c6c675b}</guid>
+  <name><def>GoPro HERO6 Black (Wide)</def></name>
+  <type>lensprofile</type>
+  <preset_type>System</preset_type>
+  <version>5.0</version>
+  <creator>Cyberlink</creator>
+  <application_name>PhotoDirector</application_name>
+  <application_version>5.0</application_version>
+  <info>
+    <lens_maker>GoPro</lens_maker>
+    <lens_friendly_name>GoPro HERO6 Black</lens_friendly_name>
+    <lens_name>HERO6 Black</lens_name>
+    <lens_name_ex>HERO6 Black</lens_name_ex>
+    <lens_id>0</lens_id>
+    <lens_type>normal</lens_type>
+    <camera_maker>GoPro</camera_maker>
+    <camera_model>HERO6 Black</camera_model>
+    <sensor_format_factor>5.000000</sensor_format_factor>
+    <image_x_center>0.5</image_x_center>
+    <image_y_center>0.5</image_y_center>
+    <lens_info>(0, 0, 0, 0, 0, 0, 0, 0)</lens_info>
+  </info>
+  <body>
+    <profile>
+      <flength>3.0</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>0.40</fdistance>
+      <israw>0</israw>
+      <dt_k1>0.383743</dt_k1>
+      <dt_k2>0.643891</dt_k2>
+      <dt_k3>0.125386</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>1.679683</vn_k1>
+      <vn_k2>-3.771284</vn_k2>
+      <vn_k3>5.469976</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>3.0</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>0.80</fdistance>
+      <israw>0</israw>
+      <dt_k1>0.389453</dt_k1>
+      <dt_k2>0.624909</dt_k2>
+      <dt_k3>0.088449</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.435748</vn_k1>
+      <vn_k2>-1.631733</vn_k2>
+      <vn_k3>2.861297</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+    <profile>
+      <flength>3.0</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>1.60</fdistance>
+      <israw>0</israw>
+      <dt_k1>0.507183</dt_k1>
+      <dt_k2>0.274619</dt_k2>
+      <dt_k3>0.327183</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.1368024</vn_k1>
+      <vn_k2>-0.232364</vn_k2>
+      <vn_k3>0.117823</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+  </body>
+</preset>
+ 

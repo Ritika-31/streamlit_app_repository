@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+   <CATEGORY>
+      <L from="News &amp; Politics" to="ニュースと政治"/>
+      <L from="Funny" to="お笑い動画"/>
+      <L from="Film &amp; TV" to="映画とテレビ"/>
+      <L from="Music" to="音楽"/>
+      <L from="Auto-Moto" to="自動車"/>
+      <L from="Travel" to="旅行"/>
+      <L from="Arts" to="芸術"/>
+      <L from="Gaming" to="ゲーム"/>
+      <L from="Webcam &amp; Vlogs" to="Web カメラとブログ"/>
+      <L from="Sports &amp; Extreme" to="スポーツ"/>
+      <L from="Animals" to="動物"/>
+      <L from="People &amp; Family" to="人と家族"/>
+      <L from="Tech &amp; Science" to="技術と科学"/>
+      <L from="College" to="大学"/>
+      <L from="Life &amp; Style" to="生活とスタイル"/>
+      <L from="Sexy" to="セクシー"/>
+      <L from="Latino" to="ラテン系"/>
+      <L from="Gay &amp; Lesbian" to="同性愛"/>
+      <L from="Celeb" to="セレブ"/>
+      <L from="Geek Out" to="オタク"/>
+      <L from="Lifestyle" to="ライフスタイル"/>
+      <L from="Movies" to="映画"/>
+      <L from="News" to="ニュース"/>
+      <L from="Sports" to="スポーツ"/>
+      <L from="TV" to="TV"/>
+   </CATEGORY>
+</Language>

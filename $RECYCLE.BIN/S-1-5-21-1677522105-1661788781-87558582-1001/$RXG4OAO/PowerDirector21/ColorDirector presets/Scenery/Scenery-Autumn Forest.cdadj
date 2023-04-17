@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?><preset>
+  <guid>{70771db3-5ba1-4f9a-9bd4-7a08a4b0b7be}</guid>
+  <name>
+    <def>Autumn Forest</def>
+    <chs>
+         森林秋色
+    </chs>
+    <cht>
+         秋季森林
+    </cht>
+    <deu>
+         Herbstwald
+    </deu>
+    <enu>
+         Autumn Forest
+    </enu>
+    <esp>
+         Bosque otoñal
+    </esp>
+    <fra>
+         Forêt d'automne
+    </fra>
+    <ita>
+         Foresta autunnale
+    </ita>
+    <jpn>
+         オータム フォーレスト
+    </jpn>
+    <kor>
+         가을의 숲
+    </kor>
+  </name>
+  <type>adjustment</type>
+  <preset_type>User</preset_type>
+  <version>9.0</version>
+  <creator>irene_lin</creator>
+  <application_name>ColorDirector</application_name>
+  <application_version>6.0</application_version>
+  <body>
+    <treatment>color</treatment>
+    <white_balance>
+      <white_balance_mode>as_shot</white_balance_mode>
+      <temperature>5000</temperature>
+      <tint>0.0</tint>
+    </white_balance>
+    <tone>
+      <exposure>0.1</exposure>
+      <black_point>29</black_point>
+      <recovery>-22</recovery>
+      <fill_light>-20</fill_light>
+      <brightness>0</brightness>
+      <contrast>0</contrast>
+      <brightest>20</brightest>
+    </tone>
+    <tinge>
+      <clarity>7</clarity>
+      <vibrancy>13</vibrancy>
+      <saturation>0</saturation>
+    </tinge>
+    <tt_dehaze>
+      <tt_dehaze>0</tt_dehaze>
+    </tt_dehaze>
+    <curve_pv>
+      <rgb_points>[(0, 0), (255, 255)]</rgb_points>
+      <curve_r_pivots>[(0, 0), (255, 255)]</curve_r_pivots>
+      <curve_g_pivots>[(0, 0), (255, 255)]</curve_g_pivots>
+      <curve_b_pivots>[(0, 0), (255, 255)]</curve_b_pivots>
+    </curve_pv>
+    <hsl_and_color>
+      <hue>(-18, -38, -11, 0, 0, 0, 0, 20)</hue>
+      <saturation>(27, 32, 26, -3, -3, -3, 0, 8)</saturation>
+      <luminance>(4, 5, 5, 0, 0, 0, 0, 0)</luminance>
+    </hsl_and_color>
+    <color_replacement>
+      <src_color>(-1, -1, -1)</src_color>
+      <dst_color>(-1, -1, -1)</dst_color>
+      <src_tolerance>0.3</src_tolerance>
+    </color_replacement>
+    <color_splash>
+      <src_color>(-1, -1, -1)</src_color>
+      <hue_shift>0.0</hue_shift>
+      <src_tolerance>0.2</src_tolerance>
+      <ui_color>(-1, -1, -1)</ui_color>
+    </color_splash>
+    <color_shift>
+      <hue_shift>0</hue_shift>
+    </color_shift>
+    <split_toning>
+      <highlight_hue>0.0</highlight_hue>
+      <highlight_saturation>0.0</highlight_saturation>
+      <balance>0.0</balance>
+      <shadows_hue>0.0</shadows_hue>
+      <shadows_saturation>0.0</shadows_saturation>
+      <highlight_color>(127, 127, 127)</highlight_color>
+      <shadows_color>(127, 127, 127)</shadows_color>
+    </split_toning>
+    <photo_effect>
+      <tint>
+        <rgb>(255, 0, 0)</rgb>
+        <hue>0</hue>
+        <amount>0</amount>
+      </tint>
+    </photo_effect>
+    <photo_effect>
+      <blur>
+        <level>0</level>
+      </blur>
+    </photo_effect>
+    <vignette>
+      <post_crop_effect>
+        <amount>0</amount>
+        <midpoint>50</midpoint>
+        <roundness>0</roundness>
+        <feather>50</feather>
+      </post_crop_effect>
+    </vignette>
+    <detail>
+      <sharpness>
+        <amount>1</amount>
+        <radius>2.0</radius>
+        <mask>0.0</mask>
+      </sharpness>
+      <noise>
+        <luminance_amount>0</luminance_amount>
+        <luminance_detail>50</luminance_detail>
+        <color_amount>0</color_amount>
+        <color_detail>50</color_detail>
+      </noise>
+    </detail>
+    <hdr>
+      <hdr_glow>
+        <hdr_glow_strength>7</hdr_glow_strength>
+        <hdr_glow_radius>5</hdr_glow_radius>
+        <hdr_glow_balance>0</hdr_glow_balance>
+      </hdr_glow>
+      <hdr_edge>
+        <hdr_edge_strength>0</hdr_edge_strength>
+        <hdr_edge_radius>5</hdr_edge_radius>
+        <hdr_edge_balance>0</hdr_edge_balance>
+      </hdr_edge>
+    </hdr>
+  </body>
+</preset>

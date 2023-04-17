@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <styleDesc id="Baby">
+    <name to="Baby"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend. Voegt een rand toe met heldere, eenvoudige kleuren."/>
+    <title to="Mijn kleine baby"/>
+    <EndingTitle to="Einde"/>
+    <category to="Kinderen"/>
+  </styleDesc>
+  <styleDesc id="Birthday">
+    <name to="Verjaardag"/>
+    <description to="Past snelle, levendige overgangen toe en speelse randen. Geschikt voor video die bewegende scènes en sprekende mensen bevat."/>
+    <title to="Gelukkige verjaardag!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Feest"/>
+  </styleDesc>
+  <styleDesc id="Fast Motion">
+    <name to="Snelle beweging"/>
+    <description to="De videofragmenten zijn geselecteerd door CyberLink Magic Cut. De video is lichtjes versneld en er is een vervagingsovergang toegepast tussen de knipsels."/>
+    <title to="Mijn film"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+  </styleDesc>
+  <styleDesc id="Original">
+    <name to="Origineel"/>
+    <description to="De videofragmenten zijn geselecteerd door CyberLink Magic Cut. Er worden geen effecten toegepast, behalve een vage overgang tussen de knipsels."/>
+    <title to="Mijn film"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+  </styleDesc>
+  <styleDesc id="Party">
+    <name to="Feest"/>
+    <description to="Past oogverblindende video-effecten toe en snelveranderende overgangen. De video is lichtjes versneld en er zijn leuke, feestelijke randen toegepast."/>
+    <title to="Party Time!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Feest"/>
+  </styleDesc>
+  <styleDesc id="Pets">
+    <name to="Huisdieren"/>
+    <description to="Past snelle, levendige overgangen toe met een lichte focus op het dier. Geschikt voor videofragmenten die bewegende scènes bevatten."/>
+    <title to="Mijn schattige huisdier!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Dieren"/>
+  </styleDesc>
+  <styleDesc id="Romance">
+    <name to="Romantiek"/>
+    <description to="Voegt zachte en subtiele video-effecten toe met vloeiende overgangen. Romantisch getinte randen zijn toegevoegd aan de video."/>
+    <title to="Ware liefde"/>
+    <EndingTitle to="Einde"/>
+    <category to="Romantiek"/>
+  </styleDesc>
+  <styleDesc id="Slow Motion">
+    <name to="Vertraagde animatie"/>
+    <description to="De videofragmenten zijn geselecteerd door CyberLink Magic Cut. De video wordt vertraagd en er wordt een vervagende overgang toegepast tussen de knipsels."/>
+    <title to="Mijn film"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+  </styleDesc>
+  <styleDesc id="Sports">
+    <name to="Sport"/>
+    <description to="Past meerdere dynamische effecten toe op videofragmenten. De overgangen zijn snel en energiek en passen daardoor goed bij videofragmenten vol actie."/>
+    <title to="Ik hou van sport!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Sport"/>
+  </styleDesc>
+  <styleDesc id="Vacation">
+    <name to="Vakantie"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="Mijn reis"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+  </styleDesc>
+  <styleDesc id="Wedding">
+    <name to="Huwelijk"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn vloeiend en met feestelijk getinte randen."/>
+    <title to="Pas getrouwd!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Romantiek"/>
+  </styleDesc>
+  <styleDesc id="Christmas">
+    <name to="Kerstmis"/>
+    <description to="Een feestelijke rand en zachte effecten maken deze stijl feestelijk. Geschikt voor video die zooming en panning bevat."/>
+    <title to="Vrolijk Kerstfeest!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Kerstmis"/>
+  </styleDesc>
+  <styleDesc id="Modern Album">
+    <name to="Modern Album"/>
+    <description to="Uw videofragmenten worden ingeplakt in een hedendaags fotoalbum. De overgang tussen videofragmenten geeft u het gevoel alsof u in een fotoalbum door uw herinneringen bladert."/>
+    <title to="Mijn album"/>
+    <EndingTitle to="Einde"/>
+    <category to="Albums"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Balloon">
+    <name to="Ballon"/>
+    <description to="Uw videofragmenten worden afgespeeld in een feestelijke sfeer. Uw herinneringen zijn toegevoegd aan ballonen en de overgang vindt plaats van ballon naar ballon."/>
+    <title to="Ballon"/>
+    <EndingTitle to="Einde"/>
+    <category to="Ballon"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Birthday 2">
+    <name to="Verjaardag 2"/>
+    <description to="Past snelle, levendige overgangen toe en speelse randen. Geschikt voor video die bewegende scènes en sprekende mensen bevat."/>
+    <title to="Gelukkige verjaardag!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Feest"/>
+  </styleDesc>
+  <styleDesc id="Comic">
+    <name to="Strip"/>
+    <description to="Past oogverblindende video-effecten toe en snelveranderende overgangen. De video is lichtjes versneld en er zijn leuke, feestelijke randen toegepast."/>
+    <title to="Mijn verhaal"/>
+    <EndingTitle to="Wordt vervolgd"/>
+    <category to="Strip"/>
+  </styleDesc>
+  <styleDesc id="Extreme Sports">
+    <name to="Extreme sporten"/>
+    <description to="Past meerdere dynamische effecten toe op videofragmenten. De overgangen zijn snel en energiek en passen daardoor goed bij videofragmenten vol actie."/>
+    <title to="Extreme sporten!"/>
+    <EndingTitle to="Einde"/>
+    <category to="Sport"/>
+  </styleDesc>
+  <styleDesc id="Gallery">
+    <name to="Gallerij"/>
+    <description to="Uw videofragmenten worden geïntegreerd in een tentoonstelling in een kunstgallerij. De overgang tussen videofragmenten geeft u het gevoel alsof u in een kunstgallerij door uw herinneringen bladert."/>
+    <title to="Gallerij"/>
+    <EndingTitle to="Einde"/>
+    <category to="Gallerij"/>
+  </styleDesc>
+  <styleDesc id="Reflection">
+    <name to="Reflectie"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="Reflectie"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+  </styleDesc>
+  <styleDesc id="Romance 2">
+    <name to="Romantiek 2"/>
+    <description to="Voegt zachte en subtiele video-effecten toe met vloeiende overgangen. Romantisch getinte randen zijn toegevoegd aan de video."/>
+    <title to="Ware liefde"/>
+    <EndingTitle to="Einde"/>
+    <category to="Romantiek"/>
+  </styleDesc>
+  <styleDesc id="Navigation">
+    <name to="Navigatie"/>
+    <description to="U bladert doorheen uw videofragmenten op een cruiseschip waarbij de overgangen u langs uw herinneringen leiden."/>
+    <title to="Navigatie"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+  </styleDesc>
+  <styleDesc id="Broadway">
+    <name to="Broadway"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+  </styleDesc>
+  <styleDesc id="Trip">
+    <name to="Reis"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="Mijn reis"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+  </styleDesc>
+  <styleDesc id="Babyroom">
+    <name to="Babyruimte"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+    <style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Beach">
+    <name to="Strand"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="&quot;Liefde is een reis, geen bestemming.&quot;"/>
+    <TransitionTitle to="&quot;Wanneer geraakt door de liefde, wordt iedereen een dichter.&quot;&#xA;&#xA;Plato"/>
+    <TransitionTitle to="&quot;Als iemand jou innig lief heeft, schenkt dat je&#xA; kracht, terwijl iemand innig liefhebben je&#xA; moed geeft.&quot;&#xA;&#xA;Lao Tzu"/>
+    <TransitionTitle to="&quot;Het leven is de bloem en liefde is de honing.&quot;&#xA;&#xA;Victor Hugo"/>
+    <TransitionTitle to="&quot;Liefde is een bloem die je moet laten groeien.&quot;&#xA;&#xA;John Lennon"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+  </styleDesc>
+  <styleDesc id="Fireworks">
+    <name to="Vuurwerk"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="&quot;Liefde is een vuur dat brandt in het hart.&quot;"/>
+    <TransitionTitle to="&quot;Liefde is als een vriendschap die ontbrandt.&quot;&#xA;&#xA;Bruce Lee"/>
+    <TransitionTitle to="&quot;Echte liefde is een vuur dat nooit dooft, voorgoed brandend in de geest&#xA;, nooit ziek, nooit oud, nooit dood,&#xA; en gaat nooit vanzelf uit.&quot;&#xA;&#xA;Sir Walter Raleigh"/>
+    <TransitionTitle to="&quot;Liefde is eigenlijk een geestelijk vuur.&quot;&#xA;&#xA;Emanuel Swedenborg"/>
+    <EndingTitle to="&quot;Een hart dat lief heeft is altijd jong.&quot;"/>
+    <category to="Algemeen"/>
+  </styleDesc>
+  <styleDesc id="Waltz">
+    <name to="Wals"/>
+    <description to="Voegt een effect van zachte randen toe aan videofragmenten. De overgangen zijn traag en vloeiend en daardoor geschikt voor videofragmenten waarin veel landschappen en vergezichten voorkomen."/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+  </styleDesc>  
+  <styleDesc id="Posted Memories">
+    <name to="Geplaatste wensen"/>
+    <description to="Uw mediaclips worden decoratief gepost en overgangen tussen clips geven u het gevoel dat u uw herinneringen in een feestelijke huiskamer bekijkt."/>
+    <title to="Vrolijk Kerstmis"/>
+    <EndingTitle to="Einde"/>
+    <category to="2011 Kerspakket"/>
+  </styleDesc>
+  <styleDesc id="Xmas Concert">
+    <name to="Kerstparade"/>
+    <description to="Uw mediaclips worden in een reeks feestelijke afbeeldingen opgenomen, en bij de overgang tussen elke clip is het alsof u een Kerstparade bekijkt."/>
+    <title to="Vrolijk Kerstmis"/>
+    <EndingTitle to="Einde"/>
+    <category to="2011 Kerspakket"/>
+  </styleDesc>
+  <styleDesc id="Present Memories">
+    <name to="Magische Avond"/>
+    <description to="Uw mediaclips worden in een feestelijke kerstomgeving weergegeven, terwijl de magie van kerstmis u door uw kerstherinneringen leidt."/>
+    <title to="Vrolijk Kerstmis"/>
+    <EndingTitle to="Einde"/>
+    <category to="2011 Kerspakket"/>
+  </styleDesc>
+  <styleDesc id="Santa's Memory-land">
+    <name to="Het wonderland van de kerstman"/>
+    <description to="Uw mediaclips worden in een besneeuwd wonderland weergegeven, en de Kerstman leidt u doorheen uw clips op zijn slee."/>
+    <title to="Vrolijk Kerstmis"/>
+    <EndingTitle to="Einde"/>
+    <category to="2011 Kerspakket"/>
+  </styleDesc>
+  <styleDesc id="Snowy Xmas Memories">
+    <name to="Rollende herinneringen"/>
+    <description to="Rolt door het woud van kerstherinneringen in een winterse sfeer."/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="2011 Kerspakket"/>
+  </styleDesc>
+  <styleDesc id="Ornamental Memories">
+    <name to="Wensvijver"/>
+    <description to="Al uw kerstwensen worden waar terwijl uw mediaclips uit een vijver met Kerstherinneringen en dromen opduiken."/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="2011 Kerspakket"/>
+  </styleDesc>
+  <styleDesc id="Beach Modified">
+    <name to="Strand"/>
+    <description to="PDR 11 Nieuwe magische stijl"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+	<style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Interactive">
+    <name to="Interactief"/>
+    <description to="PDR 11 Nieuwe magische stijl"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Toekomst"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Travel Map">
+    <name to="Reis van ontdekking 2.0"/>
+    <description to="3D Magische stijl"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Vakantie"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Ink Splatter">
+    <name to="Inktvlekken"/>
+    <description to="PDR 11 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Eindtitels"/>
+    <category to="Toekomst"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Memory Field">
+    <name to="Geheugenveld"/>
+    <description to="PDR 11 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Geheugen"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip">
+    <name to="Filmband"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip (with transitions)">
+    <name to="Filmband (met overgangen)"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Picture Frames">
+    <name to="Fotokaders"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Notebook">
+    <name to="Notitieboek"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Notebook (with transitions)">
+    <name to="Notitieboek (met overgangen)"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards">
+    <name to="Postkaarten"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards (with transitions)">
+    <name to="Postkaarten (met overgangen)"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media">
+    <name to="Mediaportefeuille"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media (with transitions)">
+    <name to="Mediaportefeuille (met overgangen)"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Grid (with transitions)">
+    <name to="Raster (met overgangen)"/>
+    <description to="PDR 12 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Social Media">
+    <name to="Sociale media"/>
+    <description to="PDR 13 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Action">
+    <name to="Actie"/>
+    <description to="PDR 13 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Travel">
+    <name to="Reis"/>
+    <description to="PDR 13 New 3D Magic Style"/>
+    <title to="Mijn Video"/>
+    <EndingTitle to="Einde"/>
+    <category to="Algemeen"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Revealing Lines">
+    <name to="Lijn patronen"/>
+    <description to="Lijn patronen"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="General"/>
+  </styleDesc>
+  <styleDesc id="Pastels">
+    <name to="Pastels"/>
+    <description to="Pastels"/>
+    <title to="My Video"/>
+    <EndingTitle to="The End"/>
+    <category to="General"/>
+  </styleDesc>
+</Language>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Light Leak" to="漏光"/>
+<L from="Lens Flare" to="镜头光晕"/>
+<L from="Grunge" to="锈迹"/>
+</CATEGORY>
+<ALIAS>
+<L from="Analog Film" to="模拟电影"/>
+<L from="Lens Flare 1" to="镜头光晕 1"/>
+<L from="Lens Flare 2" to="镜头光晕 2"/>
+<L from="Light Leak - Side" to="漏光 - 侧面"/>
+<L from="Light Leak - Top" to="漏光 - 顶部"/>
+<L from="Light Spots" to="光点"/>
+<L from="Page on Screen" to="屏幕上的书页"/>
+<L from="Light Leak- bottom" to="漏光 - 底部"/>
+<L from="Light Spots 2" to="光点 2"/>
+<L from="Film strip" to="胶卷条"/>
+<L from="White noise 1" to="白噪 1"/>
+<L from="White noise 2" to="白噪 2"/>
+<L from="Light Spots 3" to="光点 3"/>
+<L from="Analog Film 02" to="模拟电影 02"/>
+<L from="Analog Film 03" to="模拟电影 03"/>
+<L from="Light Leak 02" to="漏光 02"/>
+<L from="Rain" to="雨"/>
+</ALIAS>
+</Language>

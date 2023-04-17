@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language><CATEGORY>
+<L from="Frames" to="Frame"/>
+<L from="Motion Objects" to="Bewegend Voorwerp"/>
+<L from="Static Objects" to="Statisch object"/>
+<L from="General" to="Algemeen"/>
+<L from="Animated Object" to="Geanimeerd object"/>
+<L from="Multiply Frame" to="Frame vermenigvuldigen"/>
+<L from="Particle Frame" to="Partikelframe"/>
+<L from="Social Media" to="Sociale media"/>
+<L from="Travel" to="Reis"/>
+<L from="Sports" to="Sport"/>
+<L from="Romance" to="Romantiek"/>
+<L from="Tripod Cover" to="Statiefcover"/>
+<L from="Sporty" to="Sportief"/>
+<L from="Shape" to="Vorm"/>
+</CATEGORY>
+<ALIAS>
+<L from="Target sight" to="Doelzicht"/>
+<L from="Baby 001" to="Baby 001"/>
+<L from="Baby 002" to="Baby 002"/>
+<L from="Birthday 001" to="Verjaardag 001"/>
+<L from="Birthday 002" to="Verjaardag 002"/>
+<L from="Birthday 003" to="Verjaardag 003"/>
+<L from="Birthday 004" to="Verjaardag 004"/>
+<L from="Birthday 005" to="Verjaardag 005"/>
+<L from="Birthday 006" to="Verjaardag 006"/>
+<L from="Party 001" to="Feest 001"/>
+<L from="Record" to="Opnemen"/>
+<L from="Romance 001" to="Romantiek 001"/>
+<L from="Romance 002" to="Romantiek 002"/>
+<L from="Romance 003" to="Romantiek 003"/>
+<L from="Romance 004" to="Romantiek 004"/>
+<L from="Spring 001" to="Lente 001"/>
+<L from="Travel 001" to="Reis 001"/>
+<L from="Travel 002" to="Reis 002"/>
+<L from="Travel 003" to="Reis 003"/>
+<L from="Travel 004" to="Reis 004"/>
+<L from="Wedding 001" to="Huwelijk 001"/>
+<L from="Wedding 002" to="Huwelijk 002"/>
+<L from="Wedding 003" to="Huwelijk 003"/>
+<L from="Christmas 001" to="Kerstmis 001"/>
+<L from="Crow" to="Kraai"/>
+<L from="Stars" to="Sterren"/>
+<L from="Balloon - blue" to="Ballon - blauw"/>
+<L from="Balloon - red" to="Ballon - rood"/>
+<L from="Boom" to="Gedreun"/>
+<L from="Rubber ducky" to="Rubberen eendje"/>
+<L from="Kiss" to="Kus"/>
+<L from="Zap" to="Sprong"/>
+<L from="Zzzzz" to="Zzzzz"/>
+<L from="Black eye" to="Zwart oog"/>
+<L from="Candle" to="Kandelaar"/>
+<L from="Clock" to="Horloge"/>
+<L from="Crown 001" to="Kroon 001"/>
+<L from="Crown 003" to="Kroon 003"/>
+<L from="Crown 002" to="Kroon 002"/>
+<L from="Eye mask" to="Oogmasker"/>
+<L from="Cartoon eyes" to="Cartoonogen"/>
+<L from="Gift" to="Geschenk"/>
+<L from="Hypnotize Glasses" to="Hypnotiseerbril"/>
+<L from="Top hat" to="Grote hoed"/>
+<L from="Lines" to="Lijnen"/>
+<L from="Lion" to="Leeuw"/>
+<L from="Orchids" to="Orchids"/>
+<L from="Reindeer" to="Rendier"/>
+<L from="Roses" to="Rozen"/>
+<L from="Moustache" to="Snor"/>
+<L from="Scar" to="Litteken"/>
+<L from="Sign - danger" to="Gevaarsteken"/>
+<L from="Sign - no" to="Teken - neen"/>
+<L from="Sign - stop" to="Teken - stop"/>
+<L from="Magic wand" to="Toverstok"/>
+<L from="Sunglasses 001" to="Zonnebril 001"/>
+<L from="Sunglasses 002" to="Zonnebril 002"/>
+<L from="Teddybear" to="Teddybeer"/>
+<L from="Wig 001" to="Pruik 001"/>
+<L from="Wig 002" to="Pruik 002"/>
+<L from="Wig 003" to="Pruik 003"/>
+<L from="Wig 004" to="Pruik 004"/>
+<L from="Wine glass" to="Wijnglas"/>
+<L from="Angry" to="Boos"/>
+<L from="Tears" to="Tranen"/>
+<L from="Santa hat" to="Hoed Kerstman"/>
+<L from="Hypnotize glasses" to="Hypnotiseerbril"/>
+<L from="Teddy bear" to="Teddybeer"/>
+<L from="Autumn" to="Herfst"/>
+<L from="Winter" to="Winter"/>
+<L from="Firefly" to="Glimwormen"/>
+<L from="Hot water" to="Warm water"/>
+<L from="Cherry Blossoms" to="Kersenbloesems"/>
+<L from="Lighting" to="Bliksem"/>
+<L from="Star Trail 01" to="Vallende ster 01"/>
+<L from="Star Trail 02" to="Vallende ster 02"/>
+<L from="Fantasy" to="Fantasy"/>
+<L from="Fireworks" to="Vuurwerk"/>
+<L from="Graduation" to="Afgestudeerd"/>
+<L from="Blue Bubble" to="Blue Bubbles"/>
+<L from="Crystal Ball" to="Kristallen bol"/>
+<L from="Fireplace" to="Open haard"/>
+<L from="Snow Tree" to="Besneeuwde boom"/>
+<L from="Basketball" to="Basketbal"/>
+<L from="Love" to="Liefde"/>
+<L from="Falling Text" to="Vallende tekst"/>
+<L from="HotSpring" to="Hot Spring"/>
+<L from="Flash Light" to="Lichtflits"/>
+<L from="01_Bulb" to="01_Lamp"/>
+<L from="01_Star" to="01_Ster"/>
+<L from="02_Light" to="02_Licht"/>
+<L from="03_Flare" to="03_Flare"/>
+<L from="04_Ink" to="04_Inkt"/>
+<L from="05_Bubble" to="05_Luchtbel"/>
+<L from="06_Music" to="06_Muziek"/>
+<L from="07_Balloon" to="07_Ballon"/>
+<L from="08_Cloud" to="08_Wolk"/>
+<L from="09_Snow" to="09_Sneeuw"/>
+<L from="10_Flower" to="10_Bloem"/>
+<L from="11_Dandelion" to="11_Paardebloem"/>
+<L from="12_Sea" to="12_Zee"/>
+<L from="13_Travel" to="13_Reis"/>
+<L from="14_Birthday" to="14_Verjaardag"/>
+<L from="15_Wedding" to="15_Huwelijk"/>
+<L from="16_Kid" to="16_Kind"/>
+<L from="17_Romance" to="17_Romantiek"/>
+<L from="18_Sky" to="18_Lucht"/>
+<L from="Candles" to="Kaarsen"/>
+<L from="Dialog_01" to="Dialoogvenster_01"/>
+<L from="Dialog_02" to="Dialoogvenster_02"/>
+<L from="Dialog_03" to="Dialoogvenster_03"/>
+<L from="Dialog_04" to="Dialoogvenster_04"/>
+<L from="Dialog_05" to="Dialoogvenster_05"/>
+<L from="Dialog_06" to="Dialoogvenster_06"/>
+<L from="Dialog_07" to="Dialoogvenster_07"/>
+<L from="Dialog_08" to="Dialoogvenster_08"/>
+<L from="Dialog_09" to="Dialoogvenster_09"/>
+<L from="Baby_01" to="Baby_01"/>
+<L from="Baby_02" to="Baby_02"/>
+<L from="Baby_03" to="Baby_03"/>
+<L from="Baby_04" to="Baby_04"/>
+<L from="Baby_05" to="Baby_05"/>
+<L from="Baby_06" to="Baby_06"/>
+<L from="Travel_01" to="Reis_01"/>
+<L from="Travel_02" to="Reis_02"/>
+<L from="Travel_03" to="Reis_03"/>
+<L from="Travel_04" to="Reis_04"/>
+<L from="Travel_05" to="Reis_05"/>
+<L from="Travel_06" to="Reis_06"/>
+<L from="Travel_07" to="Reis_07"/>
+<L from="Travel_08" to="Reis_08"/>
+<L from="Travel_09" to="Reis_09"/>
+<L from="Travel_10" to="Reis_10"/>
+<L from="Wedding_01" to="Huwelijk_01"/>
+<L from="Wedding_02" to="Huwelijk_02"/>
+<L from="Wedding_03" to="Huwelijk_03"/>
+<L from="Wedding_04" to="Huwelijk_04"/>
+<L from="Wedding_05" to="Huwelijk_05"/>
+<L from="Wedding_06" to="Huwelijk_06"/>
+<L from="Party_01" to="Feest_01"/>
+<L from="Party_02" to="Feest_02"/>
+<L from="Party_03" to="Feest_03"/>
+<L from="Party_04" to="Feest_04"/>
+<L from="Party_05" to="Feest_05"/>
+<L from="Birthday_01" to="Verjaardag_01"/>
+<L from="Birthday_02" to="Verjaardag_02"/>
+<L from="Birthday_03" to="Verjaardag_03"/>
+<L from="Birthday_04" to="Verjaardag_04"/>
+<L from="Birthday_05" to="Verjaardag_05"/>
+<L from="Birthday_06" to="Verjaardag_06"/>
+<L from="Clover" to="Klaver"/>
+<L from="Coins" to="Munten"/>
+<L from="Dandelion" to="Paardebloem"/>
+<L from="Fire" to="Vuur"/>
+<L from="Fire02" to="Vuur2"/>
+<L from="Fly Fog" to="Mist"/>
+<L from="Rain" to="Regen"/>
+<L from="Smoke" to="Rook"/>
+<L from="Confetti-A" to="Confetti-A"/>
+<L from="Effect-A" to="Effect-A"/>
+<L from="Maple" to="Esdoorn"/>
+<L from="Butterfly" to="Vlinder"/>
+<L from="Beach" to="Strand"/>
+<L from="Gift" to="Cadeau"/>
+<L from="Flower" to="Bloem"/>
+<L from="Camera" to="Camera"/>
+<L from="Summer" to="Zomer"/>
+<L from="Cupcake" to="Cupcake"/>
+<L from="Elk" to="Eland"/>
+<L from="Candy" to="Snoep"/>
+<L from="Confetti" to="Confetti"/>
+<L from="Ribbons" to="Linten"/>
+<L from="Star Trails" to="Vallende Ster"/>
+<L from="Fairy Dust" to="Fairy Dust"/>
+<L from="Feathers" to="Veren"/>
+<L from="Firework" to="Vuurwerk"/>
+<L from="Fog" to="Mist"/>
+<L from="Neon" to="Neon licht"/>
+<L from="Sakura" to="Cherry Blossom"/>
+<L from="Snow" to="Sneeuw"/>
+<L from="Action" to="Actie"/>
+<L from="Bird" to="Vogel"/>
+<L from="Bomb" to="Bom"/>
+<L from="Countdown" to="Aftellen"/>
+<L from="Global" to="Algemeen"/>
+<L from="Magic" to="Magisch"/>
+<L from="Target" to="Doel"/>
+<L from="Comet" to="Komeet"/>
+<L from="Cycle" to="Cyclus"/>
+<L from="Heart" to="Hart"/>
+<L from="Wave" to="Golf"/>
+<L from="Planet" to="Planeet"/>
+<L from="PDR12_FRAME_PHOTOFRAME" to="Fotoframe"/>
+<L from="PDR12_Frame_Tree_Reduce" to="Framestructuur"/>
+<L from="Multi-frame2" to="Multi-frame 2"/>
+<L from="Around the World" to="Rond de wereld"/>
+<L from="Film Projector" to="Filmprojector"/>
+<L from="Film Strip" to="Filmband"/>
+<L from="Blooming 1" to="Verdraaid 1"/>
+<L from="Gallery" to="Galerij"/>
+<L from="Polaroid Tree" to="Polaroidstructuur"/>
+<L from="Geo Tag" to="Geotag"/>
+<L from="Las Vegas Sign" to="Las Vegas-teken"/>
+<L from="Lens Flare 1" to="Lensweerkaatsing 1"/>
+<L from="Lens Flare 2" to="Lensweerkaatsing 2"/>
+<L from="Lens Flare 3" to="Lensweerkaatsing 3"/>
+<L from="Lens Flare 4" to="Lensweerkaatsing 4"/>
+<L from="Lens Flare 5" to="Lensweerkaatsing 5"/>
+<L from="Lens Flare 6" to="Lensweerkaatsing 6"/>
+<L from="Lens Flare 7" to="Lensweerkaatsing 7"/>
+<L from="Like" to="Vind ik leuk"/>
+<L from="Versus 1" to="Versus 1"/>
+<L from="Versus 2" to="Versus 2"/>
+<L from="Magic Book" to="Toverboek"/>
+<L from="Two Tiered" to="Twee lagen"/>
+<L from="Blooming 2" to="Verdraaid 2"/>
+<L from="Popcorn" to="Popcorn"/>
+<L from="Spotlight" to="Spotlight"/>
+<L from="Henna Tattoo" to="Hennatatoeage"/>
+<L from="Record Player" to="Platenspeler"/>
+<L from="Audio Level Meter" to="Geluidsniveaumeter"/>
+<L from="Pinhole" to="Speldenprik"/>
+<L from="MTV 3" to="MTV 3"/>
+<L from="MTV 2" to="MTV 2"/>
+<L from="Hail Storm" to="Hagelstorm"/>
+<L from="Versus" to="Versus"/>
+<L from="Flared Fashion" to="Flared Fashion"/>
+<L from="Video Player" to="Videospeler"/>
+<L from="Movie still" to="Stilstaand filmbeeld"/>
+<L from="MTV 1" to="MTV 1"/>
+<L from="Framed Window" to="Kadervenster"/>
+<L from="Sound of Music" to="Sound of Music"/>
+<L from="Cards" to="Kaarten"/>
+<L from="Stardust" to="Sterrenwolk"/>
+<L from="Pixie Dust" to="Elfenstof"/>
+<L from="Prism" to="Prisma"/>
+<L from="City Skyline" to="Stadshorizon"/>
+<L from="Eiffel Tower" to="Eiffeltoren"/>
+<L from="Flowers" to="Bloemen"/>
+<L from="Flowers 2" to="Bloemen 2"/>
+<L from="Flowers 3" to="Bloemen 3"/>
+<L from="Flowers 4" to="Bloemen 4"/>
+<L from="Hot Air Balloon" to="Heteluchtballon"/>
+<L from="Chicklings" to="Lathyrus"/>
+<L from="Birds on a Wire" to="Vogels op een draad"/>
+<L from="Village" to="Dorp"/>
+<L from="Postage Stamp" to="Postzegel"/>
+<L from="Pink Party" to="Roze feest"/>
+<L from="Painted Tree" to="Geschilderde boom"/>
+<L from="Pastels" to="Pastelkleuren"/>
+<L from="Heart 1" to="Hart 1"/>
+<L from="Heart 2" to="Hart 2"/>
+<L from="Tree Line" to="Bomenlijn"/>
+<L from="All Over the World" to="Over de hele wereld"/>
+<L from="Camera Focus" to="Camera Focus"/>
+<L from="Level" to="Niveau"/>
+<L from="Like" to="Vind ik leuk"/>
+<L from="Passport Stamps" to="Paspoortstempels"/>
+<L from="Tropical Island" to="Tropisch eiland"/>
+<L from="Time" to="Tijd"/>
+<L from="Travel Stuff" to="Reisspullen"/>
+<L from="Heartbeats" to="Hartslagen"/>
+<L from="Social Media Talk" to="Praten op sociale media"/>
+<L from="Tracer" to="Tracer"/>
+<L from="Airplanes" to="Vliegtuigen"/>
+<L from="Earth Launch" to="Aarde lancering"/>
+<L from="Social Media Action" to="Sociale media actie"/>
+<L from="Diamonds" to="Diamanten"/>
+<L from="Triangles" to="Driehoeken"/>
+<L from="Xs and Os" to="X-en en O's"/>
+<L from="Airport Baggage" to="Luchthavenbagage"/>
+<L from="Lots of Likes" to="Veel vind-ik-leuks"/>
+<L from="Art" to="Kunst"/>
+<L from="Bicycle" to="Fiets"/>
+<L from="Gyroscope" to="Gyroscoop"/>
+<L from="Road Trip" to="Autotrip"/>
+<L from="Stamp" to="Postzegel"/>
+<L from="Subway Line" to="Metrolijn"/>
+<L from="Butterflies" to="Vlinders"/>
+<L from="Geo Tags" to="Geotags"/>
+<L from="Hearts" to="Harten"/>
+<L from="Love Balloons" to="Liefdesbalonnen"/>
+<L from="Love Bubbles" to="Liefdesbellen"/>
+<L from="Shards" to="Scherven"/>
+<L from="Travel Map" to="Routekaart"/>
+<L from="Extreme Altimeter" to="Extreme hoogtemeter"/>
+<L from="Extreme Skydive" to="Extreme Skydive"/>
+<L from="Extreme Throttle" to="Extreme snelheid"/>
+<L from="Extreme Arrows" to="Extreme pijlen"/>
+<L from="Extreme Cursors" to="Extreme cursors"/>
+<L from="Extreme Diamonds" to="Extreme diamanten"/>
+<L from="Linear Circle" to="Lineair cirkel"/>
+<L from="Linear Dust" to="Lineair stof"/>
+<L from="Pixels" to="Pixels"/>
+<L from="Wedding Gold Dust" to="Bruiloft goudstof"/>
+<L from="Wedding Hearts 1" to="Bruiloft hartjes 1"/>
+<L from="Wedding Hearts 2" to="Bruiloft hartjes 2"/>
+<L from="On Air" to="Op lucht"/>
+<L from="Turntable" to="Draaitafel"/>
+<L from="Waveform" to="Golfvorm"/>
+<L from="Wedding 1" to="Bruiloft 1"/>
+<L from="Wedding 2" to="Bruiloft 2"/>
+<L from="Wedding 3" to="Bruiloft 3"/>
+<L from="Tripod Cover CyberLink" to="Statiefcover CyberLink"/>
+<L from="Tripod Cover Diamond" to="Statiefcover diamant"/>
+<L from="Tripod Cover PowerDirector" to="Statiefcover PowerDirector"/>
+<L from="Tripod Cover Text Dark" to="Statiefcover Tekst donker"/>
+<L from="Tripod Cover Text Sun" to="Statiefcover Tekst zon"/>
+<L from="Digital Confetti 2" to="Digitale confetti 2"/>
+<L from="Speed lines" to="Snelheidslijnen"/>
+<L from="Diamond Grid" to="Diamantraster"/>
+<L from="Digital Fireworks" to="Digitaal vuurwerk"/>
+<L from="Contour lines" to="Contourlijnen"/>
+<L from="Extreme Squares" to="Extreme vierkanten"/>
+<L from="RPM" to="RPM"/>
+<L from="Parks" to="Parken"/>
+<L from="Goal" to="Goal"/>
+<L from="Flower 5" to="Bloemen 5"/>
+<L from="Sailing" to="Zeilen"/>
+<L from="Tire Tracks" to="Bandensporen"/>
+<L from="Cloud Frame" to="Wolkenlijstje"/>
+<L from="Vines" to="Ranken"/>
+<L from="Coffee Frame" to="Koffielijstje"/>
+<L from="Pennants" to="Vaantjes"/>
+<L from="Photo Holders" to="Fotohouders"/>
+<L from="Diamonds" to="Diamanten"/>
+<L from="Stitched Frame" to="Geplakt lijstje"/>
+<L from="Christmas Light" to="Kerstlichtjes"/>
+<L from="Lanterns" to="Lantaarns"/>
+<L from="Bubbles Frame" to="Luchtbellijstje"/>
+<L from="Bubbles" to="Luchtbellen"/>
+<L from="Fire" to="Vuur"/>
+<L from="Ball lightning" to="Bolbliksem"/>
+<L from="Lightning" to="Bliksem"/>
+<L from="Smoke" to="Rook"/>
+<L from="Raindrops" to="Regendruppels"/>
+<L from="Aurora" to="Poollicht"/>
+<L from="Bubbles" to="Luchtbellen"/>
+<L from="Steam" to="Stoom"/>
+<L from="Leaves" to="Bladeren"/>
+<L from="Lightning" to="Bliksem"/>
+<L from="Raindrops" to="Regendruppels"/>
+<L from="Shape 01" to="Vorm 001"/>
+<L from="Shape 02" to="Vorm 002"/>
+<L from="Shape 03" to="Vorm 003"/>
+<L from="Shape 04" to="Vorm 004"/>
+<L from="Shape 05" to="Vorm 005"/>
+<L from="Shape 06" to="Vorm 006"/>
+<L from="Shape 07" to="Vorm 007"/>
+<L from="Shape 08" to="Vorm 008"/>
+<L from="Shape 09" to="Vorm 009"/>
+<L from="Shape 10" to="Vorm 010"/>
+<L from="Shape 11" to="Vorm 011"/>
+<L from="Shape 12" to="Vorm 012"/>
+<L from="Shape 13" to="Vorm 013"/>
+<L from="Shape 14" to="Vorm 014"/>
+<L from="Shape 15" to="Vorm 015"/>
+<L from="Shape 16" to="Vorm 016"/>
+<L from="Shape 17" to="Vorm 017"/>
+<L from="Shape 18" to="Vorm 018"/>
+<L from="Shape 19" to="Vorm 019"/>
+<L from="Shape 20" to="Vorm 020"/>
+<L from="Shape 21" to="Vorm 021"/>
+</ALIAS>
+</Language>

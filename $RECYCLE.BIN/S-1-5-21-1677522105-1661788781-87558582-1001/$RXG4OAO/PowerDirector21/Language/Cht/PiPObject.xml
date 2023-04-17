@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language><CATEGORY>
+<L from="Frames" to="畫框"/>
+<L from="Motion Objects" to="動態物件"/>
+<L from="Static Objects" to="靜態物件"/>
+<L from="General" to="一般"/>
+<L from="Animated Object" to="動畫物件"/>
+<L from="Multiply Frame" to="多框"/>
+<L from="Particle Frame" to="炫粒框"/>
+<L from="Social Media" to="社群媒體"/>
+<L from="Travel" to="旅遊"/>
+<L from="Sports" to="運動"/>
+<L from="Romance" to="浪漫"/>
+<L from="Tripod Cover" to="腳架修飾圖"/>
+<L from="Sporty" to="動感"/>
+<L from="Shape" to="形狀"/>
+</CATEGORY>
+<ALIAS>
+<L from="Target sight" to="目標視野"/>
+<L from="Baby 001" to="親親寶貝 001"/>
+<L from="Baby 002" to="親親寶貝 002"/>
+<L from="Birthday 001" to="生日快樂 001"/>
+<L from="Birthday 002" to="生日快樂 002"/>
+<L from="Birthday 003" to="生日快樂 003"/>
+<L from="Birthday 004" to="生日快樂 004"/>
+<L from="Birthday 005" to="生日快樂 005"/>
+<L from="Birthday 006" to="生日快樂 006"/>
+<L from="Party 001" to="派對 001"/>
+<L from="Record" to="錄影"/>
+<L from="Romance 001" to="浪漫一生 001"/>
+<L from="Romance 002" to="浪漫一生 002"/>
+<L from="Romance 003" to="浪漫一生 003"/>
+<L from="Romance 004" to="浪漫一生 004"/>
+<L from="Spring 001" to="大地春回 001"/>
+<L from="Travel 001" to="旅遊 001"/>
+<L from="Travel 002" to="旅遊 002"/>
+<L from="Travel 003" to="旅遊 003"/>
+<L from="Travel 004" to="旅遊 004"/>
+<L from="Wedding 001" to="結婚記事 001"/>
+<L from="Wedding 002" to="結婚記事 002"/>
+<L from="Wedding 003" to="結婚記事 003"/>
+<L from="Christmas 001" to="聖誕節 001"/>
+<L from="Crow" to="烏鴉"/>
+<L from="Stars" to="星形"/>
+<L from="Balloon - blue" to="氣球 - 藍"/>
+<L from="Balloon - red" to="氣球 - 紅"/>
+<L from="Boom" to="轟隆隆"/>
+<L from="Rubber ducky" to="橡膠小鴨"/>
+<L from="Kiss" to="親吻"/>
+<L from="Zap" to="轟炸"/>
+<L from="Zzzzz" to="Zzzzz"/>
+<L from="Black eye" to="深邃黑眼"/>
+<L from="Candle" to="蠟燭"/>
+<L from="Clock" to="時鐘"/>
+<L from="Crown 001" to="皇冠 001"/>
+<L from="Crown 003" to="皇冠 003"/>
+<L from="Crown 002" to="皇冠 002"/>
+<L from="Eye mask" to="眼罩"/>
+<L from="Cartoon eyes" to="卡通眼睛"/>
+<L from="Gift" to="禮物"/>
+<L from="Hypnotize Glasses" to="催眠眼鏡"/>
+<L from="Top hat" to="高禮帽"/>
+<L from="Lines" to="線條"/>
+<L from="Lion" to="獅子"/>
+<L from="Orchids" to="蘭花"/>
+<L from="Reindeer" to="馴鹿"/>
+<L from="Roses" to="玫瑰"/>
+<L from="Moustache" to="小鬍子"/>
+<L from="Scar" to="疤痕"/>
+<L from="Sign - danger" to="標誌 - 危險"/>
+<L from="Sign - no" to="標誌 - 禁止"/>
+<L from="Sign - stop" to="標誌 - 停止"/>
+<L from="Magic wand" to="魔杖"/>
+<L from="Sunglasses 001" to="太陽眼鏡 001"/>
+<L from="Sunglasses 002" to="太陽眼鏡 002"/>
+<L from="Teddybear" to="泰迪熊"/>
+<L from="Wig 001" to="假髮 001"/>
+<L from="Wig 002" to="假髮 002"/>
+<L from="Wig 003" to="假髮 003"/>
+<L from="Wig 004" to="假髮 004"/>
+<L from="Wine glass" to="紅酒杯"/>
+<L from="Angry" to="發怒"/>
+<L from="Tears" to="流眼淚"/>
+<L from="Santa hat" to="聖誕老人帽"/>
+<L from="Hypnotize glasses" to="催眠眼鏡"/>
+<L from="Teddy bear" to="泰迪熊"/>
+<L from="Autumn" to="深秋"/>
+<L from="Winter" to="寒冬"/>
+<L from="Firefly" to="螢火蟲"/>
+<L from="Hot water" to="熱水"/>
+<L from="Cherry Blossoms" to="櫻花"/>
+<L from="Lighting" to="閃電"/>
+<L from="Star Trail 01" to="星軌 01"/>
+<L from="Star Trail 02" to="星軌 02"/>
+<L from="Fantasy" to="幻想"/>
+<L from="Fireworks" to="煙火"/>
+<L from="Graduation" to="畢業"/>
+<L from="Blue Bubble" to="藍色氣泡"/>
+<L from="Crystal Ball" to="水晶球"/>
+<L from="Fireplace" to="壁爐"/>
+<L from="Snow Tree" to="雪樹"/>
+<L from="Basketball" to="籃球"/>
+<L from="Love" to="愛心"/>
+<L from="Falling Text" to="飛落文字"/>
+<L from="HotSpring" to="溫泉"/>
+<L from="Flash Light" to="閃光"/>
+<L from="01_Bulb" to="01_燈泡"/>
+<L from="01_Star" to="01_星星"/>
+<L from="02_Light" to="02_燈光"/>
+<L from="03_Flare" to="03_閃光"/>
+<L from="04_Ink" to="04_墨水"/>
+<L from="05_Bubble" to="05_氣泡"/>
+<L from="06_Music" to="06_音樂"/>
+<L from="07_Balloon" to="07_氣球"/>
+<L from="08_Cloud" to="08_雲朵"/>
+<L from="09_Snow" to="09_雪花"/>
+<L from="10_Flower" to="10_花朵"/>
+<L from="11_Dandelion" to="11_蒲公英"/>
+<L from="12_Sea" to="12_海洋"/>
+<L from="13_Travel" to="13_旅行"/>
+<L from="14_Birthday" to="14_生日"/>
+<L from="15_Wedding" to="15_結婚"/>
+<L from="16_Kid" to="16_孩童"/>
+<L from="17_Romance" to="17_浪漫"/>
+<L from="18_Sky" to="18_天空"/>
+<L from="Candles" to="蠟燭"/>
+<L from="Dialog_01" to="對話框_01"/>
+<L from="Dialog_02" to="對話框_02"/>
+<L from="Dialog_03" to="對話框_03"/>
+<L from="Dialog_04" to="對話框_04"/>
+<L from="Dialog_05" to="對話框_05"/>
+<L from="Dialog_06" to="對話框_06"/>
+<L from="Dialog_07" to="對話框_07"/>
+<L from="Dialog_08" to="對話框_08"/>
+<L from="Dialog_09" to="對話框_09"/>
+<L from="Baby_01" to="親親寶貝_01"/>
+<L from="Baby_02" to="親親寶貝_02"/>
+<L from="Baby_03" to="親親寶貝_03"/>
+<L from="Baby_04" to="親親寶貝_04"/>
+<L from="Baby_05" to="親親寶貝_05"/>
+<L from="Baby_06" to="親親寶貝_06"/>
+<L from="Travel_01" to="旅遊_01"/>
+<L from="Travel_02" to="旅遊_02"/>
+<L from="Travel_03" to="旅遊_03"/>
+<L from="Travel_04" to="旅遊_04"/>
+<L from="Travel_05" to="旅遊_05"/>
+<L from="Travel_06" to="旅遊_06"/>
+<L from="Travel_07" to="旅遊_07"/>
+<L from="Travel_08" to="旅遊_08"/>
+<L from="Travel_09" to="旅遊_09"/>
+<L from="Travel_10" to="旅遊_10"/>
+<L from="Wedding_01" to="結婚記事_01"/>
+<L from="Wedding_02" to="結婚記事_02"/>
+<L from="Wedding_03" to="結婚記事_03"/>
+<L from="Wedding_04" to="結婚記事_04"/>
+<L from="Wedding_05" to="結婚記事_05"/>
+<L from="Wedding_06" to="結婚記事_06"/>
+<L from="Party_01" to="歡樂派對_01"/>
+<L from="Party_02" to="歡樂派對_02"/>
+<L from="Party_03" to="歡樂派對_03"/>
+<L from="Party_04" to="歡樂派對_04"/>
+<L from="Party_05" to="歡樂派對_05"/>
+<L from="Birthday_01" to="生日快樂_01"/>
+<L from="Birthday_02" to="生日快樂_02"/>
+<L from="Birthday_03" to="生日快樂_03"/>
+<L from="Birthday_04" to="生日快樂_04"/>
+<L from="Birthday_05" to="生日快樂_05"/>
+<L from="Birthday_06" to="生日快樂_06"/>
+<L from="Clover" to="幸運四葉草"/>
+<L from="Coins" to="硬幣"/>
+<L from="Dandelion" to="蒲公英"/>
+<L from="Fire" to="火焰"/>
+<L from="Fire02" to="火焰2"/>
+<L from="Fly Fog" to="飛霧"/>
+<L from="Rain" to="雨滴"/>
+<L from="Smoke" to="煙霧"/>
+<L from="Confetti-A" to="糖果紙-A"/>
+<L from="Effect-A" to="特效-A"/>
+<L from="Maple" to="楓葉"/>
+<L from="Butterfly" to="蝴蝶"/>
+<L from="Beach" to="海灘"/>
+<L from="Gift" to="禮物"/>
+<L from="Flower" to="花朵"/>
+<L from="Camera" to="相機"/>
+<L from="Summer" to="夏天"/>
+<L from="Cupcake" to="杯子蛋糕"/>
+<L from="Elk" to="麋鹿"/>
+<L from="Candy" to="糖果"/>
+<L from="Confetti" to="糖果紙"/>
+<L from="Ribbons" to="緞帶"/>
+<L from="Star Trails" to="星軌"/>
+<L from="Fairy Dust" to="仙塵"/>
+<L from="Feathers" to="羽毛"/>
+<L from="Firework" to="煙火"/>
+<L from="Fog" to="迷霧"/>
+<L from="Neon" to="霓虹燈"/>
+<L from="Sakura" to="櫻花"/>
+<L from="Snow" to="雪花"/>
+<L from="Action" to="開拍"/>
+<L from="Bird" to="鳥"/>
+<L from="Bomb" to="炸彈"/>
+<L from="Countdown" to="倒數計時"/>
+<L from="Global" to="地球儀"/>
+<L from="Magic" to="魔幻"/>
+<L from="Target" to="目標"/>
+<L from="Comet" to="慧星"/>
+<L from="Cycle" to="循環"/>
+<L from="Heart" to="心"/>
+<L from="Wave" to="波形"/>
+<L from="Planet" to="星球"/>
+<L from="PDR12_FRAME_PHOTOFRAME" to="相框"/>
+<L from="PDR12_Frame_Tree_Reduce" to="相框樹"/>
+<L from="Multi-frame2" to="多重畫格 2"/>
+<L from="Around the World" to="環遊世界"/>
+<L from="Film Projector" to="投影機"/>
+<L from="Film Strip" to="膠捲"/>
+<L from="Blooming 1" to="開花 1"/>
+<L from="Gallery" to="藝廊"/>
+<L from="Polaroid Tree" to="拍立得照片樹"/>
+<L from="Geo Tag" to="位置標籤"/>
+<L from="Las Vegas Sign" to="拉斯維加斯看板"/>
+<L from="Lens Flare 1" to="耀光 1"/>
+<L from="Lens Flare 2" to="耀光 2"/>
+<L from="Lens Flare 3" to="耀光 3"/>
+<L from="Lens Flare 4" to="耀光 4"/>
+<L from="Lens Flare 5" to="耀光 5"/>
+<L from="Lens Flare 6" to="耀光 6"/>
+<L from="Lens Flare 7" to="耀光 7"/>
+<L from="Like" to="讚"/>
+<L from="Versus 1" to="兩隊競賽 1"/>
+<L from="Versus 2" to="兩隊競賽 2"/>
+<L from="Magic Book" to="魔法書"/>
+<L from="Two Tiered" to="兩層"/>
+<L from="Blooming 2" to="開花 2"/>
+<L from="Popcorn" to="爆米花"/>
+<L from="Spotlight" to="聚光燈"/>
+<L from="Henna Tattoo" to="指甲花紋身彩繪"/>
+<L from="Record Player" to="唱片播放機"/>
+<L from="Audio Level Meter" to="音量計量表"/>
+<L from="Pinhole" to="針孔"/>
+<L from="MTV 3" to="MTV 3"/>
+<L from="MTV 2" to="MTV 2"/>
+<L from="Hail Storm" to="冰雹風暴"/>
+<L from="Versus" to="兩隊競賽"/>
+<L from="Flared Fashion" to="時尚光暈"/>
+<L from="Video Player" to="影片播放器"/>
+<L from="Movie still" to="電影劇照"/>
+<L from="MTV 1" to="MTV 1"/>
+<L from="Framed Window" to="框窗"/>
+<L from="Sound of Music" to="音樂之聲"/>
+<L from="Cards" to="卡片"/>
+<L from="Stardust" to="星塵"/>
+<L from="Pixie Dust" to="仙子塵"/>
+<L from="Prism" to="棱柱"/>
+<L from="City Skyline" to="城市天際線"/>
+<L from="Eiffel Tower" to="艾菲爾鐵塔"/>
+<L from="Flowers" to="花朵"/>
+<L from="Flowers 2" to="花朵 2"/>
+<L from="Flowers 3" to="花朵 3"/>
+<L from="Flowers 4" to="花朵 4"/>
+<L from="Hot Air Balloon" to="熱氣球"/>
+<L from="Chicklings" to="小雞"/>
+<L from="Birds on a Wire" to="電線上的鳥兒"/>
+<L from="Village" to="村莊"/>
+<L from="Postage Stamp" to="郵票"/>
+<L from="Pink Party" to="粉紅派對"/>
+<L from="Painted Tree" to="彩繪樹"/>
+<L from="Pastels" to="蠟筆"/>
+<L from="Heart 1" to="愛心 1"/>
+<L from="Heart 2" to="愛心 2"/>
+<L from="Tree Line" to="一排樹"/>
+<L from="All Over the World" to="世界各地"/>
+<L from="Camera Focus" to="相機對焦"/>
+<L from="Level" to="水平儀"/>
+<L from="Like" to="讚"/>
+<L from="Passport Stamps" to="護照戳記"/>
+<L from="Tropical Island" to="熱帶島嶼"/>
+<L from="Time" to="時間"/>
+<L from="Travel Stuff" to="旅行行李"/>
+<L from="Heartbeats" to="心跳"/>
+<L from="Social Media Talk" to="社群媒體聊天"/>
+<L from="Tracer" to="曳光彈"/>
+<L from="Airplanes" to="飛機"/>
+<L from="Earth Launch" to="地球發射"/>
+<L from="Social Media Action" to="社群留言"/>
+<L from="Diamonds" to="菱形"/>
+<L from="Triangles" to="三角形"/>
+<L from="Xs and Os" to="X 和 O"/>
+<L from="Airport Baggage" to="機場行李"/>
+<L from="Lots of Likes" to="好多的讚"/>
+<L from="Art" to="藝術"/>
+<L from="Bicycle" to="單車"/>
+<L from="Gyroscope" to="陀螺儀"/>
+<L from="Road Trip" to="公路旅行"/>
+<L from="Stamp" to="郵戳"/>
+<L from="Subway Line" to="地鐵線"/>
+<L from="Butterflies" to="蝴蝶"/>
+<L from="Geo Tags" to="位置標籤"/>
+<L from="Hearts" to="愛心"/>
+<L from="Love Balloons" to="愛情氣球"/>
+<L from="Love Bubbles" to="甜蜜泡泡"/>
+<L from="Shards" to="碎片"/>
+<L from="Travel Map" to="旅行地圖"/>
+<L from="Extreme Altimeter" to="極限運動高度計"/>
+<L from="Extreme Skydive" to="極限跳傘"/>
+<L from="Extreme Throttle" to="極限加速"/>
+<L from="Extreme Arrows" to="極限箭頭"/>
+<L from="Extreme Cursors" to="極限游標"/>
+<L from="Extreme Diamonds" to="極限菱形"/>
+<L from="Linear Circle" to="線性圓圈"/>
+<L from="Linear Dust" to="線性塵斑"/>
+<L from="Pixels" to="像素"/>
+<L from="Wedding Gold Dust" to="婚禮砂金"/>
+<L from="Wedding Hearts 1" to="婚禮愛心 1"/>
+<L from="Wedding Hearts 2" to="婚禮愛心 2"/>
+<L from="On Air" to="播映中"/>
+<L from="Turntable" to="轉台"/>
+<L from="Waveform" to="動感聲波"/>
+<L from="Wedding 1" to="甜蜜婚禮 1"/>
+<L from="Wedding 2" to="甜蜜婚禮 2"/>
+<L from="Wedding 3" to="甜蜜婚禮 3"/>
+<L from="Tripod Cover CyberLink" to="腳架修飾圖 CyberLink"/>
+<L from="Tripod Cover Diamond" to="腳架修飾圖閃爍菱形"/>
+<L from="Tripod Cover PowerDirector" to="腳架修飾圖 PowerDirector"/>
+<L from="Tripod Cover Text Dark" to="腳架修飾圖暗底文字"/>
+<L from="Tripod Cover Text Sun" to="腳架修飾圖日光文字"/>
+<L from="Digital Confetti 2" to="數位五彩紙屑 2"/>
+<L from="Speed lines" to="速度感"/>
+<L from="Diamond Grid" to="菱形格"/>
+<L from="Digital Fireworks" to="數位煙火"/>
+<L from="Contour lines" to="輪廓線"/>
+<L from="Extreme Squares" to="極限動感方塊"/>
+<L from="RPM" to="RPM"/>
+<L from="Parks" to="公園"/>
+<L from="Goal" to="足球射門"/>
+<L from="Flower 5" to="花朵 5"/>
+<L from="Sailing" to="帆船"/>
+<L from="Tire Tracks" to="輪胎軌跡"/>
+<L from="Cloud Frame" to="雲朵圖框"/>
+<L from="Vines" to="藤蔓"/>
+<L from="Coffee Frame" to="咖啡圖框"/>
+<L from="Pennants" to="三角旗"/>
+<L from="Photo Holders" to="相片框"/>
+<L from="Diamonds" to="菱形"/>
+<L from="Stitched Frame" to="編織圖框"/>
+<L from="Christmas Light" to="聖誕燈飾"/>
+<L from="Lanterns" to="張燈結綵"/>
+<L from="Bubbles Frame" to="氣泡圖框"/>
+<L from="Bubbles" to="氣泡"/>
+<L from="Fire" to="火焰"/>
+<L from="Ball lightning" to="球形閃電"/>
+<L from="Lightning" to="閃電"/>
+<L from="Smoke" to="煙霧"/>
+<L from="Raindrops" to="雨滴"/>
+<L from="Aurora" to="極光"/>
+<L from="Bubbles" to="氣泡"/>
+<L from="Steam" to="蒸氣"/>
+<L from="Leaves" to="落葉"/>
+<L from="Lightning" to="閃電"/>
+<L from="Raindrops" to="雨滴"/>
+<L from="Shape 01" to="形狀 001"/>
+<L from="Shape 02" to="形狀 002"/>
+<L from="Shape 03" to="形狀 003"/>
+<L from="Shape 04" to="形狀 004"/>
+<L from="Shape 05" to="形狀 005"/>
+<L from="Shape 06" to="形狀 006"/>
+<L from="Shape 07" to="形狀 007"/>
+<L from="Shape 08" to="形狀 008"/>
+<L from="Shape 09" to="形狀 009"/>
+<L from="Shape 10" to="形狀 010"/>
+<L from="Shape 11" to="形狀 011"/>
+<L from="Shape 12" to="形狀 012"/>
+<L from="Shape 13" to="形狀 013"/>
+<L from="Shape 14" to="形狀 014"/>
+<L from="Shape 15" to="形狀 015"/>
+<L from="Shape 16" to="形狀 016"/>
+<L from="Shape 17" to="形狀 017"/>
+<L from="Shape 18" to="形狀 018"/>
+<L from="Shape 19" to="形狀 019"/>
+<L from="Shape 20" to="形狀 020"/>
+<L from="Shape 21" to="形狀 021"/>
+</ALIAS>
+</Language>

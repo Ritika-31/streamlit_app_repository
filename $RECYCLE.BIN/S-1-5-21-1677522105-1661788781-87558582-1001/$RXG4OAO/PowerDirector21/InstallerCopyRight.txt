@@ -1,0 +1,7 @@
+Many versions of this SOFTWARE include "7-zip source codes" which are under GNU LGPL license and can be found at <http://www.7-zip.org>:
+
+7-Zip Copyright (C) 1999-2009 Igor Pavlov.
+
+You should have received a copy of the GNU General Public License and GNU Lesser General Public License along with this SOFTWARE.
+
+If not, see <http://www.gnu.org/licenses/>

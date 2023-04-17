@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" 
+manifestVersion="1.0"> 
+ <assemblyIdentity type="win32" name="PDR.X" version="1.0.0.0" /> 
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity  type="win32" name="CESdlls"  version="1.0.0.0" />
+    </dependentAssembly> 
+   </dependency> 
+  <file name = "runtime\CES\ReversePlaySrcFilter.ax">
+    <comClass clsid="{DCF5C7B1-E982-45FE-BD28-B66A788B9140}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\claud.ax">
+    <comClass clsid="{03280BA7-B067-4B05-8522-A2DD09F9F6A4}" threadingModel = "Both" />
+    <comClass clsid="{09F08EC6-8AF2-4749-8DF4-5FF18354DD00}" threadingModel = "Both" />
+    <comClass clsid="{1CD6B362-8731-47B4-9E4F-D51377629C07}" threadingModel = "Both" />
+    <comClass clsid="{692EA5DD-4B16-43AA-99E2-653C42776316}" threadingModel = "Both" />
+    <comClass clsid="{760F88E9-2A6C-499C-8E63-6FA5FA99C295}" threadingModel = "Both" />
+    <comClass clsid="{7648F5B1-2576-4300-AF2A-3296DF3DC3F2}" threadingModel = "Both" />
+    <comClass clsid="{78883C2B-8818-4FF4-AF88-8D5C099188E6}" threadingModel = "Both" />
+    <comClass clsid="{7DF4D61E-4D71-4DF6-8D90-1FE0718F38EF}" threadingModel = "Both" />
+    <comClass clsid="{81E699EC-4C43-4E0A-B659-205BEBFDE538}" threadingModel = "Both" />
+    <comClass clsid="{9BC1B780-85E3-11D2-98D0-0080C84E9C39}" threadingModel = "Both" />
+    <comClass clsid="{B53D0C0E-97A8-4680-8C1B-E2DD978EB35D}" threadingModel = "Both" />
+    <comClass clsid="{B5DB4F86-DC85-48D1-BDB4-661E1AE5C625}" threadingModel = "Both" />
+    <comClass clsid="{BCC5376B-A466-439B-886D-3E10DC1B56A5}" threadingModel = "Both" />
+    <comClass clsid="{C9E52DAE-9726-42F2-A0A5-DB62FA3AA63E}" threadingModel = "Both" />
+    <comClass clsid="{E2E6AEBF-EA86-4533-A445-7AA69EE847E8}" threadingModel = "Both" />
+    <comClass clsid="{FCD80DA1-F119-4356-9C3C-2631F2AA5342}" threadingModel = "Both" />
+    <comClass clsid="{5FEEC1AD-C45E-4B02-B20A-E6294CF808D7}" threadingModel = "Both" />
+  </file>
+  <file name = "CESdlls\RhythmRendererFilter.ax">
+    <comClass clsid="{3D505923-A580-4756-A2AE-CD3101B65673}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\scenceDetect\CLDVScnDt.ax">
+    <comClass clsid="{5B96F3AA-05A0-4C2F-82B4-9DE17DB7BF41}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\CLResample.ax">
+    <comClass clsid="{ABB7DE0B-45C4-43F9-B16C-A0F2B0FF2643}" threadingModel = "Both" />
+    <comClass clsid="{BA1CF773-2312-4FA9-BF16-B26195E074FE}" threadingModel = "Both" />
+    <comClass clsid="{FC9FCCD4-A764-43A3-9B84-ADBB2C4438BF}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\CLDumpDispatch.ax">
+    <comClass clsid="{DAFED5E1-A2D7-11D5-8C16-0050BA17CEE2}" threadingModel = "Both" />
+    <comClass clsid="{DAFED5E2-A2D7-11D5-8C16-0050BA17CEE2}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\DVDParser.dll">
+    <comClass clsid="{41492612-BE81-4351-A790-83827B4049B5}" threadingModel = "Both" />
+    <comClass clsid="{D5ABB93B-4CB5-4EFC-8921-54187A5BFC0A}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLRGL.ax">
+    <comClass clsid="{0FC30BF9-02EA-4952-B77C-3FEB93358F99}" threadingModel = "Both" />
+    <comClass clsid="{57BE4C11-589A-45E0-BF76-84CF28DBCF92}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\MpgMux.ax">
+    <comClass clsid="{4B5C6BC0-D60E-11D2-8F3F-0080C84E9806}" threadingModel = "Both" />
+    <comClass clsid="{A1BA6800-D60E-11D2-8F3F-0080C84E9806}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\AEditorU.dll">
+    <comClass clsid="{1419288E-551A-4F80-8C7C-16EF61420F12}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\PDDvAviEditor.dll">
+    <comClass clsid="{752F1897-159D-452C-A255-0BDC822EB2F5}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\clsubyuy2.ax">
+    <comClass clsid="{445DA57F-DAF1-4B2D-B198-2EDDA75A3CEC}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\clauts-CES.ax">
+    <comClass clsid="{575F7760-CC33-4FAF-87CA-8FEA8FB35BBE}" threadingModel = "Both" />
+    <comClass clsid="{65F3D6CA-CE8A-4F37-A74B-B1D13B8E1CBC}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\dvsdModifier.ax">
+    <comClass clsid="{235DEC00-7981-4DF3-8818-FFDE9B0ECDFA}" threadingModel = "Both" />
+    <comClass clsid="{31C946E9-2690-4F4A-B670-E885C1680886}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLEdtKrn.dll">
+    <comClass clsid="{D4828010-F741-46C1-AC75-E0E6E3ABD3F1}" threadingModel = "Both" />
+    <comClass clsid="{50E2E95D-824F-4D9E-B7DA-C0E136190D4C}" threadingModel = "Both" />
+    <comClass clsid="{72C0B940-5016-4921-AE1A-FFBE8D7476BF}" threadingModel = "Both" />
+    <comClass clsid="{C2DEFB4F-0E34-45B7-94DD-8D853A4A3B89}" threadingModel = "Both" />
+	<comClass clsid="{C5E0043B-65E3-4685-9EBB-453E54BFB2A8}" threadingModel = "Both" />
+	<comClass clsid="{04742B2E-AE0C-4263-AC58-47A74990A392}" threadingModel = "Both" />
+	<comClass clsid="{D061AB1F-4021-4E87-868F-8EE4305CC956}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\scenceDetect\CLScnDt.dll">
+    <comClass clsid="{639E9FFE-F37F-48DD-8488-01481DCD59E7}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\Sysripper\RipBRM.dll">
+    <comClass clsid="{27DDC300-BC80-4B88-B502-704F9F9D7421}" threadingModel = "Both" />
+    <comClass clsid="{42344452-609C-4503-A280-AF1BEE370704}" threadingModel = "Both" />
+    <comClass clsid="{4807F621-879D-49D2-8B9F-11FE16F71ACF}" threadingModel = "Both" />
+    <comClass clsid="{7C72560C-66F3-47EF-956D-F690C2EADC39}" threadingModel = "Both" />
+    <comClass clsid="{A23004BF-DE9D-4D38-B5F2-6E6495C905AB}" threadingModel = "Both" />
+    <comClass clsid="{DF9CA5AD-757E-4298-969F-63841D77D21F}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLAudFxEx.ax">
+    <comClass clsid="{2D374BD0-EE9B-4d95-870A-044543AE3C10}" threadingModel = "Both" />
+    <comClass clsid="{2D374BD0-EE9B-4d95-870A-044543AE3C20}" threadingModel = "Both" />
+    <comClass clsid="{2D374BD0-EE9B-4d95-870A-044543AE3C30}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\cldoubletee.ax">
+    <comClass clsid="{38FECD82-5170-434B-AF7E-37224B9C64A8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\SEditorX\SE_CLSEditorMuxGraph.dll">
+    <comClass clsid="{F133E139-3271-4DEC-81AB-3743BE2F2289}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLAuNRWrapper.ax">
+    <comClass clsid="{376D7F36-1C75-438A-BC0F-DD4D6348580D}" threadingModel = "Both" />
+    <comClass clsid="{821F049B-AA36-46C7-B7C2-04517931D4A3}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLWavDest.ax">
+    <comClass clsid="{3C78B8E2-6C4D-11D1-ADE2-0000F8754B99}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\CLAudEnc.ax">
+    <comClass clsid="{ADE9F360-DCAD-49B5-B362-D06AF278FE71}" threadingModel = "Both" />
+    <comClass clsid="{ADE9F362-DCAD-49B5-B362-D06AF278FE71}" threadingModel = "Both" />
+    <comClass clsid="{ADE9F363-DCAD-49B5-B362-D06AF278FE71}" threadingModel = "Both" />
+    <comClass clsid="{ADE9F364-DCAD-49B5-B362-D06AF278FE71}" threadingModel = "Both" />
+    <comClass clsid="{ADE9F365-DCAD-49B5-B362-D06AF278FE71}" threadingModel = "Both" />
+    <comClass clsid="{ADE9F366-DCAD-49B5-B362-D06AF278FE71}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLRec4.dll">
+    <comClass clsid="{55E8352D-9067-4421-B6E7-4059B74E40A0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\AuroraU.dll">
+    <comClass clsid="{CEF7608D-C4AA-44EF-89E2-43EE27DF255D}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\MVRPlayerWrapperU.dll">
+    <comClass clsid="{E0B017F2-4042-44FF-BE1A-230268A08E2E}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\cldemuxer.ax">
+    <comClass clsid="{624E9E8F-415B-4D52-8BE3-E68ACBD124F8}" threadingModel = "Both" />
+    <comClass clsid="{69A597A0-D1B6-11D4-8297-0050BAC1E668}" threadingModel = "Both" />
+    <comClass clsid="{DD12E820-CD18-11D4-8297-0050BAC1E668}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\cldemuxer2.ax">
+    <comClass clsid="{C08AC4FC-54AA-454C-8F39-3F4A5B27A2A7}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\simba\SIMBA.dll">
+    <comClass clsid="{9CFC585C-D304-4702-8161-28C79478DA1D}" threadingModel = "Both" />
+    <comClass clsid="{ACFC585C-D304-4702-8161-28C79478DA0D}" threadingModel = "Both" />
+    <comClass clsid="{F05F39DD-636A-4DE1-9782-9171EED5409F}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\CLDump.ax">
+    <comClass clsid="{9BC7E140-912D-11D3-B1AD-0080C84E9C15}" threadingModel = "Both" />
+    <comClass clsid="{9BC7E141-912D-11D3-B1AD-0080C84E9C15}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\AuthorGVD.dll">
+    <comClass clsid="{34A546ED-69A4-48D1-ACDF-15A245D81F63}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\PDSysRecorder.dll">
+    <comClass clsid="{912168E1-4461-11D5-B729-0000E88EB849}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\ReversePlay_V.ax">
+    <comClass clsid="{CA16F843-235E-4F76-84CB-0CCDA893D729}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\DVRS2MPG.dll">
+    <comClass clsid="{2F14FC12-32FD-4F4D-B751-2C60D70592D1}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLTranscoder.dll">
+    <comClass clsid="{FD9CD578-682C-4654-B8BA-20E8D8DEAC94}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\SEditorX\SE_CLSEditorX.dll">
+    <comClass clsid="{33EA531A-7C21-4959-8AE1-23152A90867C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\AuthorBRE.dll">
+    <comClass clsid="{DDF459EC-9603-4EDC-A40C-9918EA061699}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLM1SplterU.ax">
+    <comClass clsid="{D245C580-5520-11D5-B519-0050BA2413EB}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLVidAna.dll">
+    <comClass clsid="{611222E6-CC3A-4ECD-8B22-0938E790DC83}" threadingModel = "Both" />
+    <comClass clsid="{A9C1E99A-C09E-4031-AFD6-76DD5905F1E8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\CLVidEnc.ax">
+    <comClass clsid="{44D0A5F0-A4B1-43CB-AAA6-FD7025A2D910}" threadingModel = "Both" />
+    <comClass clsid="{44D985D8-E0AF-44EB-959E-C50FB8C479DA}" threadingModel = "Both" />
+    <comClass clsid="{4AC58483-A667-4F80-A057-E1017AF538A0}" threadingModel = "Both" />
+    <comClass clsid="{504F9E47-A6CC-4D6B-8104-44670E7FA411}" threadingModel = "Both" />
+    <comClass clsid="{563A68F5-4DE9-4B4E-8389-BBD9D77745F8}" threadingModel = "Both" />
+    <comClass clsid="{90D929DC-DF71-4834-B7B9-94CC2F4F4D57}" threadingModel = "Both" />
+    <comClass clsid="{B61DA107-0EA9-45ED-94B1-22A1BA8F6CE8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\ReversePlay_A.ax">
+    <comClass clsid="{F639C29B-BC45-44AE-81D0-1AA8CFA0FC2C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\Sysripper\RipDVD.dll">
+    <comClass clsid="{1C2450C2-793F-40A5-BE4D-F82B31797EEA}" threadingModel = "Both" />
+    <comClass clsid="{2E9764C4-4391-48AF-A614-903A67743441}" threadingModel = "Both" />
+    <comClass clsid="{725A15FA-86B9-41F7-BAE4-AB0A072DEC45}" threadingModel = "Both" />
+    <comClass clsid="{BD7057DE-CB7D-4D3C-BF1F-1FA00E1C13BE}" threadingModel = "Both" />
+    <comClass clsid="{CBE51C6F-5445-45EA-B214-7BA30BB52FB1}" threadingModel = "Both" />
+    <comClass clsid="{DFCF000B-4401-482E-A606-6C3914AF66F3}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\SysDVRecorder.dll">
+    <comClass clsid="{7F9C20C3-0A15-4617-BC58-35CD54753D2F}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLEspresso.dll">
+    <comClass clsid="{5F02701C-6DF4-4D27-8CF1-D141BFDD1CBE}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLAudioCD.ax">
+    <comClass clsid="{54F4C1CD-D46A-11D4-9D0E-DA91C8F4645E}" threadingModel = "Both" />
+    <comClass clsid="{9984EEFC-CA47-43BC-BDDE-AD55D74B9798}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\cldvdump.ax">
+    <comClass clsid="{8A40DAC5-374B-44D6-ACDF-41103689991A}" threadingModel = "Both" />
+    <comClass clsid="{F9A23E44-A039-49CB-B13D-FF4431993106}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\AVI_AudTR.ax">
+    <comClass clsid="{06DF7123-79AE-451d-8F81-96CBDDE358E3}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\CLQTFileWriter.ax">
+    <comClass clsid="{7EF0ABC9-2F7E-457E-96C9-0949F98CC751}" threadingModel = "Both" />
+    <comClass clsid="{C94AACEF-073B-45C3-ABD0-666B0B1073F0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\AuthorBRM.dll">
+    <comClass clsid="{D97DC263-0894-4922-86DD-AB07C16A7739}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\SEditorX\SE_CLMuxPushSrc.ax">
+    <comClass clsid="{B73CEB01-C108-4895-AAD0-66EE6A7B37F8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLVidFx.ax">
+    <comClass clsid="{AE7B497B-7738-4555-8C4D-CD387A59B367}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLSQLDBRec4.dll">
+    <comClass clsid="{4E2144EE-4942-4658-AD10-8338E21915B8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\mediacache\MediaObj.dll">
+    <comClass clsid="{302147F3-0A17-4fff-8978-F8B7A64FCDA7}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\mediacache\MediaCache.dll">
+    <comClass clsid="{8F59AB09-BB11-4155-84C3-0BED09E9A9A5}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLDVTCR.ax">
+    <comClass clsid="{3A4E2A7D-ED5F-415E-90F5-CE91033490AD}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\clhdvsrc.ax">
+    <comClass clsid="{505EC13A-98A4-4B8E-BB8B-151A5686C004}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\mediacache\CLMediaDetect.dll">
+    <comClass clsid="{815E109B-319E-4FCE-AF62-11F226D2B8AF}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\FrameDrop.ax">
+    <comClass clsid="{C0BC5376-9B31-4912-978F-287B7AAF9DCD}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\clrender.ax">
+    <comClass clsid="{7D4AA817-34EA-41D1-835A-FFAA64C44E42}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLM2SplterU.ax">
+    <comClass clsid="{F0D0CAEC-F51B-4B58-91FB-E0C1E6F4B825}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLMenuEditor3U.dll">
+    <comClass clsid="{1D606579-F710-460A-B9E4-14D629D04664}" threadingModel = "Both" />
+    <comClass clsid="{23857555-CC3A-45CF-A8D5-1B2E8AD6F4AF}" threadingModel = "Both" />
+    <comClass clsid="{2D0E50D8-E15B-4F19-9DFE-AB9CF207C397}" threadingModel = "Both" />
+    <comClass clsid="{7237ADC9-B551-4970-8078-AFC1993F9721}" threadingModel = "Both" />
+    <comClass clsid="{A0742874-5DA1-442C-8371-86CDD7A418E7}" threadingModel = "Both" />
+    <comClass clsid="{AD76E105-2281-4D07-B46F-905EF8AA4611}" threadingModel = "Both" />
+    <comClass clsid="{DCB587FA-C1C3-416E-9763-870CA504E9B1}" threadingModel = "Both" />
+    <comClass clsid="{E90C8E50-A792-421D-AD82-96FA2BCEB912}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\ImageWrapper.dll">
+    <comClass clsid="{F660FBC0-5936-11DD-AE16-0800200C9A66}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\SysRipperU.dll">
+    <comClass clsid="{AC1D4572-5919-4EBE-AC30-0970BB0F8994}" threadingModel = "Both" />
+    <comClass clsid="{F6CF66BD-D173-4026-AB88-DC61D5033549}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\clqtsrc.ax">
+    <comClass clsid="{E41C6AFE-738D-4A56-957C-C352F41B3275}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLStreamParser.dll">
+    <comClass clsid="{72B76627-04A8-4716-8CE4-8A858FD92E31}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\idmf.ax">
+    <comClass clsid="{24857070-FC16-482C-BEF8-5E4AF27D8843}" threadingModel = "Both" />
+    <comClass clsid="{8AD76D38-C5D0-4900-9BE6-62E9D89BE1D3}" threadingModel = "Both" />
+    <comClass clsid="{C7BAF82A-78F2-4912-9554-FCEBCD95E0D0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\scenceDetect\CLScnDt.ax">
+    <comClass clsid="{782035D7-1B5F-4028-A310-7F6479F9D576}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLSubPic.ax">
+    <comClass clsid="{5CFC94EB-30F7-4BFF-A700-52D877EF3042}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\AuthorDVF.dll">
+    <comClass clsid="{B4AFBC00-6821-49DD-8D55-4862B2E9B7AB}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\StampEffect.ax">
+    <comClass clsid="{08D9B53A-5011-4656-98CB-4D4E148C51D4}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\MagicCut.dll">
+    <comClass clsid="{C5DE0948-8735-4855-B16D-0B342E0AC758}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\clmp3wrap.ax">
+    <comClass clsid="{4888CDC1-2616-4915-89A0-F17F65EEBE29}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\clm4splt.ax">
+    <comClass clsid="{A05CDF6C-287E-47A1-A407-A477A8A5FDCA}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\TemplateMgr3U.dll">
+    <comClass clsid="{02A48FBB-B382-40C7-9E20-1F407DE42FB5}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLTLMSplter.ax">
+    <comClass clsid="{B1AE2A80-E8EE-423F-B3B7-685028DA4345}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLVolumeMeter.ax">
+    <comClass clsid="{09125CF5-4A44-4225-86C5-62B708EAB617}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\EditingMgrWrapperU.dll">
+    <comClass clsid="{D77F43F5-40C2-455E-A61E-6C799C24A228}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\clm4muxer.ax">
+    <comClass clsid="{2A623A27-93A0-4D5C-A7AE-E95B3884A909}" threadingModel = "Both" />
+    <comClass clsid="{EC9026BE-2D8B-4762-9166-FD2356C2EADF}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\ppReader.ax">
+    <comClass clsid="{3B192398-C5D4-4297-8701-D0FE25DDC277}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\BREPlayerWrapperU.dll">
+    <comClass clsid="{1FC5A0CB-A2BF-49d9-B6BE-4E103CF787D3}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLImgUtility.dll">
+    <comClass clsid="{879F8437-39EC-496A-82C3-5EC1F4C9BD18}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\clditlyuy2.ax">
+    <comClass clsid="{DF59AC73-A7E3-4646-B300-41195D8BFE3D}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLTSInfo.ax">
+    <comClass clsid="{590C968C-0341-498C-A909-E3DD77157D6E}" threadingModel = "Both" />
+    <comClass clsid="{DA7C1C8E-4469-4E18-8D2D-B5927F20CC9E}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\clbytecounter.ax">
+    <comClass clsid="{BF7AF526-1F19-4ECD-AFBE-EC6D2846D85C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\Language.dll">
+    <comClass clsid="{9E86C086-CB85-4321-A4AD-075CEEE94E6C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLDVinf.ax">
+    <comClass clsid="{12FDA5D2-243F-4828-81CA-8925D13187B4}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\Sysripper\AuthorUTI.dll">
+    <comClass clsid="{13147E31-3DC9-4E12-8F64-C6710AA1153C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLEdtDemuxer.ax">
+    <comClass clsid="{67C2AAD7-7679-46A5-BB14-21BE2EDF4C9F}" threadingModel = "Both" />
+    <comClass clsid="{8A50CE0E-3E35-4C6F-829F-96BFCB8BAA0D}" threadingModel = "Both" />
+    <comClass clsid="{E5268094-D1B6-4DE3-A225-0237AA56B4E0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLStreamControl.dll">
+    <comClass clsid="{CBF85DB8-552E-4426-8C39-2C7B48683012}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLAudAna.dll">
+    <comClass clsid="{1702D859-D7BA-4E06-9E03-B10CB1458F64}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLBeatDetection.dll">
+    <comClass clsid="{D9F8E691-09A9-40c9-A238-3F6C07607CD9}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\PVRPlayerWrapperU.dll">
+    <comClass clsid="{20B0DBF0-373A-4FF1-A781-8DB1051DC4A3}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\realpack\CLRMFileWriter.ax">
+    <comClass clsid="{2ED5ADC3-1529-4FD5-962D-46F8638990C5}" threadingModel = "Both" />
+    <comClass clsid="{B2D998EA-EF07-40DB-B714-73B02DD2CC97}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLPipSwch.ax">
+    <comClass clsid="{26E4351C-C03D-424E-B3E5-5D8160243A94}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLTzan.ax">
+    <comClass clsid="{06E6F1FF-D93A-49D9-99D1-24B2897DAD55}" threadingModel = "Both" />
+    <comClass clsid="{97C65D2F-B7E3-4F79-9CDC-1BCF37BD1AD8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\BufferMgr.dll">
+    <comClass clsid="{82F55375-2F36-45FF-8E4E-524FFAEA5E7C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLVAudAna.dll">
+    <comClass clsid="{E8EF3A86-B792-4BFF-B158-25FCBC6CEDF9}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\CLM2VWriter.ax">
+    <comClass clsid="{6695E561-BF31-11D5-8C17-0050BA17CEE2}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLDVMrd.ax">
+    <comClass clsid="{60F95CF4-6605-41d4-9029-98986E55D189}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLSShot.ax">
+    <comClass clsid="{48DD174B-3C00-43A7-B2DC-80F92ACFDF8A}" threadingModel = "Both" />
+    <comClass clsid="{4F208081-712F-49CD-AEC8-67D72A9AC249}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\MOSShot.ax">
+    <comClass clsid="{AB3B2667-21F6-45ac-96F5-DB07C5483CB1}" threadingModel = "Both" />
+    <comClass clsid="{4217F89E-483A-4191-9C16-D74929BF4BF0}" threadingModel = "Both" />
+    <comClass clsid="{1721757F-5C3F-442d-BC7F-4B62833AD7A9}" threadingModel = "Both" />
+    <comClass clsid="{92588CB7-7A8B-4f50-B8EE-1F3C85876BB0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLDVBuffer.ax">
+    <comClass clsid="{58107D72-A488-453D-9240-246136C6F743}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\Sysripper\RipMVR.dll">
+    <comClass clsid="{042C3298-4790-4E9C-98C8-CC65629CBB8C}" threadingModel = "Both" />
+    <comClass clsid="{5A37AA4D-51D7-4978-BBD1-055105DB1445}" threadingModel = "Both" />
+    <comClass clsid="{CF319896-D407-48FE-A549-E241CAE9AD8A}" threadingModel = "Both" />
+    <comClass clsid="{D29E019C-62BA-42C4-9DC4-67292CE16B5F}" threadingModel = "Both" />
+    <comClass clsid="{F0A572E4-D658-4C4D-B6AC-A77F72FA0519}" threadingModel = "Both" />
+    <comClass clsid="{F23BF1D4-7F96-46B4-9BD9-CE831510CA06}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\DaVinci.dll">
+    <comClass clsid="{218BD3C5-F600-4C47-BEDB-964E2914DD71}" threadingModel = "Both" />
+    <comClass clsid="{43D1A493-5413-4D7D-B2E8-22B6FC543BBD}" threadingModel = "Both" />
+    <comClass clsid="{6853A2ED-6CDB-4AD5-B7EB-9F331C71F4BD}" threadingModel = "Both" />
+    <comClass clsid="{7D5BAB06-241D-4FF1-81A0-82466ACB20C8}" threadingModel = "Both" />
+    <comClass clsid="{AD3DD64E-A535-4533-ACAA-71025318F3E5}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\DiscMgrU.dll">
+    <comClass clsid="{3166ADD5-6EFD-45A2-95E4-3946E21C4DE4}" threadingModel = "Both" />
+    <comClass clsid="{4CD129D2-3C37-4FD9-8898-56D0895D11DE}" threadingModel = "Both" />
+    <comClass clsid="{75B94AFC-494C-431B-8148-FFFA479A5FAF}" threadingModel = "Both" />
+    <comClass clsid="{B2FE205B-2D69-4674-AF41-E3B0D5BF6C3C}" threadingModel = "Both" />
+    <comClass clsid="{DBCCE9A3-33A1-4A4C-AEF3-58B3DC49CD6A}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\Sysripper\CLMPEGVAnalyzer.ax">
+    <comClass clsid="{D4D6A9FD-427E-49A5-88F5-532035CE32A7}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\authoring\AuthorBAT.dll">
+    <comClass clsid="{0738C965-5304-42B3-8621-15F62DFC9EB2}" threadingModel = "Both" />
+    <comClass clsid="{29875DF3-50A1-45DC-88A7-46523BD6B342}" threadingModel = "Both" />
+    <comClass clsid="{32164CC8-105E-4823-8CAA-BAFED8F1F1B2}" threadingModel = "Both" />
+    <comClass clsid="{386B6CA2-E58D-4A5F-82F0-029C9AE3A71E}" threadingModel = "Both" />
+    <comClass clsid="{5F1A7B64-A4CD-43EF-BBE5-BD7EF0490560}" threadingModel = "Both" />
+    <comClass clsid="{5FAA8729-46DE-46A4-8CE3-D83E19EB27ED}" threadingModel = "Both" />
+    <comClass clsid="{5FC823B3-835B-4E2C-8435-049F22FDAF65}" threadingModel = "Both" />
+    <comClass clsid="{60C8B71D-3355-4360-ACE2-9158109C5ED1}" threadingModel = "Both" />
+    <comClass clsid="{77E46DCB-F6C3-41B2-A611-C1AAAACFF0EA}" threadingModel = "Both" />
+    <comClass clsid="{7C224040-B29C-492E-91E8-FCE1D08B4EFE}" threadingModel = "Both" />
+    <comClass clsid="{88BB9442-8612-4900-A315-0F916DD8E212}" threadingModel = "Both" />
+    <comClass clsid="{97F847AF-B747-475F-B336-A1EF7E91EAEA}" threadingModel = "Both" />
+    <comClass clsid="{9F4CBC2C-4741-413E-88B7-31FDC5869288}" threadingModel = "Both" />
+    <comClass clsid="{D528334C-CBFF-4331-A6A7-F04479A99918}" threadingModel = "Both" />
+    <comClass clsid="{D70F6675-2856-4A85-8A48-3CD446EA22BB}" threadingModel = "Both" />
+    <comClass clsid="{DE7FC230-6C95-49D1-8385-0C8FFEA8AFB1}" threadingModel = "Both" />
+    <comClass clsid="{F2FDE6C5-9605-40F3-8291-A89A5F18355F}" threadingModel = "Both" />
+    <comClass clsid="{FB9D908F-854C-4317-8F74-1A8FEAFE9959}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLAudFx.ax">
+    <comClass clsid="{3D5455E5-D8E8-4B4C-84AF-4703C5542042}" threadingModel = "Both" />
+    <comClass clsid="{DE8C8AF0-5F5D-40B2-83E8-827CAAAF825F}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLAudioRemix.dll">
+    <comClass clsid="{B56940AE-9AD5-4C38-AC6E-F1A7012B1F77}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\SEditorX\SE_CLSEditorSplitGraph.dll">
+    <comClass clsid="{5EADB0DE-E6EA-4BC4-9F32-4A76CE7F395C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\Sysripper\RipPVR.dll">
+    <comClass clsid="{1847DC29-8B8E-4915-BABA-C1E9FDBC5280}" threadingModel = "Both" />
+    <comClass clsid="{2728571C-370B-4A59-98F9-F692FBC34782}" threadingModel = "Both" />
+    <comClass clsid="{7BC893E6-E402-4A07-8B80-26282B46B7A3}" threadingModel = "Both" />
+    <comClass clsid="{7F0B47DF-CC69-4043-A5B4-46CDC5E3A12D}" threadingModel = "Both" />
+    <comClass clsid="{A4D33A18-6CB3-4953-A184-AFF24B138E51}" threadingModel = "Both" />
+    <comClass clsid="{F633C564-BA50-4632-9D13-AE75942421B8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderPack\CLAuRsmpl.ax">
+    <comClass clsid="{AB5B7BA7-437C-49C5-A223-7B2A7136235A}" threadingModel = "Both" />
+    <comClass clsid="{C0B8E363-F79C-4BCA-8C9E-797E5EB12B14}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\pdtee.ax">
+    <comClass clsid="{B715AA7B-2206-456A-8C3E-25F7C33AFFF2}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLSnapShot.ax">
+    <comClass clsid="{54BF7104-0624-48F0-9779-EE50B00D1C31}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLDVRecorder.dll">
+    <comClass clsid="{D41B2512-556F-4EFD-98BC-97B1CCE4608F}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\clgate.ax">
+    <comClass clsid="{4EB0A44F-E85E-47CC-BE18-7C3B0D69847A}" threadingModel = "Both" />
+  </file>
+  <file name = "climage.ax">
+    <comClass clsid="{61665621-5523-11D4-A717-80E5A24FE52B}" threadingModel = "Both" />
+    <comClass clsid="{C2D44141-7563-11D5-8C11-0050BA17CEE2}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\simba\CLPassSample.ax">
+    <comClass clsid="{39D521A3-96FC-4279-98B0-9E842F57A25C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\simba\CLDVSource.ax">
+    <comClass clsid="{21EEF074-61C2-4481-8552-30AD3EB38BBF}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\SingleFileTransCoder\CLSFTranscoder.dll">
+    <comClass clsid="{03B3DB6C-7A53-47F7-BF19-764CCDA95A6E}" threadingModel = "Both" />
+	<comClass clsid="{D1766224-4A30-4B5A-88C0-B1052C222600}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLCVD\clcvd.ax">
+    <comClass clsid="{8A0836E9-6E48-454d-8F68-507BC13F3D0B}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderpack\MFTWrpAAC.ax">
+    <comClass clsid="{3AA3A577-B842-46dc-A554-EA2D630592F3}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderpack\MFTWrpH264.ax">
+    <comClass clsid="{3B5E97E3-BC32-4d5f-9B84-6EFD126CC6DD}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderpack\MFTWrp.ax">
+    <comClass clsid="{3B310AD3-09B1-44C3-ABA3-545CC7E53BAA}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\mediacache\SrcIPCWrapper.ax">
+    <comClass clsid="{F7C573CD-8D53-43fd-B64D-8FF9AAA964BC}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLFLVSplitter.ax">
+    <comClass clsid="{9096F33C-FE92-44D0-8D41-C51BA7F7E39F}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\MKVComponent\CLMKVSplter.ax">
+    <comClass clsid="{D1FE9F62-5BFE-4b4a-AEE7-90D54E6F98F0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\recordingPack\CLEvr.dll">
+    <comClass clsid="{CF1B6162-4555-4998-822A-4262490654BF}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\encoderpack\CLVTrans.ax">
+    <comClass clsid="{C96E2457-1B27-427b-A5B2-88E9E199AC3B}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CES_StrokeWrapper.dll">
+    <comClass clsid="{B2C30CEC-F8B7-426d-BB5B-CF6BA43E4AAB}" threadingModel = "Both" />
+    <comClass clsid="{FA88F114-B68D-4f89-A592-333F7B103914}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\Composer.ax">
+    <comClass clsid="{88DED0A2-DCF5-492e-AA82-70417FFAB9E0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\Decomposer.ax">
+    <comClass clsid="{DAA31DC1-550C-4e01-BCEF-3F700E937559}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLFramerateConverter.ax">
+    <comClass clsid="{EC826CE6-7BDD-448a-B0EA-E61542BF7722}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\Picasso.dll">
+    <comClass clsid="{70B13456-D4CE-4635-BABE-BCAA440738FB}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CL3DDisplayTransform.ax">
+    <comClass clsid="{16D5E16E-2796-4b7c-A6C9-449DC15BA448}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLVidMix.ax">
+    <comClass clsid="{578F2350-7D68-4C52-AB6C-43DCA44A569A}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\DxGplugin\PDR_DxGplugin.dll">
+    <comClass clsid="{F0FF2567-52B9-4fb2-A284-8D2F73A124D8}" threadingModel = "Both" />
+  </file>
+  <file name = "CESdlls\CLZoetrope.ax">
+	<comClass clsid="{3D387E7D-9468-4cf8-8843-FC29BFF3C39B}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\Xiph-Open-Codecs-1.0\dsfFLACDecoder.dll">
+	<comClass clsid="{EE66A998-4E5C-4e23-A0F3-97C40D87EC48}" threadingModel = "Both" />
+	<comClass clsid="{DF9C0DC3-1924-4bfe-8DC1-1084453A0F8F}" threadingModel = "Both" />
+	<comClass clsid="{3913F0AB-E7ED-41c4-979B-1D1FDD983C07}" threadingModel = "Both" />
+	<comClass clsid="{2C409DB0-95BF-47ba-B0F5-587256F1EDCF}" threadingModel = "Both" />
+	<comClass clsid="{1CDC48AC-4C24-4b8b-982B-7007A29D83C4}" threadingModel = "Both" />
+	<comClass clsid="{77E3A6A3-2A24-43fa-B929-00747E4B560B}" threadingModel = "Both" />
+	<comClass clsid="{3376086C-D6F9-4ce4-8B89-33CD570106B5}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\Xiph-Open-Codecs-1.0\dsfOggDemux2.dll">
+	<comClass clsid="{60891713-C24F-4767-B6C9-6CA05B3338FC}" threadingModel = "Both" />
+	<comClass clsid="{95388704-162C-42a9-8149-C3577C12AAF9}" threadingModel = "Both" />
+	<comClass clsid="{43F0F818-10B0-4c86-B9F1-F6B6E2D33462}" threadingModel = "Both" />
+	<comClass clsid="{83D7F506-53ED-4f15-B6D8-7D8E9E72A918}" threadingModel = "Both" />
+	<comClass clsid="{90D6513C-A665-4b16-ACA7-B3D1D4EFE58D}" threadingModel = "Both" />
+	<comClass clsid="{30EB3AD8-B2DD-4f9a-9C25-845999B03476}" threadingModel = "Both" />
+	<comClass clsid="{30393ca2-c404-4744-a21e-90975700ea8f}" threadingModel = "Both" />
+	<comClass clsid="{3a2cf997-0aeb-4d3f-9846-b5db2ca4c80b}" threadingModel = "Both" />
+	<comClass clsid="{DD142C1E-0C1E-4381-A24E-0B2D80B6098A}" threadingModel = "Both" />
+	<comClass clsid="{C9361F5A-3282-4944-9899-6D99CDC5370B}" threadingModel = "Both" />
+	<comClass clsid="{EB5AED9C-8CD0-4c4b-B5E8-F5D10AD1314D}" threadingModel = "Both" />
+	<comClass clsid="{1F3EFFE4-0E70-47c7-9C48-05EB99E20011}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\Xiph-Open-Codecs-1.0\dsfVorbisDecoder.dll">
+	<comClass clsid="{A538F05F-DC08-4bf9-994F-18A86CCA6CC4}" threadingModel = "Both" />
+	<comClass clsid="{5C94FE86-B93B-467f-BFC3-BD6C91416F9B}" threadingModel = "Both" />
+	<comClass clsid="{8A0566AC-42B3-4ad9-ACA3-93B906DDF98A}" threadingModel = "Both" />
+	<comClass clsid="{8D2FD10B-5841-4a6b-8905-588FEC1ADED9}" threadingModel = "Both" />
+	<comClass clsid="{44E04F43-58B3-4de1-9BAA-8901F852DAE4}" threadingModel = "Both" />
+	<comClass clsid="{B36E107F-A938-4387-93C7-55E966757473}" threadingModel = "Both" />
+	<comClass clsid="{A4C6A887-7BD3-4b33-9A57-A3EB10924D3A}" threadingModel = "Both" />
+	<comClass clsid="{05A1D945-A794-44ef-B41A-2F851A117155}" threadingModel = "Both" />
+	<comClass clsid="{BFF86BE7-9E32-40EF-B200-7BCC7800CC72}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\Xiph-Open-Codecs-1.0\dsfSpeexDecoder.dll">
+	<comClass clsid="{ED79AEC0-68AD-4be6-B06E-B4D3C8101624}" threadingModel = "Both" />
+	<comClass clsid="{479038D2-57FF-41ee-B397-FB98199BF1E8}" threadingModel = "Both" />
+	<comClass clsid="{25A9729D-12F6-420e-BD53-1D631DC217DF}" threadingModel = "Both" />
+	<comClass clsid="{78701A27-EFB5-4157-9553-38A7854E3E81}" threadingModel = "Both" />
+	<comClass clsid="{7036C2FE-A209-464c-97AB-95B9260EDBF7}" threadingModel = "Both" />
+	<comClass clsid="{7605E26C-DE38-4b82-ADD8-FE2568CC0B25}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\Xiph-Open-Codecs-1.0\dsfNativeFLACSource.dll">
+	<comClass clsid="{6DDA37BA-0553-499a-AE0D-BEBA67204548}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLImageRetouch.dll">
+		<comClass clsid="{58529D7C-751A-47A9-982D-1560342ECB14}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLCDR_InterOpWrapper.ax">
+    <comClass clsid="{31FC0CA8-4A02-4D2F-B526-B82213182A6B}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\MKVComponent\CLMKVMuxer.ax">
+    <comClass clsid="{E7BC1644-B268-4f9c-9334-4F73A913A988}" threadingModel = "Both" />
+  </file>      
+  <file name = "runtime\magicModule\CLMulCam.dll">
+    <comClass clsid="{70D90D40-B123-4bc2-AF35-A96482530C5F}" threadingModel = "Both" />
+    <comClass clsid="{6BBDD5A4-9632-43ae-8779-9E5180351FDC}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLSubtitleDumper.ax">
+    <comClass clsid="{151DF099-4BBA-4f1a-8B38-6CAC0AB9D7CE}" threadingModel = "Both" />
+  </file>    
+  <file name = "runtime\CES\CLSubtitleSrcFilter.ax">
+    <comClass clsid="{2B131B94-CE4D-4ef6-B169-DA3FC7D304D8}" threadingModel = "Both" />
+  </file>  
+  <file name = "runtime\authoring\CLSIImage.ax">
+    <comClass clsid="{97EB365C-569C-4bc7-8A6D-A99B74CA733A}" threadingModel = "Both" />
+    <comClass clsid="{748879B7-BC3E-47a1-9CF2-CC0DA5ECDCA1}" threadingModel = "Both" />
+    <comClass clsid="{4E530493-8E46-4182-B6FA-4C2047A5064E}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLMFSourceReader.ax">
+    <comClass clsid="{3AA3A577-B842-46dc-A554-EA2D630592FF}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\MotionTracking\CLMotionTrack.ax">
+    <comClass clsid="{8E9B88E6-A903-4CF3-9C7C-6DCF08E34209}" threadingModel = "Both" />
+    <comClass clsid="{52E85F0B-B2D9-44F3-AB44-EE7656994624}" threadingModel = "Both" />
+  </file>
+  <file name = "CESdlls\LensCorrection.ax">
+    <comClass clsid="{B25333EA-0773-4A8C-A21C-01DB068F0CE1}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLFLACSource.ax">
+    <comClass clsid="{DEC3460D-DA95-4d8a-8E43-557D2D8D972E}" threadingModel = "Both" />
+  </file>
+  <file name = "CESdlls\CLImageCodec.dll">
+    <comClass clsid="{8D8515B1-CF4F-48FB-8DF0-0E48482EF05E}" threadingModel = "Both" />
+	<comClass clsid="{CFA318CE-DD97-4385-ACF0-ECAE7A4DB2A8}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\360\CLCamera360Transform.ax">
+    <comClass clsid="{71FC0CA8-4B02-4d2f-c526-B82213182A6B}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\360\Camera360FrameRender.dll">
+    <comClass clsid="{C090BEE1-905A-4A0B-9BB5-0FC22AFF18F4}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\360\CLCamera360EVRPresenter.dll">
+    <comClass clsid="{A9BAC24C-3B9C-4D5D-9D71-BE4F6BB91ADE}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLMFWrapperSplitter.dll">
+    <comClass clsid="{595CF96C-3C5E-40B8-B723-A9F8256A3DB1}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLImageSourceReader.ax">
+    <comClass clsid="{1D99661C-3066-4ACE-847F-BA3F8B653D7B}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\360\CL360VideoStabilizer.dll">
+    <comClass clsid="{40DCB9E7-0B4E-4B01-9112-FF3F4BA20B36}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\360\CLCamera360VideoStabilizer.dll">
+    <comClass clsid="{295B970D-2C50-40F4-AAAC-D2463E5A7D2D}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\360\CLEVRMixer.dll">
+    <comClass clsid="{E295BC28-8641-48CC-9015-78AF8206A5DC}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\CLAudioDucking.dll">
+    <comClass clsid="{6DB58304-CCB5-431F-A6AC-3F34B2CA26D4}" threadingModel = "Both" />
+    <comClass clsid="{AF165CF4-B199-4A8D-8CBE-83A298DCFE7D}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\D3DUtility\D3DUIDrawLayer.dll">
+    <comClass clsid="{9721D28C-A549-4D7C-9943-B119DADD7095}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\LUT.ax">
+    <comClass clsid="{AA7B0FE5-955D-4f69-A55F-47B38CC0CC79}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\magicModule\AudioEffectEngine\CLAudFxMgr.dll">
+    <comClass clsid="{AE832A45-8AB6-4a9a-B2DE-7B5980C39442}" threadingModel = "Both" />
+    <comClass clsid="{CAD2E500-2459-4266-8D51-EFDE0A2AEA79}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLAudFxNv.ax">
+    <comClass clsid="{A764F253-A61C-4CD2-9591-1481339F14D7}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CesAudioEffectManager.dll">
+    <comClass clsid="{D9F38E45-6C91-426A-8954-B6071A1629C7}" threadingModel = "Both" />
+    <comClass clsid="{C6B17461-6A01-4BE8-B1EC-CEDD99D43C5E}" threadingModel = "Both" />
+    <comClass clsid="{0A4FAD82-3DE3-41B8-8850-4DE3C4EEFA60}" threadingModel = "Both" />
+    <comClass clsid="{841A3EBF-57B9-4DA0-A6E9-2938E9CCF0DC}" threadingModel = "Both" />
+    <comClass clsid="{4145AB16-4AD3-426D-B2BB-099C08693074}" threadingModel = "Both" />
+	<comClass clsid="{577E925F-9903-4EF9-8FA6-F188DDA059CF}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CESDSSrcFilter.ax">
+    <comClass clsid="{E8B3608D-31D0-455d-9CD7-EFB26447782C}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLSeqImageDumper.ax">
+    <comClass clsid="{03A00A49-4D81-47DE-829D-A9C1E5801A30}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CESMediaSource.dll">
+    <comClass clsid="{354D4557-798F-4209-BCCC-ABE62A3F6CC0}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLAudioFillGapTransform.ax">
+    <comClass clsid="{0D15DB4E-F07D-4255-AEB3-E569BF69B956}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLMFSourceDT.dll">
+    <comClass clsid="{6BED3CF8-B7D7-4A08-8FC0-26316E08E9B8}" threadingModel = "Both" />
+  </file>
+  <file name = "CESdlls\CLSTNetTransform.ax">
+    <comClass clsid="{EA806617-AA04-4642-9990-F8679E5B82A3}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\decoderPack\CLMXFSplter.ax">
+    <comClass clsid="{E97AA91B-C591-46A9-8F0E-7C7CB507EB5A}" threadingModel = "Both" />
+  </file>
+  <file name = "CESdlls\CES_DirectWriteTitle.dll">
+    <comClass clsid="{90B4CCF3-55EA-4346-B4BB-310E688FEE6F}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\CLTrueColorsTransform.ax">
+    <comClass clsid="{43B28D77-C930-4239-A39C-F67212CEF4BA}" threadingModel = "Both" />
+  </file>
+  <file name = "CESdlls\CESGradient.dll">
+    <comClass clsid="{CE785E49-CABD-4785-A1A9-7A9D8B32E4F4}" threadingModel = "Both" />
+  </file>
+      <file name = "runtime\mediacache\CLCustomSourceReader.ax">
+    <comClass clsid="{DDEDDAEB-EA77-4B5E-AD44-49135F168490}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\CES\NVVideoEffectFilter.ax">
+    <comClass clsid="{D17DEAD1-58C6-4376-8283-25A2D61869AB}" threadingModel = "Both" />
+  </file>
+   <file name = "CESdlls\CESObjSegmenter.dll">
+    <comClass clsid="{D41C598D-F8BD-4049-ADC4-DAF223DDF3BB}" threadingModel = "Both" />
+  </file>
+   <file name = "CESdlls\CESMetaDataMgr.dll">
+    <comClass clsid="{5E58D1F3-F3E6-4159-B6AD-C28F637317CB}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\SampleAnalyze\UI_STTAnalyze.dll">
+    <comClass clsid="{9eab39d0-00bc-436d-9f8d-ff70648c0204}" threadingModel = "Both" />
+  </file>
+  <file name = "runtime\SampleAnalyze\CESAudioAnalyzeRenderer.dll">
+    <comClass clsid="{A65A31D8-9A79-49BC-937D-170A0B4F38A9}" threadingModel = "Both" />
+  </file>
+ </assembly>

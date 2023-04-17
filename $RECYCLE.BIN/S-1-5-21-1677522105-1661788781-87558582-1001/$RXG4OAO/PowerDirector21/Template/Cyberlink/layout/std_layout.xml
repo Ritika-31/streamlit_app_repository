@@ -1,0 +1,108 @@
+<layout>
+  <MENULAYOUTLIST tvType="PAL">
+    <MENULAYOUT ID="1" width="720" height="405" TextMode="FALSE" buttons="6">
+      <TITLE left="269" top="31" width="317" height="55" align="LEFT" valign="MIDDLE">
+        <CONTROLPOINT ID="1" left="270" top="31" />
+        <CONTROLPOINT ID="2" left="586" top="31" />
+        <CONTROLPOINT ID="3" left="586" top="87" />
+        <CONTROLPOINT ID="4" left="270" top="87" />
+      </TITLE>
+      <BUTTON ID="1" left="141" top="72" width="124" height="122">
+        <CONTROLPOINT ID="1" left="142" top="72" />
+        <CONTROLPOINT ID="2" left="266" top="72" />
+        <CONTROLPOINT ID="3" left="266" top="195" />
+        <CONTROLPOINT ID="4" left="142" top="195" />
+        <CAPTION left="170" top="180" width="123" height="24" align="LEFT" valign="MIDDLE">
+          <CONTROLPOINT ID="1" left="170" top="180" />
+          <CONTROLPOINT ID="2" left="294" top="180" />
+          <CONTROLPOINT ID="3" left="294" top="204" />
+          <CONTROLPOINT ID="4" left="170" top="204" />
+        </CAPTION>
+      </BUTTON>
+      <BUTTON ID="2" left="300" top="70" width="124" height="125">
+        <CONTROLPOINT ID="1" left="300" top="70" />
+        <CONTROLPOINT ID="2" left="424" top="70" />
+        <CONTROLPOINT ID="3" left="424" top="196" />
+        <CONTROLPOINT ID="4" left="300" top="196" />
+        <CAPTION left="329" top="183" width="129" height="25" align="LEFT" valign="MIDDLE">
+          <CONTROLPOINT ID="1" left="330" top="183" />
+          <CONTROLPOINT ID="2" left="458" top="183" />
+          <CONTROLPOINT ID="3" left="458" top="208" />
+          <CONTROLPOINT ID="4" left="330" top="208" />
+        </CAPTION>
+      </BUTTON>
+      <BUTTON ID="3" left="452" top="70" width="125" height="125">
+        <CONTROLPOINT ID="1" left="452" top="70" />
+        <CONTROLPOINT ID="2" left="577" top="70" />
+        <CONTROLPOINT ID="3" left="577" top="196" />
+        <CONTROLPOINT ID="4" left="452" top="196" />
+        <CAPTION left="479" top="183" width="123" height="25" align="LEFT" valign="MIDDLE">
+          <CONTROLPOINT ID="1" left="479" top="183" />
+          <CONTROLPOINT ID="2" left="602" top="183" />
+          <CONTROLPOINT ID="3" left="602" top="208" />
+          <CONTROLPOINT ID="4" left="479" top="208" />
+        </CAPTION>
+      </BUTTON>
+      <BUTTON ID="4" left="142" top="204" width="125" height="126">
+        <CONTROLPOINT ID="1" left="143" top="204" />
+        <CONTROLPOINT ID="2" left="268" top="204" />
+        <CONTROLPOINT ID="3" left="268" top="330" />
+        <CONTROLPOINT ID="4" left="143" top="330" />
+        <CAPTION left="172" top="318" width="128" height="24" align="LEFT" valign="MIDDLE">
+          <CONTROLPOINT ID="1" left="173" top="318" />
+          <CONTROLPOINT ID="2" left="301" top="318" />
+          <CONTROLPOINT ID="3" left="301" top="342" />
+          <CONTROLPOINT ID="4" left="173" top="342" />
+        </CAPTION>
+      </BUTTON>
+      <BUTTON ID="5" left="299" top="204" width="126" height="127">
+        <CONTROLPOINT ID="1" left="299" top="204" />
+        <CONTROLPOINT ID="2" left="425" top="204" />
+        <CONTROLPOINT ID="3" left="425" top="332" />
+        <CONTROLPOINT ID="4" left="299" top="332" />
+        <CAPTION left="329" top="320" width="128" height="25" align="LEFT" valign="MIDDLE">
+          <CONTROLPOINT ID="1" left="330" top="320" />
+          <CONTROLPOINT ID="2" left="458" top="320" />
+          <CONTROLPOINT ID="3" left="458" top="345" />
+          <CONTROLPOINT ID="4" left="330" top="345" />
+        </CAPTION>
+      </BUTTON>
+      <BUTTON ID="6" left="455" top="206" width="127" height="125">
+        <CONTROLPOINT ID="1" left="456" top="206" />
+        <CONTROLPOINT ID="2" left="583" top="206" />
+        <CONTROLPOINT ID="3" left="583" top="332" />
+        <CONTROLPOINT ID="4" left="456" top="332" />
+        <CAPTION left="480" top="320" width="100" height="25" align="LEFT" valign="MIDDLE">
+          <CONTROLPOINT ID="1" left="481" top="320" />
+          <CONTROLPOINT ID="2" left="581" top="320" />
+          <CONTROLPOINT ID="3" left="581" top="345" />
+          <CONTROLPOINT ID="4" left="481" top="345" />
+        </CAPTION>
+      </BUTTON>
+      <PREVPAGE left="304" top="350" width="42" height="40" ID="98">
+        <CONTROLPOINT ID="1" left="305" top="351" />
+        <CONTROLPOINT ID="2" left="346" top="351" />
+        <CONTROLPOINT ID="3" left="346" top="391" />
+        <CONTROLPOINT ID="4" left="305" top="391" />
+      </PREVPAGE>
+      <NEXTPAGE left="349" top="349" width="42" height="42" ID="99">
+        <CONTROLPOINT ID="1" left="350" top="350" />
+        <CONTROLPOINT ID="2" left="391" top="350" />
+        <CONTROLPOINT ID="3" left="391" top="392" />
+        <CONTROLPOINT ID="4" left="350" top="392" />
+      </NEXTPAGE>
+      <HOMEPAGE left="394" top="349" width="43" height="41" ID="100">
+        <CONTROLPOINT ID="1" left="395" top="350" />
+        <CONTROLPOINT ID="2" left="438" top="350" />
+        <CONTROLPOINT ID="3" left="438" top="390" />
+        <CONTROLPOINT ID="4" left="395" top="390" />
+      </HOMEPAGE>
+      <FIRSTPAGE left="260" top="350" width="42" height="42" ID="97">
+        <CONTROLPOINT ID="1" left="262" top="351" />
+        <CONTROLPOINT ID="2" left="302" top="351" />
+        <CONTROLPOINT ID="3" left="302" top="392" />
+        <CONTROLPOINT ID="4" left="262" top="392" />
+      </FIRSTPAGE>
+    </MENULAYOUT>
+  </MENULAYOUTLIST>
+</layout>

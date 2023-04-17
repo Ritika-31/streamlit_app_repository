@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language><CATEGORY>
+<L from="Frames" to="フレーム"/>
+<L from="Motion Objects" to="動くオブジェクト"/>
+<L from="Static Objects" to="静止オブジェクト"/>
+<L from="General" to="一般"/>
+<L from="Animated Object" to="アニメーション"/>
+<L from="Multiply Frame" to="複合フレーム"/>
+<L from="Particle Frame" to="パーティクル フレーム"/>
+<L from="Social Media" to="ソーシャル メディア"/>
+<L from="Travel" to="旅行"/>
+<L from="Sports" to="スポーツ"/>
+<L from="Romance" to="ロマンス"/>
+<L from="Tripod Cover" to="トライポッド カバー"/>
+<L from="Sporty" to="スポーティー"/>
+<L from="Shape" to="シェイプ"/>
+</CATEGORY>
+<ALIAS>
+<L from="Target sight" to="ターゲット"/>
+<L from="Baby 001" to="赤ちゃん 001"/>
+<L from="Baby 002" to="赤ちゃん 002"/>
+<L from="Birthday 001" to="誕生日 001"/>
+<L from="Birthday 002" to="誕生日 002"/>
+<L from="Birthday 003" to="誕生日 003"/>
+<L from="Birthday 004" to="誕生日 004"/>
+<L from="Birthday 005" to="誕生日 005"/>
+<L from="Birthday 006" to="誕生日 006"/>
+<L from="Party 001" to="パーティー 001"/>
+<L from="Record" to="録画"/>
+<L from="Romance 001" to="ロマンス 001"/>
+<L from="Romance 002" to="ロマンス 002"/>
+<L from="Romance 003" to="ロマンス 003"/>
+<L from="Romance 004" to="ロマンス 004"/>
+<L from="Spring 001" to="春 001"/>
+<L from="Travel 001" to="旅行 001"/>
+<L from="Travel 002" to="旅行 002"/>
+<L from="Travel 003" to="旅行 003"/>
+<L from="Travel 004" to="旅行 004"/>
+<L from="Wedding 001" to="結婚式 001"/>
+<L from="Wedding 002" to="結婚式 002"/>
+<L from="Wedding 003" to="結婚式 003"/>
+<L from="Christmas 001" to="クリスマス 001"/>
+<L from="Crow" to="カラス"/>
+<L from="Stars" to="星"/>
+<L from="Balloon - blue" to="風船 - 青"/>
+<L from="Balloon - red" to="風船 - 赤"/>
+<L from="Boom" to="ブーム"/>
+<L from="Rubber ducky" to="アヒル"/>
+<L from="Kiss" to="キス"/>
+<L from="Zap" to="バーン"/>
+<L from="Zzzzz" to="Zzzzz"/>
+<L from="Black eye" to="目の周りのあざ"/>
+<L from="Candle" to="キャンドル"/>
+<L from="Clock" to="時計"/>
+<L from="Crown 001" to="王冠 001"/>
+<L from="Crown 003" to="王冠 003"/>
+<L from="Crown 002" to="王冠 002"/>
+<L from="Eye mask" to="アイマスク"/>
+<L from="Cartoon eyes" to="目"/>
+<L from="Gift" to="ギフト"/>
+<L from="Hypnotize Glasses" to="催眠メガネ"/>
+<L from="Top hat" to="シルクハット"/>
+<L from="Lines" to="線"/>
+<L from="Lion" to="ライオン"/>
+<L from="Orchids" to="蘭"/>
+<L from="Reindeer" to="トナカイ"/>
+<L from="Roses" to="バラ"/>
+<L from="Moustache" to="口ひげ"/>
+<L from="Scar" to="傷"/>
+<L from="Sign - danger" to="標識 - 危険"/>
+<L from="Sign - no" to="標識 - 禁止"/>
+<L from="Sign - stop" to="標識 - 停止"/>
+<L from="Magic wand" to="魔法の杖"/>
+<L from="Sunglasses 001" to="サングラス 001"/>
+<L from="Sunglasses 002" to="サングラス 002"/>
+<L from="Teddybear" to="クマのぬいぐるみ"/>
+<L from="Wig 001" to="かつら 001"/>
+<L from="Wig 002" to="かつら 002"/>
+<L from="Wig 003" to="かつら 003"/>
+<L from="Wig 004" to="かつら 004"/>
+<L from="Wine glass" to="ワイングラス"/>
+<L from="Angry" to="怒り"/>
+<L from="Tears" to="涙"/>
+<L from="Santa hat" to="サンタの帽子"/>
+<L from="Hypnotize glasses" to="催眠メガネ"/>
+<L from="Teddy bear" to="クマのぬいぐるみ"/>
+<L from="Autumn" to="秋"/>
+<L from="Winter" to="冬"/>
+<L from="Firefly" to="蛍"/>
+<L from="Hot water" to="ホット ウォーター"/>
+<L from="Cherry Blossoms" to="桜"/>
+<L from="Lighting" to="稲妻"/>
+<L from="Star Trail 01" to="キラキラ星 01"/>
+<L from="Star Trail 02" to="キラキラ星 02"/>
+<L from="Fantasy" to="ファンタジー"/>
+<L from="Fireworks" to="花火"/>
+<L from="Graduation" to="卒業"/>
+<L from="Blue Bubble" to="ブルー バブル"/>
+<L from="Crystal Ball" to="クリスタル ボール"/>
+<L from="Fireplace" to="暖炉"/>
+<L from="Snow Tree" to="スノー ツリー"/>
+<L from="Basketball" to="バスケットボール"/>
+<L from="Love" to="ラブ"/>
+<L from="Falling Text" to="落下文字"/>
+<L from="HotSpring" to="温泉"/>
+<L from="Flash Light" to="閃光"/>
+<L from="01_Bulb" to="01_電球"/>
+<L from="01_Star" to="01_星"/>
+<L from="02_Light" to="02_光"/>
+<L from="03_Flare" to="03_フレア"/>
+<L from="04_Ink" to="04_インク"/>
+<L from="05_Bubble" to="05_泡"/>
+<L from="06_Music" to="06_音楽"/>
+<L from="07_Balloon" to="07_風船"/>
+<L from="08_Cloud" to="08_雲"/>
+<L from="09_Snow" to="09_雪"/>
+<L from="10_Flower" to="10_花"/>
+<L from="11_Dandelion" to="11_タンポポ"/>
+<L from="12_Sea" to="12_海"/>
+<L from="13_Travel" to="13_旅行"/>
+<L from="14_Birthday" to="14_誕生日"/>
+<L from="15_Wedding" to="15_結婚式"/>
+<L from="16_Kid" to="16_子供"/>
+<L from="17_Romance" to="17_ロマンス"/>
+<L from="18_Sky" to="18_空"/>
+<L from="Candles" to="キャンドル"/>
+<L from="Dialog_01" to="会話_01"/>
+<L from="Dialog_02" to="会話_02"/>
+<L from="Dialog_03" to="会話_03"/>
+<L from="Dialog_04" to="会話_04"/>
+<L from="Dialog_05" to="会話_05"/>
+<L from="Dialog_06" to="会話_06"/>
+<L from="Dialog_07" to="会話_07"/>
+<L from="Dialog_08" to="会話_08"/>
+<L from="Dialog_09" to="会話_09"/>
+<L from="Baby_01" to="赤ちゃん_01"/>
+<L from="Baby_02" to="赤ちゃん_02"/>
+<L from="Baby_03" to="赤ちゃん_03"/>
+<L from="Baby_04" to="赤ちゃん_04"/>
+<L from="Baby_05" to="赤ちゃん_05"/>
+<L from="Baby_06" to="赤ちゃん_06"/>
+<L from="Travel_01" to="旅行_01"/>
+<L from="Travel_02" to="旅行_02"/>
+<L from="Travel_03" to="旅行_03"/>
+<L from="Travel_04" to="旅行_04"/>
+<L from="Travel_05" to="旅行_05"/>
+<L from="Travel_06" to="旅行_06"/>
+<L from="Travel_07" to="旅行_07"/>
+<L from="Travel_08" to="旅行_08"/>
+<L from="Travel_09" to="旅行_09"/>
+<L from="Travel_10" to="旅行_10"/>
+<L from="Wedding_01" to="結婚式_01"/>
+<L from="Wedding_02" to="結婚式_02"/>
+<L from="Wedding_03" to="結婚式_03"/>
+<L from="Wedding_04" to="結婚式_04"/>
+<L from="Wedding_05" to="結婚式_05"/>
+<L from="Wedding_06" to="結婚式_06"/>
+<L from="Party_01" to="パーティー_01"/>
+<L from="Party_02" to="パーティー_02"/>
+<L from="Party_03" to="パーティー_03"/>
+<L from="Party_04" to="パーティー_04"/>
+<L from="Party_05" to="パーティー_05"/>
+<L from="Birthday_01" to="誕生日_01"/>
+<L from="Birthday_02" to="誕生日_02"/>
+<L from="Birthday_03" to="誕生日_03"/>
+<L from="Birthday_04" to="誕生日_04"/>
+<L from="Birthday_05" to="誕生日_05"/>
+<L from="Birthday_06" to="誕生日_06"/>
+<L from="Clover" to="クローバー"/>
+<L from="Coins" to="コイン"/>
+<L from="Dandelion" to="タンポポ"/>
+<L from="Fire" to="炎"/>
+<L from="Fire02" to="炎2"/>
+<L from="Fly Fog" to="霧"/>
+<L from="Rain" to="雨"/>
+<L from="Smoke" to="煙"/>
+<L from="Confetti-A" to="紙吹雪-A"/>
+<L from="Effect-A" to="エフェクト-A"/>
+<L from="Maple" to="モミジ"/>
+<L from="Butterfly" to="蝶"/>
+<L from="Beach" to="ビーチ"/>
+<L from="Gift" to="ギフト"/>
+<L from="Flower" to="花"/>
+<L from="Camera" to="カメラ"/>
+<L from="Summer" to="夏"/>
+<L from="Cupcake" to="カップケーキ"/>
+<L from="Elk" to="エルク"/>
+<L from="Candy" to="キャンディー"/>
+<L from="Confetti" to="紙吹雪"/>
+<L from="Ribbons" to="リボン"/>
+<L from="Star Trails" to="スター トレイル"/>
+<L from="Fairy Dust" to="フェアリー ダスト"/>
+<L from="Feathers" to="羽"/>
+<L from="Firework" to="花火"/>
+<L from="Fog" to="フォグ"/>
+<L from="Neon" to="ネオン"/>
+<L from="Sakura" to="サクラ"/>
+<L from="Snow" to="雪"/>
+<L from="Action" to="アクション"/>
+<L from="Bird" to="鳥"/>
+<L from="Bomb" to="爆弾"/>
+<L from="Countdown" to="カウントダウン"/>
+<L from="Global" to="グローバル"/>
+<L from="Magic" to="マジック"/>
+<L from="Target" to="ターゲット"/>
+<L from="Comet" to="彗星"/>
+<L from="Cycle" to="サイクル"/>
+<L from="Heart" to="ハート"/>
+<L from="Wave" to="ウェーブ"/>
+<L from="Planet" to="惑星"/>
+<L from="PDR12_FRAME_PHOTOFRAME" to="フォト フレーム"/>
+<L from="PDR12_Frame_Tree_Reduce" to="フレーム ツリー"/>
+<L from="Multi-frame2" to="マルチフレーム 2"/>
+<L from="Around the World" to="アラウンド ザ ワールド"/>
+<L from="Film Projector" to="フィルム プロジェクター"/>
+<L from="Film Strip" to="フィルム ストリップ"/>
+<L from="Blooming 1" to="ブルーミング 1"/>
+<L from="Gallery" to="ギャラリー"/>
+<L from="Polaroid Tree" to="ポラロイド ツリー"/>
+<L from="Geo Tag" to="ジオ タグ"/>
+<L from="Las Vegas Sign" to="ラス ベガス サイン"/>
+<L from="Lens Flare 1" to="レンズ フレア 1"/>
+<L from="Lens Flare 2" to="レンズ フレア 2"/>
+<L from="Lens Flare 3" to="レンズ フレア 3"/>
+<L from="Lens Flare 4" to="レンズ フレア 4"/>
+<L from="Lens Flare 5" to="レンズ フレア 5"/>
+<L from="Lens Flare 6" to="レンズ フレア 6"/>
+<L from="Lens Flare 7" to="レンズ フレア 7"/>
+<L from="Like" to="いいね!"/>
+<L from="Versus 1" to="バーサス 1"/>
+<L from="Versus 2" to="バーサス 2"/>
+<L from="Magic Book" to="マジック ブック"/>
+<L from="Two Tiered" to="二重"/>
+<L from="Blooming 2" to="ブルーミング 2"/>
+<L from="Popcorn" to="ポップコーン"/>
+<L from="Spotlight" to="スポットライト"/>
+<L from="Henna Tattoo" to="ヘナ タトゥー"/>
+<L from="Record Player" to="レコード プレーヤー"/>
+<L from="Audio Level Meter" to="オーディオ レベル メーター"/>
+<L from="Pinhole" to="ピンホール"/>
+<L from="MTV 3" to="MTV 3"/>
+<L from="MTV 2" to="MTV 2"/>
+<L from="Hail Storm" to="ヘイル ストーム"/>
+<L from="Versus" to="バーサス"/>
+<L from="Flared Fashion" to="フレアー ファッション"/>
+<L from="Video Player" to="ビデオ プレーヤー"/>
+<L from="Movie still" to="スチル ムービー"/>
+<L from="MTV 1" to="MTV 1"/>
+<L from="Framed Window" to="フレーム ウィンドウ"/>
+<L from="Sound of Music" to="サウンド オブ ミュージック"/>
+<L from="Cards" to="カード"/>
+<L from="Stardust" to="スターダスト"/>
+<L from="Pixie Dust" to="ピクシー ダスト"/>
+<L from="Prism" to="プリズム"/>
+<L from="City Skyline" to="シティー スカイライン"/>
+<L from="Eiffel Tower" to="エッフェル塔"/>
+<L from="Flowers" to="花"/>
+<L from="Flowers 2" to="花 2"/>
+<L from="Flowers 3" to="花 3"/>
+<L from="Flowers 4" to="花 4"/>
+<L from="Hot Air Balloon" to="熱気球"/>
+<L from="Chicklings" to="レンリソウ"/>
+<L from="Birds on a Wire" to="電線の鳥"/>
+<L from="Village" to="村"/>
+<L from="Postage Stamp" to="切手"/>
+<L from="Pink Party" to="ピンク パーティー"/>
+<L from="Painted Tree" to="木の絵画"/>
+<L from="Pastels" to="パステル"/>
+<L from="Heart 1" to="ハート 1"/>
+<L from="Heart 2" to="ハート 2"/>
+<L from="Tree Line" to="ツリー ライン"/>
+<L from="All Over the World" to="ワールド"/>
+<L from="Camera Focus" to="カメラ フォーカス"/>
+<L from="Level" to="レベル"/>
+<L from="Like" to="いいね!"/>
+<L from="Passport Stamps" to="パスポート スタンプ"/>
+<L from="Tropical Island" to="トロピカル アイランド"/>
+<L from="Time" to="時間"/>
+<L from="Travel Stuff" to="旅行荷物"/>
+<L from="Heartbeats" to="鼓動"/>
+<L from="Social Media Talk" to="ソーシャル メディア トーク"/>
+<L from="Tracer" to="トレーサー"/>
+<L from="Airplanes" to="飛行機"/>
+<L from="Earth Launch" to="打ち上げ"/>
+<L from="Social Media Action" to="ソーシャル メディア アクション"/>
+<L from="Diamonds" to="ダイヤモンド"/>
+<L from="Triangles" to="三角形"/>
+<L from="Xs and Os" to="Xs ＆ Os"/>
+<L from="Airport Baggage" to="空港荷物"/>
+<L from="Lots of Likes" to="たくさんのいいね!"/>
+<L from="Art" to="アート"/>
+<L from="Bicycle" to="自転車"/>
+<L from="Gyroscope" to="ジャイロスコープ"/>
+<L from="Road Trip" to="旅行"/>
+<L from="Stamp" to="切手"/>
+<L from="Subway Line" to="地下鉄路線図"/>
+<L from="Butterflies" to="蝶"/>
+<L from="Geo Tags" to="ジオ タグ"/>
+<L from="Hearts" to="ハート"/>
+<L from="Love Balloons" to="バルーン"/>
+<L from="Love Bubbles" to="バブル"/>
+<L from="Shards" to="かけら"/>
+<L from="Travel Map" to="トラベル マップ"/>
+<L from="Extreme Altimeter" to="エクストリーム高度計"/>
+<L from="Extreme Skydive" to="エクストリーム スカイダイビング"/>
+<L from="Extreme Throttle" to="エクストリーム スロットル"/>
+<L from="Extreme Arrows" to="エクストリーム アロー"/>
+<L from="Extreme Cursors" to="エクストリーム カーソル"/>
+<L from="Extreme Diamonds" to="エクストリーム ダイヤモンド"/>
+<L from="Linear Circle" to="リニア サークル"/>
+<L from="Linear Dust" to="リニア ダスト"/>
+<L from="Pixels" to="ピクセル"/>
+<L from="Wedding Gold Dust" to="ウェディング ゴールド 出すと"/>
+<L from="Wedding Hearts 1" to="ウェディング ハート 1"/>
+<L from="Wedding Hearts 2" to="ウェディング ハート 2"/>
+<L from="On Air" to="オンエア"/>
+<L from="Turntable" to="ターンテーブル"/>
+<L from="Waveform" to="波形"/>
+<L from="Wedding 1" to="ウェディング 1"/>
+<L from="Wedding 2" to="ウェディング 2"/>
+<L from="Wedding 3" to="ウェディング 3"/>
+<L from="Tripod Cover CyberLink" to="トライポッド カバー CyberLink"/>
+<L from="Tripod Cover Diamond" to="トライポッド カバー ダイヤモンド"/>
+<L from="Tripod Cover PowerDirector" to="トライポッド カバー PowerDirector"/>
+<L from="Tripod Cover Text Dark" to="トライポッド カバー テキスト (暗)"/>
+<L from="Tripod Cover Text Sun" to="トライポッド カバー テキスト (明)"/>
+<L from="Digital Confetti 2" to="デジタル紙吹雪 2"/>
+<L from="Speed lines" to="スピード ライン"/>
+<L from="Diamond Grid" to="ひし形グリッド"/>
+<L from="Digital Fireworks" to="デジタル花火"/>
+<L from="Contour lines" to="コンター ライン"/>
+<L from="Extreme Squares" to="エクストリーム スクエア"/>
+<L from="RPM" to="RPM"/>
+<L from="Parks" to="パーク"/>
+<L from="Goal" to="ゴール"/>
+<L from="Flower 5" to="花 5"/>
+<L from="Sailing" to="航海"/>
+<L from="Tire Tracks" to="タイヤ跡"/>
+<L from="Cloud Frame" to="クラウド フレーム"/>
+<L from="Vines" to="バインズ"/>
+<L from="Coffee Frame" to="コーヒー フレーム"/>
+<L from="Pennants" to="ペナント"/>
+<L from="Photo Holders" to="フォト ホルダー"/>
+<L from="Diamonds" to="ダイヤモンド"/>
+<L from="Stitched Frame" to="ステッチ フレーム"/>
+<L from="Christmas Light" to="クリスマス ライト"/>
+<L from="Lanterns" to="ランタン"/>
+<L from="Bubbles Frame" to="バブル フレーム"/>
+<L from="Bubbles" to="バブル"/>
+<L from="Fire" to="ファイア"/>
+<L from="Ball lightning" to="ボール ライトニング"/>
+<L from="Lightning" to="ライトニング"/>
+<L from="Smoke" to="スモーク"/>
+<L from="Raindrops" to="レインドロップ"/>
+<L from="Aurora" to="オーロラ"/>
+<L from="Bubbles" to="バブル"/>
+<L from="Steam" to="スチーム"/>
+<L from="Leaves" to="リーフ"/>
+<L from="Lightning" to="ライトニング"/>
+<L from="Raindrops" to="レインドロップ"/>
+<L from="Shape 01" to="シェイプ 001"/>
+<L from="Shape 02" to="シェイプ 002"/>
+<L from="Shape 03" to="シェイプ 003"/>
+<L from="Shape 04" to="シェイプ 004"/>
+<L from="Shape 05" to="シェイプ 005"/>
+<L from="Shape 06" to="シェイプ 006"/>
+<L from="Shape 07" to="シェイプ 007"/>
+<L from="Shape 08" to="シェイプ 008"/>
+<L from="Shape 09" to="シェイプ 009"/>
+<L from="Shape 10" to="シェイプ 010"/>
+<L from="Shape 11" to="シェイプ 011"/>
+<L from="Shape 12" to="シェイプ 012"/>
+<L from="Shape 13" to="シェイプ 013"/>
+<L from="Shape 14" to="シェイプ 014"/>
+<L from="Shape 15" to="シェイプ 015"/>
+<L from="Shape 16" to="シェイプ 016"/>
+<L from="Shape 17" to="シェイプ 017"/>
+<L from="Shape 18" to="シェイプ 018"/>
+<L from="Shape 19" to="シェイプ 019"/>
+<L from="Shape 20" to="シェイプ 020"/>
+<L from="Shape 21" to="シェイプ 021"/>
+</ALIAS>
+</Language>

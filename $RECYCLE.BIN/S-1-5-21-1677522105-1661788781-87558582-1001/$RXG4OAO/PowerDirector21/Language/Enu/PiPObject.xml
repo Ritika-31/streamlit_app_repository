@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language><CATEGORY>
+<L from="Frames" to="Frames"/>
+<L from="Motion Objects" to="Motion Objects"/>
+<L from="Static Objects" to="Static Objects"/>
+<L from="General" to="General"/>
+<L from="Animated Object" to="Animated Object"/>
+<L from="Multiply Frame" to="Multiple Frame"/>
+<L from="Particle Frame" to="Particle Frame"/>
+<L from="Social Media" to="Social Media"/>
+<L from="Travel" to="Travel"/>
+<L from="Sports" to="Sports"/>
+<L from="Romance" to="Romance"/>
+<L from="Tripod Cover" to="Tripod Cover"/>
+<L from="Sporty" to="Sporty"/>
+<L from="Shape" to="Shape"/>
+</CATEGORY>
+<ALIAS>
+<L from="Target sight" to="Target Sight"/>
+<L from="Baby 001" to="Baby 001"/>
+<L from="Baby 002" to="Baby 002"/>
+<L from="Birthday 001" to="Birthday 001"/>
+<L from="Birthday 002" to="Birthday 002"/>
+<L from="Birthday 003" to="Birthday 003"/>
+<L from="Birthday 004" to="Birthday 004"/>
+<L from="Birthday 005" to="Birthday 005"/>
+<L from="Birthday 006" to="Birthday 006"/>
+<L from="Party 001" to="Party 001"/>
+<L from="Record" to="Record"/>
+<L from="Romance 001" to="Romance 001"/>
+<L from="Romance 002" to="Romance 002"/>
+<L from="Romance 003" to="Romance 003"/>
+<L from="Romance 004" to="Romance 004"/>
+<L from="Spring 001" to="Spring 001"/>
+<L from="Travel 001" to="Travel 001"/>
+<L from="Travel 002" to="Travel 002"/>
+<L from="Travel 003" to="Travel 003"/>
+<L from="Travel 004" to="Travel 004"/>
+<L from="Wedding 001" to="Wedding 001"/>
+<L from="Wedding 002" to="Wedding 002"/>
+<L from="Wedding 003" to="Wedding 003"/>
+<L from="Christmas 001" to="Christmas 001"/>
+<L from="Crow" to="Crow"/>
+<L from="Stars" to="Stars"/>
+<L from="Balloon - blue" to="Balloon - blue"/>
+<L from="Balloon - red" to="Balloon - red"/>
+<L from="Boom" to="Boom"/>
+<L from="Rubber ducky" to="Rubber ducky"/>
+<L from="Kiss" to="Kiss"/>
+<L from="Zap" to="Zap"/>
+<L from="Zzzzz" to="Zzzzz"/>
+<L from="Black eye" to="Black eye"/>
+<L from="Candle" to="Candle"/>
+<L from="Clock" to="Clock"/>
+<L from="Crown 001" to="Crown 001"/>
+<L from="Crown 003" to="Crown 003"/>
+<L from="Crown 002" to="Crown 002"/>
+<L from="Eye mask" to="Eye mask"/>
+<L from="Cartoon eyes" to="Cartoon eyes"/>
+<L from="Gift" to="Gift"/>
+<L from="Hypnotize Glasses" to="Hypnotize Glasses"/>
+<L from="Top hat" to="Top hat"/>
+<L from="Lines" to="Lines"/>
+<L from="Lion" to="Lion"/>
+<L from="Orchids" to="Orchids"/>
+<L from="Reindeer" to="Reindeer"/>
+<L from="Roses" to="Roses"/>
+<L from="Moustache" to="Moustache"/>
+<L from="Scar" to="Scar"/>
+<L from="Sign - danger" to="Sign - danger"/>
+<L from="Sign - no" to="Sign - no"/>
+<L from="Sign - stop" to="Sign - stop"/>
+<L from="Magic wand" to="Magic wand"/>
+<L from="Sunglasses 001" to="Sunglasses 001"/>
+<L from="Sunglasses 002" to="Sunglasses 002"/>
+<L from="Teddybear" to="Teddybear"/>
+<L from="Wig 001" to="Wig 001"/>
+<L from="Wig 002" to="Wig 002"/>
+<L from="Wig 003" to="Wig 003"/>
+<L from="Wig 004" to="Wig 004"/>
+<L from="Wine glass" to="Wine glass"/>
+<L from="Angry" to="Angry"/>
+<L from="Tears" to="Tears"/>
+<L from="Santa hat" to="Santa hat"/>
+<L from="Hypnotize glasses" to="Hypnotize glasses"/>
+<L from="Teddy bear" to="Teddy bear"/>
+<L from="Autumn" to="Autumn"/>
+<L from="Winter" to="Winter"/>
+<L from="Firefly" to="Fireflies"/>
+<L from="Hot water" to="Hot water"/>
+<L from="Cherry Blossoms" to="Cherry Blossoms"/>
+<L from="Lighting" to="Lightning"/>
+<L from="Star Trail 01" to="Star Trail 01"/>
+<L from="Star Trail 02" to="Star Trail 02"/>
+<L from="Fantasy" to="Fantasy"/>
+<L from="Fireworks" to="Fireworks"/>
+<L from="Graduation" to="Graduation"/>
+<L from="Blue Bubble" to="Blue Bubbles"/>
+<L from="Crystal Ball" to="Crystal Ball"/>
+<L from="Fireplace" to="Fireplace"/>
+<L from="Snow Tree" to="Snow Tree"/>
+<L from="Basketball" to="Basketball"/>
+<L from="Love" to="Love"/>
+<L from="Falling Text" to="Falling Text"/>
+<L from="HotSpring" to="Hot Spring"/>
+<L from="Flash Light" to="Flash of Light"/>
+<L from="01_Bulb" to="01_Bulb"/>
+<L from="01_Star" to="01_Star"/>
+<L from="02_Light" to="02_Light"/>
+<L from="03_Flare" to="03_Flare"/>
+<L from="04_Ink" to="04_Ink"/>
+<L from="05_Bubble" to="05_Bubble"/>
+<L from="06_Music" to="06_Music"/>
+<L from="07_Balloon" to="07_Balloon"/>
+<L from="08_Cloud" to="08_Cloud"/>
+<L from="09_Snow" to="09_Snow"/>
+<L from="10_Flower" to="10_Flower"/>
+<L from="11_Dandelion" to="11_Dandelion"/>
+<L from="12_Sea" to="12_Sea"/>
+<L from="13_Travel" to="13_Travel"/>
+<L from="14_Birthday" to="14_Birthday"/>
+<L from="15_Wedding" to="15_Wedding"/>
+<L from="16_Kid" to="16_Kid"/>
+<L from="17_Romance" to="17_Romance"/>
+<L from="18_Sky" to="18_Sky"/>
+<L from="Candles" to="Candles"/>
+<L from="Dialog_01" to="Dialog_01"/>
+<L from="Dialog_02" to="Dialog_02"/>
+<L from="Dialog_03" to="Dialog_03"/>
+<L from="Dialog_04" to="Dialog_04"/>
+<L from="Dialog_05" to="Dialog_05"/>
+<L from="Dialog_06" to="Dialog_06"/>
+<L from="Dialog_07" to="Dialog_07"/>
+<L from="Dialog_08" to="Dialog_08"/>
+<L from="Dialog_09" to="Dialog_09"/>
+<L from="Baby_01" to="Baby_01"/>
+<L from="Baby_02" to="Baby_02"/>
+<L from="Baby_03" to="Baby_03"/>
+<L from="Baby_04" to="Baby_04"/>
+<L from="Baby_05" to="Baby_05"/>
+<L from="Baby_06" to="Baby_06"/>
+<L from="Travel_01" to="Travel_01"/>
+<L from="Travel_02" to="Travel_02"/>
+<L from="Travel_03" to="Travel_03"/>
+<L from="Travel_04" to="Travel_04"/>
+<L from="Travel_05" to="Travel_05"/>
+<L from="Travel_06" to="Travel_06"/>
+<L from="Travel_07" to="Travel_07"/>
+<L from="Travel_08" to="Travel_08"/>
+<L from="Travel_09" to="Travel_09"/>
+<L from="Travel_10" to="Travel_10"/>
+<L from="Wedding_01" to="Wedding_01"/>
+<L from="Wedding_02" to="Wedding_02"/>
+<L from="Wedding_03" to="Wedding_03"/>
+<L from="Wedding_04" to="Wedding_04"/>
+<L from="Wedding_05" to="Wedding_05"/>
+<L from="Wedding_06" to="Wedding_06"/>
+<L from="Party_01" to="Party_01"/>
+<L from="Party_02" to="Party_02"/>
+<L from="Party_03" to="Party_03"/>
+<L from="Party_04" to="Party_04"/>
+<L from="Party_05" to="Party_05"/>
+<L from="Birthday_01" to="Birthday_01"/>
+<L from="Birthday_02" to="Birthday_02"/>
+<L from="Birthday_03" to="Birthday_03"/>
+<L from="Birthday_04" to="Birthday_04"/>
+<L from="Birthday_05" to="Birthday_05"/>
+<L from="Birthday_06" to="Birthday_06"/>
+<L from="Clover" to="Clover"/>
+<L from="Coins" to="Coins"/>
+<L from="Dandelion" to="Dandelion"/>
+<L from="Fire" to="Fire"/>
+<L from="Fire02" to="Fire2"/>
+<L from="Fly Fog" to="Fly Fog"/>
+<L from="Rain" to="Rain"/>
+<L from="Smoke" to="Smoke"/>
+<L from="Confetti-A" to="Confetti-A"/>
+<L from="Effect-A" to="Effect-A"/>
+<L from="Maple" to="Maple"/>
+<L from="Butterfly" to="Butterfly"/>
+<L from="Beach" to="Beach"/>
+<L from="Gift" to="Gift"/>
+<L from="Flower" to="Flower"/>
+<L from="Camera" to="Camera"/>
+<L from="Summer" to="Summer"/>
+<L from="Cupcake" to="Cupcake"/>
+<L from="Elk" to="Elk"/>
+<L from="Candy" to="Candy"/>
+<L from="Confetti" to="Confetti"/>
+<L from="Ribbons" to="Ribbons"/>
+<L from="Star Trails" to="Star Trails"/>
+<L from="Fairy Dust" to="Fairy Dust"/>
+<L from="Feathers" to="Feathers"/>
+<L from="Firework" to="Firework"/>
+<L from="Fog" to="Fog"/>
+<L from="Neon" to="Neon"/>
+<L from="Sakura" to="Sakura"/>
+<L from="Snow" to="Snow"/>
+<L from="Action" to="Action"/>
+<L from="Bird" to="Bird"/>
+<L from="Bomb" to="Bomb"/>
+<L from="Countdown" to="Countdown"/>
+<L from="Global" to="Global"/>
+<L from="Magic" to="Magic"/>
+<L from="Target" to="Target"/>
+<L from="Comet" to="Comet"/>
+<L from="Cycle" to="Cycle"/>
+<L from="Heart" to="Heart"/>
+<L from="Wave" to="Wave"/>
+<L from="Planet" to="Planet"/>
+<L from="PDR12_FRAME_PHOTOFRAME" to="Photo Frame"/>
+<L from="PDR12_Frame_Tree_Reduce" to="Frame Tree"/>
+<L from="Multi-frame2" to="Multi-frame 2"/>
+<L from="Around the World" to="Around the World"/>
+<L from="Film Projector" to="Film Projector"/>
+<L from="Film Strip" to="Film Strip"/>
+<L from="Blooming 1" to="Blooming 1"/>
+<L from="Gallery" to="Gallery"/>
+<L from="Polaroid Tree" to="Polaroid Tree"/>
+<L from="Geo Tag" to="Geo Tag"/>
+<L from="Las Vegas Sign" to="Las Vegas Sign"/>
+<L from="Lens Flare 1" to="Lens Flare 1"/>
+<L from="Lens Flare 2" to="Lens Flare 2"/>
+<L from="Lens Flare 3" to="Lens Flare 3"/>
+<L from="Lens Flare 4" to="Lens Flare 4"/>
+<L from="Lens Flare 5" to="Lens Flare 5"/>
+<L from="Lens Flare 6" to="Lens Flare 6"/>
+<L from="Lens Flare 7" to="Lens Flare 7"/>
+<L from="Like" to="Like"/>
+<L from="Versus 1" to="Versus 1"/>
+<L from="Versus 2" to="Versus 2"/>
+<L from="Magic Book" to="Magic Book"/>
+<L from="Two Tiered" to="Two Tiered"/>
+<L from="Blooming 2" to="Blooming 2"/>
+<L from="Popcorn" to="Popcorn"/>
+<L from="Spotlight" to="Spotlight"/>
+<L from="Henna Tattoo" to="Henna Tattoo"/>
+<L from="Record Player" to="Record Player"/>
+<L from="Audio Level Meter" to="Audio Level Meter"/>
+<L from="Pinhole" to="Pinhole"/>
+<L from="MTV 3" to="MTV 3"/>
+<L from="MTV 2" to="MTV 2"/>
+<L from="Hail Storm" to="Hail Storm"/>
+<L from="Versus" to="Versus"/>
+<L from="Flared Fashion" to="Flared Fashion"/>
+<L from="Video Player" to="Video Player"/>
+<L from="Movie still" to="Movie Still"/>
+<L from="MTV 1" to="MTV 1"/>
+<L from="Framed Window" to="Framed Window"/>
+<L from="Sound of Music" to="Sound of Music"/>
+<L from="Cards" to="Cards"/>
+<L from="Stardust" to="Stardust"/>
+<L from="Pixie Dust" to="Pixie Dust"/>
+<L from="Prism" to="Prism"/>
+<L from="City Skyline" to="City Skyline"/>
+<L from="Eiffel Tower" to="Eiffel Tower"/>
+<L from="Flowers" to="Flowers"/>
+<L from="Flowers 2" to="Flowers 2"/>
+<L from="Flowers 3" to="Flowers 3"/>
+<L from="Flowers 4" to="Flowers 4"/>
+<L from="Hot Air Balloon" to="Hot Air Balloon"/>
+<L from="Chicklings" to="Chicklings"/>
+<L from="Birds on a Wire" to="Birds on a Wire"/>
+<L from="Village" to="Village"/>
+<L from="Postage Stamp" to="Postage Stamp"/>
+<L from="Pink Party" to="Pink Party"/>
+<L from="Painted Tree" to="Painted Tree"/>
+<L from="Pastels" to="Pastels"/>
+<L from="Heart 1" to="Heart 1"/>
+<L from="Heart 2" to="Heart 2"/>
+<L from="Tree Line" to="Tree Line"/>
+<L from="All Over the World" to="All Over the World"/>
+<L from="Camera Focus" to="Camera Focus"/>
+<L from="Level" to="Level"/>
+<L from="Like" to="Like"/>
+<L from="Passport Stamps" to="Passport Stamps"/>
+<L from="Tropical Island" to="Tropical Island"/>
+<L from="Time" to="Time"/>
+<L from="Travel Stuff" to="Travel Stuff"/>
+<L from="Heartbeats" to="Heartbeats"/>
+<L from="Social Media Talk" to="Social Media Talk"/>
+<L from="Tracer" to="Tracer"/>
+<L from="Airplanes" to="Airplanes"/>
+<L from="Earth Launch" to="Earth Launch"/>
+<L from="Social Media Action" to="Social Media Action"/>
+<L from="Diamonds" to="Diamonds"/>
+<L from="Triangles" to="Triangles"/>
+<L from="Xs and Os" to="Xs and Os"/>
+<L from="Airport Baggage" to="Airport Baggage"/>
+<L from="Lots of Likes" to="Lots of Likes"/>
+<L from="Art" to="Art"/>
+<L from="Bicycle" to="Bicycle"/>
+<L from="Gyroscope" to="Gyroscope"/>
+<L from="Road Trip" to="Road Trip"/>
+<L from="Stamp" to="Stamp"/>
+<L from="Subway Line" to="Subway Line"/>
+<L from="Butterflies" to="Butterflies"/>
+<L from="Geo Tags" to="Geo Tags"/>
+<L from="Hearts" to="Hearts"/>
+<L from="Love Balloons" to="Love Balloons"/>
+<L from="Love Bubbles" to="Love Bubbles"/>
+<L from="Shards" to="Shards"/>
+<L from="Travel Map" to="Travel Map"/>
+<L from="Extreme Altimeter" to="Extreme Altimeter"/>
+<L from="Extreme Skydive" to="Extreme Skydive"/>
+<L from="Extreme Throttle" to="Extreme Throttle"/>
+<L from="Extreme Arrows" to="Extreme Arrows"/>
+<L from="Extreme Cursors" to="Extreme Cursors"/>
+<L from="Extreme Diamonds" to="Extreme Diamonds"/>
+<L from="Linear Circle" to="Linear Circle"/>
+<L from="Linear Dust" to="Linear Dust"/>
+<L from="Pixels" to="Pixels"/>
+<L from="Wedding Gold Dust" to="Wedding Gold Dust"/>
+<L from="Wedding Hearts 1" to="Wedding Hearts 1"/>
+<L from="Wedding Hearts 2" to="Wedding Hearts 2"/>
+<L from="On Air" to="On Air"/>
+<L from="Turntable" to="Turntable"/>
+<L from="Waveform" to="Waveform"/>
+<L from="Wedding 1" to="Wedding 1"/>
+<L from="Wedding 2" to="Wedding 2"/>
+<L from="Wedding 3" to="Wedding 3"/>
+<L from="Tripod Cover CyberLink" to="Tripod Cover CyberLink"/>
+<L from="Tripod Cover Diamond" to="Tripod Cover Diamond"/>
+<L from="Tripod Cover PowerDirector" to="Tripod Cover PowerDirector"/>
+<L from="Tripod Cover Text Dark" to="Tripod Cover Text Dark"/>
+<L from="Tripod Cover Text Sun" to="Tripod Cover Text Sun"/>
+<L from="Digital Confetti 2" to="Digital Confetti 2"/>
+<L from="Speed lines" to="Speed Lines"/>
+<L from="Diamond Grid" to="Diamond Grid"/>
+<L from="Digital Fireworks" to="Digital Fireworks"/>
+<L from="Contour lines" to="Contour Lines"/>
+<L from="Extreme Squares" to="Extreme Squares"/>
+<L from="RPM" to="RPM"/>
+<L from="Parks" to="Parks"/>
+<L from="Goal" to="Goal"/>
+<L from="Flower 5" to="Flowers 5"/>
+<L from="Sailing" to="Sailing"/>
+<L from="Tire Tracks" to="Tire Tracks"/>
+<L from="Cloud Frame" to="Cloud Frame"/>
+<L from="Vines" to="Vines"/>
+<L from="Coffee Frame" to="Coffee Frame"/>
+<L from="Pennants" to="Pennants"/>
+<L from="Photo Holders" to="Photo Holders"/>
+<L from="Diamonds" to="Diamonds"/>
+<L from="Stitched Frame" to="Stitched Frame"/>
+<L from="Christmas Light" to="Christmas Light"/>
+<L from="Lanterns" to="Lanterns"/>
+<L from="Bubbles Frame" to="Bubbles Frame"/>
+<L from="Bubbles" to="Bubbles"/>
+<L from="Fire" to="Fire"/>
+<L from="Ball lightning" to="Ball lightning"/>
+<L from="Lightning" to="Lightning"/>
+<L from="Smoke" to="Smoke"/>
+<L from="Raindrops" to="Raindrops"/>
+<L from="Aurora" to="Aurora"/>
+<L from="Bubbles" to="Bubbles"/>
+<L from="Steam" to="Steam"/>
+<L from="Leaves" to="Leaves"/>
+<L from="Lightning" to="Lightning"/>
+<L from="Raindrops" to="Raindrops"/>
+<L from="Shape 01" to="Shape 001"/>
+<L from="Shape 02" to="Shape 002"/>
+<L from="Shape 03" to="Shape 003"/>
+<L from="Shape 04" to="Shape 004"/>
+<L from="Shape 05" to="Shape 005"/>
+<L from="Shape 06" to="Shape 006"/>
+<L from="Shape 07" to="Shape 007"/>
+<L from="Shape 08" to="Shape 008"/>
+<L from="Shape 09" to="Shape 009"/>
+<L from="Shape 10" to="Shape 010"/>
+<L from="Shape 11" to="Shape 011"/>
+<L from="Shape 12" to="Shape 012"/>
+<L from="Shape 13" to="Shape 013"/>
+<L from="Shape 14" to="Shape 014"/>
+<L from="Shape 15" to="Shape 015"/>
+<L from="Shape 16" to="Shape 016"/>
+<L from="Shape 17" to="Shape 017"/>
+<L from="Shape 18" to="Shape 018"/>
+<L from="Shape 19" to="Shape 019"/>
+<L from="Shape 20" to="Shape 020"/>
+<L from="Shape 21" to="Shape 021"/>
+</ALIAS>
+</Language>
+

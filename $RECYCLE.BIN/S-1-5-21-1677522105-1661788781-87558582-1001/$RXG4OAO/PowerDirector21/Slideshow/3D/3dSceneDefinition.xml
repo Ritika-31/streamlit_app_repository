@@ -1,0 +1,96 @@
+<SceneDefinition>
+	<!-- Scene FileName="1.fbx" BeatCount="180" ImageCount="1" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+	</Scene>
+	<Scene FileName="2.fbx" BeatCount="240" ImageCount="2" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+		<Image Index="1" Width="400" Height="300" />
+	</Scene>
+	<Scene FileName="3.fbx" BeatCount="300" ImageCount="3" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+		<Image Index="1" Width="400" Height="300" />
+		<Image Index="2" Width="400" Height="300" />
+	</Scene>
+	<Scene FileName="4.fbx" BeatCount="360" ImageCount="4" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+		<Image Index="1" Width="400" Height="300" />
+		<Image Index="2" Width="400" Height="300" />
+		<Image Index="3" Width="400" Height="300" />
+	</Scene -->
+	<!-- Scene FileName="01_1.fbx" BeatCount="5" ImageCount="1" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+	</Scene>
+	<Scene FileName="02_1.fbx" BeatCount="9" ImageCount="2" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+		<Image Index="1" Width="400" Height="300" />
+	</Scene>
+	<Scene FileName="03_3.fbx" BeatCount="13" ImageCount="3" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+		<Image Index="1" Width="400" Height="300" />
+		<Image Index="2" Width="400" Height="300" />
+	</Scene -->
+	
+	<!--
+	<Scene FileName="slide.FBX" BeatCount="8" ImageCount="5" bufferImageCount="3" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+		<Image Index="1" Width="400" Height="300" />
+		<Image Index="2" Width="400" Height="300" />
+		<Image Index="3" Width="400" Height="300" />
+		<Image Index="4" Width="400" Height="300" />
+	</Scene>
+	<Scene FileName="03_5_test.FBX" BeatCount="8" ImageCount="3" bufferImageCount="0" IsBeginScene="0" IsEndScene="0" BeginKey="1" EndKey="1">
+		<Image Index="0" Width="400" Height="300" />
+		<Image Index="1" Width="400" Height="300" />
+		<Image Index="2" Width="400" Height="300" />
+	</Scene >
+	-->
+	
+<!--
+	<Scene FileName="04_071129_1#_initial#a#0#1#.FBX" BeatCount="7" />
+	<Scene FileName="04_071129_2#a#b#1#6#.FBX" BeatCount="12" />
+	<Scene FileName="04_071129_3#b#c#6#1#.FBX" BeatCount="20" />
+	<Scene FileName="04_071129_4#c#d#1#4#.FBX" BeatCount="15" />
+	<Scene FileName="04_071129_5#d#e#2#7#.FBX" BeatCount="23" />
+	<Scene FileName="04_071129_6#e#_end#3#3#.FBX" BeatCount="39" />
+
+-->
+	<Scene FileName="b_01#_empty#a#0#1#120#.FBX" />
+	<Scene FileName="b_02#_empty#a#0#1#120#.FBX" />
+	<Scene FileName="b_03#_empty#a#0#1#120#.FBX" />
+	<Scene FileName="b_04#_empty#a#0#1#120#.FBX" />
+	
+	<Scene FileName="c_01#a#b#1#6#840#.FBX" />
+	<Scene FileName="c_02#b#c#1#4#540#.FBX" />
+	<Scene FileName="c_03#c#d#2#7#720#.FBX" />
+	<Scene FileName="c_04#d#e#3#3#750#.FBX" />
+	<Scene FileName="c_05#e#a#1#4#660#.FBX" />
+	<Scene FileName="c_06#a#c#1#4#540#.FBX" />
+	<Scene FileName="c_07#b#d#1#3#420#.FBX" />
+	<Scene FileName="c_08#c#e#2#4#510#.FBX" />
+	<Scene FileName="c_09#d#a#3#4#600#.FBX" />
+	<Scene FileName="c_10#e#b#1#6#660#.FBX" />
+	
+	<Scene FileName="c_11#a#d#1#7#750#.FBX" />
+	<Scene FileName="c_12#b#e#1#7#720#.FBX" />
+	<Scene FileName="c_13#c#a#2#7#660#.FBX" />
+	<Scene FileName="c_14#d#b#3#5#600#.FBX" />
+	<Scene FileName="c_15#e#c#1#7#780#.FBX" />
+	<Scene FileName="c_16#a#e#1#5#540#.FBX" />
+	<Scene FileName="c_17#b#a#1#5#840#.FBX" />
+	<Scene FileName="c_18#c#b#2#4#600#.FBX"/>
+	<Scene FileName="c_19#d#c#3#6#720#.FBX" />
+	<Scene FileName="c_20#e#d#1#5#780#.FBX" />
+		
+	<Scene FileName="e_01#e#_empty#1#0#150#.FBX" />
+	<Scene FileName="e_02#d#_empty#3#0#180#.FBX" />
+	<Scene FileName="e_03#c#_empty#2#0#120#.FBX" />
+	<Scene FileName="e_04#b#_empty#1#0#150#.FBX" />
+	<Scene FileName="e_05#a#_empty#1#0#150#.FBX" />
+
+	<Scene FileName="se_01#_empty#_empty#0#1#240#.FBX" />
+	<Scene FileName="se_02#_empty#_empty#0#2#480#.FBX" />
+	<Scene FileName="se_03#_empty#_empty#0#3#540#.FBX" />
+	<Scene FileName="se_04#_empty#_empty#0#4#720#.FBX" />
+	<Scene FileName="se_05#_empty#_empty#0#5#720#.FBX" />
+
+</SceneDefinition>

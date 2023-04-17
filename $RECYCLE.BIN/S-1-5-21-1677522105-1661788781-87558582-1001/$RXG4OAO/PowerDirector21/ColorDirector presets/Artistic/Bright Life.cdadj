@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {bbd19c98-aeb4-48c3-83e2-7c806bc8ac35}
+  </guid>
+  <name>
+    <def>
+      Bright Life
+    </def>
+    <chs>
+      闪亮人生
+    </chs>
+    <cht>
+      閃亮人生
+    </cht>
+    <deu>
+      Leuchtendes Leben
+    </deu>
+    <enu>
+      Bright Life
+    </enu>
+    <esp>
+      El lado bueno de la vida
+    </esp>
+    <fra>
+      Vie lumineuse
+    </fra>
+    <ita>
+      Vita brillante
+    </ita>
+    <jpn>
+      ブライト ライフ
+    </jpn>
+    <kor>
+      활기찬 인생
+    </kor>
+    <nld>
+      Helder levendig
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        as_shot
+      </white_balance_mode>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.0
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        0
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        0
+      </clarity>
+      <vibrancy>
+        0
+      </vibrancy>
+      <saturation>
+        72
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 41, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 75, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 78, 81, 0, 1, 0, -59)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

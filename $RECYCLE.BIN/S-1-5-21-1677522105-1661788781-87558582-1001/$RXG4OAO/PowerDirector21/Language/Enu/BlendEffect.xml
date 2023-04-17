@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Light Leak" to="Light Leak"/>
+<L from="Lens Flare" to="Lens Flare"/>
+<L from="Grunge" to="Grunge"/>
+</CATEGORY>
+<ALIAS>
+<L from="Analog Film" to="Analog Film"/>
+<L from="Lens Flare 1" to="Lens Flare 1"/>
+<L from="Lens Flare 2" to="Lens Flare 2"/>
+<L from="Light Leak - Side" to="Light Leak - Side"/>
+<L from="Light Leak - Top" to="Light Leak - Top"/>
+<L from="Light Spots" to="Light Spots 1"/>
+<L from="Page on Screen" to="Page on Screen"/>
+<L from="Light Leak- bottom" to="Light Leak - Bottom"/>
+<L from="Light Spots 2" to="Light Spots 2"/>
+<L from="Film strip" to="Film Strip"/>
+<L from="White noise 1" to="White Noise 1"/>
+<L from="White noise 2" to="White Noise 2"/>
+<L from="Light Spots 3" to="Light Spots 3"/>
+<L from="Analog Film 02" to="Analog Film 02"/>
+<L from="Analog Film 03" to="Analog Film 03"/>
+<L from="Light Leak 02" to="Light Leak 02"/>
+<L from="Rain" to="Rain"/>
+</ALIAS>
+</Language>
+

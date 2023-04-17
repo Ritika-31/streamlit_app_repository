@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>{fadb7697-9c4b-4bb1-b866-0a77b9aadc5b}</guid>
+  <name><def>DJI Phantom 3 Advanced (DJI)</def></name>
+  <type>lensprofile</type>
+  <preset_type>System</preset_type>
+  <version>5.0</version>
+  <creator>Cyberlink</creator>
+  <application_name>PhotoDirector</application_name>
+  <application_version>5.0</application_version>
+  <info>
+    <lens_maker>DJI</lens_maker>
+    <lens_friendly_name>Phantom 3 Advanced</lens_friendly_name>
+    <lens_name>FC300S</lens_name>
+    <lens_name_ex>FC300S</lens_name_ex>
+    <lens_id>0</lens_id>
+    <lens_type>normal</lens_type>
+    <camera_maker>DJI</camera_maker>
+    <camera_model>FC300S</camera_model>
+    <sensor_format_factor>5.540166</sensor_format_factor>
+    <image_x_center>0.5</image_x_center>
+    <image_y_center>0.5</image_y_center>
+    <lens_info>(0, 0, 0, 0, 0, 0, 0, 0)</lens_info>
+  </info>
+  <body>
+    <profile>
+      <flength>3.6</flength>
+      <fnumber>2.8</fnumber>
+      <fdistance>1.60</fdistance>
+      <israw>0</israw>
+      <dt_k1>0.018943</dt_k1>
+      <dt_k2>-0.025707</dt_k2>
+      <dt_k3>-0.001092</dt_k3>
+      <dt_merr>0.000000</dt_merr>
+      <ca_r_k1>0.000000</ca_r_k1>
+      <ca_r_k2>0.000000</ca_r_k2>
+      <ca_r_k3>0.000000</ca_r_k3>
+      <ca_r_merr>0.000000</ca_r_merr>
+      <ca_g_k1>0.000000</ca_g_k1>
+      <ca_g_k2>0.000000</ca_g_k2>
+      <ca_g_k3>0.000000</ca_g_k3>
+      <ca_g_merr>0.000000</ca_g_merr>
+      <ca_b_k1>0.000000</ca_b_k1>
+      <ca_b_k2>0.000000</ca_b_k2>
+      <ca_b_k3>0.000000</ca_b_k3>
+      <ca_b_merr>0.000000</ca_b_merr>
+      <vn_k1>0.252258</vn_k1>
+      <vn_k2>-0.689024</vn_k2>
+      <vn_k3>0.545844</vn_k3>
+      <vn_merr>0.000000</vn_merr>
+    </profile>
+  </body>
+</preset>
+ 

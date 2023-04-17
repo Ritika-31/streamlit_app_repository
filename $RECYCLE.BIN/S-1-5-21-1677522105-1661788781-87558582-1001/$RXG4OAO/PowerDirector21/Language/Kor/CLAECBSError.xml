@@ -1,0 +1,9784 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+<root lang="Kor">
+<!-- HwCtrlMgr -->
+	<eE0FD0001>
+		<name>HCM_E_OPEN_FILE</name>
+		<title></title><reference></reference><description>설명:
+(1) 기존 파일을 열 수 없거나 파일을 만들 수 없습니다.
+(2) 드라이브 핸들을 생성하지 못했습니다.
+(3) 'mciSendCommand()'를 사용해서 장치 ID를 열 수 없습니다.</description>
+	</eE0FD0001>
+	<eE0FD0002>
+		<name>HCM_E_GET_FILE_SIZE</name>
+		<title></title><reference></reference><description>파일 크기 정보를 얻는 중에 에러가 발생했습니다.</description>
+	</eE0FD0002>
+	<eE0FD0003>
+		<name>HCM_E_FUNC_CALL</name>
+		<title></title><reference></reference><description>일부 기능이 부정확하게 호출되었거나 성공적으로 수행되지 않았습니다.</description>
+	</eE0FD0003>
+	<eE0FD0004>
+		<name>HCM_E_OUT_OF_MEMORY</name>
+		<title></title><reference></reference><description>시스템 메모리가 부족합니다.</description>
+	</eE0FD0004>
+	<eE0FD0005>
+		<name>HCM_E_READ</name>
+		<title></title><reference></reference><description>파일, 시스템 파이프, 디스크에서 데이터를 읽을 수 없습니다.</description>
+	</eE0FD0005>
+	<eE0FD0006>
+		<name>HCM_E_WRITE</name>
+		<title></title><reference></reference><description>파일이나 시스템 파이프에 데이터를 쓸 수 없습니다.</description>
+	</eE0FD0006>
+	<eE0FD0007>
+		<name>HCM_E_SYSTEM_VER</name>
+		<title></title><reference></reference><description>Windows 버전을 얻을 수 없습니다.</description>
+	</eE0FD0007>
+	<eE0FD0008>
+		<name>HCM_E_SYS_REGISTRY</name>
+		<title></title><reference></reference><description>레지스트리 키 값을 열거나 생성 또는 질의할 때 에러가 발생했습니다.</description>
+	</eE0FD0008>
+	<eE0FD0009>
+		<name>HCM_E_NULL_STR</name>
+		<title></title><reference></reference><description>사용된 문자열이 NULL 문자열입니다.</description>
+	</eE0FD0009>
+	<eE0FD000A>
+		<name>HCM_E_HANDLE</name>
+		<title></title><reference></reference><description>설명:
+(1) 부정확한 쓰기 핸들.
+(2) 모듈 핸들을 얻지 못했습니다.
+(3) 핸들을 닫지 못했습니다.</description>
+	</eE0FD000A>
+	<eE0FD000B>
+		<name>HCM_E_OVER_SIZE</name>
+		<title></title><reference></reference><description>설명:
+(1) 소스 데이터의 총 크기가 삽입한 디스크나 하드 드라이브의 여유 공간 크기보다 더 큽니다.
+(2) VCD/SVCD 디스크를 생성할 때 세그먼트 재생 항목 영역의 총 파일 크기가 최대 297000 섹터를 초과했습니다.
+(3) 입력 버퍼의 크기가 충분하지 않아서 출력할 검색 데이터를 포함할 수 없습니다.</description>
+	</eE0FD000B>
+	<eE0FD000C>
+		<name>HCM_E_FIND</name>
+		<title></title><reference></reference><description>설명:
+(1) 현재 검색 중인 디렉터리에서 파일을 찾을 수 없습니다.
+(2) 필요한 레지스트리 키를 찾을 수 없습니다.</description>
+	</eE0FD000C>
+	<eE0FD000D>
+		<name>HCM_E_DIR</name>
+		<title></title><reference></reference><description>설명:
+(1) 현재 디렉터리를 열거나 설정할 수 없습니다.
+(2) Windows가 설치된 디렉터리 정보를 얻을 수 없습니다.
+(3) 디렉터리를 만들 수 없습니다.</description>
+	</eE0FD000D>
+	<eE0FD000E>
+		<name>HCM_E_COPY</name>
+		<title></title><reference></reference><description>문자열, 파일, 폴더 복사 작업 중에  에러가 발생했습니다.</description>
+	</eE0FD000E>
+	<eE0FD000F>
+		<name>HCM_E_ATTRIB</name>
+		<title></title><reference></reference><description> 파일의 속성을 수정할 수 없습니다.</description>
+	</eE0FD000F>
+	<eE0FD0010>
+		<name>HCM_E_DEL</name>
+		<title></title><reference></reference><description>문자열, 파일, 폴더 삭제 작업 중에  에러가 발생했습니다.</description>
+	</eE0FD0010>
+	<eE0FD0011>
+		<name>HCM_E_LOAD_DLL</name>
+		<title></title><reference></reference><description>DLL 파일을 로드할 수 없습니다.</description>
+	</eE0FD0011>
+	<eE0FD0012>
+		<name>HCM_E_FREE_DLL</name>
+		<title></title><reference></reference><description>로드한 DLL 파일을 릴리즈할 수 없습니다.</description>
+	</eE0FD0012>
+	<eE0FD0013>
+		<name>HCM_E_REBOOT</name>
+		<title></title><reference></reference><description>'UpperFilters' 레지스트리 값에 대한 'asapi' 데이터를 찾을 수 없습니다. 굽기 엔진이 이 데이터를 추가했습니다.</description>
+	</eE0FD0013>
+	<eE0FD0014>
+		<name>HCM_E_GET_PROC_ADDR</name>
+		<title></title><reference></reference><description>이 프로시저의 주소를 얻을 수 없습니다.</description>
+	</eE0FD0014>
+	<eE0FD0015>
+		<name>HCM_E_KERNEL_OBJ</name>
+		<title></title><reference></reference><description>Win32 커널 객체(e.g., Event, Thread, Mutex, Semaphore)를 생생하거나 릴리즈할 수 없습니다.</description>
+	</eE0FD0015>
+	<eE0FD0016>
+		<name>HCM_E_WAIT_FUNC</name>
+		<title></title><reference></reference><description>Windows SDK의 함수 대기를 성공적으로 수행할 수 없었습니다.</description>
+	</eE0FD0016>
+	<eE0FD0017>
+		<name>HCM_E_ASPI_MGR</name>
+		<title></title><reference></reference><description>명령 실행 시에 ASPI 관리자가 에러를 되돌렸습니다. </description>
+	</eE0FD0017>
+	<eE0FD0018>
+		<name>HCM_E_NOT_READY</name>
+		<title></title><reference></reference><description>설명:
+(1) 선택된 드라이브가 준비되지 않았습니다.
+(2) 선택된 드라이브에 디스크가 없습니다.</description>
+	</eE0FD0018>
+	<eE0FD0019>
+		<name>HCM_E_COPY_PROTECT</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 디스크는 복사 금지되어 있습니다.
+(2) 인증 실패.
+(3) 인증 키가 없습니다.
+(4) 인증 키가 형성되지 않았습니다.</description>
+	</eE0FD0019>
+	<eE0FD001A>
+		<name>HCM_E_REGION_CODE</name>
+		<title></title><reference></reference><description>설명:
+(1) Media region code mismatch.
+(2) 지역 재설정 에러.</description>
+	</eE0FD001A>
+	<eE0FD001B>
+		<name>HCM_E_TIMEOUT</name>
+		<title></title><reference></reference><description>명령 시간이 초과되었습니다.</description>
+	</eE0FD001B>
+	<eE0FD001C>
+		<name>HCM_E_NOT_INIT</name>
+		<title></title><reference></reference><description>설명:
+(1) 장치 I/O 제어 레이어가 아직 초기화되지 않았습니다.
+(2) 드라이브 명령 레이어가 아직 초기화되지 않았습니다.</description>
+	</eE0FD001C>
+	<eE0FD001D>
+		<name>HCM_E_NTDIO</name>
+		<title></title><reference></reference><description>DeviceIOControl() 함수가 몇 번 재시도 후에도 실패했습니다.</description>
+	</eE0FD001D>
+	<eE0FD001E>
+		<name>HCM_E_FUNC_PARA</name>
+		<title></title><reference></reference><description>설명:
+(1) 함수를 호출하거나 옵션을 선택하는 매개 변수가 잘못되었습니다.
+(2) 배열 액세스용 색인이나 드라이브 선택이 범위를 벗어났습니다.</description>
+	</eE0FD001E>
+	<eE0FD001F>
+		<name>HCM_E_MEMORY</name>
+		<title></title><reference></reference><description>메모리를 읽고 쓸 수 없습니다.</description>
+	</eE0FD001F>
+	<eE0FD0020>
+		<name>HCM_E_NOT_IMPL</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 기능이 아직 실행되지 않았습니다.
+(2) 이 함수는 현재 버전의 Windows에서는 지원되지 않습니다.</description>
+	</eE0FD0020>
+	<eE0FD0021>
+		<name>HCM_E_MEDIA_NOT_PRESENT</name>
+		<title></title><reference></reference><description>선택된 드라이브에 미디어가 없습니다.</description>
+	</eE0FD0021>
+	<eE0FD0022>
+		<name>HCM_E_BAD_MEDIA</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 미디어에 에러가 있습니다. 호환되지 않는 미디어 일 수도 있고 알 수 없거나 호환성이 없는 포맷일 수도 있습니다. 또는 미디어가 뒤집혀서 삽입되었을 수도 있습니다.
+(2) 삽입한 디스크를 지울 수 없습니다.</description>
+	</eE0FD0022>
+	<eE0FD0023>
+		<name>HCM_E_IN_PROGRESS</name>
+		<title></title><reference></reference><description>일부 작업들은 아직 처리 중입니다.</description>
+	</eE0FD0023>
+	<eE0FD0024>
+		<name>HCM_E_CAST</name>
+		<title></title><reference></reference><description>'dynamic_cast' 또는 'static_cast'와 같은 작업이 실패했습니다.</description>
+	</eE0FD0024>
+	<eE0FD0025>
+		<name>HCM_E_EOF</name>
+		<title></title><reference></reference><description>파일의 마지막 부분(EOF)</description>
+	</eE0FD0025>
+	<eE0FD0026>
+		<name>HCM_E_SEEK</name>
+		<title></title><reference></reference><description>파일 포인터를 이동시킬 수 없습니다.</description>
+	</eE0FD0026>
+	<eE0FD0027>
+		<name>HCM_E_IMAGE</name>
+		<title></title><reference></reference><description>설명:
+(1) 이미지 파일 형식(*.RIF)이 일치하지 않습니다.
+(2) 해당되는 이미지 파일 목록을 찾을 수 없습니다.</description>
+	</eE0FD0027>
+	<eE0FD0028>
+		<name>HCM_E_WRITE_PROTECTED</name>
+		<title></title><reference></reference><description>이 디스크는 쓰기 금지로 설정되어 있습니다.</description>
+	</eE0FD0028>
+	<eE0FD0030>
+		<name>HCM_E_DRV_MALFUNC</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브에서 알 수 없는 에러가 발생했습니다. 드라이브의 고장 때문에 발생한 문제입니다.
+(2) 실행 중인 장치를 현재 사용할 수 없습니다.</description>
+	</eE0FD0030>
+
+<!-- CBS -->
+	
+	<eEB000002>
+		<name>E_OUTOFMEMORY_0000</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB000002>
+	<eEB000208>
+		<name>E_NOTFOUND_0002</name>
+		<title></title><reference></reference><description>설명:
+(1) 선택된 드라이브를 찾을 수 없습니다.</description>
+	</eEB000208>
+	<eEB000305>
+		<name>E_NOINTERFACE_0003</name>
+		<title></title><reference></reference><description>설명:
+(1) 선택한 드라이브의 인터페이스 확보 실패. .</description>
+	</eEB000305>
+	<eEB000302>
+		<name>E_OUTOFMEMORY_0003</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB000302>
+	<eEB000402>
+		<name>E_OUTOFMEMORY_0004</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB000402>
+	<eEB010581>
+		<name>E_HCM_TESTUNITREADY_0105</name>
+		<title></title><reference></reference><description>설명:
+(1) TEST UNIT READY 명령 실패. 이 드라이브 내부에서 에러 발생.</description>
+	</eEB010581>
+	<eEB010682>
+		<name>E_HCM_DISCTYPE_0106</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 드라이브는 현재 삽입된 디스크의 유형을 보고할 수 없습니다.</description>
+	</eEB010682>
+	<eEB010981>
+		<name>E_HCM_LOCKTRAY_0109</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브 트레이 잠금 실패.</description>
+	</eEB010981>
+	<eEB010982>
+		<name>E_HCM_UNLOCKTRAY_0109</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브 트레이를 잠글 수 없습니다.</description>
+	</eEB010982>
+	<eEB010A81>
+		<name>E_HCM_OPENTRAY_010A</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브 트레이 열기 실패.</description>
+	</eEB010A81>
+	<eEB010A82>
+		<name>E_HCM_CLOSETRAY_010A</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브 트레이를 닫을 수 없습니다.</description>
+	</eEB010A82>
+	<eEB010B81>
+		<name>E_LOCK_BY_OTHERSV_010B</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 드라이브는 현재 다른 굽기 서비스에서 사용하고 있습니다.</description>
+	</eEB010B81>
+	<eEB010B82>
+		<name>E_LOCK_BY_OTHERAP_010B</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 드라이브는 현재 다른 응용 프로그램에서 사용하고 있습니다.</description>
+	</eEB010B82>
+	<eEB010E81>
+		<name>E_HCM_GET_DRV_INFO_010E</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브 트레이 상태 질의 실패.</description>
+	</eEB010E81>
+	<eEB020083>
+		<name>E_DRV_SUPPORT_0200</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 드라이브는 요청 작업을 지원하지 않습니다.</description>
+	</eEB020083>
+	<eEB020281>
+		<name>E_DRV_NOTREADY_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브가 준비되지 않았습니다.</description>
+	</eEB020281>
+	<eEB020282>
+		<name>E_INVALID_DISC_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 디스크가 요청한 작업에 적합하지 않습니다.</description>
+	</eEB020282>
+	<eEB020283>
+		<name>E_DISC_NOTBLANK_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 디스크가 공디스크가 아닙니다.</description>
+	</eEB020283>
+	<eEB020202>
+		<name>E_OUTOFMEMORY_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB020202>
+	<eEB020285>
+		<name>E_DISC_NOTAPPENDABLE_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크에 데이터를 추가할 수 없습니다.</description>
+	</eEB020285>
+	<eEB020286>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 이름이 올바르지 않습니다.</description>
+	</eEB020286>
+	<eEB020287>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 설명을 얻을 수 없습니다.</description>
+	</eEB020287>
+	<eEB020288>
+		<name>E_GETFSIZE_IMAGE_SDK_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 형식을 지원하지 않습니다.</description>
+	</eEB020288>
+	<eEB020289>
+		<name>E_GETFSIZE_IMAGE_NOTEXIST_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일이 존재하지 않습니다.</description>
+	</eEB020289>
+	<eEB02028C>
+		<name>E_INVALID_IMAGE_0202</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 이름이 잘못되었습니다.</description>
+	</eEB02028C>
+	<eEB02028E>
+		<name>E_DRV_SUPPORT_0202</name>
+		<title></title><reference></reference><description>Description:
+(1) This drive doesn't support the desired operation.</description>
+	</eEB02028E>
+	<eEB020881>
+		<name>E_INVALID_DISC_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 디스크가 요청한 작업에 적합하지 않습니다.</description>
+	</eEB020881>
+	<eEB020882>
+		<name>E_DRV_SUPPORT_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 드라이브는 요청 작업을 지원하지 않습니다.</description>
+	</eEB020882>
+	<eEB020883>
+		<name>E_DISC_NOTBLANK_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 디스크가 공디스크가 아닙니다.</description>
+	</eEB020883>
+	<eEB020885>
+		<name>E_CONFORMITY_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) DVD-Video 폴더가 DVD-Video 사양에 부합하지 않습니다.</description>
+	</eEB020885>
+	<eEB020887>
+		<name>E_HCM_TRACK_INFO_0208</name>
+		<title></title><reference></reference><description>Description:
+(1) It failed to get track information of disc.</description>
+	</eEB020887>
+	<eEB020889>
+		<name>E_DISC_BLANK_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크가 공디스크입니다.</description>
+	</eEB020889>
+	<eEB02088B>
+		<name>E_DVD_PROTECTED_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 소스 디스크는 저작권 보호를 받습니다.</description>
+	</eEB02088B>
+	<eEB02088C>
+		<name>E_OVER_SIZE_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 대상 디스크의 여유 공간이 충분하지 않습니다.</description>
+	</eEB02088C>
+	<eEB02088E>
+		<name>E_RAM_PROTECTED_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 대상 디스크는 쓰기 금지되어 있습니다.</description>
+	</eEB02088E>
+	<eEB02088F>
+		<name>E_OUTOFMEMORY_0208</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB02088F>
+	<eEB020892>
+		<name>E_HCM_GET_HDD_FSPACE_0208</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to query target free space.</description>
+	</eEB020892>
+	<eEB020A06>
+		<name>E_TIMEOUT_020A</name>
+		<title></title><reference></reference><description>설명:
+(1) 대기 기능 시간 초과.</description>
+	</eEB020A06>
+	<eEB020B02>
+		<name>E_OUTOFMEMORY_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB020B02>
+	<eEB020B84>
+		<name>E_HCM_QERASE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 지우기 실패.</description>
+	</eEB020B84>
+	<eEB020B85>
+		<name>E_HCM_FERASE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 지우기 실패.</description>
+	</eEB020B85>
+	<eEB020B86>
+		<name>E_HCM_QFORMAT_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 포맷 실패.</description>
+	</eEB020B86>
+	<eEB020B87>
+		<name>E_HCM_FFORMAT_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 포맷 실패.</description>
+	</eEB020B87>
+	<eEB020B88>
+		<name>E_BURN_FAIL_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 굽기 작업 실패.</description>
+	</eEB020B88>
+	<eEB020B8A>
+		<name>E_HCM_CLOSE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 복사 실패.</description>
+	</eEB020B8A>
+	<eEB020B8C>
+		<name>E_HCM_SETDL_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) DVD+R DL 디스크 레이어 점프 주소 설정 실패.</description>
+	</eEB020B8C>
+	<eEB020B8D>
+		<name>E_HCM_RSVTRK_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 트랙 예약 실패.</description>
+	</eEB020B8D>
+	<eEB020B8E>
+		<name>E_USER_ABORT_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 사용자가 현재 작업을 취소했습니다.</description>
+	</eEB020B8E>
+	<eEB020B99>
+		<name>E_EMPTY_DISC_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 로드할 디스크가 공디스크입니다.</description>
+	</eEB020B99>
+	<eEB020B9A>
+		<name>E_NOT_EDITABLE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 디스크는 편집할 수 없습니다.</description>
+	</eEB020B9A>
+	<eEB020B9B>
+		<name>E_LOAD_DISC_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 로드 실패.</description>
+	</eEB020B9B>
+	<eEB020B9C>
+		<name>E_HCM_WRITE_020B</name>
+	<title></title><reference></reference><description>CyberLink PowerDirector에서 디스크를 구울 수 없습니다. 디스크가 손상되었거나 굽는 드라이브가 이 디스크를 지원하지 않습니다. 다른 디스크를 삽입한 후 다시 시도하십시오.\r\n</description>
+	</eEB020B9C>
+	<eEB020B9D>
+		<name>E_HCM_FLUSHCACHE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브 캐시 동기화 실패.</description>
+	</eEB020B9D>
+	<eEB020BA0>
+		<name>E_HCM_READ_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 읽기 실패.</description>
+	</eEB020BA0>
+	<eEB020BAD>
+		<name>E_HW_BAD_MEDIA_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크가 손상되었거나 현재 작업에 적합하지 않습니다.</description>
+	</eEB020BAD>
+	<eEB020BAE>
+		<name>E_COPY_LOAD_CD_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 로드 실패.</description>
+	</eEB020BAE>
+	<eEB020BB3>
+		<name>E_HCM_DRV_NOTREADY_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브가 준비되지 않았습니다.</description>
+	</eEB020BB3>
+	<eEB020BB6>
+		<name>E_ABORT_PROCESS_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 사용자가 현재 작업을 취소했습니다.</description>
+	</eEB020BB6>
+	<eEB020BB8>
+		<name>E_LOAD_ISOTRK_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 로드 실패.</description>
+	</eEB020BB8>
+	<eEB020BB9>
+		<name>E_LOAD_SESSION_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 로드 실패.</description>
+	</eEB020BB9>
+	<eEB020BBA>
+		<name>E_LOAD_DISC_CONTNTS_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 로드 실패.</description>
+	</eEB020BBA>
+	<eEB020BC5>
+		<name>E_WRT_VERIFY_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 데이터 검증 실패.
+(2) 디스크가 손상되었을 수 있습니다.</description>
+	</eEB020BC5>	
+	<eEB020BC6>
+		<name>E_WRT_IMG_020B</name>
+		<title></title><reference></reference><description>Description:
+(1) Writing image to HDD failed.</description>
+	</eEB020BC6>	
+	<eEB030D02>
+		<name>E_OUTOFMEMORY_030D</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB030D02>
+	<eEB030E81>
+		<name>E_LOAD_CDTEXT_030E</name>
+		<title></title><reference></reference><description>설명:
+(1) CD-TEXT 정보 얻기 실패.</description>
+	</eEB030E81>
+	<eEB030E82>
+		<name>E_GET_CDTEXT_FIRST_TRK_030E</name>
+		<title></title><reference></reference><description>설명:
+(1) CD-TEXT 정보 얻기 실패.</description>
+	</eEB030E82>
+	<eEB030E83>
+		<name>E_GET_ALBUM_TITLE_030E</name>
+		<title></title><reference></reference><description>설명:
+(1) CD-TEXT 정보 얻기 실패.</description>
+	</eEB030E83>
+	<eEB030E84>
+		<name>E_GET_ALBUM_ARTIST_030E</name>
+		<title></title><reference></reference><description>설명:
+(1) CD-TEXT 정보 얻기 실패.</description>
+	</eEB030E84>
+	<eEB030E85>
+		<name>E_BLANK_DISC_030E</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크가 공디스크입니다.</description>
+	</eEB030E85>
+	<eEB031081>
+		<name>E_HW_INVALID_DISC_0310</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 디스크는 저작권 정보가 없습니다.</description>
+	</eEB031081>
+	<eEB0E0081>
+		<name>E_LOCKDRV_0E00</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 드라이브는 현재 다른 굽기 서비스나 응용 프로그램에서 사용하고 있습니다.</description>
+	</eEB0E0081>
+	<eEB0E028B>
+		<name>E_INVALID_IMAGE_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 이름이 잘못되었습니다.</description>
+	</eEB0E028B>
+	<eEB040081>
+		<name>E_LOCKDRV_0400</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 드라이브는 현재 다른 굽기 서비스나 응용 프로그램에서 사용하고 있습니다.</description>
+	</eEB040081>
+	<eEB0E0281>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 이름이 올바르지 않습니다.</description>
+	</eEB0E0281>
+	<eEB0E0284>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 설명을 얻을 수 없습니다.</description>
+	</eEB0E0284>
+	<eEB0E0285>
+		<name>E_GETFSIZE_IMAGE_SDK_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 형식을 지원하지 않습니다.</description>
+	</eEB0E0285>
+	<eEB0E0287>
+		<name>E_GETFSIZE_DRV_NOTREADY_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 드라이브가 준비되지 않았습니다.</description>
+	</eEB0E0287>
+	<eEB0E0288>
+		<name>E_DISC_BLANK_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크가 공디스크입니다.</description>
+	</eEB0E0288>
+	<eEB0E0289>
+		<name>E_INVALID_DISC_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 디스크가 요청한 작업에 적합하지 않습니다.</description>
+	</eEB0E0289>
+	<eEB0E0289>
+		<name>E_INVALID_DISC_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 디스크가 요청한 작업에 적합하지 않습니다.</description>
+	</eEB0E0289>
+	<eEB0E028A>
+		<name>E_GETFSIZE_IMAGE_NOTEXIST_0E02</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일이 존재하지 않습니다.</description>
+	</eEB0E028A>
+	<eEB040202>
+		<name>E_GETFSIZE_DISC_OUTOFMEMORY_0402</name>
+		<title></title><reference></reference><description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB040202>
+	<eEB040281>
+		<name>E_GETFSIZE_IMAGE_FILENAME_0402</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 이름이 올바르지 않습니다.</description>
+	</eEB040281>
+	<eEB040284>
+		<name>E_GETFSIZE_IMAGE_FUNC_RRDFI_0402</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 이미지 파일 설명을 얻을 수 없습니다.</description>
+	</eEB040284>
+	<eEB04028B>
+		<name>E_DISC_BLANK_0402</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크가 공디스크입니다.</description>
+	</eEB04028B>
+	<eEB04028C>
+		<name>E_INVALID_DISC_0402</name>
+		<title></title><reference></reference><description>설명:
+(1) 삽입한 디스크가 요청한 작업에 적합하지 않습니다.</description>
+	</eEB04028C>
+        <eEB130783>
+                <name>E_WRITE_FILE_1307</name>
+<title></title><reference></reference><description>CyberLink PowerDirector가 DVD 비디오 디스크를 기록할 수 없었습니다. DVD 디스크가 손상되었거나 기록 드라이브가 이 디스크를 지원하지 않습니다. 다른 DVD 디스크를 넣고 다시 시도해 주십시오.</description>
+        </eEB130783>
+			
+	<!-- IDataBurning -->
+	<eEB0B0A82>
+		<name>E_INVALID_FILENAME_LEN_0B0A</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 파일 이름 길이가 잘못되었습니다.</description>
+	</eEB0B0A82>
+	<e0xEB0B0586>
+		<name>E_BOOT_IMAGE_EXIST_0B05</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 추가한 파일의 파일 이름이 부팅 가능한 이미지와 동일합니다.</description>
+	</e0xEB0B0586>
+	<eEB100981>
+		<name>E_INVALID_FILENAME_LEN_1009</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 파일 이름 길이가 잘못되었습니다.</description>
+	</eEB100981>
+	<eEB100407>
+		<name>E_NOTFOUND_1004</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 추가한 파일이 존재하지 않습니다.</description>
+	</eEB100407>
+	<eEB100485>
+		<name>E_BOOT_IMAGE_EXIST_1004</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 추가한 파일의 파일 이름이 부팅 가능한 이미지와 동일합니다.</description>
+	</eEB100485>
+	<eEB100A07>
+		<name>E_NOTFOUND_100A</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 부팅 가능한 이미지 파일이 존재하지 않습니다.</description>
+	</eEB100A07>
+	<eEB100A83>
+		<name>E_IMAGE_ALREADY_EXIST_100A</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 추가한 일부 파일 이름이 부팅 가능한 이미지 파일 이름과 충돌합니다.</description>
+	</eEB100A83>
+	<eEB020BD4>
+		<name>E_BOOT_IMAGE_EXIST_020B</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 추가한 일부 파일 이름이 부팅 가능한 이미지 파일 이름과 충돌합니다.</description>
+	</eEB020BD4>
+	<eEB0B0585>
+		<name>E_FILE_NOTEXIST_0B05</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 추가한 파일이 존재하지 않습니다.</description>
+	</eEB0B0585>
+	<eEB100483>
+		<name>E_OVER_SIZE_1004</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) The total added file size is out of range.</description>
+	</eEB100483>	
+	<eEB020BAC>
+		<name>E_UPDATE_FS_020B</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to update file system information of the disc.</description>
+	</eEB020BAC>		
+	<eEB020BCB>
+		<name>E_UPDATE_FILE_ADDR_020B</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to update file address on the disc.</description>
+	</eEB020BCB>	
+	<eEB100582>
+		<name>E_CREATE_FILE_1005</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to create file on the disc.</description>
+	</eEB100582>	
+	<eEB0B0C85>
+		<name>E_HCM_DISC_STATUS_0B0C</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to get disc information.</description>
+	</eEB0B0C85>
+	<eEB021684>
+		<name>E_READ_DISC_0216</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) An error occurred in reading disc.</description>
+	</eEB021684>		
+
+	<!-- IDataStreaming -->
+	<eEB0C0182>
+		<name>E_HCM_DRV_NOTREADY_0C01</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 드라이브가 준비되지 않았습니다.</description>
+	</eEB0C0182>
+	<eEB0C0483>
+		<name>E_WRITE_FILE_0C04</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 쓰기 과정에서 에러가 발생했습니다.</description>
+	</eEB0C0483>
+	<eEB0C0584>
+		<name>E_WRITE_FILE_0C05</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 쓰기 과정에서 에러가 발생했습니다.</description>
+	</eEB0C0584>
+	<eEB0C0684>
+		<name>E_WRITE_FILE_0C06</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 쓰기 과정에서 에러가 발생했습니다.</description>
+	</eEB0C0684>
+
+	<!-- IDVDPVR -->
+	<eEB0D0183>
+		<name>E_HCM_WRITE_0D01</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 디스크 쓰기 작업 중 에러가 발생했습니다.</description>
+	</eEB0D0183>
+	<eEB0D0284>
+		<name>E_HCM_READ_0D02</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 디스크 읽기 작업 중 에러가 발생했습니다.</description>
+	</eEB0D0284>
+	<eEB0D0582>
+		<name>E_OVER_SIZE_0D05</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 디스크 데이터의 총 크기가 디스크 용량을 초과했습니다.</description>
+	</eEB0D0582>
+	<eEB0D0D02>
+		<name>E_OUTOFMEMORY_0D0D</name>
+		<title></title><reference></reference>
+		<description>설명:
+(1) 시스템 메모리가 부족합니다.</description>
+	</eEB0D0D02>
+		
+	<!-- ICDDABurning -->
+	<eEB080181>
+		<name>E_TOTAL_TRK_0801</name>
+		<title></title><reference></reference><description>설명:
+(1) 오디오 트랙 카운트가 99 개를 초과했습니다.</description>
+	</eEB080181>
+	<eEB090081>
+		<name>E_DRV_NOT_SUPPORT_0900</name>
+		<title></title><reference></reference><description>Description:
+(1) This drive does not support CD-Text for Mixed Mode CD burning.</description>
+	</eEB090081>
+	
+	<!-- IMixCDBurning -->	
+	<eEB090382>
+		<name>E_TOTAL_TRK_0903</name>
+		<title></title><reference></reference><description>설명:
+(1) 오디오 트랙 카운트가 99 개를 초과했습니다.</description>
+	</eEB090382>
+	<eEB090185>
+		<name>E_FILE_NOTEXIST_0901</name>
+		<title></title><reference></reference><description>설명:
+(1) 소스 파일이 존재하지 않습니다.</description>
+	</eEB090185>
+		
+	<!-- ICDExtraBurning -->	
+	<eEB0A0382>
+		<name>E_TOTAL_TRK_0A03</name>
+		<title></title><reference></reference><description>설명:
+(1) 오디오 트랙 카운트가 99 개를 초과했습니다.</description>
+	</eEB0A0382>	
+	<eEB0A0185>
+		<name>E_FILE_NOTEXIST_0A01</name>
+		<title></title><reference></reference><description>설명:
+(1) 소스 파일이 존재하지 않습니다.</description>
+	</eEB0A0185>	
+
+	<!-- IVCDBurning -->	
+	<eEB060681>
+		<name>E_FILE_NOTEXIST_0606</name>
+		<title></title><reference></reference><description>설명:
+(1) 소스 파일이 존재하지 않습니다.</description>
+	</eEB060681>
+	<eEB060683>
+		<name>E_PARENT_PATH_NOTEXIST_0606</name>
+		<title></title><reference></reference><description>설명:
+(1) 사용자 폴더가 존재하지 않습니다.</description>
+	</eEB060683>
+	<eEB060684>
+		<name>E_USER_FILE_NAME_NOT_ACCEPT_0606</name>
+		<title></title><reference></reference><description>Description:
+(1) User backup file name has unicode characters.</description>
+	</eEB060684>
+
+	<!-- ISVCDBurning -->	
+	<eEB070681>
+		<name>E_FILE_NOTEXIST_0706</name>
+		<title></title><reference></reference><description>설명:
+(1) 소스 파일이 존재하지 않습니다.</description>
+	</eEB070681>
+	<eEB070683>
+		<name>E_PARENT_PATH_NOTEXIST_0706</name>
+		<title></title><reference></reference><description>설명:
+(1) 사용자 폴더가 존재하지 않습니다.</description>
+	</eEB070683>
+	<eEB070684>
+		<name>E_USER_FILE_NAME_NOT_ACCEPT_0706</name>
+		<title></title><reference></reference><description>Description:
+(1) User backup file name has unicode characters.</description>
+	</eEB070684>
+
+	<!-- IDataReading -->	
+	<eEB110584>
+		<name>E_HCM_READ_1105</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 읽기 실패.</description>
+	</eEB110584>
+
+		
+	<!-- IDVDFolderBurning -->
+	<eEB050181>
+		<name>E_WRONG_PATH_0501</name>
+		<title></title><reference></reference><description>설명:
+(1) 잘못된 대상 폴더.</description>
+	</eEB050181>		
+	<eEB050281>
+		<name>E_WRONG_PATH_0502</name>
+		<title></title><reference></reference><description>설명:
+(1) 잘못된 대상 폴더.</description>
+	</eEB050281>
+	<eEB050382>
+		<name>E_CONFORMITY_0503</name>
+		<title></title><reference></reference><description>설명:
+(1) DVD-Video 폴더가 DVD-Video 사양에 부합하지 않습니다.</description>
+	</eEB050382>
+	<eEB050383>
+		<name>E_CONFORMITY_FILE_OVERLAP_0503</name>
+		<title></title><reference></reference><description>Description:
+(1) The DVD-Video folder doesn't conform to DVD-Video Spec's requirement.</description>
+	</eEB050383>
+	<eEB050581>
+		<name>E_WRONG_PATH_0505</name>
+		<title></title><reference></reference><description>설명:
+(1) 잘못된 대상 폴더.</description>
+	</eEB050581>
+	<eEB050681>
+		<name>E_FILE_NOTEXIST_0506</name>
+		<title></title><reference></reference><description>설명:
+(1) 추가할 파일이 존재하지 않습니다.</description>
+	</eEB050681>
+	<eEB050682>
+		<name>E_DUPLICATED_FILENAME_0506</name>
+		<title></title><reference></reference><description>설명:
+(1) 이전에 추가한 파일 이름과 동일합니다.</description>
+	</eEB050682>
+
+
+	<!-- IDVDMVR -->
+	<eEB020B8F>
+		<name>E_HCM_GETDISCINFO_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 정보를 얻지 못했습니다.</description>
+	</eEB020B8F>
+	<eEB020B83>
+		<name>E_GET_HWCTRL_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) HCM 모듈을 얻지 못했습니다.</description>
+	</eEB020B83>		
+	<eEB020BC8>
+		<name>E_FS_VERIFY_DISC_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일 시스템 정보를 검증하지 못했습니다.</description>
+	</eEB020BC8>				
+	<eEB020BC9>
+		<name>E_DAMAGED_DISC_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크가 손상되었을 수 있습니다.</description>
+	</eEB020BC9>	
+	<eEB121A81>
+		<name>E_FS_SET_INFO_121A</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 볼륨 레이블 설정 실패.</description>
+	</eEB121A81>							
+	<eEB120181>
+		<name>E_CREATE_FILE_1201</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일을 만들 수 없습니다.</description>
+	</eEB120181>								
+	<eEB120281>
+		<name>E_OPEN_FILE_1202</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일을 열 수 없습니다.</description>
+	</eEB120281>									
+	<eEB120381>
+		<name>E_CREATE_DIR_1203</name>
+		<title></title><reference></reference><description>설명:
+(1) 디렉터리를 만들 수 없습니다.</description>
+	</eEB120381>										
+	<eEB120581>
+		<name>E_DEL_FILE_1205</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일을 삭제 할 수 없습니다.</description>
+	</eEB120581>
+	<eEB120B81>
+		<name>E_INVALID_FILENAME_120B</name>
+		<title></title><reference></reference><description>설명:
+(1) 잘못된 파일 경로 이름.</description>
+	</eEB120B81>
+	<eEB020BD6>
+		<name>E_GET_DIR_SIZE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디렉터리 크기 정보 얻기 실패.</description>
+	</eEB020BD6>	
+	<eEB020BD7>
+		<name>E_WRITE_DIR_FROM_HDD_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) HDD 에서 디스크에 데이터를 쓸 수 없습니다.</description>
+	</eEB020BD7>	
+	<eEB020BD8>
+		<name>E_INIT_DISC_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 초기화 실패.</description>
+	</eEB020BD8>	
+	<eEB020BD9>
+		<name>E_FS_RESET_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 파일 시스템 정보 재설정 실패.</description>
+	</eEB020BD9>	
+	<eEB020BDA>
+		<name>E_DEFECT_MAGNT_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 오류 관리 과정 실행 실패.</description>
+	</eEB020BDA>					
+
+
+<!-- IDVDPVR -->			
+	<eEB020B01>
+		<name>E_NOTIMPL_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 특정 기능은 지원되지 않습니다.</description>
+	</eEB020B01>	
+	<eEB020B94>
+		<name>E_FS_SET_INFO_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 파일 시스템 정보 설정 실패.</description>
+	</eEB020B94>		
+	<eEB020B91>
+		<name>E_CREATE_FILE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 임시 시스템 파일을 만들 수 없습니다.</description>
+	</eEB020B91>		
+	<eEB020B9A>
+		<name>E_NOT_EDITABLE_020B</name>
+		<title></title><reference></reference><description>설명:
+(1) 이 디스크는 편집할 수 없습니다.</description>
+	</eEB020B9A>			
+	<eEB0D0D82>
+		<name>E_CREATE_DIR_0D0D</name>
+		<title></title><reference></reference><description>설명:
+(1) 디렉터리를 만들 수 없습니다.</description>
+	</eEB0D0D82>
+	<eEB0D1182>
+		<name>E_FILE_NOTEXIST_0D11</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일 없음.</description>
+	</eEB0D1182>
+	<eEB0D1704>
+		<name>E_INVALIDARG_0D17</name>
+		<title></title><reference></reference><description>설명:
+(1) 잘못된 볼륨 레이블 매개변수.</description>
+	</eEB0D1704>
+					
+	
+	<!-- IBDVR -->
+	<eEB151A81>
+		<name>E_FS_SET_INFO_151A</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 볼륨 레이블 설정 실패.</description>
+	</eEB151A81>
+	<eEB150181>
+		<name>E_CREATE_FILE_1501</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일을 만들 수 없습니다.</description>
+	</eEB150181>	
+	<eEB150281>
+		<name>E_OPEN_FILE_1502</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일을 열 수 없습니다.</description>
+	</eEB150281>		
+	<eEB150381>
+		<name>E_CREATE_DIR_1503</name>
+		<title></title><reference></reference><description>설명:
+(1) 디렉터리를 만들 수 없습니다.</description>
+	</eEB150381>			
+	<eEB150581>
+		<name>E_DEL_FILE_1505</name>
+		<title></title><reference></reference><description>설명:
+(1) 파일을 삭제 할 수 없습니다.</description>
+	</eEB150581>			
+	<eEB151087>
+		<name>E_HCM_WRITE_1510</name>
+		<title></title><reference></reference><description>Description:
+(1) Burning failed.</description>
+	</eEB151087>
+	<eEB151089>
+		<name>E_HCM_DRIVE_UNIT_1510</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB151089>			
+	<eEB151782>
+		<name>E_HCM_GET_DISCINFO_1517</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 정보를 얻지 못했습니다.</description>
+	</eEB151782>			
+	<eEB151784>
+		<name>E_HCM_FORMAT_DISC_1517</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크 포맷 실패.</description>
+	</eEB151784>				
+	<eEB151789>
+		<name>E_HCM_WRITE_1517</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크에 데이터를 기록할 수 없습니다.</description>
+	</eEB151789>				
+	<eEB15178A>
+		<name>E_HCM_READ_1517</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크에서 데이터를 읽을 수 없습니다.</description>
+	</eEB15178A>				
+	<eEB15178C>
+		<name>E_DAMAGED_DISC_1517</name>
+		<title></title><reference></reference><description>설명:
+(1) 디스크가 손상되었을 수 있습니다.</description>
+	</eEB15178C>	
+	<eEB151085>
+		<name>E_NO_ENOUGH_SPACE_1510</name>
+		<title></title><reference></reference><description>Description:
+(1) Disc has no available space for write.</description>
+	</eEB151085>
+	<eEB151183>
+		<name>E_HCM_READ_1511</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to read disc sector.</description>
+	</eEB151183>
+	<eEB151E82>
+		<name>E_END_WRITE_151E</name>
+		<title></title><reference></reference><description>Description:
+(1) Burning failed.</description>
+	</eEB151E82>
+	<eEB151E86>
+		<name>E_HCM_DRIVE_UNIT_151E</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB151E86>
+
+	<!-- IHDDVDFolderBurning -->
+	<eEB170181>
+		<name>E_WRONG_PATH_1701</name>
+		<title></title><reference></reference><description>Description:
+(1) Invalid target folder.</description>
+	</eEB170181>		
+	<eEB170382>
+		<name>E_CONFORMITY_1703</name>
+		<title></title><reference></reference><description>Description:
+(1) The HD DVD-Video folder doesn't conform to HD DVD-Video Spec's requirement.</description>
+	</eEB170382>
+	<eEB170383>
+		<name>E_CONFORMITY_FILE_OVERLAP_1703</name>
+		<title></title><reference></reference><description>Description:
+(1) The HD DVD-Video folder doesn't conform to HD DVD-Video Spec's requirement.</description>
+	</eEB170383>
+	<eEB170581>
+		<name>E_WRONG_PATH_1705</name>
+		<title></title><reference></reference><description>Description:
+(1) Invalid target folder.</description>
+	</eEB170581>
+	<eEB170681>
+		<name>E_FILE_NOTEXIST_1706</name>
+		<title></title><reference></reference><description>Description:
+(1) File to add does not exist.</description>
+	</eEB170681>
+	<eEB170682>
+		<name>E_DUPLICATED_FILENAME_1706</name>
+		<title></title><reference></reference><description>Description:
+(1) File name is duplicated with pre-added files.</description>
+	</eEB170682>
+
+	<!-- IBDMV -->
+	<eEB191A81>
+		<name>E_FS_SET_INFO_191A</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to set volume label of disc.</description>
+	</eEB191A81>
+	<eEB190181>
+		<name>E_CREATE_FILE_1901</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create file.</description>
+	</eEB190181>	
+	<eEB190281>
+		<name>E_OPEN_FILE_1902</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to open file.</description>
+	</eEB190281>		
+	<eEB190381>
+		<name>E_CREATE_DIR_1903</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create directory.</description>
+	</eEB190381>			
+	<eEB190581>
+		<name>E_DEL_FILE_1905</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to delete file.</description>
+	</eEB190581>
+	<eEB191087>
+		<name>E_HCM_WRITE_1910</name>
+	<title></title><reference></reference><description>CyberLink PowerDirector에서 이 BD를 구울 수 없습니다. 디스크가 손상되었거나 굽는 드라이브가 이 디스크를 지원하지 않습니다. 다른 디스크를 삽입한 후 다시 시도하십시오.</description>
+	</eEB191087>
+	<eEB191089>
+		<name>E_HCM_DRIVE_UNIT_1910</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB191089>			
+	<eEB191782>
+		<name>E_HCM_GET_DISCINFO_1917</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to get disc information.</description>
+	</eEB191782>			
+	<eEB191784>
+		<name>E_HCM_FORMAT_DISC_1917</name>
+	<title></title><reference></reference><description>CyberLink PowerDirector에서 이 BD를 포맷할 수 없습니다.굽는 드라이브가 이 디스크를 지원하지 않습니다.</description>
+	</eEB191784>				
+	<eEB191789>
+		<name>E_HCM_WRITE_1917</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to write data to disc.</description>
+	</eEB191789>					
+	<eEB191085>
+		<name>E_NO_ENOUGH_SPACE_1910</name>
+		<title></title><reference></reference><description>Description:
+(1) Disc has no available space for write.</description>
+	</eEB191085>
+	<eEB191183>
+		<name>E_HCM_READ_1911</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to read disc sector.</description>
+	</eEB191183>
+	<eEB191E86>
+		<name>E_HCM_DRIVE_UNIT_191E</name>
+		<title></title><reference></reference><description>Description:
+(1) The disc may be damaged.</description>
+	</eEB191E86>
+
+	<!-- IHDVR -->
+	<eEB1A1A81>
+		<name>E_FS_SET_INFO_1A1A</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to set volume label of disc.</description>
+	</eEB1A1A81>
+	<eEB1A0181>
+		<name>E_CREATE_FILE_1A01</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create file.</description>
+	</eEB1A0181>	
+	<eEB1A0281>
+		<name>E_OPEN_FILE_1A02</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to open file.</description>
+	</eEB1A0281>		
+	<eEB1A0381>
+		<name>E_CREATE_DIR_1A03</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to create directory.</description>
+	</eEB1A0381>			
+	<eEB1A0581>
+		<name>E_DEL_FILE_1A05</name>
+		<title></title><reference></reference><description>Description:
+(1) Fail to delete file.</description>
+	</eEB1A0581>			
+	<eEB1A0B81>
+		<name>E_INVALID_FILENAME_1A0B</name>
+		<title></title><reference></reference><description>Description:
+(1) Invalid file path name.</description>
+	</eEB1A0B81>			
+
+	<!-- IDiscCopy -->
+	<eEB020BAF>
+		<name>E_COPY_ONTHEFLY_020B</name>
+		<title></title><reference></reference>
+		<description>Description:
+(1) Fail to do the On-The-Fly disc copy process.</description>
+	</eEB020BAF>
+	<eEB020BE2>
+		<name>E_WRT_MEDIUM_ERR_020B</name>
+		<title></title><reference></reference>
+		<description>CyberLink PowerDirector에서 디스크를 구울 수 없습니다. 디스크가 손상되었거나 굽는 드라이브가 이 디스크를 지원하지 않습니다. 다른 디스크를 삽입한 후 다시 시도하십시오.\r\n</description>
+	</eEB020BE2>	
+	<eEB020BE3>
+		<name>E_WRT_HARDWARE_ERR_020B</name>
+		<title></title><reference></reference>
+		<description>CyberLink PowerDirector에서 디스크를 구울 수 없습니다.
+굽는 드라이브가 기계적 오류가 발생했음을 보고했습니다.이 오류가 지속되면, 앞으로의 굽기 작업에 다른 굽는 드라이브의 사용을 고려하십시오.\r\n</description>
+	</eEB020BE3>				
+	<eEB130581>
+		<name>E_WRITE_FILE_1305</name>
+		<title></title><reference></reference>
+		<description>CyberLink PowerDirector가 컴퓨터의 하드 드라이브에 임시 비디오 파일을 만들 수 없습니다. 굽는 임시 폴더가 위치한 드라이브에 공간이 충분한지 및 사용자가 폴더에 쓰기 권한이 있는지 확인하십시오.\r\n</description>
+	</eEB130581>
+
+<!-- Authoring Engine -->
+<eA0000000>
+<name>
+MUX_E_NOT_INITIALIZED</name>
+<title>
+  멀티플렉서를 성공적으로 초기화할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  멀티플렉서를 성공적으로 초기화할 수 없습니다.
+  시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA0000000>
+<eA0000001>
+<name>
+MUX_E_WRITE_TARGET_MEDIUM</name>
+<title>
+	대상 디스크나 파일에 데이터를 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	대상 디스크나 파일에 데이터를 기록할 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 대상 디스크나 파일이 손상되었습니다.
+	2. 굽기 작업 엔진에서 에러가 발생했습니다.
+</description>
+</eA0000001>
+<eA0000002>
+<name>
+MUX_E_START_UP_WRITER</name>
+<title>
+	쓰기 장치를 성공적으로 실행할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	쓰기 장치를 성공적으로 실행할 수 없습니다.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA0000002>
+<eA0000003>
+<name>
+MUX_E_FORK_BURN_THREAD</name>
+<title>
+  굽기 작업 스레드를 성공적으로 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  굽기 작업 스레드를 성공적으로 생성할 수 없습니다.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA0000003>
+<eA0000004>
+<name>
+MUX_E_GET_MUXINFO</name>
+<title>
+  Muxer가 올바르지 않은 MuxWrapInfo 수신.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Muxer가 올바르지 않은 MuxWrapInfo 수신.
+</description>
+</eA0000004>
+<eA0000005>
+<name>
+MUX_E_PACKQUEUE_EMPTY</name>
+<title>
+  팩 대기열이 비어 있습니다.  이 문제 때문에 Muxer가 올바로 작동할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+CyberLink PowerDirector가 굽기에 필요한 파일을 생성할 수 없습니다. 
+제안: 
+ 1. 원본에 오류가 포함되었을 수 있으므로 다른 소스 파일을 사용하십시오. 
+ 2. 모든 컴퓨터 드라이버가 최신 버전인지 확인하십시오. 
+ 3. 운영 체제를 최신 버전으로 업데이트하십시오. 
+ 4. 하드웨어 가속 인코딩을 사용하지 마십시오.
+</description>
+</eA0000005>
+<eA0000006>
+<name>
+MUX_E_GET_BITRATE</name>
+<title>
+  Muxer가 올바르지 않은 비트 레이트를 수신했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Muxer가 올바르지 않은 비트 레이트를 수신했습니다.
+</description>
+</eA0000006>
+<eA0000007>
+<name>
+MUX_E_SET_SRCREADER</name>
+<title>
+  Muxer가 소스 판독 기능에서 문제를 일으켰습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Muxer가 소스 판독 기능에서 문제를 일으켰습니다.
+</description>
+</eA0000007>
+<eA0000008>
+<name>
+MUX_E_CP_MODE</name>
+<title>
+  컨텐트 보호 모드가 올바르지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  컨텐트 보호 모드가 올바르지 않습니다.
+	CP_DISABLE 설정과 동시에 보호 관련 API 호출 때문에 이 문제가 발생했을 수 있습니다.
+</description>
+</eA0000008>
+<eA0000009>
+<name>
+MUX_E_CP_NOT_SUPPORT</name>
+<title>
+  1. 드라이브나 디스크가 컨텐트 보호를 지원하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  1. 드라이브나 디스크가 컨텐트 보호를 지원하지 않습니다.
+	2. AuthoringMgr가 컨텐트 보호를 지원하지 않습니다.
+</description>
+</eA0000009>
+<eA000000A>
+<name>
+MUX_E_ACCESS_TMPFILE</name>
+<title>
+  AuthoringMgr이 임시 파일에 액세스할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  AuthoringMgr이 임시 파일에 액세스할 수 없습니다.
+</description>
+</eA000000A>
+<e20000000>
+<name>
+MUX_S_VOBU_COMPLETE</name>
+<title>
+  VOBU가 성공적으로 생성되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VOBU가 성공적으로 생성되었습니다.
+	내부 상태입니다.
+</description>
+</e20000000>
+<e20000001>
+<name>
+MUX_S_END_OF_STREAM</name>
+<title>
+  대상 스트림이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  대상 스트림이 없습니다.
+	내부 상태입니다.
+</description>
+</e20000001>
+<e20000002>
+<name>
+MUX_S_REACH_END_ADDRESS</name>
+<title>
+  멀티플렉서가 지정된 마지막 섹터에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  멀티플렉서가 지정된 마지막 섹터에 도달했습니다.
+	내부 상태입니다.
+</description>
+</e20000002>
+<e20000003>
+<name>
+MUX_S_SUSPENDED</name>
+<title>
+  멀티플렉서가 상위 결정에 대해 대기 상태입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  멀티플렉서가 상위 결정에 대해 대기 상태입니다.
+	내부 상태입니다.
+</description>
+</e20000003>
+<eA0010000>
+<name>
+ARCHON_E_GEN_DUMP_FILE</name>
+<title>
+  Archon에 대한 디버그 메시지 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Archon에 대한 디버그 메시지 생성 실패.
+  이것은 내부 사용만 가능합니다.
+</description>
+</eA0010000>
+<eA0010001>
+<name>
+ARCHON_E_GEN_VIDEO_FILE</name>
+<title>
+  비디오 VOB 파일("VTS_01_1.VOB")을 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  비디오 VOB 파일("VTS_01_1.VOB")을 생성할 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 대상 파일이 손상되었습니다.
+  2. 대상 하드디스크 드라이브 경로가 잘못되었습니다.
+</description>
+</eA0010001>
+<eA0010002>
+<name>
+ARCHON_E_GEN_MENU_FILE</name>
+<title>
+	메뉴 VOB 파일("VTS_01_0.VOB")을 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	메뉴 VOB 파일("VTS_01_0.VOB")을 생성할 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 대상 파일이 손상되었습니다.
+  2. 대상 하드디스크 드라이브 경로가 잘못되었습니다.
+</description>
+</eA0010002>
+<eA0010003>
+<name>
+ARCHON_E_TE_ABORT</name>
+<title>
+  사용자가 제작 과정을 중단했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  사용자가 제작 과정을 중단했습니다.
+	사용자가 중단 단추를 눌렀습니다.
+</description>
+</eA0010003>
+<eA0010004>
+<name>
+ARCHON_E_NO_WRITER</name>
+<title>
+  쓰기 기능 인스턴스가 생성되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  쓰기 기능 인스턴스가 생성되지 않았습니다.
+	클라이언트가 BurningMgr 인터페이스DiscWriter)를 엔진으로 설정하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0010004>
+<eA0010005>
+<name>
+ARCHON_E_NO_DIRECTORY</name>
+<title>
+  DVD 비디오를 생성할 대상 디렉터리를 설정하지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  DVD 비디오를 생성할 대상 디렉터리를 설정하지 않았습니다.
+	클라이언트가 요청된 경로를 엔진으로 굽기 작업하도록 설정하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0010005>
+<eA0010006>
+<name>
+ARCHON_E_GET_MUXINFO</name>
+<title>
+  Muxer가 범위를 벗어난 셀 색인을 얻었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Muxer가 범위를 벗어난 셀 색인을 얻었습니다.
+</description>
+</eA0010006>
+<eA0010007>
+<name>
+ARCHON_E_GET_CHAPTER_MARK</name>
+<title>
+  잘못된 색인으로 muxinfo 얻음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  잘못된 색인으로 muxinfo 얻음.
+</description>
+</eA0010007>
+<eA0010008>
+<name>
+ARCHON_E_VTSN_RESTRICTION</name>
+<title>
+  VTS 개수 > 99.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VTS 개수 > 99.
+	(이 제한은 DVD-Video 사양1.0에 의거)
+</description>
+</eA0010008>
+<eA0010009>
+<name>
+ARCHON_E_NO_TRANSCODER</name>
+<title>
+  트랜스코더가 설정되지 않았습니다</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  트랜스코더가 설정되지 않았습니다
+</description>
+</eA0010009>
+<eA001000D>
+<name>
+ARCHON_E_PATCH_IFO</name>
+<title>
+  DVD 테이블 파일이 존재하지 않음</title>
+<reference>
+</reference>
+<description>
+제안: 먼저 디스크 폴더로 제작한 다음, Power2Go와 같은 다른 굽기 소프트웨어를 사용하여 해당 폴더를 디스크로 구우십시오.
+</description>
+</eA001000D>
+<eA0020000>
+<name>
+GUARDIAN_E_NO_VIDEO_DEFINED</name>
+<title>
+  VCD 제작 데이터에 비디오 클립이 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VCD 제작 데이터에 비디오 클립이 포함되지 않았습니다.
+	이 작품에 올바른 영화/슬라이드쇼/스트림 노드가 포함되지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0020000>
+<eA0020001>
+<name>
+GUARDIAN_E_NO_BUTTON_DEFINED</name>
+<title>
+  VCD 제작 데이터에 메뉴가 포함되었지만 메뉴를 정의할 단추가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VCD 제작 데이터에 메뉴가 포함되었지만 메뉴를 정의할 단추가 없습니다.
+</description>
+</eA0020001>
+<eA0020002>
+<name>
+GUARDIAN_E_NO_CHAPTER_DEFINED</name>
+<title>
+  VCD 제작 데이터에 비디오가 포함되었지만 메뉴를 정의할 챕터 지점이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VCD 제작 데이터에 비디오가 포함되었지만 메뉴를 정의할 챕터 지점이 없습니다.
+</description>
+</eA0020002>
+<eA0020003>
+<name>
+GUARDIAN_E_INFO_INITIALIZED</name>
+<title>
+  info.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  info.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA0020003>
+<eA0020004>
+<name>
+GUARDIAN_E_INFO_GENERATED</name>
+<title>
+  info.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  info.vcd 생성 실패.
+	대상 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eA0020004>
+<eA0020005>
+<name>
+GUARDIAN_E_ENTRIES_INITIALIZED</name>
+<title>
+  entries.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  entries.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA0020005>
+<eA0020006>
+<name>
+GUARDIAN_E_ENTRIES_GENERATED</name>
+<title>
+  entries.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  entries.vcd 생성 실패.
+	대상 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eA0020006>
+<eA0020007>
+<name>
+GUARDIAN_E_LOT_INITIALIZED</name>
+<title>
+  lot.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  lot.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA0020007>
+<eA0020008>
+<name>
+GUARDIAN_E_LOT_GENERATED</name>
+<title>
+  lot.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  lot.vcd 생성 실패.
+	대상 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eA0020008>
+<eA0020009>
+<name>
+GUARDIAN_E_PSD_INITIALIZED</name>
+<title>
+  psd.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  psd.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA0020009>
+<eA002000A>
+<name>
+GUARDIAN_E_PSD_GENERATED</name>
+<title>
+  psd.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  psd.vcd 생성 실패.
+	대상 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eA002000A>
+<eA002000B>
+<name>
+GUARDIAN_E_TRACKS_INITIALIZED</name>
+<title>
+  tracks.svd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  tracks.svd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA002000B>
+<eA002000C>
+<name>
+GUARDIAN_E_TRACKS_GENERATED</name>
+<title>
+  psd.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  psd.vcd 생성 실패.
+	대상 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eA002000C>
+<eA002000D>
+<name>
+GUARDIAN_E_SEARCH_INITIALIZED</name>
+<title>
+  search.dat 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  search.dat 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eA002000D>
+<eA002000E>
+<name>
+GUARDIAN_E_SEARCH_GENERATED</name>
+<title>
+  search.dat 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  search.dat 생성 실패.
+	대상 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eA002000E>
+<eA002000F>
+<name>
+GUARDIAN_E_TE_NO_STREAM</name>
+<title>
+  트랜스코드 엔진에 비디오와 오디오 스트림이 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  트랜스코드 엔진에 비디오와 오디오 스트림이 포함되지 않았습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+  1. 입력 비디오와 오디오 파일 소스가 손상되었습니다.
+  2. 입력 비디오와 오디오 파일 소스를 가져온 비디오 파일에 문제가 있습니다.
+</description>
+</eA002000F>
+<eA0020010>
+<name>
+GUARDIAN_E_TE_ABORT</name>
+<title>
+  트랜스코드 비디오 또는 메뉴 파일 중단.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  트랜스코드 비디오 또는 메뉴 파일 중단.
+	사용자가 중단 단추를 눌렀습니다.
+</description>
+</eA0020010>
+<eA0020011>
+<name>
+GUARDIAN_E_NO_WRITER</name>
+<title>
+  쓰기 기능 인스턴스가 생성되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  쓰기 기능 인스턴스가 생성되지 않았습니다.
+	클라이언트가 BurningMgr 인터페이스DiscWriter)를 엔진으로 설정하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0020011>
+<eA0020012>
+<name>
+GUARDIAN_E_NO_DIRECTORY</name>
+<title>
+  구울 디렉터리가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  구울 디렉터리가 없습니다.
+	클라이언트가 소스 VCD / SVCD 세미 폴더를 엔진으로 설정하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0020012>
+<eA0020013>
+<name>
+GUARDIAN_E_DIFFERENT_VCDDIR</name>
+<title>
+  엔진 출력 폴더가 굽기 엔진에 대한 입력 폴더가 아닙니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  엔진 출력 폴더가 굽기 엔진에 대한 입력 폴더가 아닙니다.
+	내부 설정 에러입니다.
+</description>
+</eA0020013>
+<eA0020014>
+<name>
+GUARDIAN_E_COPY_SRC_SLIDE</name>
+<title>
+  소스 슬라이드쇼 파일을 대상 폴더로 복사 시 에러.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  소스 슬라이드쇼 파일을 대상 폴더로 복사 시 에러.
+	대상 슬라이드쇼 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eA0020014>
+<eA0020015>
+<name>
+GUARDIAN_E_NO_TRANSCODER</name>
+<title>
+  트랜스코더가 설정되지 않았습니다</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  트랜스코더가 설정되지 않았습니다
+</description>
+</eA0020015>
+<eA0030000>
+<name>
+GATE_E_VIDEO_STREAM</name>
+<title>
+  비디오 스트림이 제대로 설정되어 있지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  비디오 스트림이 제대로 설정되어 있지 않습니다.
+  클라이언트가 비디오 스트림 파일 이름을 올바로 설정하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0030000>
+<eA0030001>
+<name>
+GATE_E_AUDIO_STREAM</name>
+<title>
+  오디오 스트림이 제대로 설정되어 있지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  오디오 스트림이 제대로 설정되어 있지 않습니다.
+  클라이언트가 오디오 스트림 파일 이름을 올바로 설정하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0030001>
+<eA0030002>
+<name>
+GATE_E_SP_STREAM</name>
+<title>
+  서브픽처 스트림이 제대로 설정되어 있지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  서브픽처 스트림이 제대로 설정되어 있지 않습니다.
+  클라이언트가 자막 스트림 파일 이름을 올바로 설정하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0030002>
+<eA0030003>
+<name>
+GATE_E_INVALID_CHAPTER</name>
+<title>
+  이 챕터의 핸들이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 챕터의 핸들이 잘못되었습니다.
+  클라이언트가 총 챕터 개수보다 많은 챕터 핸들을 얻거나 설정해서 발생했을 수도 있습니다.
+</description>
+</eA0030003>
+<eA0030004>
+<name>
+GATE_E_INVALID_PAGE</name>
+<title>
+  이 페이지 번호가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 페이지 번호가 잘못되었습니다.
+  클라이언트가 총 페이지 개수보다 많은 페이지 핸들을 얻거나 설정해서 발생했을 수도 있습니다.
+</description>
+</eA0030004>
+<eA0030005>
+<name>
+GATE_E_INVALID_BUTTON</name>
+<title>
+  이 단추의 핸들이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 단추의 핸들이 잘못되었습니다.
+  클라이언트가 총 단추 개수보다 많은 단추 핸들을 얻거나 설정해서 발생했을 수도 있습니다.
+</description>
+</eA0030005>
+<eA0030006>
+<name>
+GATE_E_BUTTON_GROUP_NOT_CREATED</name>
+<title>
+  단추 그룹을 만들지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  단추 그룹을 만들지 않았습니다.
+  클라이언트가 단추 그룹을 생성하지 않았고 직접 단추를 추가했기 때문에 발생했을 수도 있습니다.
+</description>
+</eA0030006>
+<eA0030007>
+<name>
+GATE_E_BUTTON_TABLE_FULL</name>
+<title>
+  단추 테이블에 단추가 가득 찼습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  단추 테이블에 단추가 가득 찼습니다.
+  단추 그룹 한 개가 제시되었을 때 총 단추 개수는 36개 이며
+  두 개의 단추 그룹이 제시되었을 때에는 18 개, 세개의 단추 그룹에 대해서는 12개이어야 합니다.
+</description>
+</eA0030007>
+<eA0030008>
+<name>
+GATE_E_INCORRECT_VIDEO_MODE</name>
+<title>
+  이 비디오 모드에서는 이 작업을 수행할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 비디오 모드에서는 이 작업을 수행할 수 없습니다.
+</description>
+</eA0030008>
+<eA0030009>
+<name>
+GATE_E_INCORRECT_PROJECT_TYPE</name>
+<title>
+  이 프로젝트 유형에서는 이 작업을 수행할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 프로젝트 유형에서는 이 작업을 수행할 수 없습니다.
+</description>
+</eA0030009>
+<eA003000A>
+<name>
+GATE_E_IMAGE_FILE_NAME</name>
+<title>
+  "기록 작업 이미지 파일"/"이미지 설명 파일"을 찾지 못했거나 이름이 지정되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  "기록 작업 이미지 파일"/"이미지 설명 파일"을 찾지 못했거나 이름이 지정되지 않았습니다.
+</description>
+</eA003000A>
+<eA003000B>
+<name>
+GATE_E_OPEN_FILE</name>
+<title>
+  지정된 파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  지정된 파일을 열 수 없습니다.
+  이 에러 코드는 사용하지 않습니다. 이 에러 코드는 내부 에러에 해당됩니다.
+</description>
+</eA003000B>
+<eA003000C>
+<name>
+GATE_E_IMAGE_TYPE</name>
+<title>
+  이 버전에서는 "기록 이미지 파일" 종류를 지원하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 버전에서는 "기록 이미지 파일" 종류를 지원하지 않습니다.
+</description>
+</eA003000C>
+<eA003000D>
+<name>
+GATE_E_BASE_DIR_PATH</name>
+<title>
+  ProducerWizard 의 기본 디렉토리 경로가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  ProducerWizard 의 기본 디렉토리 경로가 잘못되었습니다.
+</description>
+</eA003000D>
+<eA003000E>
+<name>
+GATE_E_INVALID_CHAPTER_MARK</name>
+<title>
+  이 챕터 표시의 핸들이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 챕터 표시의 핸들이 잘못되었습니다.
+  클라이언트가 총 챕터 개수보다 많은 챕터  마커 핸들을 얻거나 설정해서 발생했을 수도 있습니다.
+</description>
+</eA003000E>
+<eA003000F>
+<name>
+GATE_E_INVALID_PARTOFTITLE</name>
+<title>
+  타이틀의 이 부분에서 핸들이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀의 이 부분에서 핸들이 잘못되었습니다.
+  클라이언트가 총 타이틀 개수보다 많은 타이틀 마커 핸들을 얻거나 설정해서 발생했을 수도 있습니다.
+</description>
+</eA003000F>
+<eA0030010>
+<name>
+GATE_E_TITLE_NAME</name>
+<title>
+  타이틀 이름이 제대로 설정되어 있지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀 이름이 제대로 설정되어 있지 않습니다.
+  It may be caused by the client not set the title name correctly.
+</description>
+</eA0030010>
+<eA0030011>
+<name>
+GATE_E_INVALID_ERASE_PTT</name>
+<title>
+  이 소거 기능 ptt의 핸들이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 소거 기능 ptt의 핸들이 잘못되었습니다.
+  클라이언트가 총 타이틀 부분 소거 개수보다 많은 타이틀 부분 소거 핸들을 얻거나 설정해서 발생했을 수도 있습니다.
+</description>
+</eA0030011>
+<e20030000>
+<name>
+GATE_S_DEFAULT_ATTRIBUTE</name>
+<title>
+  기본 속성을 사용하는 것이 바람직합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  기본 속성을 사용하는 것이 바람직합니다.
+</description>
+</e20030000>
+<eA0040001>
+<name>
+TRANSCODE_E_SET_INVALIDPARAM</name>
+<title>
+  클라이언트가 잘못된 매개변수를 트랜스코드 엔진에 전달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  클라이언트가 잘못된 매개변수를 트랜스코드 엔진에 전달했습니다.
+	내부 설정 에러입니다.
+</description>
+</eA0040001>
+<eA0040002>
+<name>
+TRANSCODE_E_NOINTERFACE</name>
+<title>
+  인터페이스를 성공적으로 질의할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  인터페이스를 성공적으로 질의할 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. COM 개체에 잘못된 쿼리를 했습니다.
+	2. COM 라이브러리가 초기화되지 않았습니다.
+	3. COM 구성 요소가 등록되지 않았습니다.
+</description>
+</eA0040002>
+<eA0040003>
+<name>
+TRANSCODE_E_NOMEDIATYPE</name>
+<title>
+  미디어 스트림 형식이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  미디어 스트림 형식이 잘못되었습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 이 미디어 파일 형식이 지원되지 않습니다.
+	2. 파일을 찾을 수 없습니다.
+	3. 이 기능에 적용된 매개 변수나 설정이 잘못되었습니다. 
+	4. DirectShow 필터가 등록되지 않았습니다.
+</description>
+</eA0040003>
+<eA0040004>
+<name>
+TRANSCODE_E_NOTMATCHMEDIATYPE</name>
+<title>
+	미디어 파일에 대상 미디어 스트림이 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	미디어 파일에 대상 미디어 스트림이 포함되지 않았습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 이 미디어 파일 형식이 지원되지 않습니다.
+	2. 파일을 찾을 수 없습니다.
+	3. 이 기능에 적용된 매개 변수나 설정이 잘못되었습니다.
+	4. DirectShow 필터가 등록되지 않았습니다. 
+</description>
+</eA0040004>
+<eA0040005>
+<name>
+TRANSCODE_E_DISKFULL</name>
+<title>
+  디스크가 가득 찼습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크가 가득 찼습니다.
+</description>
+</eA0040005>
+<eA0040006>
+<name>
+TRANSCODE_E_OPENFILEFAIL</name>
+<title>
+  파일을 만들거나 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 만들거나 열 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 파일 이름이나 파일 모드가 잘못되었습니다.
+	2. 읽기 전용 매체에서 파일 생성 시도함.
+	3. 시스템 자원 부족.
+</description>
+</eA0040006>
+<eA0040007>
+<name>
+TRANSCODE_E_ADDVCDSDFAIL</name>
+<title>
+  VCD 슬라이드에 그림 추가 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VCD 슬라이드에 그림 추가 실패.
+	내부 논리 에러입니다.
+</description>
+</eA0040007>
+<eA0040008>
+<name>
+TRANSCODE_E_CLOSEFILEFAIL</name>
+<title>
+  파일 닫기 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일 닫기 실패.
+	내부 논리 에러입니다.
+</description>
+</eA0040008>
+<eA0040009>
+<name>
+TRANSCODE_E_ADDSVCDSDFAIL</name>
+<title>
+  SVCD 슬라이드에 그림 추가 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  SVCD 슬라이드에 그림 추가 실패.
+	내부 논리 에러입니다.
+</description>
+</eA0040009>
+<eA004000A>
+<name>
+TRANSCODE_E_SET_DV_RESOLUTION</name>
+<title>
+  DV 디코더의 해상도를 설정할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  DV 디코더의 해상도를 설정할 수 없습니다.
+	쓰기 불가능 DV 디코더 설정과 관련된 레지스트리 키 때문에 발생했습니다.
+</description>
+</eA004000A>
+<eA004000B>
+<name>
+TRANSCODE_E_STREAMING_CONNECT</name>
+<title>
+  스트리밍 그래프와 연결할 수 없음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  스트리밍 그래프와 연결할 수 없음.
+	트랜스코딩 엔진이 스트림 그래프를 구축하기에 충분한 업스트림이 전달되지 않아서 종종
+	이 문제가 발생합니다.
+</description>
+</eA004000B>
+<eA004000C>
+<name>
+TRANSCODE_E_GET_PROFILE</name>
+<title>
+  설정대로 프로파일을 확보할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  설정대로 프로파일을 확보할 수 없습니다.
+	설정이나 매개변수의 잘못 때문에 발생합니다.
+</description>
+</eA004000C>
+<eA004000D>
+<name>
+TRANSCODE_E_LOAD_PROFILE</name>
+<title>
+  *.prx 파일에서 프로파일 설정 로드 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  *.prx 파일에서 프로파일 설정 로드 실패.
+	*.prx 파일에 문제가 있습니다.
+</description>
+</eA004000D>
+<eE0050001>
+<name>
+BUFMGR_E_OUTOFMEMORY</name>
+<title>
+  시스템 메모리가 부족합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시스템 메모리가 부족합니다.
+	시스템 자원 부족으로 인해 발생합니다.
+</description>
+</eE0050001>
+<eE0050002>
+<name>
+BUFMGR_E_CREATE_MUTEX</name>
+<title>
+  시스템 mutex를 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시스템 mutex를 생성할 수 없습니다.
+	시스템 자원 부족으로 인해 발생합니다.
+</description>
+</eE0050002>
+<eE0050003>
+<name>
+BUFMGR_E_CREATE_EVENT</name>
+<title>
+  시스템 이벤트를 만들 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시스템 이벤트를 만들 수 없습니다.
+	시스템 자원 부족으로 인해 발생합니다.
+</description>
+</eE0050003>
+<eE0060001>
+<name>
+IFO_E_OPEN_FILE</name>
+<title>
+  DVD 폴더를 만들기 위해 IFO 파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  DVD 폴더를 만들기 위해 IFO 파일을 열 수 없습니다.
+  다음 이유 때문에 이 문제가 발생했습니다:
+  1. The system resource is not enough.
+  2. 파일이 존재하고 속성이 읽기 전용입니다.
+</description>
+</eE0060001>
+<eE0060002>
+<name>
+IFO_E_WRITE_FILE</name>
+<title>
+  DVD 폴더를 만들 때 IFO 파일에 데이터를 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  DVD 폴더를 만들 때 IFO 파일에 데이터를 기록할 수 없습니다.
+  HDD 공간 부족으로 인해 발생했을 수도 있습니다.
+</description>
+</eE0060002>
+<eE0060003>
+<name>
+IFO_E_MOVE_FILE_POINTER</name>
+<title>
+  IFO 파일에서 파일 포인터의 위치 이동 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  IFO 파일에서 파일 포인터의 위치 이동 실패.
+  내부 논리 에러입니다.
+</description>
+</eE0060003>
+<eE0060004>
+<name>
+IFO_E_OUTOFMEMORY</name>
+<title>
+  시스템 메모리가 부족합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시스템 메모리가 부족합니다.
+  시스템 자원 부족에서 발생했습니다.
+</description>
+</eE0060004>
+<eE0060005>
+<name>
+IFO_E_DIM_SIZE</name>
+<title>
+  배열 크기가 정확하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  배열 크기가 정확하지 않습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0060005>
+<eE0060006>
+<name>
+IFO_E_INDEX_OUT_OF_RANGE</name>
+<title>
+  배열 색인이 SP 팔레트 범위 초과.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  배열 색인이 SP 팔레트 범위 초과.
+  내부 논리 에러입니다.
+</description>
+</eE0060006>
+<eE0060007>
+<name>
+IFO_E_GET_FILE_POS</name>
+<title>
+  파일 포인터의 현재 위치 얻기 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일 포인터의 현재 위치 얻기 실패.
+  내부 논리 에러입니다.
+</description>
+</eE0060007>
+<eE0060008>
+<name>
+IFO_E_INVALID_PARA</name>
+<title>
+  함수 매개 변수가 올바르지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  함수 매개 변수가 올바르지 않습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0060008>
+<eE0060009>
+<name>
+IFO_E_COPY_FILE</name>
+<title>
+  DVD 폴더를 만들 때 BUP 파일에 IFO 파일을 복사할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  DVD 폴더를 만들 때 BUP 파일에 IFO 파일을 복사할 수 없습니다.
+  다음 이유 때문에 이 문제가 발생했습니다:
+  1. IFO 파일이 없습니다.
+  2. BUP 파일이 있지만 읽기 전용입니다.
+  3. HDD 용량이 충분하지 않습니다.
+</description>
+</eE0060009>
+<e60060000> 
+<name>
+IFO_S_NONEEDED_INITIAL_DISC</name>
+<title>
+  InitDisc 기능에 의해 디스크가 초기화되나 기록되지는 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ InitDisc 기능에 의해 디스크가 초기화되나 기록되지는 않을 때 발생합니다.
+ 다음 원인 때문에 발생할 수 있습니다.
+ 1. IFO 파일이 없습니다.
+ 2. MVRDisc::InitDisc()와 같은 디스크 초기화 기능으로 디스크가 초기화됩니다.
+</description>
+</e60060000>
+<eE0070001>
+<name>
+ARBITER_E_DEL_EMPTY_REC</name>
+<title>
+  비어 있는 기록 작업을 삭제할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  비어 있는 기록 작업을 삭제할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070001>
+<eE0070002>
+<name>
+ARBITER_E_RECOVER_NONEMPTY_REC</name>
+<title>
+  비어 있지 않은 기록 작업을 복원할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  비어 있지 않은 기록 작업을 복원할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070002>
+<eE0070003>
+<name>
+ARBITER_E_NO_TITLE_THUMBNAIL</name>
+<title>
+  타이틀 섬네일 얻기 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀 섬네일 얻기 실패.
+  내부 논리 에러입니다.
+</description>
+</eE0070003>
+<eE0070004>
+<name>
+ARBITER_E_SEEK_OUT_OF_REC</name>
+<title>
+  기록 작업 오프셋 LBN 탐색이 기록 작업 크기 범위를 벗어납니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  기록 작업 오프셋 LBN 탐색이 기록 작업 크기 범위를 벗어납니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070004>
+<eE0070005>
+<name>
+ARBITER_E_MERGE_BOUNDARY</name>
+<title>
+  경계 조건에서 기록 작업 통합 에러.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  경계 조건에서 기록 작업 통합 에러.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 기록 작업이 하나밖에 없습니다.
+	2. 첫번째 기록 작업이 이전 기록 작업과 통합됩니다.
+	3. 마지막 기록 작업이 다음 기록 작업과 통합됩니다.
+</description>
+</eE0070005>
+<eE0070006>
+<name>
+ARBITER_E_MERGE_EMPTY_REC</name>
+<title>
+  비어 있는 기록 작업을 통합할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  비어 있는 기록 작업을 통합할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070006>
+<eE0070007>
+<name>
+ARBITER_E_VRCHP_EXIST</name>
+<title>
+  삽입한 VR 챕터가 이미 있습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  삽입한 VR 챕터가 이미 존재하거나 삽입한 VR 챕터 지점이 기존 챕터 지점과 너무 가깝습니다.
+</description>
+</eE0070007>
+<eE0070008>
+<name>
+ARBITER_E_REMOVE_FIRST_VRCHP</name>
+<title>
+  각 기록 작업의 첫번째 VR 챕터를 제거할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  각 기록 작업의 첫번째 VR 챕터를 제거할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070008>
+<eE0070009>
+<name>
+ARBITER_E_VRCHP_SHOW</name>
+<title>
+  표시하려는 VR 챕터가 이미 표시되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  표시하려는 VR 챕터가 이미 표시되었습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070009>
+<eE007000A>
+<name>
+ARBITER_E_VRCHP_HIDE</name>
+<title>
+  숨기려는 VR 챕터가 이미 숨겨 졌습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  숨기려는 VR 챕터가 이미 숨겨 졌습니다.
+  내부 논리 에러입니다.
+</description>
+</eE007000A>
+<eE007000B>
+<name>
+ARBITER_E_WRITE_PROTECT_REC</name>
+<title>
+  보호된 기록 작업 영역에 사용자가 기록을 시도했기 때문에 발생했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  보호된 기록 작업 영역에 사용자가 기록을 시도했기 때문에 발생했습니다.
+</description>
+</eE007000B>
+<eE007000C>
+<name>
+ARBITER_E_LOAD_HDD</name>
+<title>
+  하드 디스크로부터 DVD 폴더를 로드할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  하드 디스크로부터 DVD 폴더를 로드할 수 없습니다.
+  HDD 내에 완전하지 않은  DVD 폴더 때문에 발생했을 수도 있습니다.
+</description>
+</eE007000C>
+<eE007000D>
+<name>
+ARBITER_E_BURN_HDD</name>
+<title>
+  하드 디스크에 DVD 폴더를 만들 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  하드 디스크에 DVD 폴더를 만들 수 없습니다.
+  다음 이유 때문에 이 문제가 발생했습니다:
+  1. HDD 용량이 충분하지 않습니다.
+  2. DVD 폴더에 파일이 있지만 읽기 전용입니다.
+</description>
+</eE007000D>
+<eE007000E>
+<name>
+ARBITER_E_WRITE_SCRATCH</name>
+<title>
+  스크래치 파일을 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  스크래치 파일을 기록할 수 없습니다.
+  HDD 공간 부족으로 인해 발생했을 수도 있습니다.
+</description>
+</eE007000E>
+<eE007000F>
+<name>
+ARBITER_E_LOAD_VIDEO_FILE</name>
+<title>
+  디스크로부터 파일을 복사할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크로부터 파일을 복사할 수 없습니다.
+  다음 이유 때문에 이 문제가 발생했습니다:
+  1. 디스크에 소스 파일이 없습니다.
+  2. 소스 파일 크기가 0입니다.
+  3. The system resource is not enough.
+  4. HDD 용량이 충분하지 않습니다.
+</description>
+</eE007000F>
+<eE0070010>
+<name>
+ARBITER_E_BURN_VIDEO_FILE</name>
+<title>
+  파일을 디스크로 구울 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 디스크로 구울 수 없습니다.
+  다음 이유 때문에 이 문제가 발생했습니다:
+  1. 하드 디스크에 소스 파일이 없습니다.
+  2. 소스 파일이 불량합니다.
+</description>
+</eE0070010>
+<eE0070011>
+<name>
+ARBITER_E_GET_DVD_CHP</name>
+<title>
+  데이터 센터에 DVD 센터를 확보할 수 없으며 챕터 ID가 최대 개수에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  데이터 센터에 DVD 센터를 확보할 수 없으며 챕터 ID가 최대 개수에 도달했습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070011>
+<eE0070012>
+<name>
+ARBITER_E_GET_VR_CHP</name>
+<title>
+  데이터 센터에 VR 챕터를 확보할 수 없으며 챕터 ID가 최대 개수에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  데이터 센터에 VR 챕터를 확보할 수 없으며 챕터 ID가 최대 개수에 도달했습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070012>
+<eE0070013>
+<name>
+ARBITER_E_ACTION_ON_EMPTY_REC</name>
+<title>
+  이 작업은 비어 있는 기록 작업에서 작동하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작업은 비어 있는 기록 작업에서 작동하지 않습니다.
+  내부 논리 에러입니다.
+</description>
+</eE0070013>
+<eE0070014>
+<name>
+ARBITER_E_PROHIBIT_ON_EMPTY_DISC</name>
+<title>
+  이 작업은 새 디스크에서 작동하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작업은 새 디스크에서 작동하지 않습니다.
+  새 디스크를 로드했기 때문에 발생했을 수도 있습니다.
+</description>
+</eE0070014>
+<eE0070015>
+<name>
+ARBITER_E_PROHIBIT_ON_EMPTY_CONTENT_DISC</name>
+<title>
+  이 작업은 공 디스크에서 작동하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작업은 공 디스크에서 작동하지 않습니다.
+  공 디스크를 로드했기 때문에 발생했을 수 있습니다.
+</description>
+</eE0070015>
+<eE0070016>
+<name>
+ARBITER_E_PROHIBIT_ON_PLUSR_DISC</name>
+<title>
+  이 작업은 -R/+R 디스크에서 작동하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작업은 -R/+R 디스크에서 작동하지 않습니다.
+</description>
+</eE0070016>
+<eE0070017>
+<name>
+ARBITER_E_PROHIBIT_ON_PLUSR_CLOSED_DISC</name>
+<title>
+  이 작업은 닫힌 -R/+R 디스크에서 작동하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작업은 닫힌 -R/+R 디스크에서 작동하지 않습니다.
+</description>
+</eE0070017>
+<eE0070018>
+<name>
+ARBITER_E_MUST_ON_PLUSR_LAST_EMPTY_REC</name>
+<title>
+  이 작동은 -R/+R 디스크 상의 마지막 비어 있는 기록 지점에서 작동해야 합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작동은 -R/+R 디스크 상의 마지막 비어 있는 기록 지점에서 작동해야 합니다. 이것은 내부 에러입니다.
+</description>
+</eE0070018>
+<eE0070019>
+<name>
+ARBITER_E_ADAPT_ON_CLOSED_PLUSR_DISC</name>
+<title>
+  이 작업은 닫힌 -R/+R 디스크에서 작동하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작업은 닫힌 -R/+R 디스크에서 작동하지 않습니다.
+</description>
+</eE0070019>
+<eE007001A>
+<name>
+ARBITER_E_PROHIBIT_DEFRAGMENT</name>
+<title>
+  이 작동은 +RW /-RW 디스크에서만 허용됩니다(제한된 덮어 쓰기 모드 적용).</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 작동은 +RW /-RW 디스크에서만 허용됩니다(제한된 덮어 쓰기 모드 적용).
+</description>
+</eE007001A>
+<eE007001B>
+<name>
+ARBITER_E_CREATE_THREAD</name>
+<title>
+  제작 스레드를 성공적으로 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  제작 스레드를 성공적으로 생성할 수 없습니다.
+  시스템 자원 부족으로 발생했을 수도 있습니다.
+</description>
+</eE007001B>
+<eE007001C>
+<name>
+ARBITER_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러(WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  대기 스레드 완료 에러(WaitForSingleObject).
+  초과된 시간 초과 간격에 의해서 발생되었으며 스레드의 상태에 신호가 제공되지 않았습니다.
+</description>
+</eE007001C>
+<eE007001D>
+<name>
+ARBITER_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  알 수 없는 작업에 대해 질의 시간이나 lbn 진행 상황.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  알 수 없는 작업에 대해 질의 시간이나 lbn 진행 상황.
+  내부 논리 에러입니다.
+</description>
+</eE007001D>
+<eE007001E>
+<name>
+ARBITER_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  지원되지 않는 활동에 대한 질의 시간이나 lbn 진행.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  지원되지 않는 활동에 대한 질의 시간이나 lbn 진행.
+  내부 논리 에러입니다.
+</description>
+</eE007001E>
+<eE007001F>
+<name>
+ARBITER_E_INCORRECT_VIDEO_MODE</name>
+<title>
+  이 비디오 모드에서는 이 작업을 수행할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 비디오 모드에서는 이 작업을 수행할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE007001F>
+<eE0070020>
+<name>
+ARBITER_E_NO_VRCHP_THUMBNAIL</name>
+<title>
+  VR 챕터 섬네일 얻기 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VR 챕터 섬네일 얻기 실패.
+  내부 논리 에러입니다.
+</description>
+</eE0070020>
+<eE0070021>
+<name>
+ARBITER_E_RUNTIME_PALYER</name>
+<title>
+  런타임 플레이어 폴더를 찾을 수 없거나 폴더가 완전하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  런타임 플레이어 폴더를 찾을 수 없거나 폴더가 완전하지 않습니다.
+</description>
+</eE0070021>
+<eE0070022>
+<name>
+ARBITER_E_NO_ENOUGH_SPACE</name>
+<title>
+  공간이 부족해서 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  공간이 부족해서 기록할 수 없습니다.
+  디스크 공간 부족.
+</description>
+</eE0070022>
+<eE0070023>
+<name>
+ARBITER_E_NO_FRESH_THUMBNAIL</name>
+<title>
+  섬네일이 최신 버전이 아님.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  섬네일이 최신 버전이 아님.
+  내부 논리 에러입니다.
+</description>
+</eE0070023>
+<eE0070024>
+<name>
+ARBITER_E_NOT_VR_FORMAT</name>
+<title>
+  디스크 비디오 형식이 +RWVR이 아닙니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 비디오 형식이 +RWVR이 아닙니다.
+</description>
+</eE0070024>
+<e60070001>
+<name>
+ARBITER_I_NEED_ADAPTED</name>
+<title>
+  디스크를 적용해야 합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크를 적용해야 합니다.
+  내부 논리 정보입니다.
+</description>
+</e60070001>
+<eE0080001>
+<name>
+FORGEWRAP_E_INIT_MUXER</name>
+<title>
+  멀티플렉서를 초기화할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  멀티플렉서를 초기화할 수 없습니다.
+  이 에러 코드는 사용하지 않습니다. 이 에러 코드는 내부 에러로 간주합니다.
+</description>
+</eE0080001>
+<eE0080002>
+<name>
+FORGEWRAP_E_SEEK_MUXER</name>
+<title>
+  디스크의 지정된 주소를 찾을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크의 지정된 주소를 찾을 수 없습니다.
+  디스크 오류나 드라이브 접근 에러 때문에 자주 발생합니다.
+</description>
+</eE0080002>
+<eE0080003>
+<name>
+FORGEWRAP_E_RUN_MUXER</name>
+<title>
+  다중 스레드를 시작할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  다중 스레드를 시작할 수 없습니다.
+  시스템 자원 부족 때문에 발생합니다.
+</description>
+</eE0080003>
+<eE0080004>
+<name>
+FORGEWRAP_E_COMPLETE_MUXER</name>
+<title>
+  멀티플렉싱 스레드가 종료될 때까지 기다릴 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  멀티플렉싱 스레드가 종료될 때까지 기다릴 수 없습니다.
+  내부 에러 입니다.
+</description>
+</eE0080004>
+<eE0080005>
+<name>
+FORGEWRAP_E_ABORT_MUXER</name>
+<title>
+  멀티플렉싱 스레드를 중단할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  멀티플렉싱 스레드를 중단할 수 없습니다.
+  멀티플렉싱 스레드가 사용 중이기 때문에 발생했을 수도 있습니다. 내부 에러로 간주합니다.
+</description>
+</eE0080005>
+<eE0080006>
+<name>
+FORGEWRAP_E_POSTPROCESS_MUXER</name>
+<title>
+  VOB 파일에 탐색 데이터를 삽입할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VOB 파일에 탐색 데이터를 삽입할 수 없습니다.
+  시스템 파일 I/O 에러 때문에 발생했을 수도 있습니다.
+</description>
+</eE0080006>
+<eE0080007>
+<name>
+FORGEWRAP_E_GETVOBUCOUNT_MUXER</name>
+<title>
+	멀티플렉서에서 VOB 개수 질의 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	멀티플렉서에서 VOB 개수 질의 실패.
+  내부 논리 에러입니다.
+</description>
+</eE0080007>
+<eE0080008>
+<name>
+FORGEWRAP_E_GETVOBULBN_MUXER</name>
+<title>
+	멀티플렉서에서 VOB 주소 질의 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	멀티플렉서에서 VOB 주소 질의 실패.
+  내부 논리 에러입니다.
+</description>
+</eE0080008>
+<eE0080009>
+<name>
+FORGEWRAP_E_GETTMUCOUNT_MUXER</name>
+<title>
+	멀티플렉서에서 TMU 개수 질의 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	멀티플렉서에서 TMU 개수 질의 실패.
+  내부 논리 에러입니다.
+</description>
+</eE0080009>
+<eE008000A>
+<name>
+FORGEWRAP_E_GETTMULBN_MUXER</name>
+<title>
+	멀티플렉서에서 TMU 주소 질의 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	멀티플렉서에서 TMU 주소 질의 실패.
+  내부 논리 에러입니다.
+</description>
+</eE008000A>
+<eE008000B>
+<name>
+FORGEWRAP_E_INIT_SPENC</name>
+<title>
+  자막 데이터용 버퍼 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  자막 데이터용 버퍼 초기화 실패.
+  사용되지 않습니다. 내부 에러로 간주합니다.
+</description>
+</eE008000B>
+<eE008000C>
+<name>
+FORGEWRAP_E_GEN_SPBUF</name>
+<title>
+  버퍼에 자막 데이터 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  버퍼에 자막 데이터 생성 실패.
+	시스템 자원 부족 때문에 발생했을 수 있습니다.
+</description>
+</eE008000C>
+<eE008000D>
+<name>
+FORGEWRAP_E_ABORT_BUFMGR</name>
+<title>
+  버퍼 관리자 취소 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  버퍼 관리자 취소 실패.
+  내부 에러 입니다.
+</description>
+</eE008000D>
+<eE008000E>
+<name>
+FORGEWRAP_E_SET_DISCFILEIO</name>
+<title>
+  디스크 쓰기 장치 구성 설정 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 쓰기 장치 구성 설정 실패.
+  내부 에러 입니다.
+</description>
+</eE008000E>
+<eE008000F>
+<name>
+FORGEWRAP_E_WRITER_LOAD</name>
+<title>
+  디스크 쓰기 장치 디스크 또는 폴더 로드 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 쓰기 장치 디스크 또는 폴더 로드 실패.
+  삽입한 디스크가 불량하거나 시스템에서 인식하지 못해서 발생할 수 있습니다.
+</description>
+</eE008000F>
+<eE0080010>
+<name>
+FORGEWRAP_E_WRITER_OPEN</name>
+<title>
+  디스크 작성기에서 디스크를 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 작성기에서 디스크를 열 수 없습니다.
+  삽입한 디스크가 불량하거나 +VR 형식이 아닙니다.
+</description>
+</eE0080010>
+<eE0080011>
+<name>
+FORGEWRAP_E_WRITER_SEEK</name>
+<title>
+  디스크의 지정된 주소를 찾을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크의 지정된 주소를 찾을 수 없습니다.
+  디스크 오류나 드라이브 액세스 에러에 의해서 종종 발생합니다.
+</description>
+</eE0080011>
+<eE0080012>
+<name>
+FORGEWRAP_E_WRITER_FIND_TAIL</name>
+<title>
+  디스크 쓰기 장치가 VOBU의 테일 블록을 찾을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 쓰기 장치가 VOBU의 테일 블록을 찾을 수 없습니다.
+  현재 프로젝트에서 에러 코드를 사용하지 않습니다. 내부 에러로 간주합니다.
+</description>
+</eE0080012>
+<eE0080013>
+<name>
+FORGEWRAP_E_WRITER_READ_DATA</name>
+<title>
+  디스크에서 데이터를 읽을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크에서 데이터를 읽을 수 없습니다.
+  디스크 오류나 드라이브 접근 에러 때문에 자주 발생합니다.
+</description>
+</eE0080013>
+<eE0080014>
+<name>
+FORGEWRAP_E_WRITE_PAD</name>
+<title>
+  디스크에 패딩 데이터를 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크에 패딩 데이터를 기록할 수 없습니다.
+  디스크 오류나 드라이브 접근 에러 때문에 자주 발생합니다.
+</description>
+</eE0080014>
+<eE0080015>
+<name>
+FORGEWRAP_E_DETACH_CELL</name>
+<title>
+  디스크의 셀을 분리할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크의 셀을 분리할 수 없습니다.
+  디스크 오류나 드라이브 접근 에러 때문에 자주 발생합니다.
+</description>
+</eE0080015>
+<eE0080016>
+<name>
+FORGEWRAP_E_ATTACH_CELL</name>
+<title>
+  디스크에서 두 개의 셀을 통합할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크에서 두 개의 셀을 통합할 수 없습니다.
+  디스크 오류나 드라이브 접근 에러 때문에 자주 발생합니다.
+</description>
+</eE0080016>
+<eE0080017>
+<name>
+FORGEWRAP_E_GET_TEMPFILE</name>
+<title>
+  OS에서 임시 파일 이름을 얻을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  OS에서 임시 파일 이름을 얻을 수 없습니다.
+  내부 에러 입니다.
+</description>
+</eE0080017>
+<eE0080018>
+<name>
+FORGEWRAP_E_OPEN_TEMPFILE</name>
+<title>
+  임시 파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  임시 파일을 열 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 대상 파일이 손상되었습니다.
+  2. 대상 hdd 경로가 올바르지 않습니다.
+</description>
+</eE0080018>
+<eE0080019>
+<name>
+FORGEWRAP_E_NO_AUDIO_STREAM</name>
+<title>
+  특정 파일에서 오디오 스트림을 찾을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  특정 파일에서 오디오 스트림을 찾을 수 없습니다.
+  오디오 데이터를 포함하지 않는 미디어 파일에 의해서 초래되었을 수도 있습니다.
+</description>
+</eE0080019>
+<eE008001A>
+<name>
+FORGEWRAP_E_GET_AUDIO_DURATION</name>
+<title>
+  현재 미디어 파일의 오디오 지속 시간이 0입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  현재 미디어 파일의 오디오 지속 시간이 0입니다.
+</description>
+</eE008001A>
+<eE008001B>
+<name>
+FORGEWRAP_E_TRUNCATE_VOB</name>
+<title>
+  VTSTT_VOBS 자르기 중에 에러 발생.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VTSTT_VOBS 자르기 중에 에러 발생.
+</description>
+</eE008001B>
+<eE008001C>
+<name>
+FORGEWRAP_E_DEFRAGMENT</name>
+<title>
+  +VR 디스크에서 데이터를 이동할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  +VR 디스크에서 데이터를 이동할 수 없습니다.
+  디스크 오류나 드라이브 접근 에러 때문에 자주 발생합니다.
+</description>
+</eE008001C>
+<eE008001D>
+<name>
+FORGEWRAP_E_CONNECT_READER</name>
+<title>
+  스트리밍 소스 판독기에 연결할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  스트리밍 소스 판독기에 연결할 수 없습니다.
+  오디오나 비디오 스트림이 이미 연결 중이기 때문에 발생했을 수도 있습니다.
+</description>
+</eE008001D>
+<eE008001E>
+<name>
+FORGEWRAPR_E_QRY_PTS_NONE_SUPPORT_SRC_TYPE</name>
+<title>
+  현재 소스에서 총 시간을 질의할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  현재 소스에서 총 시간을 질의할 수 없습니다.
+  시간 질의에서 현재 소스 유형을 지원하지 않기 때문에 발생했을 수도 있습니다.
+  내부 에러로 간주합니다.
+</description>
+</eE008001E>
+<eE008001F>
+<name>
+FORGEWRAP_E_OUT_OF_DISC_SPACE</name>
+<title>
+  기록 디스크 공간 부족.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  기록 디스크 공간 부족.
+</description>
+</eE008001F>
+<eE0080020>
+<name>
+FORGEWRAP_E_FIND_VOBU_END_ADDRESS</name>
+<title>
+  범위 밖 vobu 주소 발견 또는 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  범위 밖 vobu 주소 발견 또는 실패.
+  내부 에러로 간주합니다.
+</description>
+</eE0080020>
+<eE0080021>
+<name>
+FORGEWRAP_E_GET_KEY_FRAME_NUMBER</name>
+<title>
+  Muxer에서 키 프레임 개수 얻기 에러.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Muxer에서 키 프레임 개수 얻기 에러.
+  내부 에러로 간주합니다.
+</description>
+</eE0080021>
+<eE0080022>
+<name>
+FORGEWRAP_E_OUT_OF_CIDN</name>
+<title>
+  C_IDN 부족</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  C_IDN 부족
+  내부 에러로 간주합니다.
+</description>
+</eE0080022>
+<eE0080023>
+<name>
+FORGEWRAP_E_OUT_OF_VOBIDN</name>
+<title>
+  VOB_IDN 부족</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VOB_IDN 부족
+  내부 에러로 간주합니다.
+</description>
+</eE0080023>
+<eE0080024>
+<name>
+FORGEWRAP_E_OUT_OF_CELL_IN_PGC</name>
+<title>
+	1PGC 내 셀 개수가 255 이상입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	1PGC 내 셀 개수가 255 이상입니다.
+	내부 논리 에러입니다.
+</description>
+</eE0080024>
+<eE0080025>
+<name>
+FORGEWRAP_E_GET_CHAPTER_MARK</name>
+<title>
+  Muxer에서 잘못된 색인으로 muxinfo 수신.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Muxer에서 잘못된 색인으로 muxinfo 수신.
+</description>
+</eE0080025>
+<eE0080026>
+<name>
+FORGEWRAP_E_MENU_TRANSCODER</name>
+<title>
+  MuxerGenMenu 이전에 메뉴 트랜스코더 설정되지 않음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  MuxerGenMenu 이전에 메뉴 트랜스코더 설정되지 않음.
+</description>
+</eE0080026>
+<eE0090001>
+<name>
+MENUWRAP_E_OPEN_FILE</name>
+<title>
+  메뉴를 만들기 위한 지정된 리소스 파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  메뉴를 만들기 위한 지정된 리소스 파일을 열 수 없습니다.
+	잘못된 파일 이름이나 파일 모드에 의해서 발생했을 수 있습니다.
+</description>
+</eE0090001>
+<eE0090002>
+<name>
+MENUWRAP_E_CREATE_TEMP_FILE</name>
+<title>
+  메뉴를 만들기 위한 임시 파일을 만들 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  메뉴를 만들기 위한 임시 파일을 만들 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 파일 이름이나 파일 모드가 잘못되었습니다.
+	2. 읽기 전용 매체에서 파일 생성 시도.
+	3. 시스템 자원 부족.
+</description>
+</eE0090002>
+<eE0090003>
+<name>
+MENUWRAP_E_LOAD_MENU_LAYOUT</name>
+<title>
+  디스크에서 메뉴 레이아웃 파일을 로드할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크에서 메뉴 레이아웃 파일을 로드할 수 없습니다.
+  손상된 메뉴 레이아웃 파일 또는 파일이 디스크에서 없는 경우 발생될 수 있습니다.
+</description>
+</eE0090003>
+<eE0090004>
+<name>
+MENUWRAP_E_MATERIAL_LOSS</name>
+<title>
+  메뉴 레이아웃 파일에 필요한 모든 자료가 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  울녔셧─읠ㄳ??쁨?ず?끝멸??
+  It is caused by an incorrect or corrupt menu layout file.
+</description>
+</eE0090004>
+<eE0090005>
+<name>
+MENUWRAP_E_READ_FILE</name>
+<title>
+  메뉴 레이아웃 파일을 읽을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  메뉴 레이아웃 파일을 읽을 수 없습니다.
+  부정확하거나 손상된 메뉴 레이아웃 파일 때문에 발생했습니다.
+</description>
+</eE0090005>
+<eE0090006>
+<name>
+MENUWRAP_E_WRITE_FILE</name>
+<title>
+  메뉴 레이아웃 파일을 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  메뉴 레이아웃 파일을 기록할 수 없습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 파일 이름이나 파일 모드가 잘못되었습니다.
+	2. 읽기 전용 매체에서 파일 생성 시도.
+	3. 시스템 자원 부족.
+</description>
+</eE0090006>
+<eE0090007>
+<name>
+MENUWRAP_E_WRONG_DESCRIPTION_FILE</name>
+<title>
+  메뉴 레이아웃 설명 파일이 손상되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  메뉴 레이아웃 설명 파일이 손상되었습니다.
+</description>
+</eE0090007>
+<eE0090008>
+<name>
+MENUWRAP_E_DESCRIPTION_FILE_NOT_EXIST</name>
+<title>
+  메뉴 레이아웃 설명 파일이 존재하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  메뉴 레이아웃 설명 파일이 존재하지 않습니다.
+</description>
+</eE0090008>
+<eE00A0001>
+<name>
+VRMIWRAP_E_OPEN_FILE</name>
+<title>
+  파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 열 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00A0001>
+<eE00A0002>
+<name>
+VRMIWRAP_E_READ_TABLE</name>
+<title>
+  VRMI 테이블을 읽을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VRMI 테이블을 읽을 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00A0002>
+<eE00A0003>
+<name>
+VRMIWRAP_E_CHAR_SET</name>
+<title>
+  VRMI 테이블을 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VRMI 테이블을 생성할 수 없습니다.
+  잘못된 문자 집합 때문에 발생했을 수 있습니다.
+</description>
+</eE00A0003>
+<eE00B0001>
+<name>
+BURN_E_UNKNOWN_DISC</name>
+<title>
+  알 수 없는 디스크 종류입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  알 수 없는 디스크 종류입니다.
+  부적절하거나 손상된 디스크 때문에 발생했을 수 있습니다.
+</description>
+</eE00B0001>
+<eE00B0002>
+<name>
+BURN_E_CREATE_DIR</name>
+<title>
+  디렉터리 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디렉터리 생성 실패.
+  내부 논리 에러입니다.
+</description>
+</eE00B0002>
+<eE00B0003>
+<name>
+BURN_E_CREATE_FILE</name>
+<title>
+  파일을 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 생성할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0003>
+<eE00B0004>
+<name>
+BURN_E_OPEN_FILE</name>
+<title>
+  파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 열 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0004>
+<eE00B0005>
+<name>
+BURN_E_READ_FILE</name>
+<title>
+  파일을 읽지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 읽지 못했습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0005>
+<eE00B0006>
+<name>
+BURN_E_WRITE_FILE</name>
+<title>
+  파일을 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 기록할 수 없습니다.
+  다음 이유 때문에 이 문제가 발생했습니다:
+  1. 디스크에 문제가 있습니다.
+  2. 디스크 용량이 가득 찼습니다.
+</description>
+</eE00B0006>
+<eE00B0007>
+<name>
+BURN_E_FILE_NOT_EXIST</name>
+<title>
+  해당 파일이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  해당 파일이 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0007>
+<eE00B0008>
+<name>
+BURN_E_DRIVE_NUM</name>
+<title>
+  드라이브 번호 > 26.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  드라이브 번호 > 26.
+  내부 논리 에러입니다.
+</description>
+</eE00B0008>
+<eE00B0009>
+<name>
+BURN_E_DRIVE_NOT_FOUND</name>
+<title>
+  선택한 드라이브가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  선택한 드라이브가 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0009>
+<eE00B000A>
+<name>
+BURN_E_PROHIBIT_FORMAT_DISC</name>
+<title>
+  디스크를 포맷할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크를 포맷할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B000A>
+<eE00B000B>
+<name>
+BURN_E_PROHIBIT_ERASE_DISC</name>
+<title>
+  디스크를 지울 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크를 지울 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B000B>
+<eE00B000C>
+<name>
+BURN_E_PROHIBIT_QUERY_PROGRESS</name>
+<title>
+  디스크에 포맷 또는 지우기 과정 정보가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크에 포맷 또는 지우기 과정 정보가 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B000C>
+<eE00B000D>
+<name>
+BURN_E_PROHIBIT_WRITE_TEMP_LEADOUT</name>
+<title>
+  디스크 내 리드 아웃 쓰기 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 내 리드 아웃 쓰기 실패.
+  내부 논리 에러입니다.
+</description>
+</eE00B000D>
+<eE00B000E>
+<name>
+BURN_E_PROHIBIT_FINALIZE_DISC</name>
+<title>
+  디스크를 완결화 할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크를 완결화 할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B000E>
+<eE00B000F>
+<name>
+BURN_E_PROHIBIT_RESERVE_TRACK</name>
+<title>
+  디스크 트랙을 예약할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 트랙을 예약할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B000F>
+<eE00B0010>
+<name>
+BURN_E_PROHIBIT_RESERVE_BUFFER</name>
+<title>
+  디스크 버퍼를 예약할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 버퍼를 예약할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0010>
+<eE00B0011>
+<name>
+BURN_E_PROHIBIT_QUICK_FORMAT</name>
+<title>
+  빠른 디스크 포맷을 실행할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  빠른 디스크 포맷을 실행할 수 없습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0011>
+<eE00B0012>
+<name>
+BURN_E_NO_FILES_TO_GEN_DISC_ID</name>
+<title>
+  디스크 id를 생성할 파일이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 id를 생성할 파일이 없습니다.
+  디스크 id를 생성할 소스 파일이 없기 때문에 발생했을 수 있습니다.
+</description>
+</eE00B0012>
+<eE00B0013>
+<name>
+BURN_E_DISC_ID_NOT_MATCH</name>
+<title>
+  디스크 id가 일치하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 id가 일치하지 않습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0013>
+<eE00B0014>
+<name>
+BURN_E_DRIVE_SPEED_NUM</name>
+<title>
+  범위를 벗어나는 속도 선택.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  범위를 벗어나는 속도 선택.
+  내부 논리 에러입니다.
+</description>
+</eE00B0014>
+<eE00B0015>
+<name>
+BURN_E_DELETE_FILE</name>
+<title>
+  파일 삭제 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일 삭제 실패.
+  내부 논리 에러입니다.
+</description>
+</eE00B0015>
+<eE00B0016>
+<name>
+BURN_E_OPEN_HDD_FILE</name>
+<title>
+  하드 디스크에서 파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  하드 디스크에서 파일을 열 수 없습니다.
+  다음 이유 때문에 이 문제가 발생했습니다:
+  1. 시스템 자원이 충분하지 않습니다.
+  2. 파일이 존재하지만 읽기 전용입니다.
+</description>
+</eE00B0016>
+<eE00B0017>
+<name>
+BURN_E_IFO_BASE_ADDRESS</name>
+<title>
+  (FS + ifo 데이터) > 32M.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  (FS + ifo 데이터) > 32M.
+  내부 논리 에러입니다.
+</description>
+</eE00B0017>
+<eE00B0018>
+<name>
+BURN_E_READ_HDD_FILE</name>
+<title>
+  HDD에서 파일을 읽지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD에서 파일을 읽지 못했습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B0018>
+<eE00B0019>
+<name>
+BURN_E_WRITE_HDD_FILE</name>
+<title>
+  하드 디스크에 파일을 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  하드 디스크에 파일을 기록할 수 없습니다.
+  HDD 용량 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE00B0019>
+<eE00B001A>
+<name>
+BURN_E_HDD_FULL</name>
+<title>
+  HDD 용량 부족.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD 용량 부족.
+</description>
+</eE00B001A>
+<eE00B001B>
+<name>
+BURN_E_CLOSE_HDD_FILE</name>
+<title>
+  HDD에서 파일을 닫지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD에서 파일을 닫지 못했습니다.
+  내부 논리 에러입니다.
+</description>
+</eE00B001B>
+<eE00B001C>
+<name>
+BURN_E_DISC_FINALIZED</name>
+<title>
+  디스크가 이미 완결화 되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크가 이미 완결화 되었습니다.
+  완결화된 +R/-R 디스크를 초기화시키려고 했기 때문에 발생했을 수도 있습니다.
+</description>
+</eE00B001C>
+<eE00B001D>
+<name>
+BURN_E_NOT_SUPPORT_DISC_TYPE</name>
+<title>
+  SR 모드의 새 -RW 디스크는 지원하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  SR 모드의 새 -RW 디스크는 지원하지 않습니다.
+</description>
+</eE00B001D>
+<eE00B001E>
+<name>
+BURN_E_DELETE_DIR</name>
+<title>
+  디렉터리 삭제 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디렉터리 삭제 실패.
+  내부 논리 에러입니다.
+</description>
+</eE00B001E>
+<eE00B001F>
+<name>
+BURN_E_PROHIBIT_SEND_OPC_INFO</name>
+<title>
+  디스크에 OPC 정보 전송 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크에 OPC 정보 전송 실패.
+  내부 논리 에러입니다.
+</description>
+</eE00B001F>
+<eE00C0001>
+<name>
+UTILITY_E_PHOTOCOLLECTOR_VIDEO_STREAM</name>
+<title>
+  비디오 스트림 없음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  비디오 스트림 없음.
+  내부 논리 에러입니다.
+</description>
+</eE00C0001>
+<eE00C0002>
+<name>
+UTILITY_E_PHOTOCOLLECTOR_AUDIO_STREAM</name>
+<title>
+  오디오 스트림 없음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  오디오 스트림 없음.
+  내부 논리 에러입니다.
+</description>
+</eE00C0002>
+<eE00D0001>
+<name>
+STARGATE_E_NO_CONNECT_ARBITER</name>
+<title>
+  Arbiter 엔진과 연결되지 않음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  Arbiter 엔진과 연결되지 않음.
+  클라이언트가 엔진 초기화를 위해서 InitAuthorPVR()을 호출하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eE00D0001>
+<eE00D0002>
+<name>
+STARGATE_E_ABORT_BATCH_MODE</name>
+<title>
+  사용자가 제작 과정을 중단했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  사용자가 제작 과정을 중단했습니다.
+	사용자가 중단했습니다.
+</description>
+</eE00D0002>
+<eE00D0003>
+<name>
+STARGATE_E_RUN_BATCH_ON_FINALIZE_PLUSR</name>
+<title>
+  완결화된 Plus R 디스크에서 일괄 처리 모드 실행.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  완결화된 Plus R 디스크에서 일괄 처리 모드 실행.
+  완결화된 디스크에서는 편집 작업을 할 수 없습니다.
+</description>
+</eE00D0003>
+<eE00D0004>
+<name>
+STARGATE_E_NO_EMPTY_SPACE</name>
+<title>
+  기록 여유 공간 없음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  기록 여유 공간 없음.
+  일괄 처리 모드는 항상 비어 있는 타이틀을 표시하지 않기 때문에 현재 프로젝트에서 사용하지 않음.
+  내부 에러로 간주합니다.
+</description>
+</eE00D0004>
+<eE00D0005>
+<name>
+STARGATE_E_PLUSR_RECORD_ON_DELETED_REC</name>
+<title>
+  삭제된 기록 작업에 Plus R 기록.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  삭제된 기록 작업에 Plus R 기록.
+  Plus R 디스크에서 삭제된 기록 작업 타이틀을 덮어 쓸 수 없습니다. 이 에러 코드는 내부 에러로 간주합니다.
+</description>
+</eE00D0005>
+<eE00D0006>
+<name>
+STARGATE_E_NO_CREATE_ARBITER</name>
+<title>
+  arbiter 엔진 생성하지 않음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  arbiter 엔진 생성하지 않음.
+  클라이언트가 엔진 초기화를 위해서 InitAuthorPVR()을 호출하지 않았기 때문에 발생했을 수도 있습니다.
+</description>
+</eE00D0006>
+<eE00D0007>
+<name>
+STARGATE_E_NOT_SUPPORT_DISC_TYPE</name>
+<title>
+  일괄 처리 모드는 이러한 유형의 디스크를 지원하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  일괄 처리 모드는 이러한 유형의 디스크를 지원하지 않습니다.
+  -VR에서 -R/+R 사용 불가. +VR RAM 사용 불가.
+</description>
+</eE00D0007>
+<eE00D0008>
+<name>
+STARGATE_E_NOT_IMPLEMENT</name>
+<title>
+  이 인터페이스는 이 API를 지원하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이 인터페이스는 이 API를 지원하지 않습니다.
+  클라이언트가 이 API를 호출하지 않아야 합니다.
+</description>
+</eE00D0008>
+<eE00D0009>
+<name>
+STARGATE_E_NOT_MATCH_TITLE</name>
+<title>
+  BATTitle 카운트와 디스크 타이틀 카운트가 일치하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BATTitle 카운트와 디스크 타이틀 카운트가 일치하지 않습니다.
+  클라이언트 생성 BATTitle 링크 목록 카운트는 디스크 타이틀 카운트와 동일하거나 적어야 합니다.
+</description>
+</eE00D0009>
+<eE00D000A>
+<name>
+STARGATE_E_NOT_SUPPORT_ADAPT_TYPE</name>
+<title>
+  질의 모드가 이 적용 유형을 지원하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  질의 모드가 이 적용 유형을 지원하지 않습니다.
+  사용자가 +R / -R 디스크에서 디스크 조각 모음 실행을 시도했기 때문에 발생했을 수도 있습니다.
+</description>
+</eE00D000A>
+<eE00D000B>
+<name>
+STARGATE_E_NOT_PLAY_LIST_TITLE</name>
+<title>
+  재생 목록 타이틀 체인에 비 재생 목록 타이틀 시간선이 존재합니다. </title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생 목록 타이틀 체인에 비 재생 목록 타이틀 시간선이 존재합니다.
+  이 문제는 클라이언트가 재생 목록을 엔진에 설정했지만 유형이 BAT_TL_PLAYLIST이(가) 아니기 때문에 발생했을 수도 있습니다.
+  내부 에러로 간주합니다.
+  
+</description>
+</eE00D000B>
+<eE00D000C>
+<name>
+STARGATE_E_NO_CREATE_AUTEUR</name>
+<title>
+  제작 엔진 생성 하지 않음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  제작 엔진 생성 하지 않음.
+  클라이언트가 엔진 초기화를 위해서 InitAuthorMVR()을 호출하지 않아서 발생했을 수도 있습니다.
+</description>
+</eE00D000C>
+<eE00D000D>
+<name>
+STARGATE_E_NOT_SUPPORT_CHP_REORDER</name>
+<title>
+  제작 모드에서 원본 프로그램 챕터 순서 조정 기능 지원하지 않음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  제작 모드에서 원본 프로그램 챕터 순서 조정 기능 지원하지 않음.
+  -VR의 경우 엔진에서 이 기능을 아직 지원하지 않습니다.
+</description>
+</eE00D000D>
+<eE00D000E>
+<name>
+STARGATE_E_DISC_EMPTY</name>
+<title>
+  디스크가 비어 있으며 네비게이션 구조를 로드할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크가 비어 있으며 네비게이션 구조를 로드할 수 없습니다.
+  향후 편집을 수행하기 위해서 클라이언트가 공 디스크를 로드하려고 했기 때문에 발생했을 수도 있습니다.
+</description>
+</eE00D000E>
+<eE00D000F>
+<name>
+STARGATE_E_OUT_OF_FREE_SPACE</name>
+<title>
+	디스크 여유 공간이 부족합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	디스크 여유 공간이 부족합니다.
+</description>
+</eE00D000F>
+<eE00D0010>
+<name>
+STARGATE_E_NO_TRANSCODER</name>
+<title>
+	트랜스코더가 설정되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	트랜스코더가 설정되지 않았습니다.
+</description>
+</eE00D0010>
+<eE00D0011>
+<name>
+STARGATE_E_NOT_EDITABLE</name>
+<title>
+	삽입한 디스크 컨텐트는 편집할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	삽입한 디스크 컨텐트는 편집할 수 없습니다.
+</description>
+</eE00D0011>
+<eE00D0012>
+<name>
+STARGATE_E_NO_CREATE_AVATAR</name>
+<title>
+  아바타 엔진 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  아바타 엔진 생성 실패.
+  클라이언트가 엔진 초기화를 위해서 InitAuthorBRE()을 호출하지 않아서 발생했을 수도 있습니다.
+</description>
+</eE00D0012>
+<eE00D0013>
+<name>
+STARGATE_E_NOT_BRE_PLAY_LIST</name>
+<title>
+  BRE 재생 목록 체인에 비 BRE 재생 목록이 있습니다. </title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BRE 재생 목록 체인에 비 BRE 재생 목록이 있습니다.
+  이 문제는 클라이언트가 재생 목록을 엔진에 설정했지만 유형이 BAT_TL_ORIREALPLAYLIST, BAT_TL_DISCREALPLAYLIST, BAT_TL_ORIVIRTUALPLAYLIST, BAT_TL_DISCVIRTUALPLAYLIS이(가) 아니기 때문에 발생했을 수도 있습니다.
+  내부 에러로 간주합니다.
+  
+</description>
+</eE00D0013>
+<eA00E0000>
+<name>
+AUTEUR_E_INVALID_FORMAT</name>
+<title>
+  잘못된 IFO 형식입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  잘못된 IFO 형식입니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO를 수정했습니다.
+	2. VR_MANGR.IFO 내 일부 필드가 정확하지 않습니다.
+</description>
+</eA00E0000>
+<eA00E0001>
+<name>
+AUTEUR_E_BAD_NAV_DATA</name>
+<title>
+  네비게이션 데이터 불량, IFO 파일이 있는지 확인하십시오.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  불량 네비게이션 파일, IFO 파일이 있는지 확인.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. 일부 네비게이션 필드(정보)가 VR_MANGR.IFO에서 정확하지 않습니다.
+</description>
+</eA00E0001>
+<eA00E0002>
+<name>
+AUTEUR_E_DATA_NOT_EXIST</name>
+<title>
+  IFO 데이터가 존재하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  IFO 데이터가 존재하지 않습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO 내 일부 필드가 무시되거나 비어 있습니다.
+</description>
+</eA00E0002>
+<eA00E0003>
+<name>
+AUTEUR_E_DATA_OUT_OF_RANGE</name>
+<title>
+  IFO 데이터가 범위를 벗어났습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  IFO 데이터가 범위를 벗어났습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO에서 쿼리 데이터가 범위를 벗어났습니다.
+</description>
+</eA00E0003>
+<eA00E0004>
+<name>
+AUTEUR_E_PGCI_NOT_EXIST</name>
+<title>
+  프로그램 체인 정보(PGCI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  프로그램 체인 정보(PGCI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 프로그램 체인 정보(PGCI) 테이블이 없습니다.
+</description>
+</eA00E0004>
+<eA00E0005>
+<name>
+AUTEUR_E_PGI_NOT_EXIST</name>
+<title>
+  프로그램 체인 정보(PGCI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  프로그램 체인 정보(PGCI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 프로그램 체인 정보(PGCI) 테이블이 없습니다.
+</description>
+</eA00E0005>
+<eA00E0006>
+<name>
+AUTEUR_E_CI_NOT_EXIST</name>
+<title>
+  셀 정보(CI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  셀 정보(CI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 셀 정보(CI) 테이블이 없습니다.
+</description>
+</eA00E0006>
+<eA00E0007>
+<name>
+AUTEUR_E_EP_NOT_EXIST</name>
+<title>
+  실행 지점(EP)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  실행 지점(EP)이 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 실행 지점(EP) 테이블이 없습니다.
+</description>
+</eA00E0007>
+<eA00E0008>
+<name>
+AUTEUR_E_PL_SRP_NOT_EXIST</name>
+<title>
+  재생목록 검색 지점(PL_SRP)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 검색 지점(PL_SRP)이 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 재생목록 검색 지점(PL_SRP) 테이블이 없습니다.
+</description>
+</eA00E0008>
+<eA00E0009>
+<name>
+AUTEUR_E_M_VOBI_NOT_EXIST</name>
+<title>
+  영화 VOB 정보(M_VOBI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  영화 VOB 정보(M_VOBI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 영화 VOB 정보(M_VOBI) 테이블이 없습니다.
+</description>
+</eA00E0009>
+<eA00E000A>
+<name>
+AUTEUR_E_M_VOB_STI_NOT_EXIST</name>
+<title>
+	다음 이유 때문에 발생했을 수도 있습니다:</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 영화 VOB 정보(M_VOBI) 테이블이 없습니다.
+</description>
+</eA00E000A>
+<eA00E000B>
+<name>
+AUTEUR_E_TMAP_GI_NOT_EXIST</name>
+<title>
+  시간 맵 일반 정보(TMAP_GI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시간 맵 일반 정보(TMAP_GI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 시간 맵 일반 정보(TMAP_GI) 테이블이 없습니다.
+</description>
+</eA00E000B>
+<eA00E000C>
+<name>
+AUTEUR_E_TM_ENT_NOT_EXIST</name>
+<title>
+  시간 항목(TM_ENT)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시간 항목(TM_ENT)이 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 시간 항목(TM_ENT) 테이블이 포함되어 있지 않습니다.
+</description>
+</eA00E000C>
+<eA00E000D>
+<name>
+AUTEUR_E_VOBU_ENT_NOT_EXIST</name>
+<title>
+  VOBU 항목(VOBU_ENT)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VOBU 항목(VOBU_ENT)이 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 VOBU 항목(VOBU_ENT) 테이블이 없습니다.
+</description>
+</eA00E000D>
+<eA00E000E>
+<name>
+AUTEUR_E_C_EPI_NOT_EXIST</name>
+<title>
+  셀 실행 지점 정보(C_EPI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  셀 실행 지점 정보(C_EPI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 셀 실행지점 정보(C_EPI) 테이블이 없습니다.
+</description>
+</eA00E000E>
+<eA00E000F>
+<name>
+AUTEUR_E_S_VOGI_NOT_EXIST</name>
+<title>
+  정지 VOB 그룹 정보(S_VOGI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 VOB 그룹 정보(S_VOGI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 VOB 그룹 정보(S_VOGI) 테이블이 포함되지 않았습니다.
+</description>
+</eA00E000F>
+<eA00E0010>
+<name>
+AUTEUR_E_S_VOB_STI_NOT_EXIST</name>
+<title>
+  정지 VOB 그룹 스트림 정보(S_VOB_STI)가 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 VOB 그룹 스트림 정보(S_VOB_STI)가 포함되지 않았습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 VOB 그룹 스트림 정보(S_VOB_STI) 테이블이 포함되지 않았습니다.
+</description>
+</eA00E0010>
+<eA00E0011>
+<name>
+AUTEUR_E_S_VOB_ENT_NOT_EXIST</name>
+<title>
+  정지 VOB 항목(S_VOB_ENT)이 존재하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 VOB 항목(S_VOB_ENT)이 존재하지 않습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 VOB 항목(S_VOB_ENT) 테이블이 포함되지 않았습니다.
+</description>
+</eA00E0011>
+<eA00E0012>
+<name>
+AUTEUR_E_S_AAGI_NOT_EXIST</name>
+<title>
+  정지 추가 오디오 일반 정보(S_AAGI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 추가 오디오 일반 정보(S_AAGI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 추가 오디오 일반 정보(S_AAGI) 테이블이 포함되지 않았습니다.
+</description>
+</eA00E0012>
+<eA00E0013>
+<name>
+AUTEUR_E_S_AA_STI_NOT_EXIST</name>
+<title>
+  정지 추가 오디오 스트림 정보(S_AA_STI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 추가 오디오 스트림 정보(S_AA_STI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 추가 오디오 스트림 정보(S_AA_STI) 테이블이 포함되지 않았습니다.
+</description>
+</eA00E0013>
+<eA00E0014>
+<name>
+AUTEUR_E_AAENT_NOT_EXIST</name>
+<title>
+  정지 추가 오디오 항목(AAENT)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 추가 오디오 항목(AAENT)이 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 추가 오디오 항목(AAENT) 테이블이 없습니다.
+</description>
+</eA00E0014>
+<eA00E0015>
+<name>
+AUTEUR_E_TXTDTI_NOT_EXIST</name>
+<title>
+  텍스트 데이터 정보(TXTDTI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  텍스트 데이터 정보(TXTDTI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 텍스트 데이터 정보(TXTDTI) 테이블이 없습니다.
+</description>
+</eA00E0015>
+<eA00E0016>
+<name>
+AUTEUR_E_MNFITI_NOT_EXIST</name>
+<title>
+  제조 정보(MNFITI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  제조 정보(MNFITI)가 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 제조 정보(MNFITI) 테이블이 없습니다.
+</description>
+</eA00E0016>
+<eA00E0017>
+<name>
+AUTEUR_E_OUT_OF_MEMORY</name>
+<title>
+  시스템 메모리가 부족합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시스템 메모리가 부족합니다.
+</description>
+</eA00E0017>
+<eA00E0018>
+<name>
+AUTEUR_E_WRITESIZE_NOT_BUFFERSIZE</name>
+<title>
+  쓰기 크기가 버퍼 크기와 동일하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  쓰기 크기가 버퍼 크기와 동일하지 않습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO에 기록 할 때 기록 크기가 버퍼 크기와 동일하지 않습니다.
+</description>
+</eA00E0018>
+<eA00E0019>
+<name>
+AUTEUR_E_FILE_SIZE_ZERO</name>
+<title>
+  파일 크기가 0입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일 크기가 0입니다.
+</description>
+</eA00E0019>
+<eA00E001A>
+<name>
+AUTEUR_E_READ_FILE_FAIL</name>
+<title>
+  파일을 읽지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 읽지 못했습니다.
+</description>
+</eA00E001A>
+<eA00E001B>
+<name>
+AUTEUR_E_WRITE_FILE_FAIL</name>
+<title>
+  파일을 기록하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  파일을 기록하지 못했습니다.
+</description>
+</eA00E001B>
+<eA00E001C>
+<name>
+AUTEUR_E_DELETE_PLAYLIST</name>
+<title>
+  재생목록 삭제 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 삭제 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 삭제할 재생목록 개수가 잘못되었습니다.
+</description>
+</eA00E001C>
+<eA00E001D>
+<name>
+AUTEUR_E_DELETE_PLAYLIST_CHAPTER</name>
+<title>
+  재생목록 챕터 삭제 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 챕터 삭제 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 삭제할 재생목록 챕터 번호 잘못됨.
+	2. 해당 챕터가 없습니다.
+</description>
+</eA00E001D>
+<eA00E001E>
+<name>
+AUTEUR_E_PLAYLIST_NOT_EXIST</name>
+<title>
+  재생목록이 존재하지 않습니다. </title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록이 존재하지 않습니다. 
+</description>
+</eA00E001E>
+<eA00E001F>
+<name>
+AUTEUR_E_LOAD_DISC</name>
+<title>
+  디스크를 로드할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크를 로드할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 디스크가 깨졌습니다.
+	2. 슬라이드 소스 로드 실패.
+</description>
+</eA00E001F>
+<eA00E0020>
+<name>
+AUTEUR_E_LOAD_IFO_FILE</name>
+<title>
+  디스크에서 IFO 파일을 로드할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크에서 IFO 파일을 로드할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO가 손상되었습니다.
+</description>
+</eA00E0020>
+<eA00E0021>
+<name>
+AUTEUR_E_BURN_IFO_FILE</name>
+<title>
+  IFO 파일을 디스크로 생성할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  IFO 파일을 디스크로 생성할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 디스크가 깨졌습니다.
+	2. VR_MANGR.IFO가 없습니다.
+</description>
+</eA00E0021>
+<eA00E0022>
+<name>
+AUTEUR_E_RUNTIME_PLAYER_PATH</name>
+<title>
+  DVD 런타임 경로가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  DVD 런타임 경로가 잘못되었습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 해당 경로가 없습니다.
+	2. 경로에 DVD 런타임이 포함되지 않았습니다.
+</description>
+</eA00E0022>
+<eA00E0023>
+<name>
+AUTEUR_E_DELETE_ORGPG_CHAPTER</name>
+<title>
+  원본 프로그램 챕터 삭제 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 프로그램 챕터 삭제 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 삭제할 원본 프로그램 챕터 번호 잘못됨.
+	2. 해당 챕터가 없습니다.
+</description>
+</eA00E0023>
+<eA00E0024>
+<name>
+AUTEUR_E_TMAP_SEARCH_FAIL</name>
+<title>
+  시간 맵 검색 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  시간 맵 검색 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. TMU가 600(NTSC) 또는 500(PAL)과 같지 않습니다.
+	2. 시간 항목이 존재하지 않습니다.
+	3. VOBU 항목이 존재하지 않습니다.
+</description>
+</eA00E0024>
+<eA00E0025>
+<name>
+AUTEUR_E_RECORD_CLIP</name>
+<title>
+  클립을 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  클립을 기록할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. DataCenter에 데이터를 복원할 수 없습니다.
+</description>
+</eA00E0025>
+<eA00E0026>
+<name>
+AUTEUR_E_WRONG_SOURCE</name>
+<title>
+  기록 작업 소스 유형이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  기록 작업 소스 유형이 잘못되었습니다.
+	다음 세 가지 유형만 가능합니다.
+	1. 파일.
+	2. 슬라이드.
+	3. 스트림.
+</description>
+</eA00E0026>
+<eA00E0027>
+<name>
+AUTEUR_E_WRONG_ORG_TITLECOUNT</name>
+<title>
+  원본 타이틀 카운트가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 타이틀 카운트가 잘못되었습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 타이틀 카운트가 IFO 테이블 범위를 벗어 났습니다.
+</description>
+</eA00E0027>
+<eA00E0028>
+<name>
+AUTEUR_E_WRONG_DISC_REP_PICTI_CN</name>
+<title>
+  디스크 대표 그림 셀 번호가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 대표 그림 셀 번호가 잘못되었습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 번호가 IFO 테이블 범위를 벗어 났습니다.
+</description>
+</eA00E0028>
+<eA00E0029>
+<name>
+AUTEUR_E_WRONG_ORG_TITLEID</name>
+<title>
+  원본 타이틀 ID가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 타이틀 ID가 잘못되었습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 타이틀 ID가 IFO 테이블 범위를 벗어 납니다.
+</description>
+</eA00E0029>
+<eA00E002A>
+<name>
+AUTEUR_E_CREATE_THREAD</name>
+<title>
+  스레드를 만들 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  스레드를 만들 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 시스템 자원 부족.
+	2. 스레드 포인터가 null입니다.
+</description>
+</eA00E002A>
+<eA00E002B>
+<name>
+AUTEUR_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  대기 스레드 완료 에러 (WaitForSingleObject).
+</description>
+</eA00E002B>
+<eA00E002C>
+<name>
+AUTEUR_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  알 수 없는 작업에 대해 질의 시간이나 lbn 진행 상황.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  알 수 없는 작업에 대해 질의 시간이나 lbn 진행 상황.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 잘못된 작업 매개변수 설정(MA_RECORD 사용해야 함).
+  내부 에러로 간주합니다.
+</description>
+</eA00E002C>
+<eA00E002D>
+<name>
+AUTEUR_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  지원되지 않는 활동에 대한 질의 시간이나 lbn 진행.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  지원되지 않는 활동에 대한 질의 시간이나 lbn 진행.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 작업 지원 매개변수 설정하지 않음.
+  내부 에러로 간주합니다.
+</description>
+</eA00E002D>
+<eA00E002E>
+<name>
+AUTEUR_E_DRIVE_NOT_READY</name>
+<title>
+  드라이브가 준비되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  드라이브가 준비되지 않았습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 드라이브에 디스크가 없습니다.
+	2. 하드웨어 문제 때문에 드라이브가 준비되지 않았습니다.
+</description>
+</eA00E002E>
+<eA00E002F>
+<name>
+AUTEUR_E_SET_TITLEPROTECT</name>
+<title>
+  타이틀 보호를 설정할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀 보호를 설정할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 해당 타이틀이 없습니다.
+	2. 타이틀이 일시적으로 소거된 상태입니다.
+</description>
+</eA00E002F>
+<eA00E0030>
+<name>
+AUTEUR_E_SET_DISCPROTECT</name>
+<title>
+  디스크 보호를 설정할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 보호를 설정할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 이 디스크 내의 하나 이상의 타이틀이 일시적으로 삭제된 상태이거나 디스크가 디스크 보호 
+            기능을 적용할 수 없습니다.
+</description>
+</eA00E0030>
+<eA00E0031>
+<name>
+AUTEUR_E_WRONG_PL_TITLECOUNT</name>
+<title>
+  재생목록 타이틀 ID가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 타이틀 ID가 잘못되었습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 타이틀 ID가 IFO의 범위를 벗어났습니다.
+</description>
+</eA00E0031>
+<eA00E0032>
+<name>
+AUTEUR_E_WRONG_PL_CHPCOUNT</name>
+<title>
+  재생목록 챕터 카운트가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 챕터 카운트가 잘못되었습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 재생목록 챕터 카운트가 IFO 내 범위를 벗어납니다.
+</description>
+</eA00E0032>
+<eA00E0033>
+<name>
+AUTEUR_E_SET_TITLENAME</name>
+<title>
+  타이틀 이름을 설정할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀 이름을 설정할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 문자열 버퍼 포인터가 NULL입니다.
+</description>
+</eA00E0033>
+<eA00E0034>
+<name>
+AUTEUR_E_BEGIN_RECORD_TITLE</name>
+<title>
+  타이틀 기록 시작 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀 기록 시작 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. PrgSign의 포인터가 NULL입니다.
+  내부 에러로 간주합니다.
+</description>
+</eA00E0034>
+<eA00E0035>
+<name>
+AUTEUR_E_END_RECORD_TITLE</name>
+<title>
+  타이틀 기록 종료 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀 기록 종료 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. PrgSign의 포인터가 NULL입니다.
+</description>
+</eA00E0035>
+<eA00E0036>
+<name>
+AUTEUR_E_ERASE_CHAPTER</name>
+<title>
+  챕터를 지울 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  챕터를 지울 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 해당 챕터가 없습니다.
+</description>
+</eA00E0036>
+<eA00E0037>
+<name>
+AUTEUR_E_MOVE_CHAPTER</name>
+<title>
+  챕터를 이동할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  챕터를 이동할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 해당 챕터가 없습니다.
+</description>
+</eA00E0037>
+<eA00E0038>
+<name>
+AUTEUR_E_SET_DISC_NAME</name>
+<title>
+  디스크 이름을 설정할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디스크 이름을 설정할 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 문자열 버퍼 포인터가 NULL입니다.
+</description>
+</eA00E0038>
+<eA00E0039>
+<name>
+AUTEUR_E_CREATE_PARTIAL_CELL</name>
+<title>
+  부분 셀 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  부분 셀 생성 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 셀이 존재하지 않습니다.
+</description>
+</eA00E0039>
+<eA00E003A>
+<name>
+AUTEUR_E_SET_ORG_TITLE_REPPICTURE</name>
+<title>
+  원본 타이틀 내 대표 그림 설정 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 타이틀 내 대표 그림 설정 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 대표 그림 지점이 원본 타이틀 내 범위를 벗어납니다.
+</description>
+</eA00E003A>
+<eA00E003B>
+<name>
+AUTEUR_E_SET_PL_TITLE_REPPICTURE</name>
+<title>
+  재생목록 내 대표 그림 설정 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 내 대표 그림 설정 실패.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 대표 그림 지점이 재생목록 타이틀 내 범위를 벗어납니다.
+</description>
+</eA00E003B>
+<eA00E003C>
+<name>
+AUTEUR_E_NULL_UNEXPECTED</name>
+<title>
+  포인터가 NULL 또는 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  포인터가 NULL 또는 잘못되었습니다.
+</description>
+</eA00E003C>
+<eA00E003D>
+<name>
+AUTEUR_E_PG_RESTRICTION</name>
+<title>
+  프로그램 개수 > 99.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  프로그램 개수 > 99.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E003D>
+<eA00E003E>
+<name>
+AUTEUR_E_PL_RESTRICTION</name>
+<title>
+  재생목록 개수 > 99.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 개수 > 99.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E003E>
+<eA00E003F>
+<name>
+AUTEUR_E_ORGMC_RESTRICTION</name>
+<title>
+  원본 영화 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 영화 셀 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E003F>
+<eA00E0040>
+<name>
+AUTEUR_E_ORGSC_RESTRICTION</name>
+<title>
+  원본 정지 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 정지 셀 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0040>
+<eA00E0041>
+<name>
+AUTEUR_E_ORGEPI_RESTRICTION</name>
+<title>
+  원본 항목 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 항목 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0041>
+<eA00E0042>
+<name>
+AUTEUR_E_UDMC_RESTRICTION</name>
+<title>
+  사용자 지정 영화 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  사용자 지정 영화 셀 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0042>
+<eA00E0043>
+<name>
+AUTEUR_E_UDSC_RESTRICTION</name>
+<title>
+  사용자 지정 정지 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  사용자 지정 정지 셀 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0043>
+<eA00E0044>
+<name>
+AUTEUR_E_UDEPI_RESTRICTION</name>
+<title>
+  사용자 정의 항목 지점 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  사용자 정의 항목 지점 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0044>
+<eA00E0045>
+<name>
+AUTEUR_E_MVOB_RESTRICTION</name>
+<title>
+  영화 VOB 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  영화 VOB 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0045>
+<eA00E0046>
+<name>
+AUTEUR_E_SVOG_RESTRICTION</name>
+<title>
+  정지 VOG 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 VOG 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0046>
+<eA00E0047>
+<name>
+AUTEUR_E_SVOB_RESTRICTION</name>
+<title>
+  정지 VOB 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 VOB 개수 > 64.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0047>
+<eA00E0048>
+<name>
+AUTEUR_E_SAAG_RESTRICTION</name>
+<title>
+  정지 추가 오디오 그룹 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 추가 오디오 그룹 개수 > 999.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0048>
+<eA00E0049>
+<name>
+AUTEUR_E_SAA_RESTRICTION</name>
+<title>
+  정지 추가 오디오 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 추가 오디오 개수 > 64.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E0049>
+<eA00E004A>
+<name>
+AUTEUR_E_MVOBSTI_RESTRICTION</name>
+<title>
+  영화 VOB 스트림 정보 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  영화 VOB 스트림 정보 개수 > 64.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E004A>
+<eA00E004B>
+<name>
+AUTEUR_E_SAASTI_RESTRICTION</name>
+<title>
+  정지 VOB 스트림 정보 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 VOB 스트림 정보 개수 > 64.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E004B>
+<eA00E004C>
+<name>
+AUTEUR_E_SAASTI_RESTRICTION</name>
+<title>
+  정지 추가 오디오 스트림 정보 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정지 추가 오디오 스트림 정보 개수 > 64.
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eA00E004C>
+<eA00E004D>
+<name>
+AUTEUR_E_NO_ENOUGH_SPACE</name>
+<title>
+  공간이 부족해서 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  공간이 부족해서 기록할 수 없습니다.
+  디스크 공간이 부족 합니다.
+</description>
+</eA00E004D>
+<eA00E004E>
+<name>
+AUTEUR_E_CHAR_SET</name>
+<title>
+  잘못된 문자 집합입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  잘못된 문자 집합입니다.
+</description>
+</eA00E004E>
+<eE00F0001>
+<name>
+ARMORY_E_OUT_OF_TITLE</name>
+<title>
+  타이틀 범위 초과</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  타이틀 범위 초과
+	내부 에러 입니다.
+</description>
+</eE00F0001>
+<eE00F0002>
+<name>
+ARMORY_E_CREATE_THREAD</name>
+<title>
+  제작 스레드를 성공적으로 생성하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  제작 스레드를 성공적으로 생성하지 못했습니다.
+  시스템 자원 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE00F0002>
+<eE00F0003>
+<name>
+ARMORY_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  대기 스레드 완료 에러 (WaitForSingleObject).
+  시간 초과 기간이 만료되었으며 스레드 상태 신호가 지정되지 않았기 때문에 발생했습니다. 내부 에러 입니다.
+</description>
+</eE00F0003>
+<eE00F0004>
+<name>
+ARMORY_E_RUNTIME_PALYER</name>
+<title>
+  런타임 플레이어 폴더를 찾을 수 없거나 폴더가 완전하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  런타임 플레이어 폴더를 찾을 수 없거나 폴더가 완전하지 않습니다.
+</description>
+</eE00F0004>
+<eE00F0005>
+<name>
+ARMORY_E_OUT_OF_AUDIO_STREAM</name>
+<title>
+  오디오 스트림 개수 초과(8 개 초과).</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  오디오 스트림 개수 초과(8 개 초과).
+	내부 논리 에러입니다.
+</description>
+</eE00F0005>
+<eE00F0006>
+<name>
+ARMORY_E_UNKNOWN_AUDIO_TYPE</name>
+<title>
+  오디오 유형을 인식할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  오디오 유형을 인식할 수 없습니다.
+	내부 논리 에러입니다.
+</description>
+</eE00F0006>
+<eE00F0007>
+<name>
+ARMORY_E_NO_ENOUGH_SPACE</name>
+<title>
+  공간이 부족해서 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  공간이 부족해서 기록할 수 없습니다.
+  디스크 여유 공간 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE00F0007>
+<eE0100001>
+<name>
+KUBRICK_E_OUTOFRANGE</name>
+<title>
+  컨테이너의 잘못된 위치 접근 시도</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  컨테이너의 잘못된 위치 접근 시도
+</description>
+</eE0100001>
+<eE0100002>
+<name>
+KUBRICK_E_INVALID_SUMMARYTYPE</name>
+<title>
+  재생목록이나 메뉴에 잘못된 HighMAT 요약 유형 할당</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록이나 메뉴에 잘못된 HighMAT 요약 유형 할당
+</description>
+</eE0100002>
+<eE0100003>
+<name>
+KUBRICK_E_NULL_ROOT</name>
+<title>
+  UI에서 RootMenu를 설정하지 않았거나 RootMenu가 NULL입니다</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  UI에서 RootMenu를 설정하지 않았거나 RootMenu가 NULL입니다
+</description>
+</eE0100003>
+<eE0100004>
+<name>
+KUBRICK_E_CREATE_DIR</name>
+<title>
+  HDD 내 디렉터리 생성 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD 내 디렉터리 생성 실패
+</description>
+</eE0100004>
+<eE0100005>
+<name>
+KUBRICK_E_ACCESS_FILEROOT</name>
+<title>
+  FileTree 루트 접근 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  FileTree 루트 접근 실패
+</description>
+</eE0100005>
+<eE0100006>
+<name>
+KUBRICK_E_SEARCH_FILEMENU</name>
+<title>
+  디렉터리 번호로 FileTree 내 메뉴 검색 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  디렉터리 번호로 FileTree 내 메뉴 검색 실패
+</description>
+</eE0100006>
+<eE0100007>
+<name>
+KUBRICK_E_OPEN_HDD_FILE</name>
+<title>
+  HDD 파일 열기 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD 파일 열기 실패
+</description>
+</eE0100007>
+<eE0100008>
+<name>
+KUBRICK_E_READ_HDD_FILE</name>
+<title>
+  HDD 파일 읽기 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD 파일 읽기 실패
+</description>
+</eE0100008>
+<eE0100009>
+<name>
+KUBRICK_E_STRLENGTH_OVERFLOW</name>
+<title>
+  문자열 길이가 최대 문자열 제한 초과</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  문자열 길이가 최대 문자열 제한 초과
+</description>
+</eE0100009>
+<eE010000A>
+<name>
+KUBRICK_E_WRITE_HDD_FILE</name>
+<title>
+  HDD 파일 쓰기 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD 파일 쓰기 실패
+</description>
+</eE010000A>
+<eE010000B>
+<name>
+KUBRICK_E_SEEK_HDD_FILE</name>
+<title>
+  HDD 파일 검색 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  HDD 파일 검색 실패
+</description>
+</eE010000B>
+<eE010000C>
+<name>
+KUBRICK_E_MENU_GOTOROOT</name>
+<title>
+  루트 메뉴 헤더로 메뉴 헤더 설정 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  루트 메뉴 헤더로 메뉴 헤더 설정 실패
+</description>
+</eE010000C>
+<eE010000D>
+<name>
+KUBRICK_E_ILLEGALARG</name>
+<title>
+  잘못된 매개변수</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  잘못된 매개변수
+</description>
+</eE010000D>
+<eE010000E>
+<name>
+KUBRICK_E_FILE_NOT_EXIST</name>
+<title>
+	지정한 해당 파일이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	지정한 해당 파일이 없습니다.
+</description>
+</eE010000E>
+<eE010000F>
+<name>
+KUBRIKC_E_HMT_LIMIT</name>
+<title>
+	HighMAT 디스크 컨텐트 제한 도달</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	HighMAT 디스크 컨텐트 제한 도달
+</description>
+</eE010000F>
+<eE0100010>
+<name>
+KUBRICK_E_MENU_NOITEM</name>
+<title>
+	메뉴에 메뉴 또는 재생목록이 없음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	메뉴에 메뉴 또는 재생목록이 없음
+</description>
+</eE0100010>
+<eE0100011>
+<name>
+KUBRICK_E_PLAYLIST_NOGROUP</name>
+<title>
+	재생목록에 그룹 없음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	재생목록에 그룹 없음
+</description>
+</eE0100011>
+<eE0100012>
+<name>
+KUBRICK_E_GROUP_NOFILE</name>
+<title>
+	그룹에 파일 없음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	그룹에 파일 없음
+</description>
+</eE0100012>
+<eE0100013>
+<name>
+KUBRICK_E_NO_PGRCALLBACK</name>
+<title>
+	진행 상태 콜백 설정되지 않음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	진행 상태 콜백 설정되지 않음
+</description>
+</eE0100013>
+<eE0100014>
+<name>
+KUBRICK_E_VOLFOLDER_NOT_EMPTY</name>
+<title>
+	BuildVolume() 호출 시 볼륨 폴더가 비어 있지 않음 </title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	BuildVolume() 호출 시 볼륨 폴더가 비어 있지 않음 
+</description>
+</eE0100014>
+<eE0100015>
+<name>
+KUBRICK_E_ABORT_BUILDVOLUME</name>
+<title>
+	BuildVolume 중단</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	BuildVolume 중단
+</description>
+</eE0100015>
+<eE0100016>
+<name>
+KUBRICK_E_INVALID_FILETYPE</name>
+<title>
+	트랜스코더가 지원하지 않는 잘못된 유형을 가진 파일에 트랜스코딩 작업 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	트랜스코더가 지원하지 않는 잘못된 유형을 가진 파일에 트랜스코딩 작업 실패 내부 에러 입니다.
+</description>
+</eE0100016>
+<eE0100017>
+<name>
+KUBRICK_E_SET_PROFILE</name>
+<title>
+	프로파일 설정 시 알 수 없는 에러 발생.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	프로파일 설정 시 알 수 없는 에러 발생.
+	다음 이유 때문에 발생했을 수도 있습니다 :
+	a. *.prx 파일이 존재하지 않습니다.
+	b. 파일 경로가 _MAX_PATH을(를) 초과했습니다.
+</description>
+</eE0100017>
+<eE0100018>
+<name>
+KUBRICK_E_PROCESS_IMAGE</name>
+<title>
+	이미지 처리 시 알 수 없는 에러 발생.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+	이미지 처리 시 알 수 없는 에러 발생.
+	다음 이유 때문에 발생했을 수도 있습니다 :
+	a. LeadTool 이미지 로드 실패.
+	a. LeadTool 이미지 트랜스코드 실패.
+	c. 이미지 복사 실패(예: 디스크 공간 없음).
+</description>
+</eE0100018>
+<eE0110001>
+<name>
+EMULSION_E_NO_RESOURCE</name>
+<title>
+  자원이 설정되지 않았습니다.  이 문제 때문에 DataCenter, MenuCenter, ForgeWrap 접근시 에러가 발생합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  자원이 설정되지 않았습니다.  이 문제 때문에 DataCenter, MenuCenter, ForgeWrap 접근시 에러가 발생합니다.
+	내부 에러 입니다.
+</description>
+</eE0110001>
+<eE0110002>
+<name>
+EMULSION_E_NO_VOLUMEFOLDER</name>
+<title>
+  볼륨 폴더가 설정되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  볼륨 폴더가 설정되지 않았습니다.
+	내부 에러 입니다.
+</description>
+</eE0110002>
+<eE0110003>
+<name>
+EMULSION_E_NO_BURNINGMGR</name>
+<title>
+  BurningMgr가 설정되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BurningMgr가 설정되지 않았습니다.
+	내부 에러 입니다.
+</description>
+</eE0110003>
+<eE0110004>
+<name>
+EMULSION_E_CREATE_THREAD</name>
+<title>
+  제작 스레드를 성공적으로 생성하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  제작 스레드를 성공적으로 생성하지 못했습니다.
+  시스템 자원 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE0110004>
+<eE0110005>
+<name>
+EMULSION_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  대기 스레드 완료 에러 (WaitForSingleObject).
+  시간 초과가 발생했으며 스레드의 상태에 신호가 적용되지 않았기 때문에 발생했습니다.
+</description>
+</eE0110005>
+<eE0110006>
+<name>
+EMULSION_E_INVALID_MENUPAGE</name>
+<title>
+  잘못된 페이지에 대해 메뉴 페이지 스타일 설정.  현재, AuthorDVS는 페이지 하나만을 지원합니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  잘못된 페이지에 대해 메뉴 페이지 스타일 설정.  현재, AuthorDVS는 페이지 하나만을 지원합니다.
+</description>
+</eE0110006>
+<eE0110007>
+<name>
+EMULSION_E_VCD_STRUCTURE</name>
+<title>
+  VCD 구조가 비어 있습니다.  DataCenter에 알 수 없는 에러가 발생했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  VCD 구조가 비어 있습니다.  DataCenter에 알 수 없는 에러가 발생했습니다.
+	내부 에러 입니다.
+</description>
+</eE0110007>
+<eE0110008>
+<name>
+EMULSION_E_INFO_INITIALIZED</name>
+<title>
+  info.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  info.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eE0110008>
+<eE0110009>
+<name>
+EMULSION_E_INFO_GENERATED</name>
+<title>
+  info.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  info.vcd 생성 실패.
+	대상 파일이 손상되었거나 생성 또는 덮어쓰기가 불가능하기 때문에 발생되었을 수도 있습니다.
+</description>
+</eE0110009>
+<eE011000A>
+<name>
+EMULSION_E_ENTRIES_INITIALIZED</name>
+<title>
+  entries.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  entries.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eE011000A>
+<eE011000B>
+<name>
+EMULSION_E_ENTRIES_GENERATED</name>
+<title>
+  entries.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  entries.vcd 생성 실패.
+	손상되었으며 생성 또는 덮어 쓰기가 불가능한 대상 파일에 의해서 발생되었을 수도 있습니다.
+</description>
+</eE011000B>
+<eE011000C>
+<name>
+EMULSION_E_LOT_INITIALIZED</name>
+<title>
+  lot.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  lot.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eE011000C>
+<eE011000D>
+<name>
+EMULSION_E_LOT_GENERATED</name>
+<title>
+  lot.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  lot.vcd 생성 실패.
+	손상되었으며 생성 또는 덮어 쓰기가 불가능한 대상 파일에 의해서 발생되었을 수도 있습니다.
+</description>
+</eE011000D>
+<eE011000E>
+<name>
+EMULSION_E_PSD_INITIALIZED</name>
+<title>
+  psd.vcd 초기화 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  psd.vcd 초기화 실패.
+	시스템 자원 부족으로 이 문제가 발생했을 수도 있습니다.
+</description>
+</eE011000E>
+<eE011000F>
+<name>
+EMULSION_E_PSD_GENERATED</name>
+<title>
+  psd.vcd 생성 실패.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  psd.vcd 생성 실패.
+	손상되었으며 생성 또는 덮어 쓰기가 불가능한 대상 파일에 의해서 발생되었을 수도 있습니다.
+</description>
+</eE011000F>
+<eE0110010>
+<name>
+EMULSION_E_TE_NO_STREAM</name>
+<title>
+  트랜스코드 엔진에 비디오와 오디오 스트림이 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  트랜스코드 엔진에 비디오와 오디오 스트림이 포함되지 않았습니다.
+	다음 이유 때문에 이 문제가 발생했습니다:
+  1. 입력 비디오와 오디오 파일 소스가 손상되었습니다.
+  2. 입력 비디오와 오디오 파일 소스를 가져온 비디오 파일에 문제가 있습니다.
+</description>
+</eE0110010>
+<eE0120001>
+<name>
+AVATAR_E_BURN_IFO_FILE</name>
+<title>
+  정보 파일을 디스크에 굽기 작업하려고 시도할 때 정보 파일이 손상되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  정보 파일을 디스크에 굽기 작업하려고 시도할 때 정보 파일이 손상되었습니다. 이 정보 파일에는 다음과 같은 파일들이 포함됩니다:
+  bdav.info, xxxxx.rpls, yyyyy.vpls, zzzzz.clpi, 등.
+  내부 에러 입니다.
+</description>
+</eE0120001>
+<eE0120002>
+<name>
+AVATAR_E_CREATE_FACTORY</name>
+<title>
+  어댑터 클래스 팩터리가 성공적으로 생성될 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  어댑터 클래스 팩터리가 성공적으로 생성될 수 없습니다. 
+ 이 에러는 클래스 팩터리를 생성하기 전에 FrontController 또는 FrontStream이 올바로 설정되지 않았기 때문에 발생되었을 수 있습니다.
+  내부 에러 입니다.
+</description>
+</eE0120002>
+<eE0120003>
+<name>
+AVATAR_E_DISC_NOT_EDITABLE</name>
+<title>
+  대상 디스크는 편집할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  대상 디스크는 편집할 수 없습니다.
+</description>
+</eE0120003>
+<eE012002A>
+<name>
+AVATAR_E_CREATE_THREAD</name>
+<title>
+  스레드를 만들 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  스레드를 만들 수 없습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 시스템 자원 부족.
+	2. 스레드 포인터가 null입니다.
+</description>
+</eE012002A>
+<eE012002B>
+<name>
+AVATAR_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  대기 스레드 완료 에러 (WaitForSingleObject).
+</description>
+</eE012002B>
+<eE012002C>
+<name>
+AVATAR_E_QRY_PRG_ON_UNKNOWN_ACTION</name>
+<title>
+  알 수 없는 작업에 대해 질의 시간이나 lbn 진행 상황.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  알 수 없는 작업에 대해 질의 시간이나 lbn 진행 상황.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 잘못된 작업 매개변수 설정(_RECORD 사용해야 함).
+  내부 에러 입니다.
+</description>
+</eE012002C>
+<eE012002D>
+<name>
+AVATAR_E_QRY_PRG_NONE_SUPPORT_ACTION</name>
+<title>
+  지원되지 않는 활동에 대한 질의 시간이나 lbn 진행.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  지원되지 않는 활동에 대한 질의 시간이나 lbn 진행.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 작업 지원 매개변수 설정하지 않음.
+  내부 에러 입니다.
+</description>
+</eE012002D>
+<eE012002E>
+<name>
+AVATAR_E_NO_ENOUGH_SPACE</name>
+<title>
+  공간이 부족해서 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  공간이 부족해서 기록할 수 없습니다.
+  디스크에 공간이 부족할 수도 있습니다.
+</description>
+</eE012002E>
+<eE007002F>
+<name>
+AVATAR_E_SAVE_HBITMAP_FAIL</name>
+<title>
+  이미지 파일을 Menu.tdt1/Menu.tdt2/Mark.tdt1/Mark.tdt2에 저장할 수 없음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  이미지 파일을 Menu.tdt1/Menu.tdt2/Mark.tdt1/Mark.tdt2에 저장할 수 없음
+  1. TN_Block 공간 문제
+  2. 화면 비율과 그림의 폭/높이가 일치하지 않습니다.
+  3. Menu.tdt1/Menu.tdt2 또는 Mark.tdt1/Mark.tdt2를 저장할 수 있는 최대 블록 개수 초과
+</description>
+</eE007002F>
+<eE0070030>
+<name>
+AVATAR_E_WRONG_ORG_PLCOUNT</name>
+<title>
+  원본 재생목록 카운트가 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  원본 재생목록 카운트가 잘못되었습니다.
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 재생목록 카운트가 IFO 테이블 범위를 벗어 났습니다.
+</description>
+</eE0070030>
+<eE0070031>
+<name>
+AVATAR_E_PL_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 재생목록 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 재생목록 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 재생목록 생성 불가
+</description>
+</eE0070031>
+<eE0070032>
+<name>
+AVATAR_E_CLIP_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 클립 정보 파일 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 클립 정보 파일 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 클립 정보 파일 생성 불가
+</description>
+</eE0070032>
+<eE0070033>
+<name>
+AVATAR_E_PLAYITEM_IN_PL_EXCEED</name>
+<title>
+  재생목록 내 총 재생항목 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 내 총 재생항목 개수가 최대 제한에 도달했습니다.
+	재생목록에 더 이상 재생항목 생성 불가
+</description>
+</eE0070033>
+<eE0070034>
+<name>
+AVATAR_E_SUBPLAYITEM_IN_PL_EXCEED</name>
+<title>
+  재생목록 내 총 하위 재생항목 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 내 총 하위 재생항목 개수가 최대 제한에 도달했습니다.
+	재생목록에 더 이상 하위 재생항목 생성 불가
+</description>
+</eE0070034>
+<eE0070035>
+<name>
+AVATAR_E_PLAYLIST_MARK_IN_PL_EXCEED</name>
+<title>
+  재생목록 내 총 재생항목 마크 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  재생목록 내 총 재생항목 마크 개수가 최대 제한에 도달했습니다.
+	재생목록에 더 이상 재생목록 마크 생성 불가
+</description>
+</eE0070035>
+<eE0070036>
+<name>
+AVATAR_E_PLAYITEM_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 재생항목 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 재생항목 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 재생항목 생성 불가
+</description>
+</eE0070036>
+<eE0070037>
+<name>
+AVATAR_E_PLAYLIST_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 재생목록 마크 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 재생목록 마크 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 재생목록 마크 생성 불가
+</description>
+</eE0070037>
+<eE0070038>
+<name>
+AVATAR_E_REPRESENTATIVE_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 대표 마크 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 대표 마크 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 대표 마크 생성 불가
+</description>
+</eE0070038>
+<eE0070039>
+<name>
+AVATAR_E_RESUME_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 계속하기 마크 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 계속하기 마크 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 계속하기 마크 생성 불가
+</description>
+</eE0070039>
+<eE007003A>
+<name>
+AVATAR_E_EXCEPT_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 예외 마크(MarkType이 0x01, 0x02, 0x03 아님)개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 예외 마크(MarkType이 0x01, 0x02, 0x03 아님)개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 예외 마크 생성 불가
+</description>
+</eE007003A>
+<eE007003B>
+<name>
+AVATAR_E_ATC_IN_CLIP_EXCEED</name>
+<title>
+  클립 정보 내 총 ATC 시퀀스 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  클립 정보 내 총 ATC 시퀀스 개수가 최대 제한에 도달했습니다.
+	클립 정보 파일 내에 더 이상 ATC 시퀀스를 생성할 수 없습니다.
+</description>
+</eE007003B>
+<eE007003C>
+<name>
+AVATAR_E_STC_IN_CLIP_EXCEED</name>
+<title>
+  클립 정보 내 총 STC 시퀀스 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  클립 정보 내 총 STC 시퀀스 개수가 최대 제한에 도달했습니다.
+	클립 정보 파일 내에 더 이상 STC 시퀀스를 생성할 수 없습니다.
+</description>
+</eE007003C>
+<eE007003D>
+<name>
+AVATAR_E_PROGRAM_SEQUENCE_IN_CLIP_EXCEED</name>
+<title>
+  클립 정보 내 총 프로그램 시퀀스 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  클립 정보 내 총 프로그램 시퀀스 개수가 최대 제한에 도달했습니다.
+	클립 정보 파일 내에 더 이상 프로그램 시퀀스를 생성할 수 없습니다.
+</description>
+</eE007003D>
+<eE007003E>
+<name>
+AVATAR_E_STREAM_OF_PS_IN_CLIP_EXCEED</name>
+<title>
+  클립 정보 내 총 프로그램 시퀀스 스트림 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  클립 정보 내 총 프로그램 시퀀스 스트림 개수가 최대 제한에 도달했습니다.
+	클립 정보 파일 내에 더 이상 프로그램 시퀀스 스트림을 생성할 수 없습니다.
+</description>
+</eE007003E>
+<eE007003F>
+<name>
+AVATAR_E_GROUP_IN_CLIP_EXCEED</name>
+<title>
+  클립 정보 내 총 프로그램 시퀀스 그룹 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  클립 정보 내 총 프로그램 시퀀스 그룹 개수가 최대 제한에 도달했습니다.
+	클립 정보 파일 내에 더 이상 프로그램 시퀀스 그룹을 생성할 수 없습니다.
+</description>
+</eE007003F>
+<eE0070040>
+<name>
+AVATAR_E_PROGRAM_SEQUENCE_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 프로그램 시퀀스 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 프로그램 시퀀스 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 프로그램 시퀀스 생성 불가
+</description>
+</eE0070040>
+<eE0070041>
+<name>
+AVATAR_E_STREAM_PID_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 스트림 PID 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 스트림 PID 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 스트림 PID 생성 불가
+</description>
+</eE0070041>
+<eE0070042>
+<name>
+AVATAR_E_CLIP_MARK_IN_BDAV_EXCEED</name>
+<title>
+  BDAV 내 총 클립 마크 개수가 최대 제한에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  BDAV 내 총 클립 마크 개수가 최대 제한에 도달했습니다.
+	BDAV에 더 이상 클립 마크 생성 불가
+</description>
+</eE0070042>
+<eE0070043>
+<name>
+AVATAR_E_BD_SYSTEM_USE</name>
+<title>
+  UI에서 컨텐트 보호 사용 요청</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  UI에서 컨텐트 보호 사용 요청
+	1. AM에서 컨텐트 보호 지원하지 않음
+	2. 원본이 컨텐트 보호 정보 포함하지 않음
+</description>
+</eE0070043>
+<eE0070044>
+<name>
+AVATAR_E_GET_PICTURE_FAIL</name>
+<title>
+  UI에서 섬네일 그림 데이터나 그림 크기 얻기 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  UI에서 섬네일 그림 데이터나 그림 크기 얻기 실패
+	1. 그림이 존재하지 않음
+	2. 매개변수가 올바르지 않음
+  3. 그림이 잘못된 것으로 마크됨
+</description>
+</eE0070044>
+<eE0070045>
+<name>
+AVATAR_E_WRONG_PLAYLIST_ID</name>
+<title>
+ 재생 목록 ID 매개변수 잘못됨</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 재생 목록 ID 매개변수 잘못됨
+</description>
+</eE0070045>
+<eE0070046>
+<name>
+AVATAR_E_WRONG_PLAYITEM_ID</name>
+<title>
+ 재생항목 ID 매개변수 잘못됨</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 재생항목 ID 매개변수 잘못됨
+</description>
+</eE0070046>
+<eE0070047>
+<name>
+AVATAR_E_WRONG_MARK_ID</name>
+<title>
+ 마크 ID 매개변수 잘못됨</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 마크 ID 매개변수 잘못됨
+</description>
+</eE0070047>
+<eE0070048>
+<name>
+AVATAR_E_FILE_NOT_EXIST</name>
+<title>
+ 파일 없음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 파일 없음
+</description>
+</eE0070048>
+<eE00E0049>
+<name>
+AVATAR_E_CHAR_SET</name>
+<title>
+  잘못된 문자 집합입니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  잘못된 문자 집합입니다.
+</description>
+</eE00E0049>
+<eE00E004A>
+<name>
+AVATAR_E_PL_WRITE_PROTECT</name>
+<title>
+  선택한 재생 목록이 쓰기 방지 기능이 설정되었습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  선택한 재생 목록이 쓰기 방지 기능이 설정되었습니다.
+</description>
+</eE00E004A>
+<eE00E004B>
+<name>
+AVATAR_E_LOAD_PICTURE_FAIL</name>
+<title>
+  ImageUtility에서 사진 로드 실패</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  ImageUtility에서 사진을 로드할 수 없습니다.
+</description>
+</eE00E004B>
+<eE0130000>
+<name>
+SINKER_E_INVALID_STATE</name>
+<title>
+  DVSD 싱커가 올바른 상태가 아님</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  DVSD 싱커가 올바른 상태가 아님
+  리더(스트림 읽기), 라이터(스트림 쓰기)
+  DV 유형이 올바로 설정되지 않음
+</description>
+</eE0130000>
+<eE0130001>
+<name>
+SINKER_E_STREAM_ERROR</name>
+<title>
+  스트림 접근 시 알 수 없는 에러 발생</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  스트림 접근 시 알 수 없는 에러 발생
+</description>
+</eE0130001>
+<eE0130002>
+<name>
+SINKER_E_STREAM_NOTSUPP</name>
+<title>
+  싱커가 입력 M2TS 스트림 지원하지 않음.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  싱커가 입력 M2TS 스트림 지원하지 않음.
+</description>
+</eE0130002>
+<eE0130003>
+<name>
+SINKER_E_PARSE_RESULT</name>
+<title>
+  싱커 파서 정보 검색 시 알 수 없는 에러 발생.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  싱커 파서 정보 검색 시 알 수 없는 에러 발생.
+</description>
+</eE0130003>
+<eE0130004>
+<name>
+SINKER_E_NO_STC_DET</name>
+<title>
+ 기록 작업 후 STC 시퀀스가 발견되지 않았기 때문에 잘못된 스트림 생성되었을 수 있음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 기록 작업 후 STC 시퀀스가 발견되지 않았기 때문에 잘못된 스트림 생성되었을 수 있음
+</description>
+</eE0130004>
+<eE0130005>
+<name>
+SINKER_E_NO_PROG_DET</name>
+<title>
+ 기록 작업 후 올바른 프로그램 시퀀스가 발견되지 않았기 때문에 잘못된 스트림 생성되었을 수 있음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 기록 작업 후 올바른 프로그램 시퀀스가 발견되지 않았기 때문에 잘못된 스트림 생성되었을 수 있음
+</description>
+</eE0130005>
+<eE0130006>
+<name>
+SINKER_E_MEMBER_NOTEXIST</name>
+<title>
+ 메모리 부족 등의 영향으로 일부 멤버가 존재하지 않음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 메모리 부족 등의 영향으로 일부 멤버가 존재하지 않음
+</description>
+</eE0130006>
+<eE0130007>
+<name>
+SINKER_E_CANT_DET_PACKET_SIZE</name>
+<title>
+ 잘못된 TS 스트림 때문에 프런트 스트림 패킷 크기 인식할 수 없음</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 잘못된 TS 스트림 때문에 프런트 스트림 패킷 크기 인식할 수 없음
+</description>
+</eE0130007>
+<eE0130008>
+<name>
+SINKER_E_MAX_STCSEQ_OVERFLOW</name>
+<title>
+ 클립 기록 작업으로 인해서 STC 시퀀스 개수 오버 플로우 발생</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 클립 기록 작업으로 인해서 STC 시퀀스 개수 오버 플로우 발생
+ 예. 클립 내 STC 시퀀스 개수 > 255 또는 디스크 재생 항목 개수 >2000
+ BDRE annex E.4.2, E.5.1 참고
+</description>
+</eE0130008>
+<eE0130009>
+<name>
+SINKER_E_MAX_STCSEQ_OVERFLOW</name>
+<title>
+ 클립 기록 작업으로 인해서 프로그램 시퀀스 개수 오버 플로우 발생</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 클립 기록 작업으로 인해서 프로그램 시퀀스 개수 오버 플로우 발생
+ 예. 클립 내 프로그램 시퀀스 개수 > 255 또는 디스크 프로그램 시퀀스 재생 항목 개수 >1000
+ BDRE annex E.4.2, E.5.1 참고
+</description>
+</eE0130009>
+<eE013000A>
+<name>
+SINKER_E_FRONT_STREAM_ERROR</name>
+<title>
+ 프런트 엔드에 의해 전송된 데이터 스트림의 형식이 부적합합니다.
+</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+ 프런트 엔드에 의해 전송된 데이터 스트림의 형식이 부적합합니다.
+</description>
+</eE013000A>
+<eE014000A>
+<name>
+ANAY_E_NO_ENOUGH_SPACE</name>
+<title>
+ 인코딩에 필요한 디스크 공간이 부족합니다.
+</title>
+<reference>
+</reference>
+<description>
+제안: 하드웨어 가속 인코딩을 사용하지 마십시오.
+</description>
+</eE014000A>
+<e20130000>
+<name>
+SINKER_S_END_OF_STREAM</name>
+<title>
+  소스 대상 스트림이 없습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  소스 대상 스트림이 없습니다.
+	내부 상태입니다.
+</description>
+</e20130000>
+<e20130001>
+<name>
+SINKER_S_REACH_END_ADDRESS</name>
+<title>
+  싱커가 지정된 마지막 섹터에 도달했습니다.</title>
+<reference>
+</reference>
+<description>
+가능한 원인:
+  싱커가 지정된 마지막 섹터에 도달했습니다.
+	내부 상태입니다.
+</description>
+</e20130001>
+						
+<!-- System Layer: Aurora -->
+<eC0000000>
+<name>
+ARA_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  TemplateMgr를 성공적으로 초기화할 수 없습니다.
+  템플릿 XML에 오류가 발생하지 않았는지 확인하십시오.
+</description>
+</eC0000000>
+
+<eC0000001>
+<name>
+ARA_E_DUP_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  Aurora가 중복 초기화되었습니다.
+  Aurora 초기화 해제를 먼저 실시해 주십시오.
+</description>
+</eC0000001>
+
+<eC0000002>
+<name>
+ARA_E_NOT_IMPLEMENT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  이 Aurora API는 아직 구현되지 않았습니다.
+</description>
+</eC0000002>
+
+<eC0000003>
+<name>
+ARA_E_BASIC_CLASS</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  기본 aurora 클래스 생성 실패.
+</description>
+</eC0000003>
+
+<eC0000004>
+<name>
+ARA_E_ADVANCE_CLASS</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  고급 aurora 클래스 생성 실패.
+</description>
+</eC0000004>
+
+<eC0000005>
+<name>
+ARA_E_TITLE_IS_LOAD</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  미리 보기 상태가 LOADED이기 때문에 타이틀 언로드를 먼저 실행하고 나서 추후 단계를 실행하십시오.
+</description>
+</eC0000005>
+
+<eC0000006>
+<name>
+ARA_E_TITLE_NOT_LOAD</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  미리보기 상태가 NOT_LOADED입니다,  먼저 타이틀을 로드 한 다음 추후 단계를 실행하십시오.
+</description>
+</eC0000006>
+
+<eC0000007>
+<name>
+ARA_E_NOT_MEDIAPLAYER_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  Virtual Media Player가 초기화되지 않았습니다.
+</description>
+</eC0000007>
+
+<eC0000008>
+<name>
+ARA_E_EXCEED_CHAPTER_POINT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 챕터가 한계를 초과했습니다.
+</description>
+</eC0000008>
+
+<eC0000009>
+<name>
+ARA_E_CHAPTER_TIME</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 챕터 길이는 2초 이상되어야 합니다.
+</description>
+</eC0000009>
+
+<eC000000A>
+<name>
+ARA_E_DELETE_CHAPTER_ZERO</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 첫번째 챕터 지점(chapter 0)을 삭제할 수 없습니다.
+</description>
+</eC000000A>
+
+<eC000000B>
+<name>
+ARA_E_NOT_DATABURNINGMGR_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ DataBurningMgr (DivX 디스크 굽기용)가 초기화되지 않았습니다.
+</description>
+</eC000000B>
+
+<eC000000C>
+<name>
+ARA_E_NOT_DEFRAGMENT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 조각 모음 컴포넌트가 초기화 되지 않았습니다.
+</description>
+</eC000000C>
+
+<eC000000D>
+<name>
+ARA_E_NOT_DEFRAGMENT_UNINITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 조각 모음 컴포넌트가 초기화 해제될 수 없습니다.
+</description>
+</eC000000D>
+
+<eC000000E>
+<name>
+ARA_E_DEFRAGMENT_BEGING</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 조각 모음 시작 실패.
+</description>
+</eC000000E>
+
+<eC000000F>
+<name>
+ARA_E_DEFRAGMENT_END</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 조각 모음 종료 실패.
+</description>
+</eC000000F>
+
+<eC0000010>
+<name>
+ARA_E_DEFRAGMENT_IS_DONE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 조각 모음 완료 여부 질의 실패.
+</description>
+</eC0000010>
+
+<eC0000011>
+<name>
+ARA_E_DEFRAGMENT_ABORT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+  조각 모음 중단 실패.
+</description>
+</eC0000011>
+
+<eC0000012>
+<name>
+ARA_E_DEFRAGMENT_QUERYINFO</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 조각 모음 정보 질의 실패.
+</description>
+</eC0000012>
+
+<eC0000013>
+<name>
+ARA_E_SET_TL_CHAPTER_PL_INFO</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 챕터/재생목록 지점 정보를 PDR 프로젝트에 설정 실패.
+</description>
+</eC0000013>
+
+<eC0000014>
+<name>
+ARA_E_ADD_LOGOSLIDE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 로고 슬라이드 추가 실패.
+</description>
+</eC0000014>
+
+<eC0000015>
+<name>
+ARA_E_NOT_DATA_BURNING_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ DataBurningMgr 초기화 실패.
+</description>
+</eC0000015>
+
+<eC0000016>
+<name>
+ARA_E_DATA_BURNING_GEN_DATATREE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ DataBurningMgr의 DataTree 생성 실패.
+</description>
+</eC0000016>
+
+<eC0000017>
+<name>
+ARA_E_INVALID_BURNER_INDEX</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 선택한 기록장치의 드라이브 색인이 올바르지 않습니다.
+</description>
+</eC0000017>
+
+<eC0000018>
+<name>
+ARA_E_SELECT_BURNER</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 기록 장치 드라이브 선택 실패.
+</description>
+</eC0000018>
+
+<eC0000019>
+<name>
+ARA_E_MENU_MODE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuModeAuthor나 MenuModePreview 중 어떤 것도 선택되지 않았습니다.
+</description>
+</eC0000019>
+
+<eC000001A>
+<name>
+ARA_E_PREPROCESSING</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MakeProduction  이전 Aurora 사전 처리 실패.
+</description>
+</eC000001A>
+
+<eC000001B>
+<name>
+ARA_E_ADJUST_SVRT_PROFILE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MakeProduction 이전 새로운 SVRT 규칙에 맞춰 대상 프로파일 조정 실패.
+</description>
+</eC000001B>
+
+<eC000001C>
+<name>
+ARA_INF_NONEED_DEFRAG</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 조각모음 실행할 필요 없음.
+</description>
+</eC000001C>
+
+<eC000001D>
+<name>
+ARA_E_DRM_FILE_ADD</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 이 DRM 파일 추가 실패.
+ 이 DRM 파일은 이전에 추가되었을 수도 있습니다.
+</description>
+</eC000001D>
+
+<eC000002F>
+<name>
+ARA_E_PATH_NOT_EXIST</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 시간 표시 막대에 파일이 없습니다.
+</description>
+</eC000002F>
+
+<eC0010000>
+<name>
+ARA_E_NOT_TEMPLATE_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ TemplateMgr를 성공적으로 초기화할 수 없습니다.
+ 템플릿 XML에 오류가 발생하지 않았는지 확인하십시오.
+</description>
+</eC0010000>
+
+<eC0010001>
+<name>
+ARA_E_NOT_VALID_TEMPLATE_PATH</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ TemplateMgr에 대한 템플릿 경로가 올바른 경로가 아닙니다.
+</description>
+</eC0010001>
+
+<eC0010002>
+<name>
+ARA_E_FAVORITE_TYPE_UNKNOW</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 즐겨찾기 유형을 알 수 없음.
+</description>
+</eC0010002>
+
+<eC0010003>
+<name>
+ARA_E_FAVORITE_LOAD</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 즐겨찾기 로드 실패.
+</description>
+</eC0010003>
+
+<eC0020000>
+<name>
+ARA_DATAMGR_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ DataMgr를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0020000>
+
+<eC0030000>
+<name>
+ARA_MENUEDITOR_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0030000>
+
+<eC0030001>
+<name>
+ARA_DISCLOADER_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ DiscLoader를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0030001>
+
+<eC0030002>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_TITLE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor의 DiscProducer에서 컨텐트 확인 실패.
+  다음 상황이 그 원인이 될 수 있습니다.
+  1. 타이틀 컨텐트가 최대 값을 초과.
+  2. 타이틀
+</description>
+</eC0030002>
+
+<eC0030003>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_CHAPTER</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor의 DiscProducer에서 컨텐트 확인 실패.
+  다음 상황이 그 원인이 될 수 있습니다.
+  1. 챕터 카운트가 최대 값을 초과.
+</description>
+</eC0030003>
+
+<eC0030004>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_MENU</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor의 DiscProducer에서 컨텐트 확인 실패.
+  다음 상황이 그 원인이 될 수 있습니다.
+  1. MenuSize가 최대값(1G)을 초과.
+  2. 메뉴 카운트가 최대 값을 초과.
+  3. MVR의 페이지 카운트가 최대값 초과.
+</description>
+</eC0030004>
+
+<eC0030005>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PLAYLIST</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor의 DiscProducer에서 컨텐트 확인 실패.
+  다음 상황이 그 원인이 될 수 있습니다.
+  1. 재생목록 카운트가 최대 값을 초과.
+</description>
+</eC0030005>
+
+<eC0030006>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PL_CHAPTER</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor의 DiscProducer에서 컨텐트 확인 실패.
+  다음 상황이 그 원인이 될 수 있습니다.
+  1. 재생목록 카운트가 최대 값을 초과.
+</description>
+</eC0030006>
+
+<eC0030007>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_PL_CELLL</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor의 DiscProducer에서 컨텐트 확인 실패.
+  다음 상황이 그 원인이 될 수 있습니다.
+  1. 재생목록 동영상/정지 셀 카운트가 최대 값을 초과.
+</description>
+</eC0030007>
+
+<eC0030008>
+<name>
+ARA_DISCPRODUCER_E_CONTENT_CHECK_SLIDESHOW</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor의 DiscProducer에서 컨텐트 확인 실패.
+  다음 상황이 그 원인이 될 수 있습니다.
+  1. 슬라이드쇼 크기가 최대 값을 초과.
+</description>
+</eC0030008>
+
+<eC0030009>
+<name>
+ARA_MENU_E_NOT_SUPPORTMOTION</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 모션 메뉴가 지원되지 않음.
+	다음 원인이 이유가 될 수 있음:
+	1. DiscFormat이 DVD/VCD/SVCD가 아님
+	2. PP의 버전이 지원하지 않음
+</description>
+</eC0030009>
+
+<eC0030010>
+<name>
+ARA_MENU_E_VIDEO_FILE_NOT_EXIST</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 비디오 트랙에 비디오 파일이 없습니다.
+	원인은 다음과 같을 수 있습니다.
+	1. 레이어 템플릿에 잘못 지정
+ 	2. 파일 누락 
+</description>
+</eC0030010>
+
+<eC0030011>
+<name>
+ARA_MENU_E_FRONT_END_ERROR</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 원본 파일 손상 또는 누락. 
+	2. 시스템 메모리 부족.
+</description>
+</eC0030011>
+
+<eC0030012>
+<name>
+ARA_DISCPRODUCER_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 디스크 제작기가 올바로 시작되지 않았습니다.
+</description>
+</eC0030012>
+
+<eC0030013>
+<name>
+ARA_DISCLOADER_E_UNKNOW_TITLE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 디스크 타이틀을 찾을 수 없었습니다
+</description>
+</eC0030013>
+
+<eC0040000>
+<name>
+ARA_EMW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MenuEditor를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0040000>
+
+<eC0040001>
+<name>
+ARA_EMW_E_INVALID_CESPATH</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ CES PlugInHost의 경로가 설정되어 있지 않거나 올바른 경로가 아님.
+</description>
+</eC0040001>
+
+<eC0040002>
+<name>
+ARA_EMW_E_QUERY_TLEDITOR</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ TLEditor (TimeLine Editor) 질의 실패.
+</description>
+</eC0040002>
+
+<eC0040003>
+<name>
+ARA_EMW_E_INVALID_TIMELINE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ Diego의 타임라인이 올바르지 않음.
+</description>
+</eC0040003>
+
+<eC0040004>
+<name>
+ARA_EMW_E_CLIP_NOTSEEKABLE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ Diego가 추가된 클립이 탐색 불가능하다는 사실을 발견.
+</description>
+</eC0040004>
+  <eC0040007>
+    <name>
+      ARA_EMW_E_SNAPSHOT_FAIL
+    </name>
+    <title>
+      시스템 메모리 부족.
+    </title>
+    <reference>
+    </reference>
+    <description>
+      시스템 메모리 부족.
+
+      이 문제는 시스템 리소스 부족으로 인해 발생합니다.
+    </description>
+  </eC0040007>
+  <eC0040008>
+    <name>
+      ARA_EMW_E_CACHE_DISK_FULL
+    </name>
+    <title>
+      디스크 공간이 부족합니다.
+    </title>
+    <reference>
+    </reference>
+    <description>
+      디스크 공간이 부족합니다.
+
+      이 문제는 캐시 파일 생성에 따른 디스크 공간 부족으로 인해 발생합니다.
+    </description>
+  </eC0040008>
+
+<eC00C0000>
+<name>
+ARA_SIMBA_E_EXCEEDFILELIMIT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0000>
+
+<eC00C0001>
+<name>
+ARA_SIMBA_E_WRITE_DISK_FULL</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0001>
+
+<eC00C0002>
+<name>
+ARA_SIMBA_E_FILE_OPEN_FAIL</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0002>
+
+<eC00C0003>
+<name>
+ARA_SIMBA_E_FRONTEND_ERROR</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0003>
+
+<eC00C0004>
+<name>
+ARA_SIMBA_E_PREPARE_ERROR</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0004>
+
+<eC00C0005>
+<name>
+ARA_SIMBA_E_MAKEMOVIE_ERROR</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0005>
+
+<eC00C0006>
+<name>
+ARA_SIMBA_E_FRONTEND_BUILD_FAIL</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0006>
+
+<eC00C0007>
+<name>
+ARA_SIMBA_E_FRONTEND_CONFIG_FAIL</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0007>
+
+<eC00C0008>
+<name>
+ARA_SIMBA_E_FRONTEND_STREAMING_FAIL</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0008>
+
+<eC00C0009>
+<name>
+ARA_SIMBA_E_OUT_OF_MEMORY</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ 트랜스코딩 엔진의 프런트 엔드 스트림 오류
+	원인은 다음과 같을 수 있습니다.
+	1. 파일 손상됨
+	2. 파일 누락
+	3. 메모리 부족
+</description>
+</eC00C0009>
+
+<eC0050000>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ PVRWrapper 를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0050000>
+
+<eC0050001>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MVRWrapper 를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0050001>
+
+<eC0050002>
+<name>
+ARA_VRW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ PVR/MVRWrapper를 ARAPreview로 질의/활성화할 수 없음.
+</description>
+</eC0050002>
+
+<eC0050003>
+<name>
+ARA_BREW_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ BREWrapper 를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0050003>
+
+<eC0060000>
+<name>
+ARA_MEDIAOBJ_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ MediaObj를 성공적으로 초기화할 수 없습니다.
+</description>
+</eC0060000>
+
+<eC0070000>
+<name>
+ARA_XCODE_E_ABORT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ XCODE에서 에러 중단.
+</description>
+</eC0070000>
+
+<eC0080000>
+<name>
+ARA_AURTHORUTI_E_NOT_INITIALIZED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ AuthorUtility 초기화되지 않음.
+</description>
+</eC0080000>
+
+<eC0030018>
+<name>
+ARA_DISCPRODUCER_E_DISKFULL</name>
+<reference>
+</reference>
+<description>
+ 가능한 원인:
+  작업 폴더의 디스크 공간이 부족합니다.
+
+</description>
+</eC0030018>
+
+<eC00B0001>
+  <name>
+    ARA_AED_E_WMVCODE_NOT_FOUND
+  </name>
+  <reference>
+  </reference>
+  <description>
+    가능한 원인:
+    Failed to load wmvcore.dll from system. Please go to Windows Update to update Mediap Player.
+  </description>
+</eC00B0001>
+
+<!-- System Layer: SysRipper -->
+<eE0EE0001>
+<name>
+SYSRIPPER_E_DISCUNLOADED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 디스크가 로드 되지 않음.
+
+제안:
+
+ (1) 디스크 로드.
+</description>
+</eE0EE0001>
+
+<eE0EE0002>
+<name>
+SYSRIPPER_E_NOINTERFACE</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) SysRipper 내의 하나 이상의 인터페이스가 올바르지 않음.
+</description>
+</eE0EE0002>
+
+<eE0EE0003>
+<name>
+SYSRIPPER_E_INVALIDARG</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 하나 이상의 인자가 올바르지 않음.
+ (2) 하나 이상의 인자가 NULL.
+</description>
+</eE0EE0003>
+
+<eE0EE0004>
+<name>
+SYSRIPPER_E_NULLARG</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 하나 이상의 인자가 NULL.
+</description>
+</eE0EE0004>
+
+<eE0EE0005>
+<name>
+SYSRIPPER_E_TITLENUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 인자 내 타이틀 번호가 범위를 벗어남.
+</description>
+</eE0EE0005>
+
+<eE0EE0006>
+<name>
+SYSRIPPER_E_CHAPTERNUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 인자 내 챕터 번호가 범위를 벗어남.
+</description>
+</eE0EE0006>
+
+<eE0EE0007>
+<name>
+SYSRIPPER_E_STILLNUMOUTOFRANGEARG</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 인자 내 정지 번호가 범위를 벗어남.
+</description>
+</eE0EE0007>
+
+<eE0EE0008>
+<name>
+SYSRIPPER_E_COPYDATA</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 사용자가 데이터를 확보하려고 할 때 데이터 복사 실패.
+</description>
+</eE0EE0008>
+					
+<eE0EE0009>
+<name>
+SYSRIPPER_E_UNKNOWN</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 이 사례가 알려지지 않음.
+ (2) 이 오류는 예상하지 못한 것임.
+</description>
+</eE0EE0009>		
+
+<eE0EE000A>
+<name>
+SYSRIPPER_E_UNKNOWNCONTENTFORMAT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 컨텐트 형식이 인식되지 않음.
+ (2) 컨텐트 형식이 지원되지 않음. (DVD-Video, PVR, MVR이 아님)
+</description>
+</eE0EE000A>	
+
+<eE0EE000B>
+<name>
+SYSRIPPER_E_NOSRCDIRSETTING</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 소스 디렉터리가 존재하지 않습니다.
+</description>
+</eE0EE000B>	
+
+<eE0EE000C>
+<name>
+SYSRIPPER_E_NODSTDIRSETTING</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 대상 디렉터리가 설정되지 않았습니다.
+</description>
+</eE0EE000C>			
+
+<eE0EE000D>
+<name>
+SYSRIPPER_E_NOWORKDIRSETTING</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 작업 디렉터리가 설정되지 않았습니다.
+</description>
+</eE0EE000D>	
+
+<eE0EE000E>
+<name>
+SYSRIPPER_E_UNSUPPORTEDCONTENTFORMAT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 이 컨텐트 형식은 DVD-Video, PVR, MVR 이지만 지원되지 않습니다.
+</description>
+</eE0EE000E>	
+
+<eE0EE000F>
+<name>
+SYSRIPPER_E_ABORT</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 이 작업이 성공적으로 중단되었습니다.
+</description>
+</eE0EE000F>	
+
+<eE0EE0010>
+<name>
+SYSRIPPER_E_DISCFULL</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 디스크 공간 부족.
+</description>
+</eE0EE0010>		
+
+<eE0EE0011>
+<name>
+SYSRIPPER_E_CPRM_PROTECTED</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 이 디스크 내의 타이틀 컨텐트가 CPRM으로 보호됩니다.
+</description>
+</eE0EE0011>
+
+<eE0EE0012>
+<name>
+SYSRIPPER_E_PACKERROR</name>
+<reference>
+</reference>
+<description>
+가능한 이유 :
+ (1) 디스크에 오류가 있거나 에러 패킷이 너무 많이 판독됩니다.
+</description>
+</eE0EE0012>
+
+<e8000FFFF>
+<name>
+E_UNEXPECTED</name>
+<reference>
+</reference>
+<description>
+(8000FFFF)
+</description>
+</e8000FFFF>
+
+<!--Ripping -->
+<eE0200001>
+<name>
+IFO_DVDPVR_E_OPEN_FILE</name>
+<title>
+  DVD 폴더를 만들기 위해 IFO 파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+DVD 폴더를 만들기 위해 IFO 파일을 열 수 없습니다.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. 시스템 자원이 충분하지 않습니다.
+  2. 파일이 존재하지만 읽기 전용입니다.
+</description>
+</eE0200001>
+<eE0200002>
+<name>
+IFO_DVDPVR_E_WRITE_FILE</name>
+<title>
+  DVD 폴더를 만들 때 IFO 파일에 데이터를 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+DVD 폴더를 만들 때 IFO 파일에 데이터를 기록할 수 없습니다.
+
+  HDD 용량 부족 때문에 이 문제가 발생했을 수도 있습니다.
+</description>
+</eE0200002>
+<eE0200003>
+<name>
+IFO_DVDPVR_E_MOVE_FILE_POINTER</name>
+<title>
+  IFO 파일에서 파일 포인터의 위치 이동 실패.</title>
+<reference>
+</reference>
+<description>
+IFO 파일에서 파일 포인터의 위치 이동 실패.
+
+  내부 논리 에러입니다.
+</description>
+</eE0200003>
+<eE0200004>
+<name>
+IFO_DVDPVR_E_OUTOFMEMORY</name>
+<title>
+  시스템 메모리가 부족합니다.</title>
+<reference>
+</reference>
+<description>
+시스템 메모리가 부족합니다.
+
+  시스템 자원 부족에서 발생했습니다.
+</description>
+</eE0200004>
+<eE0200005>
+<name>
+IFO_DVDPVR_E_DIM_SIZE</name>
+<title>
+  배열 크기가 정확하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+배열 크기가 정확하지 않습니다.
+
+  내부 논리 에러입니다.
+</description>
+</eE0200005>
+<eE0200006>
+<name>
+IFO_DVDPVR_E_INDEX_OUT_OF_RANGE</name>
+<title>
+  배열 색인이 SP 팔레트 범위 초과.</title>
+<reference>
+</reference>
+<description>
+배열 색인이 SP 팔레트 범위 초과.
+
+  내부 논리 에러입니다.
+</description>
+</eE0200006>
+<eE0200007>
+<name>
+IFO_DVDPVR_E_GET_FILE_POS</name>
+<title>
+  파일 포인터의 현재 위치 얻기 실패.</title>
+<reference>
+</reference>
+<description>
+파일 포인터의 현재 위치 얻기 실패.
+
+  내부 논리 에러입니다.
+</description>
+</eE0200007>
+<eE0200008>
+<name>
+IFO_DVDPVR_E_INVALID_PARA</name>
+<title>
+  함수 매개 변수가 올바르지 않습니다.</title>
+<reference>
+</reference>
+<description>
+함수 매개 변수가 올바르지 않습니다.
+
+  내부 논리 에러입니다.
+</description>
+</eE0200008>
+<eE0200009>
+<name>
+IFO_DVDPVR_E_COPY_FILE</name>
+<title>
+  DVD 폴더를 만들 때 BUP 파일에 IFO 파일을 복사할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+DVD 폴더를 만들 때 BUP 파일에 IFO 파일을 복사할 수 없습니다.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. IFO 파일이 없습니다.
+  2. BUP 파일이 있지만 읽기 전용입니다.
+  3. HDD 용량이 충분하지 않습니다.
+</description>
+</eE0200009>
+<eE020000A>
+<name>
+IFO_DVDPVR_E_READ_FILE</name>
+<title>
+  IFO 파일에서 데이터 읽기 실패.</title>
+<reference>
+</reference>
+<description>
+IFO 파일에서 데이터 읽기 실패.
+
+  파일이 올바르지 않기 때문에 발생했을 수도 있습니다.
+</description>
+</eE020000A>
+<eE020000B>
+<name>
+IFO_DVDPVR_E_CLOSE_FILE</name>
+<title>
+  IFO 파일 닫기 실패.</title>
+<reference>
+</reference>
+<description>
+IFO 파일 닫기 실패.
+
+  내부 논리 에러입니다.
+</description>
+</eE020000B>
+<eE0200101>
+<name>
+IFO_MVR_E_DATA_NOT_EXIST</name>
+<title>
+  IFO 데이터가 존재하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+IFO 데이터가 존재하지 않습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO 내 일부 필드가 무시되거나 비어 있습니다.
+</description>
+</eE0200101>
+<eE0200102>
+<name>
+IFO_MVR_E_DATA_OUT_OF_RANGE</name>
+<title>
+  IFO 데이터가 범위를 벗어났습니다.</title>
+<reference>
+</reference>
+<description>
+IFO 데이터가 범위를 벗어났습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO에서 질의 데이터가 범위를 벗어났습니다.
+</description>
+</eE0200102>
+<eE0200103>
+<name>
+IFO_MVR_E_PGCI_NOT_EXIST</name>
+<title>
+  PGCI(프로그램 체인 정보)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+PGCI(프로그램 체인 정보)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 PGCI(프로그램 체인 정보) 테이블이 없습니다.
+</description>
+</eE0200103>
+<eE0200104>
+<name>
+IFO_MVR_E_PGI_NOT_EXIST</name>
+<title>
+  	다음 이유 때문에 발생했을 수도 있습니다:</title>
+<reference>
+</reference>
+<description>
+	다음 이유 때문에 발생했을 수도 있습니다:
+
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 PGCI(프로그램 체인 정보) 테이블이 없습니다.
+</description>
+</eE0200104>
+<eE0200105>
+<name>
+IFO_MVR_E_CI_NOT_EXIST</name>
+<title>
+  CI(셀 정보)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+CI(셀 정보)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 CI(셀 정보) 테이블이 없습니다.
+</description>
+</eE0200105>
+<eE0200106>
+<name>
+IFO_MVR_E_EP_NOT_EXIST</name>
+<title>
+  EP(입력 지점)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+EP(입력 지점)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 EP(입력 지점) 테이블이 없습니다.
+</description>
+</eE0200106>
+<eE0200107>
+<name>
+IFO_MVR_E_PL_SRP_NOT_EXIST</name>
+<title>
+  재생목록 검색 지점(PL_SRP)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+재생목록 검색 지점(PL_SRP)이 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 재생목록 검색 지점(PL_SRP) 테이블이 없습니다.
+</description>
+</eE0200107>
+<eE0200108>
+<name>
+IFO_MVR_E_M_VOBI_NOT_EXIST</name>
+<title>
+  영화 VOB 정보(M_VOBI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+영화 VOB 정보(M_VOBI)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 영화 VOB 정보(M_VOBI) 테이블이 없습니다.
+</description>
+</eE0200108>
+<eE0200109>
+<name>
+IFO_MVR_E_M_VOB_STI_NOT_EXIST</name>
+<title>
+  	다음 이유 때문에 발생했을 수도 있습니다:</title>
+<reference>
+</reference>
+<description>
+	다음 이유 때문에 발생했을 수도 있습니다:
+
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 영화 VOB 정보(M_VOBI) 테이블이 없습니다.
+</description>
+</eE0200109>
+<eE020010A>
+<name>
+IFO_MVR_E_TMAP_GI_NOT_EXIST</name>
+<title>
+  시간 맵 일반 정보(TMAP_GI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+시간 맵 일반 정보(TMAP_GI)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 시간 맵 일반 정보(TMAP_GI) 테이블이 없습니다.
+</description>
+</eE020010A>
+<eE020010B>
+<name>
+IFO_MVR_E_TM_ENT_NOT_EXIST</name>
+<title>
+  시간 항목(TM_ENT)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+시간 항목(TM_ENT)이 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 시간 항목(TM_ENT) 테이블이 포함되어 있지 않습니다.
+</description>
+</eE020010B>
+<eE020010C>
+<name>
+IFO_MVR_E_VOBU_ENT_NOT_EXIST</name>
+<title>
+  VOBU 항목(VOBU_ENT)이 없습니다.</title>
+<reference>
+</reference>
+<description>
+VOBU 항목(VOBU_ENT)이 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 VOBU 항목(VOBU_ENT) 테이블이 없습니다.
+</description>
+</eE020010C>
+<eE020010D>
+<name>
+IFO_MVR_E_C_EPI_NOT_EXIST</name>
+<title>
+  셀 실행 지점 정보(C_EPI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+셀 실행 지점 정보(C_EPI)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 셀 실행지점 정보(C_EPI) 테이블이 없습니다.
+</description>
+</eE020010D>
+<eE020010E>
+<name>
+IFO_MVR_E_S_VOGI_NOT_EXIST</name>
+<title>
+  정지 VOB 그룹 정보(S_VOGI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+정지 VOB 그룹 정보(S_VOGI)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 VOB 그룹 정보(S_VOGI) 테이블이 포함되지 않았습니다.
+</description>
+</eE020010E>
+<eE020010F>
+<name>
+IFO_MVR_E_S_VOB_STI_NOT_EXIST</name>
+<title>
+  정지 VOB 그룹 스트림 정보(S_VOB_STI)가 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+정지 VOB 그룹 스트림 정보(S_VOB_STI)가 포함되지 않았습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 VOB 그룹 스트림 정보(S_VOB_STI) 테이블이 포함되지 않았습니다.
+</description>
+</eE020010F>
+<eE0200110>
+<name>
+IFO_MVR_E_S_VOB_ENT_NOT_EXIST</name>
+<title>
+  정지 VOB 항목(S_VOB_ENT)이 존재하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+정지 VOB 항목(S_VOB_ENT)이 존재하지 않습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 VOB 항목(S_VOB_ENT) 테이블이 포함되지 않았습니다.
+</description>
+</eE0200110>
+<eE0200111>
+<name>
+IFO_MVR_E_S_AAGI_NOT_EXIST</name>
+<title>
+  정지 추가 오디오 일반 정보(S_AAGI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+정지 추가 오디오 일반 정보(S_AAGI)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 추가 오디오 일반 정보(S_AAGI) 테이블이 포함되지 않았습니다.
+</description>
+</eE0200111>
+<eE0200112>
+<name>
+IFO_MVR_E_S_AA_STI_NOT_EXIST</name>
+<title>
+  정지 추가 오디오 스트림 정보(S_AA_STI)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+정지 추가 오디오 스트림 정보(S_AA_STI)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 정지 추가 오디오 스트림 정보(S_AA_STI) 테이블이 포함되지 않았습니다.
+</description>
+</eE0200112>
+<eE0200113>
+<name>
+IFO_MVR_E_AAENT_NOT_EXIST</name>
+<title>
+  AAENT(추가 정지 영상 오디오 엔트리)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+AAENT(추가 정지 영상 오디오 엔트리)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 AAENT(추가 정지 영상 오디오 엔트리) 테이블이 없습니다.
+</description>
+</eE0200113>
+<eE0200114>
+<name>
+IFO_MVR_E_TXTDTI_NOT_EXIST</name>
+<title>
+  TXTDTI(텍스트 데이터 정보)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+TXTDTI(텍스트 데이터 정보)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 TXTDTI(텍스트 데이터 정보) 테이블이 없습니다.
+</description>
+</eE0200114>
+<eE0200115>
+<name>
+IFO_MVR_E_MNFITI_NOT_EXIST</name>
+<title>
+  MNFITI(제조업체 정보)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+MNFITI(제조업체 정보)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 MNFITI(제조업체 정보) 테이블이 없습니다.
+</description>
+</eE0200115>
+<eE0200116>
+<name>
+IFO_MVR_E_OUT_OF_MEMORY</name>
+<title>
+  시스템 메모리가 부족합니다.</title>
+<reference>
+</reference>
+<description>
+시스템 메모리가 부족합니다.
+
+</description>
+</eE0200116>
+<eE0200117>
+<name>
+IFO_MVR_E_WRITESIZE_NOT_BUFFERSIZE</name>
+<title>
+  쓰기 크기가 버퍼 크기와 동일하지 않습니다.</title>
+<reference>
+</reference>
+<description>
+쓰기 크기가 버퍼 크기와 동일하지 않습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO에 기록 할 때 쓰기 크기가 버퍼 크기와 동일하지 않습니다.
+</description>
+</eE0200117>
+<eE0200118>
+<name>
+IFO_MVR_E_FILE_SIZE_ZERO</name>
+<title>
+  파일 크기가 0입니다.</title>
+<reference>
+</reference>
+<description>
+파일 크기가 0입니다.
+
+</description>
+</eE0200118>
+<eE0200119>
+<name>
+IFO_MVR_E_READ_FILE_FAIL</name>
+<title>
+  파일을 읽지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+파일을 읽지 못했습니다.
+
+</description>
+</eE0200119>
+<eE020011A>
+<name>
+IFO_MVR_E_WRITE_FILE_FAIL</name>
+<title>
+  파일을 기록하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+파일을 기록하지 못했습니다.
+
+</description>
+</eE020011A>
+<eE020011B>
+<name>
+IFO_MVR_E_DELETE_PLAYLIST</name>
+<title>
+  재생목록 삭제 실패.</title>
+<reference>
+</reference>
+<description>
+재생목록 삭제 실패.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 삭제할 재생목록 개수가 잘못되었습니다.
+</description>
+</eE020011B>
+<eE020011C>
+<name>
+IFO_MVR_E_DELETE_PLAYLIST_CHAPTER</name>
+<title>
+  재생목록 챕터 삭제 실패.</title>
+<reference>
+</reference>
+<description>
+재생목록 챕터 삭제 실패.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 삭제할 재생목록 챕터 번호 잘못됨.
+	2. 해당 챕터가 없습니다.
+</description>
+</eE020011C>
+<eE020011D>
+<name>
+IFO_MVR_E_PLAYLIST_NOT_EXIST</name>
+<title>
+  재생목록이 존재하지 않습니다. </title>
+<reference>
+</reference>
+<description>
+재생목록이 존재하지 않습니다. 
+
+</description>
+</eE020011D>
+<eE020011E>
+<name>
+IFO_MVR_E_NULL_UNEXPECTED</name>
+<title>
+  포인터가 NULL 또는 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+포인터가 NULL 또는 잘못되었습니다.
+
+</description>
+</eE020011E>
+<eE020011F>
+<name>
+IFO_MVR_E_PG_RESTRICTION</name>
+<title>
+  프로그램 개수 > 99.</title>
+<reference>
+</reference>
+<description>
+프로그램 개수 > 99.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE020011F>
+<eE0200120>
+<name>
+IFO_MVR_E_PL_RESTRICTION</name>
+<title>
+  재생목록 개수 > 99.</title>
+<reference>
+</reference>
+<description>
+재생목록 개수 > 99.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200120>
+<eE0200121>
+<name>
+IFO_MVR_E_ORGMC_RESTRICTION</name>
+<title>
+  원본 영화 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+원본 영화 셀 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200121>
+<eE0200122>
+<name>
+IFO_MVR_E_ORGSC_RESTRICTION</name>
+<title>
+  원본 정지 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+원본 정지 셀 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200122>
+<eE0200123>
+<name>
+IFO_MVR_E_ORGEPI_RESTRICTION</name>
+<title>
+  원본 항목 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+원본 항목 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200123>
+<eE0200124>
+<name>
+IFO_MVR_E_UDMC_RESTRICTION</name>
+<title>
+  사용자 지정 영화 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+사용자 지정 영화 셀 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200124>
+<eE0200125>
+<name>
+IFO_MVR_E_UDSC_RESTRICTION</name>
+<title>
+  사용자 지정 정지 셀 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+사용자 지정 정지 셀 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200125>
+<eE0200126>
+<name>
+IFO_MVR_E_UDEPI_RESTRICTION</name>
+<title>
+  사용자 정의 항목 지점 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+사용자 정의 항목 지점 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200126>
+<eE0200127>
+<name>
+IFO_MVR_E_MVOB_RESTRICTION</name>
+<title>
+  영화 VOB 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+영화 VOB 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200127>
+<eE0200128>
+<name>
+IFO_MVR_E_SVOG_RESTRICTION</name>
+<title>
+  정지 VOG 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+정지 VOG 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200128>
+<eE0200129>
+<name>
+IFO_MVR_E_SVOB_RESTRICTION</name>
+<title>
+  정지 VOB 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+정지 VOB 개수 > 64.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE0200129>
+<eE020012A>
+<name>
+IFO_MVR_E_SAAG_RESTRICTION</name>
+<title>
+  정지 추가 오디오 그룹 개수 > 999.</title>
+<reference>
+</reference>
+<description>
+정지 추가 오디오 그룹 개수 > 999.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE020012A>
+<eE020012B>
+<name>
+IFO_MVR_E_SAA_RESTRICTION</name>
+<title>
+  정지 추가 오디오 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+정지 추가 오디오 개수 > 64.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE020012B>
+<eE020012C>
+<name>
+IFO_MVR_E_MVOBSTI_RESTRICTION</name>
+<title>
+  영화 VOB 스트림 정보 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+영화 VOB 스트림 정보 개수 > 64.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE020012C>
+<eE020012D>
+<name>
+IFO_MVR_E_SAASTI_RESTRICTION</name>
+<title>
+  정지 VOB 스트림 정보 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+정지 VOB 스트림 정보 개수 > 64.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE020012D>
+<eE020012E>
+<name>
+IFO_MVR_E_SAASTI_RESTRICTION</name>
+<title>
+  정지 추가 오디오 스트림 정보 개수 > 64.</title>
+<reference>
+</reference>
+<description>
+정지 추가 오디오 스트림 정보 개수 > 64.
+
+	(이 제한은 DVD Video Recording 1.0 사양)
+</description>
+</eE020012E>
+<eE020012F>
+<name>
+IFO_MVR_E_NO_ENOUGH_SPACE</name>
+<title>
+  공간이 부족해서 기록할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+공간이 부족해서 기록할 수 없습니다.
+
+  디스크 공간 부족.
+</description>
+</eE020012F>
+<eE0200130>
+<name>
+IFO_MVR_E_CHAR_SET</name>
+<title>
+  잘못된 문자 집합입니다.</title>
+<reference>
+</reference>
+<description>
+잘못된 문자 집합입니다.
+
+</description>
+</eE0200130>
+<eE0200131>
+<name>
+IFO_MVR_E_INVALID_IFO_FORMAT</name>
+<title>
+  잘못된 IFO 형식입니다.</title>
+<reference>
+</reference>
+<description>
+잘못된 IFO 형식입니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO를 수정했습니다.
+	2. VR_MANGR.IFO 내 일부 필드가 정확하지 않습니다.
+</description>
+</eE0200131>
+<eE0200132>
+<name>
+IFO_MVR_E_BAD_NAV_DATA</name>
+<title>
+  불량 네비게이션 파일, IFO 파일이 있는지 확인.</title>
+<reference>
+</reference>
+<description>
+불량 네비게이션 파일, IFO 파일이 있는지 확인.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. 일부 네비게이션 필드(정보)가 VR_MANGR.IFO에서 정확하지 않습니다.
+</description>
+</eE0200132>
+<eE0200133>
+<name>
+IFO_MVR_E_OPEN_FILE</name>
+<title>
+  DVD 폴더를 만들기 위해 IFO 파일을 열 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+DVD 폴더를 만들기 위해 IFO 파일을 열 수 없습니다.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. 시스템 자원이 충분하지 않습니다.
+  2. 파일이 존재하지만 읽기 전용입니다.
+</description>
+</eE0200133>
+<eE0210001>
+<name>
+RIPGRAPH_E_INVALIDPARAM</name>
+<title>
+  클라이언트가 잘못된 매개변수를 DVDRip 엔진에 전달했습니다.</title>
+<reference>
+</reference>
+<description>
+클라이언트가 잘못된 매개변수를 DVDRip 엔진에 전달했습니다.
+
+	내부 설정 에러입니다.
+</description>
+</eE0210001>
+<eE0210002>
+<name>
+RIPGRAPH_E_NOINTERFACE</name>
+<title>
+  인터페이스를 성공적으로 질의할 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+인터페이스를 성공적으로 질의할 수 없습니다.
+
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. COM 개체에 잘못된 질의를 했습니다.
+	2. COM 라이브러리가 초기화되지 않았습니다.
+	3. COM 구성 요소가 등록되지 않았습니다.
+</description>
+</eE0210002>
+<eE0210003>
+<name>
+RIPGRAPH_E_NOMEDIATYPE</name>
+<title>
+  미디어 스트림 형식이 잘못되었습니다.</title>
+<reference>
+</reference>
+<description>
+미디어 스트림 형식이 잘못되었습니다.
+
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 이 미디어 파일 형식이 지원되지 않습니다.
+	2. 파일을 찾을 수 없습니다.
+	3. 이 기능에 적용된 매개 변수나 설정이 잘못되었습니다. 
+	4. DirectShow 필터가 등록되지 않았습니다.
+</description>
+</eE0210003>
+<eE0210004>
+<name>
+RIPGRAPH_E_NOTMATCHMEDIATYPE</name>
+<title>
+  	미디어 파일에 대상 미디어 스트림이 포함되지 않았습니다.</title>
+<reference>
+</reference>
+<description>
+	미디어 파일에 대상 미디어 스트림이 포함되지 않았습니다.
+
+	다음 이유 때문에 이 문제가 발생했습니다:
+	1. 이 미디어 파일 형식이 지원되지 않습니다.
+	2. 파일을 찾을 수 없습니다.
+	3. 이 기능에 적용된 매개 변수나 설정이 잘못되었습니다.
+	4. DirectShow 필터가 등록되지 않았습니다. 
+</description>
+</eE0210004>
+<eE0210005>
+<name>
+RIPGRAPH_E_DISCFULL</name>
+<title>
+  디스크가 가득 찼습니다.</title>
+<reference>
+</reference>
+<description>
+디스크가 가득 찼습니다.
+
+</description>
+</eE0210005>
+<eE0210006>
+<name>
+RIPGRAPH_E_NOFILTER</name>
+<title>
+  	1. DirectShow 필터가 등록되지 않았습니다. </title>
+<reference>
+</reference>
+<description>
+	1. DirectShow 필터가 등록되지 않았습니다. 
+
+	2. 필터가 아직 생성되지 않았습니다. 
+</description>
+</eE0210006>
+<eE0210007>
+<name>
+RIPGRAPH_E_DEVICEREMOVED</name>
+<title>
+  장치가 제거되었습니다. </title>
+<reference>
+</reference>
+<description>
+장치가 제거되었습니다. 
+
+</description>
+</eE0210007>
+<eE0210008>
+<name>
+RIPGRAPH_E_SAVEOUTPUT</name>
+<title>
+  	1. 디렉터리를 만들 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+	1. 디렉터리를 만들 수 없습니다.
+
+  2. 접근이 거부되었습니다.
+</description>
+</eE0210008>
+<eE0210009>
+<name>
+RIPGRAPH_E_VIDEOFORMATNOTSUPPORT</name>
+<title>
+  	지원되지 않는 비디오 형식</title>
+<reference>
+</reference>
+<description>
+	지원되지 않는 비디오 형식
+
+</description>
+</eE0210009>
+<eE021000A>
+<name>
+RIPGRAPH_E_AUDIOFORMATNOTSUPPORT</name>
+<title>
+  	지원되지 않는 오디오 형식</title>
+<reference>
+</reference>
+<description>
+	지원되지 않는 오디오 형식
+
+</description>
+</eE021000A>
+<eE021000B>
+<name>
+RIPGRAPH_E_ERRORABORT</name>
+<title>
+  	그래프 에러 때문에 작업이 중단되었습니다.</title>
+<reference>
+</reference>
+<description>
+	그래프 에러 때문에 작업이 중단되었습니다.
+
+</description>
+</eE021000B>
+<eE021000C>
+<name>
+RIPGRAPH_E_USERABORT</name>
+<title>
+  	사용자가 그래프 중단함.</title>
+<reference>
+</reference>
+<description>
+	사용자가 그래프 중단함.
+
+</description>
+</eE021000C>
+<eE021000D>
+<name>
+RIPGRAPH_E_LOAD_MRF_TABLE</name>
+<title>
+  	MRF 테이블 로드 실패.</title>
+<reference>
+</reference>
+<description>
+	MRF 테이블 로드 실패.
+
+</description>
+</eE021000D>
+<eE021000E>
+<name>
+RIPGRAPH_E_INVALIDSTREAM</name>
+<title>
+  	대상 스트림이 올바르지 않을 수도 있습니다.</title>
+<reference>
+</reference>
+<description>
+	대상 스트림이 올바르지 않을 수도 있습니다.
+
+</description>
+</eE021000E>
+<eE021000F>
+<name>
+RIPGRAPH_E_DESTROY_INSTANCE</name>
+<title>
+  	라이브러리 인스턴스 제거 실패.</title>
+<reference>
+</reference>
+<description>
+	라이브러리 인스턴스 제거 실패.
+
+</description>
+</eE021000F>
+<eE0210010>
+<name>
+RIPGRAPH_E_CPRM_PROTECTED</name>
+<title>
+  	이 컨텐트는 CPRM으로 보호됩니다.</title>
+<reference>
+</reference>
+<description>
+	이 컨텐트는 CPRM으로 보호됩니다.
+
+</description>
+</eE0210010>
+<eE0210011>
+<name>
+RIPGRAPH_E_FILE_EXISTS</name>
+<title>
+  	파일이 이미 존재할 때 이 파일을 생성할 수 없습니다. </title>
+<reference>
+</reference>
+<description>
+	파일이 이미 존재할 때 이 파일을 생성할 수 없습니다. 
+
+</description>
+</eE0210011>
+<eE0210012>
+<name>
+RIPGRAPH_E_DISC_PACK_ERROR</name>
+<title>
+  디스크 팩 에러 개수가 설정 초과</title>
+<reference>
+</reference>
+<description>
+디스크 팩 에러 개수가 설정 초과
+
+  참고. 지금 RAM만 점검
+</description>
+</eE0210012>
+ RIP_FACILITY_AGLAIA
+<eE0210101>
+<name>
+AGLAIA_E_CREATE_DIRECTORY</name>
+<title>
+  	디렉터리 생성 실패.</title>
+<reference>
+</reference>
+<description>
+	디렉터리 생성 실패.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. 디렉터리가 잠금 설정되어 있습니다.
+  2. 시스템 자원이 부족합니다.
+</description>
+</eE0210101>
+<eE0210102>
+<name>
+AGLAIA_E_CREATE_THREAD</name>
+<title>
+  스레드를 성공적으로 생성하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+스레드를 성공적으로 생성하지 못했습니다.
+
+  시스템 자원 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE0210102>
+<eE0210103>
+<name>
+AGLAIA_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+대기 스레드 완료 에러 (WaitForSingleObject).
+
+  시간 초과가 발생했으며 스레드의 상태에 신호가 적용되지 않았기 때문에 발생했습니다.
+</description>
+</eE0210103>
+<eE0210104>
+<name>
+AGLAIA_E_ABORT_THREAD</name>
+<title>
+  	사용자 중단</title>
+<reference>
+</reference>
+<description>
+	사용자 중단
+
+</description>
+</eE0210104>
+<eE0210105>
+<name>
+AGLAIA_E_PGC_NOT_MATCH</name>
+<title>
+  	PTL 블록에서 부모 ID와 일치하는 PGC가 없습니다.</title>
+<reference>
+</reference>
+<description>
+	PTL 블록에서 부모 ID와 일치하는 PGC가 없습니다.
+
+  내부 논리 에러입니다.
+</description>
+</eE0210105>
+<eE0210106>
+<name>
+AGLAIA_E_PTL_BLOCK_NOT_FOUND</name>
+<title>
+  	(PGCN, PGN)별로 검색한 PTL 블록을 찾을 수 없습니다.</title>
+<reference>
+</reference>
+<description>
+	(PGCN, PGN)별로 검색한 PTL 블록을 찾을 수 없습니다.
+
+  내부 논리 에러입니다.
+</description>
+</eE0210106>
+<eE0210107>
+<name>
+AGLAIA_E_OVER_TITLE_RANGE</name>
+<title>
+  	질의한 타이틀 색인이 타이틀 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 타이틀 색인이 타이틀 범위를 초과합니다.
+
+	타이틀을 찾을 수 없습니다.
+</description>
+</eE0210107>
+<eE0210108>
+<name>
+AGLAIA_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	질의한 챕터 색인이 챕터 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 챕터 색인이 챕터 범위를 초과합니다.
+
+	챕터를 찾을 수 없습니다.
+</description>
+</eE0210108>
+<eE0210109>
+<name>
+AGLAIA_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	추출한 항목의 질의한 타이틀 색인이 추출한 항목 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	추출한 항목의 질의한 타이틀 색인이 추출한 항목 범위를 초과합니다.
+
+	추출한 항목을 찾을 수 없습니다.
+</description>
+</eE0210109>
+<eE021010A>
+<name>
+AGLAIA_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.
+
+	추출한 파일을 찾을 수 없습니다.
+</description>
+</eE021010A>
+<eE021010B>
+<name>
+AGLAIA_E_OVER_CONTENT_RANGE</name>
+<title>
+  	지정한 컨텐트 종류가 컨텐트 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	지정한 컨텐트 종류가 컨텐트 범위를 초과합니다.
+
+	컨텐트를 찾을 수 없습니다.
+</description>
+</eE021010B>
+<eE021010C>
+<name>
+AGLAIA_E_OVER_COUNTRY_RANGE</name>
+<title>
+  	질의한 국가 코드 색인이 국가 코드 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 국가 코드 색인이 국가 코드 범위를 초과합니다.
+
+	국가 코드를 찾을 수 없습니다.
+</description>
+</eE021010C>
+<eE021010D>
+<name>
+AGLAIA_E_OVER_AUDIO_STREAM_RANGE</name>
+<title>
+  	질의한 오디오 스트림 색인이 오디오 스트림의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 오디오 스트림 색인이 오디오 스트림의 범위를 초과합니다.
+
+	오디오 스트림을 찾을 수 없습니다.
+</description>
+</eE021010D>
+<eE021010E>
+<name>
+AGLAIA_E_OVER_SUBPIC_STREAM_RANGE</name>
+<title>
+  	질의한 자막 스트림 색인이 자막 스트림의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 자막 스트림 색인이 자막 스트림의 범위를 초과합니다.
+
+	자막 스트림을 찾을 수 없습니다.
+</description>
+</eE021010E>
+<eE021010F>
+<name>
+AGLAIA_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.
+
+	파일 세그먼트를 찾을 수 없습니다.
+</description>
+</eE021010F>
+<eE0210110>
+<name>
+AGLAIA_E_DESTROY_INSTANCE</name>
+<title>
+  	라이브러리 인스턴스 제거 실패.</title>
+<reference>
+</reference>
+<description>
+	라이브러리 인스턴스 제거 실패.
+
+</description>
+</eE0210110>
+ RIP_FACILITY_THALIA
+<eE0210201>
+<name>
+THALIA_E_CREATE_DIRECTORY</name>
+<title>
+  	디렉터리 생성 실패.</title>
+<reference>
+</reference>
+<description>
+	디렉터리 생성 실패.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. 디렉터리가 잠금 설정되어 있습니다.
+  2. 시스템 자원이 부족합니다.
+</description>
+</eE0210201>
+<eE0210202>
+<name>
+THALIA_E_CREATE_THREAD</name>
+<title>
+  스레드를 성공적으로 생성하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+스레드를 성공적으로 생성하지 못했습니다.
+
+  시스템 자원 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE0210202>
+<eE0210203>
+<name>
+THALIA_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+대기 스레드 완료 에러 (WaitForSingleObject).
+
+  시간 초과가 발생했으며 스레드의 상태에 신호가 적용되지 않았기 때문에 발생했습니다.
+</description>
+</eE0210203>
+<eE0210204>
+<name>
+THALIA_E_ABORT_THREAD</name>
+<title>
+  	사용자 중단</title>
+<reference>
+</reference>
+<description>
+	사용자 중단
+
+</description>
+</eE0210204>
+<eE0210205>
+<name>
+THALIA_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	추출한 항목의 질의한 타이틀 색인이 추출한 항목 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	추출한 항목의 질의한 타이틀 색인이 추출한 항목 범위를 초과합니다.
+
+</description>
+</eE0210205>
+<eE0210206>
+<name>
+THALIA_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.
+
+</description>
+</eE0210206>
+<eE0210207>
+<name>
+THALIA_E_OVER_VR_RECORDING_RANGE</name>
+<title>
+  	질의한 VR 기록 작업 색인이 파일 VR 기록 작업 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 VR 기록 작업 색인이 파일 VR 기록 작업 범위를 초과합니다.
+
+</description>
+</eE0210207>
+<eE0210208>
+<name>
+THALIA_E_OVER_VR_CHAPTER_RANGE</name>
+<title>
+  	질의한 VR 챕터 색인이 VR 챕터 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 VR 챕터 색인이 VR 챕터 범위를 초과합니다.
+
+</description>
+</eE0210208>
+<eE0210209>
+<name>
+THALIA_E_OVER_RECORDING_RANGE</name>
+<title>
+  	질의한 VR 기록 작업 색인이 데이터 센터의 VR 기록 작업 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 VR 기록 작업 색인이 데이터 센터의 VR 기록 작업 범위를 초과합니다.
+
+</description>
+</eE0210209>
+<eE021020A>
+<name>
+THALIA_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	질의한 VR 챕터 색인이 데이터 센터의 VR 챕터 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 VR 챕터 색인이 데이터 센터의 VR 챕터 범위를 초과합니다.
+
+</description>
+</eE021020A>
+<eE021020B>
+<name>
+THALIA_E_MATCH_VR_CHAPTER</name>
+<title>
+  	VR 챕터에 일치하는 DVD 챕터가 없습니다.</title>
+<reference>
+</reference>
+<description>
+	VR 챕터에 일치하는 DVD 챕터가 없습니다.
+
+</description>
+</eE021020B>
+<eE021020C>
+<name>
+THALIA_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.
+
+	파일 세그먼트를 찾을 수 없습니다.
+</description>
+</eE021020C>
+<eE021020D>
+<name>
+THALIA_E_OVER_AUDIO_STREAM_RANGE</name>
+<title>
+  	질의한 오디오 스트림 색인이 오디오 스트림의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 오디오 스트림 색인이 오디오 스트림의 범위를 초과합니다.
+
+	오디오 스트림을 찾을 수 없습니다.
+</description>
+</eE021020D>
+<eE021020E>
+<name>
+THALIA_E_OVER_SUBPIC_STREAM_RANGE</name>
+<title>
+  	질의한 자막 스트림 색인이 자막 스트림의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 자막 스트림 색인이 자막 스트림의 범위를 초과합니다.
+
+	자막 스트림을 찾을 수 없습니다.
+</description>
+</eE021020E>
+ RIP_FACILITY_EUPHROSYNE
+<eE0210301>
+<name>
+EUPHROSYNE_E_CREATE_DIRECTORY</name>
+<title>
+  	디렉터리 생성 실패.</title>
+<reference>
+</reference>
+<description>
+	디렉터리 생성 실패.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. 디렉터리가 잠금 설정되어 있습니다.
+  2. 시스템 자원이 부족합니다.
+</description>
+</eE0210301>
+<eE0210302>
+<name>
+EUPHROSYNE_E_CREATE_THREAD</name>
+<title>
+  스레드를 성공적으로 생성하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+스레드를 성공적으로 생성하지 못했습니다.
+
+  시스템 자원 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE0210302>
+<eE0210303>
+<name>
+EUPHROSYNE_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+대기 스레드 완료 에러 (WaitForSingleObject).
+
+  시간 초과가 발생했으며 스레드의 상태에 신호가 적용되지 않았기 때문에 발생했습니다.
+</description>
+</eE0210303>
+<eE0210304>
+<name>
+EUPHROSYNE_E_ABORT_THREAD</name>
+<title>
+  	사용자 중단</title>
+<reference>
+</reference>
+<description>
+	사용자 중단
+
+</description>
+</eE0210304>
+<eE0210305>
+<name>
+EUPHROSYNE_E_COPY_MVR_FILE</name>
+<title>
+  MVR IFO 파일 HDD에 복사 실패.</title>
+<reference>
+</reference>
+<description>
+MVR IFO 파일 HDD에 복사 실패.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. IFO 파일이 없습니다.
+  2. HDD 용량이 충분하지 않습니다.
+</description>
+</eE0210305>
+<eE0210306>
+<name>
+EUPHROSYNE_E_CI_NOT_EXIST</name>
+<title>
+  CI(셀 정보)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+CI(셀 정보)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 CI(셀 정보) 테이블이 없습니다.
+</description>
+</eE0210306>
+<eE0210307>
+<name>
+EUPHROSYNE_E_PTM_NOT_EXIST</name>
+<title>
+  PTM이 없습니다.</title>
+<reference>
+</reference>
+<description>
+PTM이 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. PTM이 M_VOB 또는 S_VOB에서 정확하지 않습니다.
+</description>
+</eE0210307>
+<eE0210308>
+<name>
+EUPHROSYNE_E_RELATIVE_FIELD_NOT_EXIST</name>
+<title>
+  PTM이 없습니다.</title>
+<reference>
+</reference>
+<description>
+PTM이 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 관련 필드가 M_VOB 또는 S_VOB에서 정확하지 않습니다.
+</description>
+</eE0210308>
+<eE0210309>
+<name>
+EUPHROSYNE_E_OVER_CONTENT_RANGE</name>
+<title>
+  	지정한 컨텐트 종류가 컨텐트 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	지정한 컨텐트 종류가 컨텐트 범위를 초과합니다.
+
+	컨텐트를 찾을 수 없습니다.
+</description>
+</eE0210309>
+<eE021030A>
+<name>
+EUPHROSYNE_E_OVER_TITLE_RANGE</name>
+<title>
+  	질의한 타이틀 색인이 타이틀 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 타이틀 색인이 타이틀 범위를 초과합니다.
+
+	타이틀을 찾을 수 없습니다.
+</description>
+</eE021030A>
+<eE021030B>
+<name>
+EUPHROSYNE_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	질의한 챕터 색인이 챕터 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 챕터 색인이 챕터 범위를 초과합니다.
+
+	챕터를 찾을 수 없습니다.
+</description>
+</eE021030B>
+<eE021030C>
+<name>
+EUPHROSYNE_E_OVER_VR_ENTRY_POINT_RANGE</name>
+<title>
+  	질의한 VR 엔트리 지점이 VR 엔트리 지점 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 VR 엔트리 지점이 VR 엔트리 지점 범위를 초과합니다.
+
+	VR 엔트리 지점을 찾을 수 없습니다.
+</description>
+</eE021030C>
+<eE021030D>
+<name>
+EUPHROSYNE_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.
+
+	파일 세그먼트를 찾을 수 없습니다.
+</description>
+</eE021030D>
+<eE021030E>
+<name>
+EUPHROSYNE_E_OVER_MATERIAL_TYPE_RANGE</name>
+<title>
+  	질의한 재질 유형이 재질 유형 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 재질 유형이 재질 유형 범위를 초과합니다.
+
+	재질 유형을 찾을 수 없습니다.
+</description>
+</eE021030E>
+<eE021030F>
+<name>
+EUPHROSYNE_E_NO_VOTED_VASATTR</name>
+<title>
+  	추출 요소에 대해 관련 비디오, 오디오, 자막 속성이 없습니다.</title>
+<reference>
+</reference>
+<description>
+	추출 요소에 대해 관련 비디오, 오디오, 자막 속성이 없습니다.
+
+	추출 요소 설정이 잘못된 것 같습니다.
+	내부 에러 입니다.
+</description>
+</eE021030F>
+<eE0210310>
+<name>
+EUPHROSYNE_E_OVER_STILL_PIC_RANGE</name>
+<title>
+  	S_VOB의 정지 영상 개수 초과.</title>
+<reference>
+</reference>
+<description>
+	S_VOB의 정지 영상 개수 초과.
+
+	내부 에러 입니다.
+</description>
+</eE0210310>
+<eE0210311>
+<name>
+EUPHROSYNE_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	추출 항목 개수 초과.</title>
+<reference>
+</reference>
+<description>
+	추출 항목 개수 초과.
+
+</description>
+</eE0210311>
+<eE0210312>
+<name>
+EUPHROSYNE_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.
+
+	추출한 파일을 찾을 수 없습니다.
+</description>
+</eE0210312>
+<eE0210313>
+<name>
+EUPHROSYNE_E_NO_SILENT_WAV</name>
+<title>
+  	silent.wav가 없습니다.</title>
+<reference>
+</reference>
+<description>
+	silent.wav가 없습니다.
+
+</description>
+</eE0210313>
+ RIP_FACILITY_MUSES
+<eE0210401>
+<name>
+MUSES_E_CREATE_DIRECTORY</name>
+<title>
+  	디렉터리 생성 실패.</title>
+<reference>
+</reference>
+<description>
+	디렉터리 생성 실패.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. 디렉터리가 잠금 설정되어 있습니다.
+  2. 시스템 자원이 부족합니다.
+</description>
+</eE0210401>
+<eE0210402>
+<name>
+MUSES_E_CREATE_THREAD</name>
+<title>
+  스레드를 성공적으로 생성하지 못했습니다.</title>
+<reference>
+</reference>
+<description>
+스레드를 성공적으로 생성하지 못했습니다.
+
+  시스템 자원 부족 때문에 발생했을 수도 있습니다.
+</description>
+</eE0210402>
+<eE0210403>
+<name>
+MUSES_E_WAIT_THREAD_COMPLETE</name>
+<title>
+  대기 스레드 완료 에러 (WaitForSingleObject).</title>
+<reference>
+</reference>
+<description>
+대기 스레드 완료 에러 (WaitForSingleObject).
+
+  시간 초과가 발생했으며 스레드의 상태에 신호가 적용되지 않았기 때문에 발생했습니다.
+</description>
+</eE0210403>
+<eE0210404>
+<name>
+MUSES_E_ABORT_THREAD</name>
+<title>
+  	사용자 중단</title>
+<reference>
+</reference>
+<description>
+	사용자 중단
+
+</description>
+</eE0210404>
+<eE0210405>
+<name>
+MUSES_E_COPY_BRM_FILE</name>
+<title>
+  BRM IFO 파일 HDD에 복사 실패.</title>
+<reference>
+</reference>
+<description>
+BRM IFO 파일 HDD에 복사 실패.
+
+  다음 원인 때문에 발생할 수 있습니다.
+  1. IFO 파일이 없습니다.
+  2. HDD 용량이 충분하지 않습니다.
+</description>
+</eE0210405>
+<eE0210406>
+<name>
+MUSES_E_CI_NOT_EXIST</name>
+<title>
+  CI(셀 정보)가 없습니다.</title>
+<reference>
+</reference>
+<description>
+CI(셀 정보)가 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. VR_MANGR.IFO가 없습니다.
+	2. VR_MANGR.IFO에 CI(셀 정보) 테이블이 없습니다.
+</description>
+</eE0210406>
+<eE0210407>
+<name>
+MUSES_E_PTM_NOT_EXIST</name>
+<title>
+  PTM이 없습니다.</title>
+<reference>
+</reference>
+<description>
+PTM이 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. PTM이 M_VOB 또는 S_VOB에서 정확하지 않습니다.
+</description>
+</eE0210407>
+<eE0210408>
+<name>
+MUSES_E_RELATIVE_FIELD_NOT_EXIST</name>
+<title>
+  PTM이 없습니다.</title>
+<reference>
+</reference>
+<description>
+PTM이 없습니다.
+
+	다음 이유 때문에 발생했을 수도 있습니다:
+	1. 관련 필드가 M_VOB 또는 S_VOB에서 정확하지 않습니다.
+</description>
+</eE0210408>
+<eE0210409>
+<name>
+MUSES_E_OVER_CONTENT_RANGE</name>
+<title>
+  	지정한 컨텐트 종류가 컨텐트 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	지정한 컨텐트 종류가 컨텐트 범위를 초과합니다.
+
+	컨텐트를 찾을 수 없습니다.
+</description>
+</eE0210409>
+<eE021040A>
+<name>
+MUSES_E_OVER_TITLE_RANGE</name>
+<title>
+  	질의한 타이틀 색인이 타이틀 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 타이틀 색인이 타이틀 범위를 초과합니다.
+
+	타이틀을 찾을 수 없습니다.
+</description>
+</eE021040A>
+<eE021040B>
+<name>
+MUSES_E_OVER_CHAPTER_RANGE</name>
+<title>
+  	질의한 챕터 색인이 챕터 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 챕터 색인이 챕터 범위를 초과합니다.
+
+	챕터를 찾을 수 없습니다.
+</description>
+</eE021040B>
+<eE021040C>
+<name>
+MUSES_E_OVER_VR_ENTRY_POINT_RANGE</name>
+<title>
+  	질의한 VR 엔트리 지점이 VR 엔트리 지점 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 VR 엔트리 지점이 VR 엔트리 지점 범위를 초과합니다.
+
+	VR 엔트리 지점을 찾을 수 없습니다.
+</description>
+</eE021040C>
+<eE021040D>
+<name>
+MUSES_E_OVER_FILE_SEGMENT_RANGE</name>
+<title>
+  	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 파일 세그먼트 색인이 파일 세그먼트의 범위를 초과합니다.
+
+	파일 세그먼트를 찾을 수 없습니다.
+</description>
+</eE021040D>
+<eE021040E>
+<name>
+MUSES_E_OVER_MATERIAL_TYPE_RANGE</name>
+<title>
+  	질의한 재질 유형이 재질 유형 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의한 재질 유형이 재질 유형 범위를 초과합니다.
+
+	재질 유형을 찾을 수 없습니다.
+</description>
+</eE021040E>
+<eE021040F>
+<name>
+MUSES_E_NO_VOTED_VASATTR</name>
+<title>
+  	추출 요소에 대해 관련 비디오, 오디오, 자막 속성이 없습니다.</title>
+<reference>
+</reference>
+<description>
+	추출 요소에 대해 관련 비디오, 오디오, 자막 속성이 없습니다.
+
+	추출 요소 설정이 잘못된 것 같습니다.
+	내부 에러 입니다.
+</description>
+</eE021040F>
+<eE0210410>
+<name>
+MUSES_E_OVER_STILL_PIC_RANGE</name>
+<title>
+  	S_VOB의 정지 영상 개수 초과.</title>
+<reference>
+</reference>
+<description>
+	S_VOB의 정지 영상 개수 초과.
+
+	내부 에러 입니다.
+</description>
+</eE0210410>
+<eE0210411>
+<name>
+MUSES_E_OVER_RIP_ITEM_RANGE</name>
+<title>
+  	추출 항목 개수 초과.</title>
+<reference>
+</reference>
+<description>
+	추출 항목 개수 초과.
+
+</description>
+</eE0210411>
+<eE0210412>
+<name>
+MUSES_E_OVER_RIP_FILE_RANGE</name>
+<title>
+  	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.</title>
+<reference>
+</reference>
+<description>
+	질의 추출한 항목의 색인이 추출한 파일의 범위를 초과합니다.
+
+	추출한 파일을 찾을 수 없습니다.
+</description>
+</eE0210412>
+<eE0210413>
+<name>
+MUSES_E_NO_SILENT_WAV</name>
+<title>
+  	silent.wav가 없습니다.</title>
+<reference>
+</reference>
+<description>
+	silent.wav가 없습니다.
+
+</description>
+</eE0210413>		
+<eE0210414>
+<name>
+MUSES_E_NO_SILENT_WAV</name>
+<title>
+  	This is a AACS protected disc.</title>
+<reference>
+</reference>
+<description>
+	This is a AACS protected disc.
+</description>
+</eE0210414>
+<eE0210415>
+<name>
+MUSES_E_AUDIO_UNSUPPORTED_FORMAT</name>
+<title>
+  	This audio format is not supported.</title>
+<reference>
+</reference>
+<description>
+	This audio format is not supported.
+</description>
+</eE0210415>
+</root>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {ab849069-4e37-4f11-b016-4961850634a2}
+  </guid>
+  <name>
+    <def>
+      Dark Daze
+    </def>
+    <chs>
+      暗泽效果
+    </chs>
+    <cht>
+      暗澤效果
+    </cht>
+    <deu>
+      Dunkler Nebel
+    </deu>
+    <enu>
+      Dark Daze
+    </enu>
+    <esp>
+      Nubes oscuras
+    </esp>
+    <fra>
+      Jours Sombres
+    </fra>
+    <ita>
+      Nebbia Scura
+    </ita>
+    <jpn>
+      ダーク デイズ
+    </jpn>
+    <kor>
+      다크 데이즈
+    </kor>
+    <nld>
+      Donkere schijn
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        as_shot
+      </white_balance_mode>
+    </white_balance>
+    <tone>
+      <exposure>
+        -2.8
+      </exposure>
+      <black_point>
+        5
+      </black_point>
+      <recovery>
+        43
+      </recovery>
+      <fill_light>
+        8
+      </fill_light>
+      <brightness>
+        23
+      </brightness>
+      <contrast>
+        -57
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        -2
+      </clarity>
+      <vibrancy>
+        -55
+      </vibrancy>
+      <saturation>
+        -25
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 88, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

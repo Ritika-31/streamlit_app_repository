@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {f9897a7e-4b66-4f45-8348-b2af957c441b}
+  </guid>
+  <name>
+    <def>
+      Red Planet
+    </def>
+    <chs>
+      红色星球
+    </chs>
+    <cht>
+      紅色星球
+    </cht>
+    <deu>
+      Roter Planet
+    </deu>
+    <enu>
+      Red Planet
+    </enu>
+    <esp>
+      Planeta rojo
+    </esp>
+    <fra>
+      Planète rouge
+    </fra>
+    <ita>
+      Pianeta rosso
+    </ita>
+    <jpn>
+      レッド プラネット
+    </jpn>
+    <kor>
+      붉은 행성
+    </kor>
+    <nld>
+      Rode planeet
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        21800.0
+      </temperature>
+      <tint>
+        0.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        1.01
+      </exposure>
+      <black_point>
+        82
+      </black_point>
+      <recovery>
+        69
+      </recovery>
+      <fill_light>
+        82
+      </fill_light>
+      <brightness>
+        -23
+      </brightness>
+      <contrast>
+        70
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        100
+      </clarity>
+      <vibrancy>
+        100
+      </vibrancy>
+      <saturation>
+        100
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

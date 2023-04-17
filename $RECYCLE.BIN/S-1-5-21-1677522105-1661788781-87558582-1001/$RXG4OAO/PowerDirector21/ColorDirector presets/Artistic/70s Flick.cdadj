@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {b21795b8-364d-465e-9e2e-dbdefc765a09}
+  </guid>
+  <name>
+    <def>
+      70s Flick
+    </def>
+    <chs>
+      70 年代怀旧
+    </chs>
+    <cht>
+      70 年代懷舊
+    </cht>
+    <deu>
+      70er Streifen
+    </deu>
+    <enu>
+      70s Flick
+    </enu>
+    <esp>
+      Cine de los 70
+    </esp>
+    <fra>
+      Ciné années 70
+    </fra>
+    <ita>
+      Cinema anni '70
+    </ita>
+    <jpn>
+      70s フリック
+    </jpn>
+    <kor>
+      70년대 영화
+    </kor>
+    <nld>
+      Jaren '70 film
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        10222.2
+      </temperature>
+      <tint>
+        0.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.0
+      </exposure>
+      <black_point>
+        0
+      </black_point>
+      <recovery>
+        5
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        76
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        0
+      </clarity>
+      <vibrancy>
+        -34
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (30, 0, 0, -22, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 30, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <styleDesc id="Baby">
+    <name to="寶貝"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順。加上明亮、色彩簡單的邊框。"/>
+    <title to="我的小寶貝"/>
+    <EndingTitle to="劇終"/>
+    <category to="孩童"/>
+  </styleDesc>
+  <styleDesc id="Birthday">
+    <name to="生日"/>
+    <description to="套用快速、生動的轉場特效及活潑的邊框。適合有動作場景及人群交談的影片。"/>
+    <title to="生日快樂！"/>
+    <EndingTitle to="劇終"/>
+    <category to="派對"/>
+  </styleDesc>
+  <styleDesc id="Fast Motion">
+    <name to="快動作"/>
+    <description to="由 CyberLink MagicCut 選取影片片段。影片的剪輯片段之間會稍微加速並加上淡出轉場特效。"/>
+    <title to="我的電影"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Original">
+    <name to="原始模式"/>
+    <description to="由 CyberLink MagicCut 選取影片片段。影片的剪輯片段之間不會加上特效，但會有淡出轉場特效。"/>
+    <title to="我的電影"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Party">
+    <name to="派對"/>
+    <description to="套用精彩的視訊效果和迅速變換的轉場特效。視訊播放速度略微加快，並會套用有趣而熱鬧的邊框。"/>
+    <title to="派對時光！"/>
+    <EndingTitle to="劇終"/>
+    <category to="派對"/>
+  </styleDesc>
+  <styleDesc id="Pets">
+    <name to="寵物"/>
+    <description to="套用快速生動的轉場特效，並將寵物柔焦處理。適合有動作場景的影片。"/>
+    <title to="我的可愛寵物！"/>
+    <EndingTitle to="劇終"/>
+    <category to="動物"/>
+  </styleDesc>
+  <styleDesc id="Romance">
+    <name to="浪漫"/>
+    <description to="套用柔和精緻的影片特效，並加上緩慢流暢的轉場特效。在影片中加入浪漫主題邊框。"/>
+    <title to="真愛永恆"/>
+    <EndingTitle to="劇終"/>
+    <category to="浪漫"/>
+  </styleDesc>
+  <styleDesc id="Slow Motion">
+    <name to="慢動作"/>
+    <description to="由 CyberLink MagicCut 選取影片片段。影片的剪輯片段之間會變慢並加上淡出轉場特效。"/>
+    <title to="我的電影"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Sports">
+    <name to="運動"/>
+    <description to="在影片片段中套用多種動態特效。轉場特效快速而充滿活力，適合富含動作內容的影片片段。"/>
+    <title to="我愛運動！"/>
+    <EndingTitle to="劇終"/>
+    <category to="運動"/>
+  </styleDesc>
+  <styleDesc id="Vacation">
+    <name to="假期"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="我的旅行"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Wedding">
+    <name to="婚禮"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，並為影片加上歡樂的婚禮邊框。"/>
+    <title to="新婚！"/>
+    <EndingTitle to="劇終"/>
+    <category to="浪漫"/>
+  </styleDesc>
+  <styleDesc id="Christmas">
+    <name to="聖誕節"/>
+    <description to="假日畫面和柔和特效會使此類型影片看起來充滿節慶氣氛。適合有縮放和搖動畫面的影片內容。"/>
+    <title to="聖誕快樂！"/>
+    <EndingTitle to="劇終"/>
+    <category to="聖誕節"/>
+  </styleDesc>
+  <styleDesc id="Modern Album">
+    <name to="摩登相簿"/>
+    <description to="已將您的視訊剪輯併入當代相簿。視訊剪輯之間的轉場能帶給您彷彿透過相簿瀏覽回憶的感受。"/>
+    <title to="摩登相簿"/>
+    <EndingTitle to="劇終"/>
+    <category to="相簿"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Balloon">
+    <name to="氣球"/>
+    <description to="在派對般的氛圍中播放視訊剪輯。隨著不同的轉場效果，您的回憶會一一浮現在氣球中。"/>
+    <title to="氣球"/>
+    <EndingTitle to="劇終"/>
+    <category to="氣球"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Birthday 2">
+    <name to="生日 2"/>
+    <description to="套用快速、生動的轉場特效及活潑的邊框。適合有動作場景及人群交談的影片。"/>
+    <title to="生日快樂！"/>
+    <EndingTitle to="劇終"/>
+    <category to="派對"/>
+  </styleDesc>
+  <styleDesc id="Comic">
+    <name to="漫畫"/>
+    <description to="套用精彩的視訊效果和迅速變換的轉場特效。視訊播放速度略微加快，並會套用有趣而熱鬧的邊框。"/>
+    <title to="我的故事"/>
+    <EndingTitle to="待續"/>
+    <category to="漫畫"/>
+  </styleDesc>
+  <styleDesc id="Extreme Sports">
+    <name to="極限運動"/>
+    <description to="在影片片段中套用多種動態特效。轉場特效快速而充滿活力，適合富含動作內容的影片片段。"/>
+    <title to="極限運動!"/>
+    <EndingTitle to="劇終"/>
+    <category to="運動"/>
+  </styleDesc>
+  <styleDesc id="Gallery">
+    <name to="藝廊"/>
+    <description to="您的視訊剪輯已併入藝廊展示。視訊剪輯之間的轉場能帶給您彷彿在藝廊瀏覽陳列品的回憶體驗。"/>
+    <title to="藝廊"/>
+    <EndingTitle to="劇終"/>
+    <category to="藝廊"/>
+  </styleDesc>
+  <styleDesc id="Reflection">
+    <name to="倒影"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="倒影"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Romance 2">
+    <name to="浪漫 2"/>
+    <description to="套用柔和精緻的影片特效，並加上緩慢流暢的轉場特效。在影片中加入浪漫主題邊框。"/>
+    <title to="真愛永恆"/>
+    <EndingTitle to="劇終"/>
+    <category to="浪漫"/>
+  </styleDesc>
+  <styleDesc id="Navigation">
+    <name to="導航"/>
+    <description to="隨著轉場效果翻閱您的回憶，就像一邊搭船出航，一邊瀏覽視訊剪輯。"/>
+    <title to="導航"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Broadway">
+    <name to="百老匯"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Trip">
+    <name to="旅行"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="我的旅行"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+  </styleDesc>
+  <styleDesc id="Babyroom">
+    <name to="嬰兒房"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+    <style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Beach">
+    <name to="海灘"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="&quot;愛是一個旅程，而非終點&quot;"/>
+    <TransitionTitle to="&quot;每一個沐浴在愛河中的人都是詩人。&quot;&#xA;&#xA;柏拉圖"/>
+    <TransitionTitle to="&quot;被愛給你力量，&#xA; 愛人給你勇氣。&#xA; &quot;&#xA;&#xA;老子"/>
+    <TransitionTitle to="&quot;人生如花，愛情似蜜。&quot;&#xA;&#xA;維克多‧雨果"/>
+    <TransitionTitle to="&quot;愛是花朵，你讓它茁壯&quot;&#xA;&#xA;約翰藍儂"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Fireworks">
+    <name to="煙火"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="&quot;愛是征服人心的火。&quot;"/>
+    <TransitionTitle to="&quot;愛是著了火的友誼。&quot;&#xA;&#xA;李小龍"/>
+    <TransitionTitle to="&quot;但真愛是在心中燃燒的燎原之火 &#xA;無論生老病死&#xA;恆久不渝&quot;&#xA;&#xA;沃爾特·羅利爵士"/>
+    <TransitionTitle to="&quot;愛的本質是心靈之火。&quot;&#xA;&#xA;伊曼紐·斯威登堡"/>
+    <EndingTitle to="&quot;愛人之心常保年輕。&quot;"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Waltz">
+    <name to="華爾滋"/>
+    <description to="套用柔邊特效到影片片段上。轉場特效緩慢而平順，適合有許多場景的影片片段。"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+  </styleDesc>  
+  <styleDesc id="Posted Memories">
+    <name to="耶誕明信片"/>
+    <description to="您的媒體片段會以明信片呈現，片段轉場之間，讓您如同在歡樂居家之中欣賞美好回憶。"/>
+    <title to="聖誕快樂"/>
+    <EndingTitle to="劇終"/>
+    <category to="2011 節日套件"/>
+  </styleDesc>
+  <styleDesc id="Xmas Concert">
+    <name to="聖誕遊行"/>
+    <description to="整合您的媒體片段為一系列的歡樂畫面，正如身歷聖誕遊行一般，穿梭在其間。"/>
+    <title to="聖誕快樂"/>
+    <EndingTitle to="劇終"/>
+    <category to="2011 節日套件"/>
+  </styleDesc>
+  <styleDesc id="Present Memories">
+    <name to="魔幻之夜"/>
+    <description to="您的媒體片段會以聖誕節假期顯示，正如被施予魔法的假期，引領您重溫美好記憶。"/>
+    <title to="聖誕快樂"/>
+    <EndingTitle to="劇終"/>
+    <category to="2011 節日套件"/>
+  </styleDesc>
+  <styleDesc id="Santa's Memory-land">
+    <name to="銀色仙境"/>
+    <description to="您的媒體片段會以冬雪般的仙境呈現，引領您乘著聖誕老公公的雪橇重現美好時光。"/>
+    <title to="聖誕快樂"/>
+    <EndingTitle to="劇終"/>
+    <category to="2011 節日套件"/>
+  </styleDesc>
+  <styleDesc id="Snowy Xmas Memories">
+    <name to="搖滾聖誕"/>
+    <description to="繽紛的雪花，熱鬧的聖誕樹，動感呈現您的精采假日記憶。"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="2011 節日套件"/>
+  </styleDesc>
+  <styleDesc id="Ornamental Memories">
+    <name to="許願漣漪"/>
+    <description to="所有願望與美夢都能實現，正如所有媒體片段在聖誕許願漣漪之中一一呈現。"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="2011 節日套件"/>
+  </styleDesc>
+  <styleDesc id="Beach Modified">
+    <name to="海灘"/>
+    <description to="PDR 11 新 Magic Style 功能"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+	<style to="S3D"/>
+  </styleDesc>
+  <styleDesc id="Interactive">
+    <name to="互動"/>
+    <description to="PDR 11 新 Magic Style 功能"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="未來"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Travel Map">
+    <name to="探險之旅 2.0"/>
+    <description to="3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="假期"/>
+	<style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Ink Splatter">
+    <name to="墨水潑濺"/>
+    <description to="PDR 11 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="結尾致謝名單"/>
+    <category to="未來"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Memory Field">
+    <name to="記憶場域"/>
+    <description to="PDR 11 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="回憶"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip">
+    <name to="膠捲"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Film Strip (with transitions)">
+    <name to="膠捲 (含轉場特效)"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Picture Frames">
+    <name to="相框"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Notebook">
+    <name to="筆記本"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Notebook (with transitions)">
+    <name to="筆記本 (含轉場特效)"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards">
+    <name to="明信片"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Postcards (with transitions)">
+    <name to="明信片 (含轉場特效)"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media">
+    <name to="媒體庫"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Wallet of Media (with transitions)">
+    <name to="媒體庫 (含轉場特效)"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Grid (with transitions)">
+    <name to="格線 (含轉場特效)"/>
+    <description to="PDR 12 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Social Media">
+    <name to="社群媒體"/>
+    <description to="PDR 13 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Action">
+    <name to="開拍"/>
+    <description to="PDR 13 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+	<styleDesc id="Travel">
+    <name to="旅遊"/>
+    <description to="PDR 13 新 3D Magic Style"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="劇終"/>
+    <category to="一般"/>
+    <style to="3D"/>
+  </styleDesc>
+  <styleDesc id="Revealing Lines">
+    <name to="線條藝術"/>
+    <description to="線條藝術"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="結束"/>
+    <category to="一般"/>
+  </styleDesc>
+  <styleDesc id="Pastels">
+    <name to="蠟筆"/>
+    <description to="蠟筆"/>
+    <title to="我的視訊"/>
+    <EndingTitle to="結束"/>
+    <category to="一般"/>
+  </styleDesc>
+</Language>

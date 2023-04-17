@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {446be63f-b651-4751-b54f-241ebe5388a0}
+  </guid>
+  <name>
+    <def>
+      Silent Era
+    </def>
+    <chs>
+      无声电影
+    </chs>
+    <cht>
+      無聲電影
+    </cht>
+    <deu>
+      Stummfilm
+    </deu>
+    <enu>
+      Silent Era
+    </enu>
+    <esp>
+      Era del silencio
+    </esp>
+    <fra>
+      Film muet
+    </fra>
+    <ita>
+      Era del film muto
+    </ita>
+    <jpn>
+      サイレント エラ
+    </jpn>
+    <kor>
+      흑백
+    </kor>
+    <nld>
+      Stomme film
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        as_shot
+      </white_balance_mode>
+    </white_balance>
+    <tone>
+      <exposure>
+        0.34
+      </exposure>
+      <black_point>
+        41
+      </black_point>
+      <recovery>
+        0
+      </recovery>
+      <fill_light>
+        0
+      </fill_light>
+      <brightness>
+        0
+      </brightness>
+      <contrast>
+        0
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        -100
+      </clarity>
+      <vibrancy>
+        -51
+      </vibrancy>
+      <saturation>
+        -100
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, 0, 0)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

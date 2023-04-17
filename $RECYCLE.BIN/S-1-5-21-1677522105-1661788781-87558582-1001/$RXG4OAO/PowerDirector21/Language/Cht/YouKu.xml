@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <CATEGORY>
+    <L from="TV" to="電視劇"/>
+    <L from="Movies" to="電影"/>
+    <L from="Variety" to="綜藝"/>
+    <L from="Anime" to="動漫"/>
+    <L from="Music" to="音樂"/>
+    <L from="Education" to="教育"/>
+    <L from="Documentary" to="紀錄片"/>
+    <L from="News" to="新聞"/>
+    <L from="Entertainment" to="娛樂"/>
+    <L from="Original" to="原創"/>
+    <L from="Sports" to="運動"/>
+    <L from="Autos" to="汽車"/>
+    <L from="Tech" to="科技"/>
+    <L from="Games" to="遊戲"/>
+    <L from="LifeStyle" to="生活"/>
+    <L from="Fashion" to="時尚"/>
+    <L from="Travel" to="旅遊"/>
+    <L from="Parenting" to="親子"/>
+    <L from="Humor" to="搞笑"/>
+    <L from="Wdyg" to="微電影"/>
+    <L from="Wgju" to="網劇"/>
+    <L from="Zzhi" to="自訂類別"/>
+    <L from="Pker" to="拍客"/>
+    <L from="Chyi" to="創意視訊"/>
+    <L from="Zpai" to="自拍"/>
+    <L from="Ads" to="廣告"/>
+    <L from="Others" to="其他"/>
+  </CATEGORY>
+</Language>

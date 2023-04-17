@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language><CATEGORY>
+<L from="Frames" to="Fotogramma"/>
+<L from="Motion Objects" to="Oggetto animazione"/>
+<L from="Static Objects" to="Oggetto statico"/>
+<L from="General" to="Generale"/>
+<L from="Animated Object" to="Oggetto animato"/>
+<L from="Multiply Frame" to="Moltiplica fotogramma"/>
+<L from="Particle Frame" to="Fotogramma particella"/>
+<L from="Social Media" to="Social Media"/>
+<L from="Travel" to="Viaggio"/>
+<L from="Sports" to="Sport"/>
+<L from="Romance" to="Romantico"/>
+<L from="Tripod Cover" to="Copertina treppiede"/>
+<L from="Sporty" to="Sport"/>
+<L from="Shape" to="Forma"/>
+</CATEGORY>
+<ALIAS>
+<L from="Target sight" to="Veduta target"/>
+<L from="Baby 001" to="Bambino 001"/>
+<L from="Baby 002" to="Bambino 002"/>
+<L from="Birthday 001" to="Compleanno 001"/>
+<L from="Birthday 002" to="Compleanno 002"/>
+<L from="Birthday 003" to="Compleanno 003"/>
+<L from="Birthday 004" to="Compleanno 004"/>
+<L from="Birthday 005" to="Compleanno 005"/>
+<L from="Birthday 006" to="Compleanno 006"/>
+<L from="Party 001" to="Festa 001"/>
+<L from="Record" to="Registrazione"/>
+<L from="Romance 001" to="Romantico 001"/>
+<L from="Romance 002" to="Romantico 002"/>
+<L from="Romance 003" to="Romantico 003"/>
+<L from="Romance 004" to="Romantico 004"/>
+<L from="Spring 001" to="Primavera 001"/>
+<L from="Travel 001" to="Viaggio 001"/>
+<L from="Travel 002" to="Viaggio 002"/>
+<L from="Travel 003" to="Viaggio 003"/>
+<L from="Travel 004" to="Viaggio 004"/>
+<L from="Wedding 001" to="Matrimonio 001"/>
+<L from="Wedding 002" to="Matrimonio 002"/>
+<L from="Wedding 003" to="Matrimonio 003"/>
+<L from="Christmas 001" to="Natale 001"/>
+<L from="Crow" to="Corvo"/>
+<L from="Stars" to="Stelle"/>
+<L from="Balloon - blue" to="Palloncino - blu"/>
+<L from="Balloon - red" to="Palloncino - rosso"/>
+<L from="Boom" to="Boom"/>
+<L from="Rubber ducky" to="Anatra di gomma"/>
+<L from="Kiss" to="Bacio"/>
+<L from="Zap" to="Zap"/>
+<L from="Zzzzz" to="Zzzzz"/>
+<L from="Black eye" to="Occhio nero"/>
+<L from="Candle" to="Candela"/>
+<L from="Clock" to="Orologio"/>
+<L from="Crown 001" to="Corona 001"/>
+<L from="Crown 003" to="Corona 003"/>
+<L from="Crown 002" to="Corona 002"/>
+<L from="Eye mask" to="Maschera occhi"/>
+<L from="Cartoon eyes" to="Occhi cartoni"/>
+<L from="Gift" to="Regalo"/>
+<L from="Hypnotize Glasses" to="Occhiali ipnotici"/>
+<L from="Top hat" to="Punta del cappello"/>
+<L from="Lines" to="Linee"/>
+<L from="Lion" to="Leone"/>
+<L from="Orchids" to="Orchidee"/>
+<L from="Reindeer" to="Renna"/>
+<L from="Roses" to="Rose"/>
+<L from="Moustache" to="Baffi"/>
+<L from="Scar" to="Cicatrice"/>
+<L from="Sign - danger" to="Segnale - pericolo"/>
+<L from="Sign - no" to="Segnale - no"/>
+<L from="Sign - stop" to="Segnale - stop"/>
+<L from="Magic wand" to="Bacchetta magica"/>
+<L from="Sunglasses 001" to="Occhiali da sole 001"/>
+<L from="Sunglasses 002" to="Occhiali da sole 002"/>
+<L from="Teddybear" to="Orsacchiotto"/>
+<L from="Wig 001" to="Parrucca 001"/>
+<L from="Wig 002" to="Parrucca 002"/>
+<L from="Wig 003" to="Parrucca 003"/>
+<L from="Wig 004" to="Parrucca 004"/>
+<L from="Wine glass" to="Bicchiere di vino"/>
+<L from="Angry" to="Arrabbiato"/>
+<L from="Tears" to="Lacrime"/>
+<L from="Santa hat" to="Cappello di Babbo Natale"/>
+<L from="Hypnotize glasses" to="Occhiali ipnotici"/>
+<L from="Teddy bear" to="Orsacchiotto"/>
+<L from="Autumn" to="Autunno"/>
+<L from="Winter" to="Inverno"/>
+<L from="Firefly" to="Lucciole"/>
+<L from="Hot water" to="Acqua calda"/>
+<L from="Cherry Blossoms" to="Fiori di ciliegio"/>
+<L from="Lighting" to="Illuminazione"/>
+<L from="Star Trail 01" to="Scia di stelle 01"/>
+<L from="Star Trail 02" to="Scia di stelle 02"/>
+<L from="Fantasy" to="Fantasia"/>
+<L from="Fireworks" to="Fuochi d'artificio"/>
+<L from="Graduation" to="Laurea"/>
+<L from="Blue Bubble" to="Bolle blu"/>
+<L from="Crystal Ball" to="Sfera di cristallo"/>
+<L from="Fireplace" to="Focolare"/>
+<L from="Snow Tree" to="Albero innevato"/>
+<L from="Basketball" to="Basket"/>
+<L from="Love" to="Amore"/>
+<L from="Falling Text" to="Testo cadente"/>
+<L from="HotSpring" to="Sorgente termale"/>
+<L from="Flash Light" to="Lampo di luce"/>
+<L from="01_Bulb" to="01_Lampadina"/>
+<L from="01_Star" to="01_Avvio"/>
+<L from="02_Light" to="02_Chiaro"/>
+<L from="03_Flare" to="03_Bagliore"/>
+<L from="04_Ink" to="04_Input penna"/>
+<L from="05_Bubble" to="05_Bolla"/>
+<L from="06_Music" to="06_Musica"/>
+<L from="07_Balloon" to="07_Palloncino"/>
+<L from="08_Cloud" to="08_Nuvola"/>
+<L from="09_Snow" to="09_Neve"/>
+<L from="10_Flower" to="10_Fiore"/>
+<L from="11_Dandelion" to="11_Dente di leone"/>
+<L from="12_Sea" to="12_Mare"/>
+<L from="13_Travel" to="13_Viaggi"/>
+<L from="14_Birthday" to="14_Compleanno"/>
+<L from="15_Wedding" to="15_Matrimonio"/>
+<L from="16_Kid" to="16_Bambini"/>
+<L from="17_Romance" to="17_Romantico"/>
+<L from="18_Sky" to="18_Cielo"/>
+<L from="Candles" to="Candele"/>
+<L from="Dialog_01" to="Finestra di dialogo_01"/>
+<L from="Dialog_02" to="Finestra di dialogo_02"/>
+<L from="Dialog_03" to="Finestra di dialogo_03"/>
+<L from="Dialog_04" to="Finestra di dialogo_04"/>
+<L from="Dialog_05" to="Finestra di dialogo_05"/>
+<L from="Dialog_06" to="Finestra di dialogo_06"/>
+<L from="Dialog_07" to="Finestra di dialogo_07"/>
+<L from="Dialog_08" to="Finestra di dialogo_08"/>
+<L from="Dialog_09" to="Finestra di dialogo_09"/>
+<L from="Baby_01" to="Bambino_01"/>
+<L from="Baby_02" to="Bambino_02"/>
+<L from="Baby_03" to="Bambino_03"/>
+<L from="Baby_04" to="Bambino_04"/>
+<L from="Baby_05" to="Bambino_05"/>
+<L from="Baby_06" to="Bambino_06"/>
+<L from="Travel_01" to="Viaggio_01"/>
+<L from="Travel_02" to="Viaggio_02"/>
+<L from="Travel_03" to="Viaggio_03"/>
+<L from="Travel_04" to="Viaggio_04"/>
+<L from="Travel_05" to="Viaggio_05"/>
+<L from="Travel_06" to="Viaggio_06"/>
+<L from="Travel_07" to="Viaggio_07"/>
+<L from="Travel_08" to="Viaggio_08"/>
+<L from="Travel_09" to="Viaggio_09"/>
+<L from="Travel_10" to="Viaggio_10"/>
+<L from="Wedding_01" to="Matrimonio_01"/>
+<L from="Wedding_02" to="Matrimonio_02"/>
+<L from="Wedding_03" to="Matrimonio_03"/>
+<L from="Wedding_04" to="Matrimonio_04"/>
+<L from="Wedding_05" to="Matrimonio_05"/>
+<L from="Wedding_06" to="Matrimonio_06"/>
+<L from="Party_01" to="Festa_01"/>
+<L from="Party_02" to="Festa_02"/>
+<L from="Party_03" to="Festa_03"/>
+<L from="Party_04" to="Festa_04"/>
+<L from="Party_05" to="Festa_05"/>
+<L from="Birthday_01" to="Compleanno_01"/>
+<L from="Birthday_02" to="Compleanno_02"/>
+<L from="Birthday_03" to="Compleanno_03"/>
+<L from="Birthday_04" to="Compleanno_04"/>
+<L from="Birthday_05" to="Compleanno_05"/>
+<L from="Birthday_06" to="Compleanno_06"/>
+<L from="Clover" to="Trifoglio"/>
+<L from="Coins" to="Monete"/>
+<L from="Dandelion" to="Soffione"/>
+<L from="Fire" to="Fuoco"/>
+<L from="Fire02" to="Fuoco2"/>
+<L from="Fly Fog" to="Nebbia"/>
+<L from="Rain" to="Pioggia"/>
+<L from="Smoke" to="Fumo"/>
+<L from="Confetti-A" to="Confetti-A"/>
+<L from="Effect-A" to="Effetto-A"/>
+<L from="Maple" to="Acero"/>
+<L from="Butterfly" to="Farfalla"/>
+<L from="Beach" to="Spiaggia"/>
+<L from="Gift" to="Regalo"/>
+<L from="Flower" to="Fiore"/>
+<L from="Camera" to="Camera"/>
+<L from="Summer" to="Estate"/>
+<L from="Cupcake" to="Bigné"/>
+<L from="Elk" to="Alce"/>
+<L from="Candy" to="Candy"/>
+<L from="Confetti" to="Confetti"/>
+<L from="Ribbons" to="Nastri"/>
+<L from="Star Trails" to="Stella cadente"/>
+<L from="Fairy Dust" to="Polvere di fata"/>
+<L from="Feathers" to="Piume"/>
+<L from="Firework" to="Fuochi d'artificio"/>
+<L from="Fog" to="Nebbia"/>
+<L from="Neon" to="Luce al neon"/>
+<L from="Sakura" to="Cherry blossom"/>
+<L from="Snow" to="Neve"/>
+<L from="Action" to="Azione"/>
+<L from="Bird" to="Uccelli"/>
+<L from="Bomb" to="Bomba"/>
+<L from="Countdown" to="Conto alla rovescia"/>
+<L from="Global" to="Globale"/>
+<L from="Magic" to="Magia"/>
+<L from="Target" to="Obiettivo"/>
+<L from="Comet" to="Cometa"/>
+<L from="Cycle" to="Ciclo"/>
+<L from="Heart" to="Cuore"/>
+<L from="Wave" to="Onda"/>
+<L from="Planet" to="Pianeta"/>
+<L from="PDR12_FRAME_PHOTOFRAME" to="Fotogramma"/>
+<L from="PDR12_Frame_Tree_Reduce" to="Struttura fotogramma"/>
+<L from="Multi-frame2" to="Multi-fotogramma 2"/>
+<L from="Around the World" to="Nel mondo"/>
+<L from="Film Projector" to="Proiettore"/>
+<L from="Film Strip" to="Striscia film"/>
+<L from="Blooming 1" to="Blooming 1"/>
+<L from="Gallery" to="Galleria"/>
+<L from="Polaroid Tree" to="Struttura polaroid"/>
+<L from="Geo Tag" to="Tag geo"/>
+<L from="Las Vegas Sign" to="Las Vegas"/>
+<L from="Lens Flare 1" to="Riflesso 1"/>
+<L from="Lens Flare 2" to="Riflesso 2"/>
+<L from="Lens Flare 3" to="Riflesso 3"/>
+<L from="Lens Flare 4" to="Riflesso 4"/>
+<L from="Lens Flare 5" to="Riflesso 5"/>
+<L from="Lens Flare 6" to="Riflesso 6"/>
+<L from="Lens Flare 7" to="Riflesso 7"/>
+<L from="Like" to="Piace"/>
+<L from="Versus 1" to="Versus 1"/>
+<L from="Versus 2" to="Versus 2"/>
+<L from="Magic Book" to="Libro magico"/>
+<L from="Two Tiered" to="Due livelli"/>
+<L from="Blooming 2" to="Fioritura 2"/>
+<L from="Popcorn" to="Popcorn"/>
+<L from="Spotlight" to="Faretto"/>
+<L from="Henna Tattoo" to="Tatuaggio enné"/>
+<L from="Record Player" to="Registratore"/>
+<L from="Audio Level Meter" to="Mis. livello audio"/>
+<L from="Pinhole" to="Foro"/>
+<L from="MTV 3" to="MTV 3"/>
+<L from="MTV 2" to="MTV 2"/>
+<L from="Hail Storm" to="Grandinata"/>
+<L from="Versus" to="Versus"/>
+<L from="Flared Fashion" to="Moda a campana"/>
+<L from="Video Player" to="Lettore video"/>
+<L from="Movie still" to="Filmatob statico"/>
+<L from="MTV 1" to="MTV 1"/>
+<L from="Framed Window" to="Finestra incorniciata"/>
+<L from="Sound of Music" to="Musica"/>
+<L from="Cards" to="Cartoline"/>
+<L from="Stardust" to="Polvere di stelle"/>
+<L from="Pixie Dust" to="Polvere pixie"/>
+<L from="Prism" to="Prisma"/>
+<L from="City Skyline" to="Grattacielo"/>
+<L from="Eiffel Tower" to="Torre Eiffel"/>
+<L from="Flowers" to="Fiori"/>
+<L from="Flowers 2" to="Fiori 2"/>
+<L from="Flowers 3" to="Fiori 3"/>
+<L from="Flowers 4" to="Fiori 4"/>
+<L from="Hot Air Balloon" to="Mongolfiera"/>
+<L from="Chicklings" to="Cicerchie"/>
+<L from="Birds on a Wire" to="Uccelli su un file"/>
+<L from="Village" to="Villaggio"/>
+<L from="Postage Stamp" to="Francobollo"/>
+<L from="Pink Party" to="Festa in rosa"/>
+<L from="Painted Tree" to="Albero dipinto"/>
+<L from="Pastels" to="Pastelli"/>
+<L from="Heart 1" to="Cuore 1"/>
+<L from="Heart 2" to="Cuore 2"/>
+<L from="Tree Line" to="Fila di alberi"/>
+<L from="All Over the World" to="In tutto il mondo"/>
+<L from="Camera Focus" to="Fuoco fotocamera"/>
+<L from="Level" to="Livello"/>
+<L from="Like" to="Piace"/>
+<L from="Passport Stamps" to="Timbri passaporto"/>
+<L from="Tropical Island" to="Isola tropicale"/>
+<L from="Time" to="Tempo"/>
+<L from="Travel Stuff" to="Cose da viaggio"/>
+<L from="Heartbeats" to="Battiti del cuore"/>
+<L from="Social Media Talk" to="Colloquio Social Media"/>
+<L from="Tracer" to="Tracciante"/>
+<L from="Airplanes" to="Aeroplani"/>
+<L from="Earth Launch" to="Lancio da terra"/>
+<L from="Social Media Action" to="Azione Social Media"/>
+<L from="Diamonds" to="Diamanti"/>
+<L from="Triangles" to="Triangoli"/>
+<L from="Xs and Os" to="X e O"/>
+<L from="Airport Baggage" to="Bagaglio aeroporto"/>
+<L from="Lots of Likes" to="Tanti Mi piace"/>
+<L from="Art" to="Arte"/>
+<L from="Bicycle" to="Bicicletta"/>
+<L from="Gyroscope" to="Giroscopio"/>
+<L from="Road Trip" to="Viaggio su strada"/>
+<L from="Stamp" to="Francobollo"/>
+<L from="Subway Line" to="Linea metropolitana"/>
+<L from="Butterflies" to="Farfalle"/>
+<L from="Geo Tags" to="Tag geo"/>
+<L from="Hearts" to="Cuori"/>
+<L from="Love Balloons" to="Palloncini romantici"/>
+<L from="Love Bubbles" to="Bolle romantiche"/>
+<L from="Shards" to="Cocci"/>
+<L from="Travel Map" to="Cartina di viaggio"/>
+<L from="Extreme Altimeter" to="Altimetro estremo"/>
+<L from="Extreme Skydive" to="Paracadustismo estremo"/>
+<L from="Extreme Throttle" to="Acceleratore estremo"/>
+<L from="Extreme Arrows" to="Frecce estreme"/>
+<L from="Extreme Cursors" to="Cursori estremi"/>
+<L from="Extreme Diamonds" to="Diamanti estremi"/>
+<L from="Linear Circle" to="Cerchio lineare"/>
+<L from="Linear Dust" to="Polvere lineare"/>
+<L from="Pixels" to="Pixel"/>
+<L from="Wedding Gold Dust" to="Polvere d'oro matrimonio"/>
+<L from="Wedding Hearts 1" to="Cuori matrimonio 1"/>
+<L from="Wedding Hearts 2" to="Cuori matrimonio 2"/>
+<L from="On Air" to="Diretta"/>
+<L from="Turntable" to="Giradischi"/>
+<L from="Waveform" to="Forma d'onda"/>
+<L from="Wedding 1" to="Matrimonio 1"/>
+<L from="Wedding 2" to="Matrimonio 2"/>
+<L from="Wedding 3" to="Matrimonio 3"/>
+<L from="Tripod Cover CyberLink" to="Copertina treppiede CyberLink"/>
+<L from="Tripod Cover Diamond" to="Copertina treppiede diamante"/>
+<L from="Tripod Cover PowerDirector" to="Copertina treppiede PowerDirector"/>
+<L from="Tripod Cover Text Dark" to="Copertina treppiede Testo scuro"/>
+<L from="Tripod Cover Text Sun" to="Copertina treppiede Testo solare"/>
+<L from="Digital Confetti 2" to="Coriandoli digitali 2"/>
+<L from="Speed lines" to="Linee velocità"/>
+<L from="Diamond Grid" to="Griglia diamante"/>
+<L from="Digital Fireworks" to="Fuochi d'artificio digitali"/>
+<L from="Contour lines" to="Linee contorno"/>
+<L from="Extreme Squares" to="Riquadri estremi"/>
+<L from="RPM" to="RPM"/>
+<L from="Parks" to="Parchi"/>
+<L from="Goal" to="Goal"/>
+<L from="Flower 5" to="Fiori 5"/>
+<L from="Sailing" to="Vela"/>
+<L from="Tire Tracks" to="Tracce pneumatici"/>
+<L from="Cloud Frame" to="Cornice nuvola"/>
+<L from="Vines" to="Viti"/>
+<L from="Coffee Frame" to="Cornice caffè"/>
+<L from="Pennants" to="Stendardi"/>
+<L from="Photo Holders" to="Portafoto"/>
+<L from="Diamonds" to="Diamanti"/>
+<L from="Stitched Frame" to="Cornice cucita"/>
+<L from="Christmas Light" to="Luci di Natale"/>
+<L from="Lanterns" to="Lanterne"/>
+<L from="Bubbles Frame" to="Cornice bolle"/>
+<L from="Bubbles" to="Bolle"/>
+<L from="Fire" to="Fuoco"/>
+<L from="Ball lightning" to="Palla di luce"/>
+<L from="Lightning" to="Illuminazione"/>
+<L from="Smoke" to="Fumo"/>
+<L from="Raindrops" to="Gocce di pioggia"/>
+<L from="Aurora" to="Aurora"/>
+<L from="Bubbles" to="Bolle"/>
+<L from="Steam" to="Vapore"/>
+<L from="Leaves" to="Foglie"/>
+<L from="Lightning" to="Illuminazione"/>
+<L from="Raindrops" to="Gocce di pioggia"/>
+<L from="Shape 01" to="Forma 001"/>
+<L from="Shape 02" to="Forma 002"/>
+<L from="Shape 03" to="Forma 003"/>
+<L from="Shape 04" to="Forma 004"/>
+<L from="Shape 05" to="Forma 005"/>
+<L from="Shape 06" to="Forma 006"/>
+<L from="Shape 07" to="Forma 007"/>
+<L from="Shape 08" to="Forma 008"/>
+<L from="Shape 09" to="Forma 009"/>
+<L from="Shape 10" to="Forma 010"/>
+<L from="Shape 11" to="Forma 011"/>
+<L from="Shape 12" to="Forma 012"/>
+<L from="Shape 13" to="Forma 013"/>
+<L from="Shape 14" to="Forma 014"/>
+<L from="Shape 15" to="Forma 015"/>
+<L from="Shape 16" to="Forma 016"/>
+<L from="Shape 17" to="Forma 017"/>
+<L from="Shape 18" to="Forma 018"/>
+<L from="Shape 19" to="Forma 019"/>
+<L from="Shape 20" to="Forma 020"/>
+<L from="Shape 21" to="Forma 021"/>
+</ALIAS>
+</Language>

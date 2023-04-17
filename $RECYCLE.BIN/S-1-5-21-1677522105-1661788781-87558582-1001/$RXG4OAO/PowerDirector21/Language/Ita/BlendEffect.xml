@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Light Leak" to="Filo di luce"/>
+<L from="Lens Flare" to="Effetto bagliore"/>
+<L from="Grunge" to="Grunge"/>
+</CATEGORY>
+<ALIAS>
+<L from="Analog Film" to="Film analogico"/>
+<L from="Lens Flare 1" to="Riflesso 1"/>
+<L from="Lens Flare 2" to="Riflesso 2"/>
+<L from="Light Leak - Side" to="Filo di luce - Laterale"/>
+<L from="Light Leak - Top" to="Filo di luce - Superiore"/>
+<L from="Light Spots" to="Macchie di luce"/>
+<L from="Page on Screen" to="Pagina su schermo"/>
+<L from="Light Leak- bottom" to="Filo di luce - Basso"/>
+<L from="Light Spots 2" to="Macchie di luce 2"/>
+<L from="Film strip" to="Striscia film"/>
+<L from="White noise 1" to="Rumore bianco 1"/>
+<L from="White noise 2" to="Rumore bianco 2"/>
+<L from="Light Spots 3" to="Macchie di luce 3"/>
+<L from="Analog Film 02" to="Film analogico 02"/>
+<L from="Analog Film 03" to="Film analogico 03"/>
+<L from="Light Leak 02" to="Filo di luce 02"/>
+<L from="Rain" to="Pioggia"/>
+</ALIAS>
+</Language>

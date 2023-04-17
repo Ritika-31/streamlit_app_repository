@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <CATEGORY>
+    <L from="TV" to="TV"/>
+    <L from="Movies" to="Film"/>
+    <L from="Variety" to="Varietà"/>
+    <L from="Anime" to="Anime"/>
+    <L from="Music" to="Musica"/>
+    <L from="Education" to="Istruzione"/>
+    <L from="Documentary" to="Documentari"/>
+    <L from="News" to="Notizie"/>
+    <L from="Entertainment" to="Spettacolo"/>
+    <L from="Original" to="Originale"/>
+    <L from="Sports" to="Sport"/>
+    <L from="Autos" to="Auto"/>
+    <L from="Tech" to="Tecnica"/>
+    <L from="Games" to="Giochi"/>
+    <L from="LifeStyle" to="Stile di vita"/>
+    <L from="Fashion" to="Moda"/>
+    <L from="Travel" to="Viaggi"/>
+    <L from="Parenting" to="Genitori"/>
+    <L from="Humor" to="Humor"/>
+    <L from="Wdyg" to="Micro filmati"/>
+    <L from="Wgju" to="Serie Web"/>
+    <L from="Zzhi" to="Categoria personalizzata"/>
+    <L from="Pker" to="Blogger video"/>
+    <L from="Chyi" to="Video creativi"/>
+    <L from="Zpai" to="Selfie"/>
+    <L from="Ads" to="Spot"/>
+    <L from="Others" to="Altro"/>
+  </CATEGORY>
+</Language>

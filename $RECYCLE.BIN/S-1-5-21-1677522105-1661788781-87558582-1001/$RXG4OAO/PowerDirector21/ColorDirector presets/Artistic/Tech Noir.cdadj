@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preset>
+  <guid>
+    {02a1e025-a01a-4adf-b1dc-111134723f0e}
+  </guid>
+  <name>
+    <def>
+      Tech Noir
+    </def>
+    <chs>
+      科幻色调
+    </chs>
+    <cht>
+      科幻色調
+    </cht>
+    <deu>
+      Tech-Noir
+    </deu>
+    <enu>
+      Tech Noir
+    </enu>
+    <esp>
+      Tech Noir
+    </esp>
+    <fra>
+      Noir Techno
+    </fra>
+    <ita>
+      Noir Techno
+    </ita>
+    <jpn>
+      テック ノアール
+    </jpn>
+    <kor>
+      테크 느와르
+    </kor>
+    <nld>
+      Tech Noir
+    </nld>
+  </name>
+  <type>
+    adjustment
+  </type>
+  <preset_type>
+    User
+  </preset_type>
+  <version>7.0</version>
+  <creator>
+    adam_cosco
+  </creator>
+  <application_name>
+    ColorDirector
+  </application_name>
+  <application_version>
+    1.0
+  </application_version>
+  <body>
+    <treatment>
+      color
+    </treatment>
+    <white_balance>
+      <white_balance_mode>
+        custom
+      </white_balance_mode>
+      <temperature>
+        2513.36
+      </temperature>
+      <tint>
+        0.0
+      </tint>
+    </white_balance>
+    <tone>
+      <exposure>
+        1.01
+      </exposure>
+      <black_point>
+        37
+      </black_point>
+      <recovery>
+        54
+      </recovery>
+      <fill_light>
+        7
+      </fill_light>
+      <brightness>
+        37
+      </brightness>
+      <contrast>
+        -28
+      </contrast>
+    </tone>
+    <tinge>
+      <clarity>
+        65
+      </clarity>
+      <vibrancy>
+        4
+      </vibrancy>
+      <saturation>
+        0
+      </saturation>
+    </tinge>
+    <hsl_and_color>
+      <hue>
+        (56, 45, 64, 0, 0, 0, 21, 40)
+      </hue>
+      <saturation>
+        (0, 0, 0, 0, 0, 0, 0, 42)
+      </saturation>
+      <luminance>
+        (0, 0, 0, 0, 0, 0, -34, 42)
+      </luminance>
+    </hsl_and_color>
+  </body>
+</preset>

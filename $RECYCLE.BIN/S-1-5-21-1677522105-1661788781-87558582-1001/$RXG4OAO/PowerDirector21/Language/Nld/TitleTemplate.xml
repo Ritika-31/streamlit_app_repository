@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Business" to="Zaken"/>
+<L from="Christmas" to="Kerstmis"/>
+<L from="Family" to="Familie"/>
+<L from="General" to="Algemeen"/>
+<L from="Graduation" to="Graduation"/>
+<L from="Kids" to="Kinderen"/>
+<L from="Party" to="Feest"/>
+<L from="Romance" to="Romantiek"/>
+<L from="Sports" to="Sportief"/>
+<L from="Vacation" to="Vakantie/Reis"/>
+<L from="Scroll" to="Credits/Schuiven"/>
+<L from="Dialogue Balloons" to="Dialoogballonnen"/>
+<L from="Effects" to="Effecten"/>
+<L from="Birthday" to="Verjaardag"/>
+<L from="Sparkling" to="Sprankelend"/>
+<L from="Credits" to="Credits/Schuiven"/>
+<L from="News" to="Nieuws"/>
+<L from="Social Media" to="Sociale media"/>
+<L from="Travel" to="Vakantie/Reis"/>
+<L from="Tripod Cover" to="Statiefcover"/>
+<L from="Sporty" to="Sportief"/>
+<L from="Text only" to="Alleen tekst"/>
+<L from="Motion" to="Motion graphics"/>
+<L from="Motion Graphics" to="Motion graphics"/>
+</CATEGORY>
+<ALIAS>
+<L from="Unite" to="Verenigen"/>
+<L from="Spiral" to="Spiraal"/>
+<L from="Pop Up" to="Pop-up"/>
+<L from="Amplify Vertical" to="Verticaal uitbreiden"/>
+<L from="Assembly Line" to="Lopende band"/>
+<L from="Double Vision Vertical" to="Dubbelzicht verticaal"/>
+<L from="Flocking" to="Samenstromen"/>
+<L from="Flocking Text" to="Samenstromende tekst"/>
+
+<L from="Glitter" to="Schitteren"/>
+<L from="Balloon Deflated" to="Leeggelopen ballon"/>
+<L from="Hide Left" to="Links verbergen"/>
+<L from="Hide Right" to="Rechts verbergen"/>
+<L from="Balloon" to="Ballon"/>
+<L from="Icicles" to="IJspegels"/>
+<L from="Magnets 01" to="Magneten 01"/>
+<L from="Magnets 02" to="Magneten 02"/>
+<L from="March" to="Marcheren"/>
+<L from="Roller Coaster Left" to="Achtbaan naar links"/>
+<L from="Rolling Left" to="Rollen naar links"/>
+<L from="Rotate Counterclockwise" to="Linksom draaien"/>
+<L from="Scroll Up" to="Omhoog schuiven"/>
+<L from="Solo Fall" to="Enkelvoudig vallen"/>
+<L from="Swarm" to="Uitzwermen"/>
+<L from="Swarm Left" to="Uitzwermen naar links"/>
+<L from="Twinkle" to="Fonkelen"/>
+<L from="Flip" to="Kantelen"/>
+<L from="Fade" to="Wegsterven"/>
+<L from="Rotate In" to="Roteren naar binnen"/>
+<L from="Perspective Scroll" to="In perspectief schuiven"/>
+<L from="Glow" to="Gloed"/>
+<L from="Under the Sea 01" to="Onder de zee 01"/>
+<L from="Under the Sea 02" to="Onder de zee 02"/>
+<L from="Under the Sea 03" to="Onder de zee 03"/>
+<L from="Under the Sea 04" to="Onder de zee 04"/>
+<L from="Autumn Romance 01" to="Herfst romantiek 01"/>
+<L from="Autumn Romance 02" to="Herfst romantiek 02"/>
+<L from="Autumn Romance 03" to="Herfst romantiek 03"/>
+<L from="Autumn Romance 04" to="Herfst romantiek 04"/>
+<L from="Vintage Memories 01" to="Oude herinneringen 01"/>
+<L from="Vintage Memories 02" to="Oude herinneringen 02"/>
+<L from="Vintage Memories 03" to="Oude herinneringen 03"/>
+<L from="Vintage Memories 04" to="Oude herinneringen 04"/>
+<L from="Lovely Day 01" to="Fantastische dag 01"/>
+<L from="Lovely Day 02" to="Fantastische dag 02"/>
+<L from="Lovely Day 03" to="Fantastische dag 03"/>
+<L from="Lovely Day 04" to="Fantastische dag 04"/>
+<L from="Birthday Jolly 01" to="Verjaardagvreugde 01"/>
+<L from="Birthday Jolly 02" to="Verjaardagvreugde 02"/>
+<L from="Birthday Jolly 03" to="Verjaardagvreugde 03"/>
+<L from="Birthday Jolly 04" to="Verjaardagvreugde 04"/>
+<L from="Business_001" to="Zaken 001"/>
+<L from="Business 002" to="Zaken 002"/>
+<L from="Business 003" to="Zaken 003"/>
+<L from="Business 004" to="Zaken 004"/>
+<L from="Business 001" to="Zaken 001"/>
+<L from="Christmas 001" to="Kerstmis 001"/>
+<L from="Christmas 002" to="Kerstmis 002"/>
+<L from="Christmas 003" to="Kerstmis 003"/>
+<L from="Christmas 004" to="Kerstmis 004"/>
+<L from="Family 001" to="Familie 001"/>
+<L from="Family 002" to="Familie 002"/>
+<L from="Family 003" to="Familie 003"/>
+<L from="Family 004" to="Familie 004"/>
+<L from="General 001" to="Algemeen 001"/>
+<L from="General 002" to="Algemeen 002"/>
+<L from="General 003" to="Algemeen 003"/>
+<L from="General 004" to="Algemeen 004"/>
+<L from="Graduation 001" to="Graduation 001"/>
+<L from="Graduation 002" to="Graduation 002"/>
+<L from="Graduation 003" to="Graduation 003"/>
+<L from="Graduation 004" to="Graduation 004"/>
+<L from="Kids 001" to="Kinderen 001"/>
+<L from="Kids 002" to="Kinderen 002"/>
+<L from="Kids 003" to="Kinderen 003"/>
+<L from="Kids 004" to="Kinderen 004"/>
+<L from="Party 001" to="Feest 001"/>
+<L from="Party 002" to="Feest 002"/>
+<L from="Party 003" to="Feest 003"/>
+<L from="Party 004" to="Feest 004"/>
+<L from="Romance 001" to="Romantiek 001"/>
+<L from="Romance 002" to="Romantiek 002"/>
+<L from="Romance 003" to="Romantiek 003"/>
+<L from="Romance 004" to="Romantiek 004"/>
+<L from="Sports 001" to="Sport 001"/>
+<L from="Sports 002" to="Sport 002"/>
+<L from="Sports 003" to="Sport 003"/>
+<L from="Sports 004" to="Sport 004"/>
+<L from="Vacation 001" to="Vakantie 001"/>
+<L from="Vacation 002" to="Vakantie 002"/>
+<L from="Vacation 003" to="Vakantie 003"/>
+<L from="Vacation 004" to="Vakantie 004"/>
+<L from="Ending Credits 001" to="Aftitelingen 001"/>
+<L from="Ending Credits 002" to="Aftitelingen 002"/>
+<L from="Scroll Right" to="Naar rechts schuiven"/>
+<L from="Scroll Left" to="Naar links schuiven"/>
+<L from="Dialogue Balloon 001" to="Dialoogballon 001"/>
+<L from="Dialogue Balloon 002" to="Dialoogballon 002"/>
+<L from="Dialogue Balloon 003" to="Dialoogballon 003"/>
+<L from="Dialogue Balloon 004" to="Dialoogballon 004"/>
+<L from="Dialogue Balloon 005" to="Dialoogballon 005"/>
+<L from="Dialogue Balloon 006" to="Dialoogballon 006"/>
+<L from="Dialogue Balloon 007" to="Dialoogballon 007"/>
+<L from="Dialogue Balloon 008" to="Dialoogballon 008"/>
+<L from="Dialogue Balloon 009" to="Dialoogballon 009"/>
+<L from="Dialogue Balloon 010" to="Dialoogballon 010"/>
+<L from="Dialogue Balloon 011" to="Dialoogballon 011"/>
+<L from="Dialogue Balloon 012" to="Dialoogballon 012"/>
+<L from="Dialogue Balloon 013" to="Dialoogballon 013"/>
+<L from="Dialogue Balloon 014" to="Dialoogballon 014"/>
+<L from="Dialogue Balloon 015" to="Dialoogballon 015"/>
+<L from="Dialogue Balloon 016" to="Dialoogballon 016"/>
+<L from="Dialogue Balloon 017" to="Dialoogballon 017"/>
+<L from="Dialogue Balloon 018" to="Dialoogballon 018"/>
+<L from="Dialogue Balloon 019" to="Dialoogballon 019"/>
+<L from="Dialogue Balloon 020" to="Dialoogballon 020"/>
+<L from="Dialogue Balloon 021" to="Dialoogballon 021"/>
+<L from="Dialogue Balloon 022" to="Dialoogballon 022"/>
+<L from="Dialogue Balloon 023" to="Dialoogballon 023"/>
+<L from="Dialogue Balloon 024" to="Dialoogballon 024"/>
+<L from="Dialogue Balloon 025" to="Dialoogballon 025"/>
+<L from="Clover_01" to="Klaver_01"/>
+<L from="Clover_02" to="Klaver_02"/>
+<L from="Clover_03" to="Klaver_03"/>
+<L from="Clover_04" to="Klaver_04"/>
+<L from="Travel_1" to="Reis_1"/>
+<L from="Travel_2" to="Reis_2"/>
+<L from="Travel_3" to="Reis_3"/>
+<L from="Travel_4" to="Reis_4"/>
+<L from="Baby_01" to="Baby_01"/>
+<L from="Baby_02" to="Baby_02"/>
+<L from="Baby_03" to="Baby_03"/>
+<L from="Baby_04" to="Baby_04"/>
+<L from="Party_01" to="Feest_01"/>
+<L from="Party_02" to="Feest_02"/>
+<L from="Party_03" to="Feest_03"/>
+<L from="Party_04" to="Feest_04"/>
+<L from="Brush_01" to="Borstel_01"/>
+<L from="Brush_02" to="Borstel_02"/>
+<L from="Brush_03" to="Borstel_03"/>
+<L from="Brush_04" to="Borstel_04"/>
+<L from="interaction01" to="Interactie_01"/>
+<L from="interaction02" to="Interactie_02"/>
+<L from="interaction03" to="Interactie_03"/>
+<L from="interaction04" to="Interactie_04"/>
+<L from="LowerThird01_01" to="Onderstedeel01_01"/>
+<L from="LowerThird01_02" to="Onderstedeel01_02"/>
+<L from="LowerThird01_03" to="Onderstedeel01_03"/>
+<L from="LowerThird01_04" to="Onderstedeel01_04"/>
+<L from="LowerThird02_01" to="Onderstedeel02_01"/>
+<L from="LowerThird02_02" to="Onderstedeel02_02"/>
+<L from="LowerThird02_03" to="Onderstedeel02_03"/>
+<L from="LowerThird02_04" to="Onderstedeel02_04"/>
+<L from="Business Lower Third 1" to="Business onder derde 1"/>
+<L from="Business Lower Third 2" to="Business onder derde 2"/>
+<L from="Business Lower Third 3" to="Business onder derde 3"/>
+<L from="Business Lower Third" to="Business onder derde"/>
+<L from="Cool Glass lower 1" to="Koud glas onder 1"/>
+<L from="Cool Glass lower 2" to="Koud glas onder 2"/>
+<L from="Soccer Ranking" to="Voetbalscore"/>
+<L from="Basketball Game" to="Basketbalwedstrijd"/>
+<L from="Light Lower Third" to="Licht onder derde"/>
+<L from="Movie - Opening Credits 1" to="Film - Begingeneriek 1"/>
+<L from="Movie - Opening Credits 2" to="Film - Begingeneriek 2"/>
+<L from="Tinted Glass 1" to="Getint glas 1"/>
+<L from="Tinted Glass 2" to="Getint glas 2"/>
+<L from="Tinted Glass 3" to="Getint glas 3"/>
+<L from="Tinted Glass 4" to="Getint glas 4"/>
+<L from="Frosted Glass 1" to="Bevroren glas 1"/>
+<L from="Frosted Glass 2" to="Bevroren glas 2"/>
+<L from="Frosted Glass 3" to="Bevroren glas 3"/>
+<L from="Frosted Glass 4" to="Bevroren glas 4"/>
+<L from="Music Video" to="Muziekvideo"/>
+<L from="News 1" to="Nieuws 1"/>
+<L from="News 2" to="Nieuws 2"/>
+<L from="Ribbon" to="Lint"/>
+<L from="Movie - Opening 1" to="Film - Opening 1"/>
+<L from="Movie - Opening 2" to="Film - Opening 2"/>
+<L from="Movie - Opening 3" to="Film - Opening 3"/>
+<L from="Wedding Secrets" to="Bruiloftgeheimen"/>
+<L from="Fashion Glitter" to="Modeglitter"/>
+<L from="In Action 3" to="In Actie 3"/>
+<L from="Social Media 1" to="Sociale media 1"/>
+<L from="Social Media 2" to="Sociale media 2"/>
+<L from="In Action 1" to="In Actie 1"/>
+<L from="Tropical" to="Tropisch"/>
+<L from="Biplane" to="Twee vlakken"/>
+<L from="Click to Add" to="Klik om toe te voegen"/>
+<L from="Jet" to="Jet"/>
+<L from="In Action 2" to="In Actie 2"/>
+<L from="Swarm 2" to="Swarm 2"/>
+<L from="Crest" to="Kam"/>
+<L from="Gyroscope" to="Gyroscoop"/>
+<L from="Hot Air Balloon" to="Heteluchtballon"/>
+<L from="Science Fiction" to="Science-fiction"/>
+<L from="Spots" to="Spots"/>
+<L from="Sticker" to="Sticker"/>
+<L from="Water Colors" to="Waterkleuren"/>
+<L from="Blooming Hearts" to="Bloeiende hartjes"/>
+<L from="Extreme 1" to="Extreem 1"/>
+<L from="Extreme 2" to="Extreem 2"/>
+<L from="Extreme 3" to="Extreem 3"/>
+<L from="Linear Circle" to="Lineair cirkel"/>
+<L from="Radar" to="Radar"/>
+<L from="Waveform" to="Golfvorm"/>
+<L from="Wedding 1" to="Bruiloft 1"/>
+<L from="Wedding 2" to="Bruiloft 2"/>
+<L from="Tripod Cover Text Dark" to="Statiefcover Tekst donker"/>
+<L from="Tripod Cover Text Sun" to="Statiefcover Tekst zon"/>
+<L from="In Actioin" to="In Actie"/>
+<L from="Music Video 1" to="Muziekvideo 1"/>
+<L from="Music Video 2" to="Muziekvideo 2"/>
+<L from="Wave" to="Golf"/>
+<L from="Windshield" to="Voorruit"/>
+<L from="Action 1" to="Actie 1"/>
+<L from="Action 2" to="Actie 2"/>
+<L from="Action 3" to="Actie 3"/>
+<L from="Action 4" to="Actie 4"/>
+<L from="Memory" to="Geheugen"/>
+<L from="Greeting Card" to="Wenskaart"/>
+<L from="Amplify" to="Uitbreiden"/>
+<L from="Conjure" to="Toveren"/>
+<L from="Credits/Scroll" to="Credits/Schuiven"/>
+<L from="Double Vision" to="Dubbelzicht"/>
+<L from="Pop-up" to="Pop-up"/>
+<L from="Shake" to="Schudden"/>
+<L from="Lights" to="Lichten"/>
+<L from="80’s Retro 01" to="Jaren '80 retro 01"/>
+<L from="Light waves" to="Lichtgolven"/>
+<L from="80’s Retro 02" to="Jaren '80 retro 02"/>
+<L from="Energy source" to="Energiebron"/>
+<L from="80’s Retro 03" to="Jaren '80 retro 03"/>
+<L from="Flame" to="Vlam"/>
+<L from="Lavender" to="Lavendel"/>
+<L from="LED" to="LED"/>
+<L from="Neon" to="Neon"/>
+<L from="Static" to="Statisch"/>
+<L from="Storm" to="Storm"/>
+<L from="Backdrop 01" to="Achtergrond 01"/>
+<L from="Backdrop 02" to="Achtergrond 02"/>
+<L from="Backdrop 03" to="Achtergrond 03"/>
+<L from="Backdrop 04" to="Achtergrond 04"/>
+<L from="Backdrop 05" to="Achtergrond 05"/>
+<L from="Backdrop 06" to="Achtergrond 06"/>
+<L from="Backdrop 07" to="Achtergrond 07"/>
+<L from="Motion Graphics_001" to="Motion graphics 001"/>
+<L from="Motion Graphics_002" to="Motion graphics 002"/>
+<L from="Motion Graphics_003" to="Motion graphics 003"/>
+<L from="Motion Graphics_004" to="Motion graphics 004"/>
+<L from="Motion Graphics_005" to="Motion graphics 005"/>
+<L from="Motion Graphics_006" to="Motion graphics 006"/>
+<L from="Motion Graphics_007" to="Motion graphics 007"/>
+<L from="Motion Graphics_008" to="Motion graphics 008"/>
+<L from="Motion Graphics_009" to="Motion graphics 009"/>
+<L from="Motion Graphics_010" to="Motion graphics 010"/>
+<L from="Motion Graphics_011" to="Motion graphics 011"/>
+<L from="Motion Graphics_012" to="Motion graphics 012"/>
+<L from="Motion Graphics_013" to="Motion graphics 013"/>
+<L from="Motion Graphics_014" to="Motion graphics 014"/>
+<L from="Motion Graphics_015" to="Motion graphics 015"/>
+<L from="Motion Graphics_016" to="Motion graphics 016"/>
+<L from="Motion Graphics_017" to="Motion graphics 017"/>
+<L from="Motion Graphics_018" to="Motion graphics 018"/>
+<L from="Motion Graphics_019" to="Motion graphics 019"/>
+<L from="Motion Graphics_020" to="Motion graphics 020"/>
+<L from="Motion Graphics_021" to="Motion graphics 021"/>
+<L from="Motion Graphics_022" to="Motion graphics 022"/>
+<L from="Motion Graphics_023" to="Motion graphics 023"/>
+<L from="Motion Graphics_024" to="Motion graphics 024"/>
+<L from="Motion Graphics_025" to="Motion graphics 025"/>
+<L from="Motion Graphics_026" to="Motion graphics 026"/>
+<L from="Motion Graphics_027" to="Motion graphics 027"/>
+<L from="Motion Graphics_028" to="Motion graphics 028"/>
+<L from="Motion Graphics_029" to="Motion graphics 029"/>
+<L from="Motion Graphics_030" to="Motion graphics 030"/>
+<L from="Motion Graphics_031" to="Motion graphics 031"/>
+<L from="Motion Graphics_032" to="Motion graphics 032"/>
+<L from="Motion Graphics_033" to="Motion graphics 033"/>
+<L from="Motion Graphics_034" to="Motion graphics 034"/>
+<L from="Motion Graphics_035" to="Motion graphics 035"/>
+<L from="Motion Graphics_036" to="Motion graphics 036"/>
+<L from="Motion Graphics_037" to="Motion graphics 037"/>
+<L from="Motion Graphics_038" to="Motion graphics 038"/>
+<L from="Motion Graphics_039" to="Motion graphics 039"/>
+<L from="Motion Graphics_040" to="Motion graphics 040"/>
+<L from="Motion Graphics_041" to="Motion graphics 041"/>
+<L from="Motion Graphics_042" to="Motion graphics 042"/>
+<L from="Motion Graphics_043" to="Motion graphics 043"/>
+<L from="Motion Graphics_044" to="Motion graphics 044"/>
+</ALIAS></Language>

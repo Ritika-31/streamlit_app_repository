@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+<CATEGORY>
+<L from="Business" to="업무"/>
+<L from="Christmas" to="크리스마스"/>
+<L from="Family" to="가족"/>
+<L from="General" to="일반"/>
+<L from="Graduation" to="졸업"/>
+<L from="Kids" to="어린이"/>
+<L from="Party" to="파티"/>
+<L from="Romance" to="로맨스"/>
+<L from="Sports" to="스포티"/>
+<L from="Vacation" to="휴가/여행"/>
+<L from="Scroll" to="크레딧/스크롤"/>
+<L from="Dialogue Balloons" to="대화 풍선"/>
+<L from="Effects" to="효과"/>
+<L from="Birthday" to="생일"/>
+<L from="Sparkling" to="섬광"/>
+<L from="Credits" to="크레딧/스크롤"/>
+<L from="News" to="뉴스"/>
+<L from="Social Media" to="소셜 미디어"/>
+<L from="Travel" to="휴가/여행"/>
+<L from="Tripod Cover" to="삼각대 커버"/>
+<L from="Sporty" to="스포티"/>
+<L from="Text only" to="텍스트만"/>
+<L from="Motion" to="모션 그래픽"/>
+<L from="Motion Graphics" to="모션 그래픽"/>
+</CATEGORY>
+<ALIAS>
+<L from="Unite" to="통합"/>
+<L from="Spiral" to="나선"/>
+<L from="Pop Up" to="팝업"/>
+<L from="Amplify Vertical" to="수직 확대"/>
+<L from="Assembly Line" to="조립 라인"/>
+<L from="Double Vision Vertical" to="수직 이중 보이기"/>
+<L from="Flocking" to="모으기"/>
+<L from="Flocking Text" to="텍스트 모으기"/>
+
+<L from="Glitter" to="빛남"/>
+<L from="Balloon Deflated" to="터진 풍선"/>
+<L from="Hide Left" to="왼쪽 숨기기"/>
+<L from="Hide Right" to="오른쪽 숨기기"/>
+<L from="Balloon" to="풍선"/>
+<L from="Icicles" to="고드름"/>
+<L from="Magnets 01" to="자석 01"/>
+<L from="Magnets 02" to="자석 02"/>
+<L from="March" to="행진"/>
+<L from="Roller Coaster Left" to="왼쪽 롤러 코스트"/>
+<L from="Rolling Left" to="왼쪽 구르기"/>
+<L from="Rotate Counterclockwise" to="반시계 방향 회전"/>
+<L from="Scroll Up" to="위로 스크롤"/>
+<L from="Solo Fall" to="단독 추락"/>
+<L from="Swarm" to="무리"/>
+<L from="Swarm Left" to="왼쪽 무리"/>
+<L from="Twinkle" to="반짝임"/>
+<L from="Flip" to="뒤집기"/>
+<L from="Fade" to="페이드"/>
+<L from="Rotate In" to="안쪽으로 회전"/>
+<L from="Perspective Scroll" to="전망 스크롤"/>
+<L from="Glow" to="광선"/>
+<L from="Under the Sea 01" to="해저 01"/>
+<L from="Under the Sea 02" to="해저 02"/>
+<L from="Under the Sea 03" to="해저 03"/>
+<L from="Under the Sea 04" to="해저 04"/>
+<L from="Autumn Romance 01" to="가을 로맨스 01"/>
+<L from="Autumn Romance 02" to="가을 로맨스 02"/>
+<L from="Autumn Romance 03" to="가을 로맨스 03"/>
+<L from="Autumn Romance 04" to="가을 로맨스 04"/>
+<L from="Vintage Memories 01" to="빈티지 메모리 01"/>
+<L from="Vintage Memories 02" to="빈티지 메모리 02"/>
+<L from="Vintage Memories 03" to="빈티지 메모리 03"/>
+<L from="Vintage Memories 04" to="빈티지 메모리 04"/>
+<L from="Lovely Day 01" to="아름다운 날 01"/>
+<L from="Lovely Day 02" to="아름다운 날 02"/>
+<L from="Lovely Day 03" to="아름다운 날 03"/>
+<L from="Lovely Day 04" to="아름다운 날 04"/>
+<L from="Birthday Jolly 01" to="생일 축하 01"/>
+<L from="Birthday Jolly 02" to="생일 축하 02"/>
+<L from="Birthday Jolly 03" to="생일 축하 03"/>
+<L from="Birthday Jolly 04" to="생일 축하 04"/>
+<L from="Business_001" to="업무 001"/>
+<L from="Business 002" to="업무 002"/>
+<L from="Business 003" to="업무 003"/>
+<L from="Business 004" to="업무 004"/>
+<L from="Business 001" to="업무 001"/>
+<L from="Christmas 001" to="크리스마스 001"/>
+<L from="Christmas 002" to="크리스마스 002"/>
+<L from="Christmas 003" to="크리스마스 003"/>
+<L from="Christmas 004" to="크리스마스 004"/>
+<L from="Family 001" to="가족 001"/>
+<L from="Family 002" to="가족 002"/>
+<L from="Family 003" to="가족 003"/>
+<L from="Family 004" to="가족 004"/>
+<L from="General 001" to="일반 001"/>
+<L from="General 002" to="일반 002"/>
+<L from="General 003" to="일반 003"/>
+<L from="General 004" to="일반 004"/>
+<L from="Graduation 001" to="졸업 001"/>
+<L from="Graduation 002" to="졸업 002"/>
+<L from="Graduation 003" to="졸업 003"/>
+<L from="Graduation 004" to="졸업 004"/>
+<L from="Kids 001" to="어린이 001"/>
+<L from="Kids 002" to="어린이 002"/>
+<L from="Kids 003" to="어린이 003"/>
+<L from="Kids 004" to="어린이 004"/>
+<L from="Party 001" to="파티 001"/>
+<L from="Party 002" to="파티 002"/>
+<L from="Party 003" to="파티 003"/>
+<L from="Party 004" to="파티 004"/>
+<L from="Romance 001" to="로맨스 001"/>
+<L from="Romance 002" to="로맨스 002"/>
+<L from="Romance 003" to="로맨스 003"/>
+<L from="Romance 004" to="로맨스 004"/>
+<L from="Sports 001" to="스포츠 001"/>
+<L from="Sports 002" to="스포츠 002"/>
+<L from="Sports 003" to="스포츠 003"/>
+<L from="Sports 004" to="스포츠 004"/>
+<L from="Vacation 001" to="휴가 001"/>
+<L from="Vacation 002" to="휴가 002"/>
+<L from="Vacation 003" to="휴가 003"/>
+<L from="Vacation 004" to="휴가 004"/>
+<L from="Ending Credits 001" to="엔딩 크레딧 001"/>
+<L from="Ending Credits 002" to="엔딩 크레딧 002"/>
+<L from="Scroll Right" to="오른쪽 스크롤"/>
+<L from="Scroll Left" to="왼쪽 스크롤"/>
+<L from="Dialogue Balloon 001" to="대화 풍선 001"/>
+<L from="Dialogue Balloon 002" to="대화 풍선 002"/>
+<L from="Dialogue Balloon 003" to="대화 풍선 003"/>
+<L from="Dialogue Balloon 004" to="대화 풍선 004"/>
+<L from="Dialogue Balloon 005" to="대화 풍선 005"/>
+<L from="Dialogue Balloon 006" to="대화 풍선 006"/>
+<L from="Dialogue Balloon 007" to="대화 풍선 007"/>
+<L from="Dialogue Balloon 008" to="대화 풍선 008"/>
+<L from="Dialogue Balloon 009" to="대화 풍선 009"/>
+<L from="Dialogue Balloon 010" to="대화 풍선 010"/>
+<L from="Dialogue Balloon 011" to="대화 풍선 011"/>
+<L from="Dialogue Balloon 012" to="대화 풍선 012"/>
+<L from="Dialogue Balloon 013" to="대화 풍선 013"/>
+<L from="Dialogue Balloon 014" to="대화 풍선 014"/>
+<L from="Dialogue Balloon 015" to="대화 풍선 015"/>
+<L from="Dialogue Balloon 016" to="대화 풍선 016"/>
+<L from="Dialogue Balloon 017" to="대화 풍선 017"/>
+<L from="Dialogue Balloon 018" to="대화 풍선 018"/>
+<L from="Dialogue Balloon 019" to="대화 풍선 019"/>
+<L from="Dialogue Balloon 020" to="대화 풍선 020"/>
+<L from="Dialogue Balloon 021" to="대화 풍선 021"/>
+<L from="Dialogue Balloon 022" to="대화 풍선 022"/>
+<L from="Dialogue Balloon 023" to="대화 풍선 023"/>
+<L from="Dialogue Balloon 024" to="대화 풍선 024"/>
+<L from="Dialogue Balloon 025" to="대화 풍선 025"/>
+<L from="Clover_01" to="클로버_01"/>
+<L from="Clover_02" to="클로버_02"/>
+<L from="Clover_03" to="클로버_03"/>
+<L from="Clover_04" to="클로버_04"/>
+<L from="Travel_1" to="여행_1"/>
+<L from="Travel_2" to="여행_2"/>
+<L from="Travel_3" to="여행_3"/>
+<L from="Travel_4" to="여행_4"/>
+<L from="Baby_01" to="아기_01"/>
+<L from="Baby_02" to="아기_02"/>
+<L from="Baby_03" to="아기_03"/>
+<L from="Baby_04" to="아기_04"/>
+<L from="Party_01" to="파티_01"/>
+<L from="Party_02" to="파티_02"/>
+<L from="Party_03" to="파티_03"/>
+<L from="Party_04" to="파티_04"/>
+<L from="Brush_01" to="브러시_01"/>
+<L from="Brush_02" to="브러시_02"/>
+<L from="Brush_03" to="브러시_03"/>
+<L from="Brush_04" to="브러시_04"/>
+<L from="interaction01" to="인터액션_01"/>
+<L from="interaction02" to="인터액션_02"/>
+<L from="interaction03" to="인터액션_03"/>
+<L from="interaction04" to="인터액션_04"/>
+<L from="LowerThird01_01" to="하단 삼분의 일01_01"/>
+<L from="LowerThird01_02" to="하단 삼분의 일01_02"/>
+<L from="LowerThird01_03" to="하단 삼분의 일01_03"/>
+<L from="LowerThird01_04" to="하단 삼분의 일01_04"/>
+<L from="LowerThird02_01" to="하단 삼분의 일02_01"/>
+<L from="LowerThird02_02" to="하단 삼분의 일02_02"/>
+<L from="LowerThird02_03" to="하단 삼분의 일02_03"/>
+<L from="LowerThird02_04" to="하단 삼분의 일02_04"/>
+<L from="Business Lower Third 1" to="비즈니스 3단 하단 1"/>
+<L from="Business Lower Third 2" to="비즈니스 3단 하단 2"/>
+<L from="Business Lower Third 3" to="비즈니스 3단 하단 3"/>
+<L from="Business Lower Third" to="비즈니스 3단 하단"/>
+<L from="Cool Glass lower 1" to="쿨 글래스 하단 1"/>
+<L from="Cool Glass lower 2" to="쿨 글래스 하단 2"/>
+<L from="Soccer Ranking" to="축구 순위"/>
+<L from="Basketball Game" to="농구 경기"/>
+<L from="Light Lower Third" to="조명 3단 하단"/>
+<L from="Movie - Opening Credits 1" to="동영상 - 오프닝 크레딧 1"/>
+<L from="Movie - Opening Credits 2" to="동영상 - 오프닝 크레딧 2"/>
+<L from="Tinted Glass 1" to="색유리 1"/>
+<L from="Tinted Glass 2" to="색유리 2"/>
+<L from="Tinted Glass 3" to="색유리 3"/>
+<L from="Tinted Glass 4" to="색유리 4"/>
+<L from="Frosted Glass 1" to="젖빛 유리 1"/>
+<L from="Frosted Glass 2" to="젖빛 유리 2"/>
+<L from="Frosted Glass 3" to="젖빛 유리 3"/>
+<L from="Frosted Glass 4" to="젖빛 유리 4"/>
+<L from="Music Video" to="뮤직 비디오"/>
+<L from="News 1" to="뉴스 1"/>
+<L from="News 2" to="뉴스 2"/>
+<L from="Ribbon" to="리본"/>
+<L from="Movie - Opening 1" to="동영상 - 오프닝 1"/>
+<L from="Movie - Opening 2" to="동영상 - 오프닝 2"/>
+<L from="Movie - Opening 3" to="동영상 - 오프닝 3"/>
+<L from="Wedding Secrets" to="웨딩 시크릿"/>
+<L from="Fashion Glitter" to="패션 글리터"/>
+<L from="In Action 3" to="활동 3"/>
+<L from="Social Media 1" to="소셜 미디어 1"/>
+<L from="Social Media 2" to="소셜 미디어 2"/>
+<L from="In Action 1" to="활동 1"/>
+<L from="Tropical" to="열대"/>
+<L from="Biplane" to="복엽기"/>
+<L from="Click to Add" to="클릭해서 추가"/>
+<L from="Jet" to="제트기"/>
+<L from="In Action 2" to="활동 2"/>
+<L from="Swarm 2" to="스웜 2"/>
+<L from="Crest" to="산마루"/>
+<L from="Gyroscope" to="자이로스코프"/>
+<L from="Hot Air Balloon" to="애드벌룬"/>
+<L from="Science Fiction" to="공상 과학(SF)"/>
+<L from="Spots" to="스포츠"/>
+<L from="Sticker" to="스티커"/>
+<L from="Water Colors" to="수채화 물감"/>
+<L from="Blooming Hearts" to="블루밍 하트"/>
+<L from="Extreme 1" to="익스트림 1"/>
+<L from="Extreme 2" to="익스트림 2"/>
+<L from="Extreme 3" to="익스트림 3"/>
+<L from="Linear Circle" to="선형 원"/>
+<L from="Radar" to="레이더"/>
+<L from="Waveform" to="파형"/>
+<L from="Wedding 1" to="웨딩 1"/>
+<L from="Wedding 2" to="웨딩 2"/>
+<L from="Tripod Cover Text Dark" to="삼각대 커버 텍스트 다크"/>
+<L from="Tripod Cover Text Sun" to="삼각대 커버 텍스트 선"/>
+<L from="In Actioin" to="활동"/>
+<L from="Music Video 1" to="뮤직 비디오 1"/>
+<L from="Music Video 2" to="뮤직 비디오 2"/>
+<L from="Wave" to="웨이브"/>
+<L from="Windshield" to="바람막이"/>
+<L from="Action 1" to="액션 1"/>
+<L from="Action 2" to="액션 2"/>
+<L from="Action 3" to="액션 3"/>
+<L from="Action 4" to="액션 4"/>
+<L from="Memory" to="메모리"/>
+<L from="Greeting Card" to="연하장"/>
+<L from="Amplify" to="확대"/>
+<L from="Conjure" to="마술"/>
+<L from="Credits/Scroll" to="크레딧/스크롤"/>
+<L from="Double Vision" to="이중 보이기"/>
+<L from="Pop-up" to="팝업"/>
+<L from="Shake" to="떨림"/>
+<L from="Lights" to="조명"/>
+<L from="80’s Retro 01" to="80년대 레트로 01"/>
+<L from="Light waves" to="빛 파동"/>
+<L from="80’s Retro 02" to="80년대 레트로 02"/>
+<L from="Energy source" to="에너지원"/>
+<L from="80’s Retro 03" to="80년대 레트로 03"/>
+<L from="Flame" to="불꽃"/>
+<L from="Lavender" to="라벤더"/>
+<L from="LED" to="LED"/>
+<L from="Neon" to="네온"/>
+<L from="Static" to="Static"/>
+<L from="Storm" to="폭풍"/>
+<L from="Backdrop 01" to="투명 무늬 01"/>
+<L from="Backdrop 02" to="투명 무늬 02"/>
+<L from="Backdrop 03" to="투명 무늬 03"/>
+<L from="Backdrop 04" to="투명 무늬 04"/>
+<L from="Backdrop 05" to="투명 무늬 05"/>
+<L from="Backdrop 06" to="투명 무늬 06"/>
+<L from="Backdrop 07" to="투명 무늬 07"/>
+<L from="Motion Graphics_001" to="모션 그래픽 001"/>
+<L from="Motion Graphics_002" to="모션 그래픽 002"/>
+<L from="Motion Graphics_003" to="모션 그래픽 003"/>
+<L from="Motion Graphics_004" to="모션 그래픽 004"/>
+<L from="Motion Graphics_005" to="모션 그래픽 005"/>
+<L from="Motion Graphics_006" to="모션 그래픽 006"/>
+<L from="Motion Graphics_007" to="모션 그래픽 007"/>
+<L from="Motion Graphics_008" to="모션 그래픽 008"/>
+<L from="Motion Graphics_009" to="모션 그래픽 009"/>
+<L from="Motion Graphics_010" to="모션 그래픽 010"/>
+<L from="Motion Graphics_011" to="모션 그래픽 011"/>
+<L from="Motion Graphics_012" to="모션 그래픽 012"/>
+<L from="Motion Graphics_013" to="모션 그래픽 013"/>
+<L from="Motion Graphics_014" to="모션 그래픽 014"/>
+<L from="Motion Graphics_015" to="모션 그래픽 015"/>
+<L from="Motion Graphics_016" to="모션 그래픽 016"/>
+<L from="Motion Graphics_017" to="모션 그래픽 017"/>
+<L from="Motion Graphics_018" to="모션 그래픽 018"/>
+<L from="Motion Graphics_019" to="모션 그래픽 019"/>
+<L from="Motion Graphics_020" to="모션 그래픽 020"/>
+<L from="Motion Graphics_021" to="모션 그래픽 021"/>
+<L from="Motion Graphics_022" to="모션 그래픽 022"/>
+<L from="Motion Graphics_023" to="모션 그래픽 023"/>
+<L from="Motion Graphics_024" to="모션 그래픽 024"/>
+<L from="Motion Graphics_025" to="모션 그래픽 025"/>
+<L from="Motion Graphics_026" to="모션 그래픽 026"/>
+<L from="Motion Graphics_027" to="모션 그래픽 027"/>
+<L from="Motion Graphics_028" to="모션 그래픽 028"/>
+<L from="Motion Graphics_029" to="모션 그래픽 029"/>
+<L from="Motion Graphics_030" to="모션 그래픽 030"/>
+<L from="Motion Graphics_031" to="모션 그래픽 031"/>
+<L from="Motion Graphics_032" to="모션 그래픽 032"/>
+<L from="Motion Graphics_033" to="모션 그래픽 033"/>
+<L from="Motion Graphics_034" to="모션 그래픽 034"/>
+<L from="Motion Graphics_035" to="모션 그래픽 035"/>
+<L from="Motion Graphics_036" to="모션 그래픽 036"/>
+<L from="Motion Graphics_037" to="모션 그래픽 037"/>
+<L from="Motion Graphics_038" to="모션 그래픽 038"/>
+<L from="Motion Graphics_039" to="모션 그래픽 039"/>
+<L from="Motion Graphics_040" to="모션 그래픽 040"/>
+<L from="Motion Graphics_041" to="모션 그래픽 041"/>
+<L from="Motion Graphics_042" to="모션 그래픽 042"/>
+<L from="Motion Graphics_043" to="모션 그래픽 043"/>
+<L from="Motion Graphics_044" to="모션 그래픽 044"/>
+</ALIAS></Language>

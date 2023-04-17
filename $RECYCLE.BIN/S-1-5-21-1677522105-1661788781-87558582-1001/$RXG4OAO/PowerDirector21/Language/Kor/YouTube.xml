@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+  <CATEGORY>
+    <L from="Autos &amp; Vehicles" to="자동차 &amp; 교통"/>
+    <L from="Comedy" to="코믹 &amp; 유머"/>
+    <L from="Education" to="교육"/>
+    <L from="Entertainment" to="엔터테인먼트"/>
+    <L from="Film &amp; Animation" to="영화 &amp; 애니메이션"/>
+    <L from="Gaming" to="게임"/>
+    <L from="Howto &amp; Style" to="노하우 &amp; 스타일"/>
+    <L from="Music" to="음악"/>
+    <L from="News &amp; Politics" to="뉴스 &amp; 정치"/>
+    <L from="Nonprofits &amp; Activism" to="비영리단체 &amp; 행동주의"/>
+    <L from="People &amp; Blogs" to="인물 &amp; 블로그"/>
+    <L from="Pets &amp; Animals" to="동물"/>
+    <L from="Science &amp; Technology" to="과학 &amp; 기술"/>
+    <L from="Sports" to="스포츠"/>
+    <L from="Travel &amp; Events" to="여행 &amp; 이벤트"/>
+  </CATEGORY>
+</Language>

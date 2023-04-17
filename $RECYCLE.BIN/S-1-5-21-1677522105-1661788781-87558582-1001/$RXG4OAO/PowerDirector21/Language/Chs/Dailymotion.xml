@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Language>
+   <CATEGORY>
+      <L from="News &amp; Politics" to="新闻和政治"/>
+      <L from="Funny" to="搞笑"/>
+      <L from="Film &amp; TV" to="电影和电视"/>
+      <L from="Music" to="音乐"/>
+      <L from="Auto-Moto" to="汽车和摩托车"/>
+      <L from="Travel" to="旅游"/>
+      <L from="Arts" to="艺术"/>
+      <L from="Gaming" to="游戏"/>
+      <L from="Webcam &amp; Vlogs" to="摄像头和视频博客"/>
+      <L from="Sports &amp; Extreme" to="体育和极限运动"/>
+      <L from="Animals" to="动物"/>
+      <L from="People &amp; Family" to="人物和家庭"/>
+      <L from="Tech &amp; Science" to="科技和科学"/>
+      <L from="College" to="学校"/>
+      <L from="Life &amp; Style" to="生活时尚"/>
+      <L from="Sexy" to="性感的"/>
+      <L from="Latino" to="拉丁美洲"/>
+      <L from="Gay &amp; Lesbian" to="同性恋"/>
+      <L from="Celeb" to="人物"/>
+      <L from="Geek Out" to="科技"/>
+      <L from="Lifestyle" to="生活时尚"/>
+      <L from="Movies" to="电影"/>
+      <L from="News" to="新闻"/>
+      <L from="Sports" to="体育"/>
+      <L from="TV" to="电视"/>
+   </CATEGORY>
+</Language>
